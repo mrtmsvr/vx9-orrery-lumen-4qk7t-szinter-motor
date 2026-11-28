@@ -1,7 +1,148 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T16:20:49+01:00",
+  "updated_at": "2026-11-28T20:33:18+01:00",
   "articles": [
+    {
+      "id": "afd63e5a-b847-5525-bbad-de115f74c377",
+      "slug": "2026-11-28-nem-tudtak-megmenteni-a-tizemeletesrol-lezuhant-miskolci-fiut",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "Miskolc",
+        "baleset",
+        "rendőrség",
+        "mentők"
+      ],
+      "title": "Nem tudták megmenteni a tízemeletesről lezuhant miskolci fiút",
+      "subtitle": null,
+      "lead": "Életét vesztette egy tizenöt éves fiú Miskolcon, miután lezuhant egy tízemeletes lakóház tetejéről csütörtök este. A tragédia körülményeit a hatóságok vizsgálják.",
+      "key_points": [
+        "Egy tizenöt éves fiú lezuhant egy tízemeletes ház tetejéről Miskolcon, az Árpád út 22. szám alatti lakóháznál.",
+        "Az újraélesztést a helyszínre érkező rendőrök kezdték meg, majd a mentők vették át, de a fiatal súlyos sérülései miatt a helyszínen meghalt.",
+        "A rendőrség közigazgatási hatósági eljárás keretében vizsgálja a haláleset pontos körülményeit."
+      ],
+      "content": "Csütörtök este kilenc óra körül történt a tragédia Miskolcon, az Árpád út 22. szám alatti tízemeletes lakóház lépcsőházánál, ahol egy tizenöt éves fiú eddig tisztázatlan körülmények között leesett az épület tetejéről. A Borsod-Abaúj-Zemplén Vármegyei Rendőr-főkapitányság megerősítette a baleset tényét, és a haláleset pontos körülményeit közigazgatási hatósági eljárás keretében vizsgálják a hatóságok, miközben a helyi közösségi csoportokban is hamar elterjedt a hír.\n\nA helyszínre érkező rendőrök azonnal megkezdték a fiú újraélesztését, majd a feladatot átvették a mentők.\n\nA tragédiát követően a lépcsőház előtt a lakók és a hozzátartozók már másnap mécseseket gyújtottak az áldozat emlékére, hogy megemlékezzenek a kilencedikes fiúról. Osztálytársai és barátai szerint a fiatal félénk és visszahúzódó volt, ezért nem hiszik, hogy magától ment volna fel a tízemeletes épület tetejére, inkább társai unszolására tehette meg.\n\nA baleset körülményeiről eltérő információk láttak napvilágot: az értesülések szerint a fiatalok fotózni mentek fel a magas épület tetejére, ahol a fiú megcsúszott és lezuhant. Ezzel szemben más források arra utalnak, hogy a fiatalok az egyik ház tetejéről a másikra ugrálhattak a végzetes pillanatban, így a hatósági eljárás hivatott tisztázni a pontos eseménysort.",
+      "content_format": "markdown",
+      "body": [
+        "Csütörtök este kilenc óra körül történt a tragédia Miskolcon, az Árpád út 22. szám alatti tízemeletes lakóház lépcsőházánál, ahol egy tizenöt éves fiú eddig tisztázatlan körülmények között leesett az épület tetejéről. A Borsod-Abaúj-Zemplén Vármegyei Rendőr-főkapitányság megerősítette a baleset tényét, és a haláleset pontos körülményeit közigazgatási hatósági eljárás keretében vizsgálják a hatóságok, miközben a helyi közösségi csoportokban is hamar elterjedt a hír.",
+        "A helyszínre érkező rendőrök azonnal megkezdték a fiú újraélesztését, majd a feladatot átvették a mentők.",
+        "A tragédiát követően a lépcsőház előtt a lakók és a hozzátartozók már másnap mécseseket gyújtottak az áldozat emlékére, hogy megemlékezzenek a kilencedikes fiúról. Osztálytársai és barátai szerint a fiatal félénk és visszahúzódó volt, ezért nem hiszik, hogy magától ment volna fel a tízemeletes épület tetejére, inkább társai unszolására tehette meg.",
+        "A baleset körülményeiről eltérő információk láttak napvilágot: az értesülések szerint a fiatalok fotózni mentek fel a magas épület tetejére, ahol a fiú megcsúszott és lezuhant. Ezzel szemben más források arra utalnak, hogy a fiatalok az egyik ház tetejéről a másikra ugrálhattak a végzetes pillanatban, így a hatósági eljárás hivatott tisztázni a pontos eseménysort."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 203,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Megyesz%C3%A9khely_-_Borsod-Aba%C3%BAj-Zempl%C3%A9n_megye_-_Miskolc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 855,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Part of the city centre of Miskolc, viewed from South. On the left side: Heroes' Square, bordered by Ferenc Földes High School (the red brick building), the main post office and the synagogue. In the",
+        "credit": "Unknown authorUnknown author / Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Megyesz%C3%A9khely_-_Borsod-Aba%C3%BAj-Zempl%C3%A9n_megye_-_Miskolc.jpg",
+        "exact": true,
+        "entity": "Miskolc",
+        "vision_score": 6.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://index.hu/belfold/2026/11/28/miskolc-halalos-baleset-lezuhant/",
+          "title": "Meghalt egy 15 éves fiú, miután lezuhant egy tízemeletes ház tetejéről Miskolcon",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-11-28T20:32:22+01:00"
+        },
+        {
+          "url": "https://telex.hu/belfold/2026/11/28/lezuhant-egy-tizemeletes-haz-tetejerol-es-a-helyszinen-meghalt-egy-fiatal-miskolcon",
+          "title": "Lezuhant egy tízemeletes ház tetejéről és a helyszínen meghalt egy fiatal Miskolcon",
+          "publisher": "telex.hu",
+          "license": null,
+          "accessed_at": "2026-11-28T20:32:22+01:00"
+        },
+        {
+          "url": "https://24.hu/belfold/2026/11/28/lezuhant-miskolc-15-eves-fiu/",
+          "title": "Lezuhant egy tízemeletes házról egy 15 éves fiú Miskolcon",
+          "publisher": "24.hu",
+          "license": null,
+          "accessed_at": "2026-11-28T20:32:22+01:00"
+        }
+      ],
+      "quote": {
+        "text": "A mellkaskompressziókkal párhuzamosan számos életmentő beavatkozást elvégeztek, vérzést csillapítottak, életmentő gyógyszereket is adtak, de a fiatal sajnos annyira súlyosan megsérült, hogy nem tudták megmenti az életét. A helyszínen meghalt",
+        "who": "Szűcs Brigitta, az Országos Mentőszolgálat szóvivője",
+        "after": 1
+      },
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-11-28T20:33:18+01:00"
+      },
+      "hot_score": 12,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://index.hu/belfold/2026/11/28/miskolc-halalos-baleset-lezuhant/",
+          "https://telex.hu/belfold/2026/11/28/lezuhant-egy-tizemeletes-haz-tetejerol-es-a-helyszinen-meghalt-egy-fiatal-miskolcon",
+          "https://24.hu/belfold/2026/11/28/lezuhant-miskolc-15-eves-fiu/"
+        ]
+      },
+      "date": "2026-11-28",
+      "date_label": "november 28.",
+      "url": "/kozelet/2026-11-28-nem-tudtak-megmenteni-a-tizemeletesrol-lezuhant-miskolci-fiut/",
+      "seo": {
+        "meta_title": "Nem tudták megmenteni a tízemeletesről lezuhant miskolci fiú",
+        "meta_description": "Életét vesztette egy tizenöt éves fiú Miskolcon, miután lezuhant egy tízemeletes lakóház tetejéről csütörtök este. A tragédia körülményeit a hatóságok vizsgáljá",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-11-28-nem-tudtak-megmenteni-a-tizemeletesrol-lezuhant-miskolci-fiut/",
+        "og_image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Megyesz%C3%A9khely_-_Borsod-Aba%C3%BAj-Zempl%C3%A9n_megye_-_Miskolc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [
+        "a1ae981f-22de-5b89-b04a-e3bbe17058fc",
+        "cb8b64f4-55c1-599a-83dc-80a115b4575a",
+        "c417390d-e009-5ba0-a65e-450d34905ab0"
+      ],
+      "see_also": [
+        {
+          "title": "Holtan találtak egy idős nőt Újpesten, emberölés miatt nyomoznak",
+          "url": "/kozelet/2026-11-04-idegenkezuseg-gyanuja-miatt-indult-nyomozas-egy-iv-keruleti-tarsashaz/",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Megállt a BRFK létszámcsökkenése, de a hiány marad",
+          "url": "/kozelet/2026-11-20-megallt-a-brfk-letszamcsokkenese-de-a-hiany-marad/",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Bíróságon a rendőr, aki nem hagyta magát politikai plakátként",
+          "url": "/kozelet/2026-11-18-birosagon-a-rendor-aki-nem-hagyta-magat-politikai-plakatnak/",
+          "date": "2026-11-18"
+        }
+      ],
+      "thread_id": "a1ae981f-22de-5b89-b04a-e3bbe17058fc",
+      "dedupe_hash": "cc4bae4b2c8b3c6927b2cfe8da4c1941a6763ae4753f03060a5c9b545ec46294",
+      "pipeline_run_id": "46178425769",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-11-28T20:33:18+01:00",
+      "updated_at": "2026-11-28T20:33:18+01:00",
+      "published_at": "2026-11-28T20:33:18+01:00",
+      "expires_at": null
+    },
     {
       "id": "b177e0b6-9423-5f0d-acd9-c57bd6861528",
       "slug": "2026-11-28-tiz-diak-halt-meg-egy-iskolakozeli-raktarrobbanasban-kunarban",
@@ -77869,114 +78010,6 @@
       "published_at": "2026-10-21T09:39:35+02:00",
       "expires_at": null,
       "hold": true
-    },
-    {
-      "id": "710eeb9a-48ce-5478-b616-d0617417e6b8",
-      "slug": "2026-10-21-megduplazodott-lakberek-es-kiurulo-kasszak-ez-duhitette-fel-nyugat-eu",
-      "status": "published",
-      "category": "vilag",
-      "subcategory": null,
-      "tags": [
-        "megélhetési válság",
-        "lakhatási krízis",
-        "tüntetések",
-        "Nyugat-Európa",
-        "Partizán"
-      ],
-      "title": "Megduplázódott lakbérek és kiürülő kasszák: ez dühítette fel Nyugat-Európát",
-      "subtitle": null,
-      "lead": "Megélhetési válság, megduplázódott lakbérek és lepusztult oktatási rendszerek feszítik szét Nyugat-Európát, miközben Franciaországban, Spanyolországban, Portugáliában, Olaszországban és Belgiumban is egymást érik a sztrájkok. A Partizán Szigorú különkiadás című műsorában elemzett tüntetéssorozat a hagyományos intézményi pártok válságára és mély strukturális problémákra világít rá.",
-      "key_points": [
-        "Franciaországban a diákok az oktatás helyzete és a tanulmányi kölcsönök miatt vonultak utcára.",
-        "Spanyolországban egy nyolcvanhét éves nő tragikus lakoltatása robbantotta ki a megélhetési tiltakozásokat.",
-        "Portugáliában a lisszaboni lakásárak az egekbe szöktek a digitális nomádok megjelenése miatt.",
-        "A hagyományos baloldali erők meggyengültek, miközben a radikális baloldal és a civil szervezetek kapnak új erőt."
-      ],
-      "content": "Nyugat-Európa országaiban látszólag eltérő indíttatású, ám a megélhetési válsághoz, a lakhatáshoz, a bérekhez és az oktatáshoz kapcsolódó sztrájk- és tüntetéssorozatok söpörnek végig. A Partizán Szigorú különkiadás című műsorában Endrey Mátyás műsorvezető és Pap Szilárd szerkesztő-elemző részletesen áttekintette a Franciaországban, Spanyolországban, Portugáliában, Olaszországban és Belgiumban kibontakozó polgári elégedetlenségi hullámokat, amelyek egymást inspirálva mélyebb strukturális gondokból fakadnak.\n\nPárizsban a diákok az oktatási rendszer helyzete és a felhalmozódott kölcsönök ellen léptek fel, míg Olaszországban a lakhatási válság mellett a lepusztult egészségügy és az oktatás siralmas állapota miatt mozdultak meg a szakszervezetek és a fiatalok. Spanyolországban és Portugáliában a megélhetési nehézségek és az alacsony bérek mellett a megfizethetetlen lakhatás dominál. Spanyolországban egy nyolcvanhét éves nő, María Carmen Abascal esete váltotta ki a legnagyobb felháborodást, akit amiatt lakoltattak ki, mert nem tudta kifizetni a havi bérleti díját, amelyet ötszáz euróról kétezer-hatszáz euróra emeltek.\n\nPortugáliában a lakásárak az elmúlt évtizedben több mint a duplájukra emelkedtek. Lisszabonban a külföldi digitális nomádok tömeges betelepedése olyan súlyos helyzetet teremtett, amelyben a bérleti díjak növekedése messze túlszárnyalta a helyi fizetések emelkedését, végül utcai megmozdulásokat robbantva ki.\n\nA politikai következményeket elemezve a szakértők rámutattak, hogy a hagyományos baloldali pártok jelentősen meggyengültek, helyüket pedig a radikális baloldal, valamint a különféle regionális és civil szervezetek veszik át. Emmanuel Macron francia elnök és a többi nyugat-európai kormány nehéz helyzetben van, mivel a háborús infláció, az energiahordozók drágulása és a gazdasági struktúra hibái miatt folyamatosan erodálódik a hagyományos intézményi pártok hitelessége.",
-      "content_format": "markdown",
-      "body": [
-        "Nyugat-Európa országaiban látszólag eltérő indíttatású, ám a megélhetési válsághoz, a lakhatáshoz, a bérekhez és az oktatáshoz kapcsolódó sztrájk- és tüntetéssorozatok söpörnek végig. A Partizán Szigorú különkiadás című műsorában Endrey Mátyás műsorvezető és Pap Szilárd szerkesztő-elemző részletesen áttekintette a Franciaországban, Spanyolországban, Portugáliában, Olaszországban és Belgiumban kibontakozó polgári elégedetlenségi hullámokat, amelyek egymást inspirálva mélyebb strukturális gondokból fakadnak.",
-        "Párizsban a diákok az oktatási rendszer helyzete és a felhalmozódott kölcsönök ellen léptek fel, míg Olaszországban a lakhatási válság mellett a lepusztult egészségügy és az oktatás siralmas állapota miatt mozdultak meg a szakszervezetek és a fiatalok. Spanyolországban és Portugáliában a megélhetési nehézségek és az alacsony bérek mellett a megfizethetetlen lakhatás dominál. Spanyolországban egy nyolcvanhét éves nő, María Carmen Abascal esete váltotta ki a legnagyobb felháborodást, akit amiatt lakoltattak ki, mert nem tudta kifizetni a havi bérleti díját, amelyet ötszáz euróról kétezer-hatszáz euróra emeltek.",
-        "Portugáliában a lakásárak az elmúlt évtizedben több mint a duplájukra emelkedtek. Lisszabonban a külföldi digitális nomádok tömeges betelepedése olyan súlyos helyzetet teremtett, amelyben a bérleti díjak növekedése messze túlszárnyalta a helyi fizetések emelkedését, végül utcai megmozdulásokat robbantva ki.",
-        "A politikai következményeket elemezve a szakértők rámutattak, hogy a hagyományos baloldali pártok jelentősen meggyengültek, helyüket pedig a radikális baloldal, valamint a különféle regionális és civil szervezetek veszik át. Emmanuel Macron francia elnök és a többi nyugat-európai kormány nehéz helyzetben van, mivel a háborús infláció, az energiahordozók drágulása és a gazdasági struktúra hibái miatt folyamatosan erodálódik a hagyományos intézményi pártok hitelessége."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 283,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anarchist_demonstration_of_1st_May_2026_in_Paris_%E2%80%94_Joining_the_big_demonstration_%282%29.jpg/1280px-Anarchist_demonstration_of_1st_May_2026_in_Paris_%E2%80%94_Joining_the_big_demonstration_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Anarchist demonstration of 1st May 2026 in Paris joining the big demonstration at place de la République",
-        "credit": "Aristoxène / Wikimedia Commons",
-        "license": "CC0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Anarchist_demonstration_of_1st_May_2026_in_Paris_%E2%80%94_Joining_the_big_demonstration_(2).jpg",
-        "vision_score": 7.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=fjy5GemLZSA",
-          "title": "Forró ősz: sorra lázadnak fel az emberek Európa-szerte",
-          "publisher": "Partizán",
-          "license": null,
-          "accessed_at": "2026-10-21T09:18:32+02:00"
-        }
-      ],
-      "quote": null,
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-10-21T09:31:00+02:00"
-      },
-      "hot_score": 5,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.youtube.com/watch?v=fjy5GemLZSA"
-        ]
-      },
-      "date": "2026-10-21",
-      "date_label": "október 21.",
-      "url": "/vilag/2026-10-21-megduplazodott-lakberek-es-kiurulo-kasszak-ez-duhitette-fel-nyugat-eu/",
-      "seo": {
-        "meta_title": "Megduplázódott lakbérek és kiürülő kasszák: ez dühítette fel",
-        "meta_description": "Megélhetési válság, megduplázódott lakbérek és lepusztult oktatási rendszerek feszítik szét Nyugat-Európát, miközben Franciaországban, Spanyolországban, Portugá",
-        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-10-21-megduplazodott-lakberek-es-kiurulo-kasszak-ez-duhitette-fel-nyugat-eu/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anarchist_demonstration_of_1st_May_2026_in_Paris_%E2%80%94_Joining_the_big_demonstration_%282%29.jpg/1280px-Anarchist_demonstration_of_1st_May_2026_in_Paris_%E2%80%94_Joining_the_big_demonstration_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "ae70622b69cf22963b873560a251cc52f71749ceb2276b5ba6290399ef019133",
-      "pipeline_run_id": "39560070941",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-21T09:31:00+02:00",
-      "updated_at": "2026-10-21T09:31:00+02:00",
-      "published_at": "2026-10-21T09:31:00+02:00",
-      "expires_at": null,
-      "hold": true,
-      "video": {
-        "id": "fjy5GemLZSA",
-        "title": "Forró ősz: sorra lázadnak fel az emberek Európa-szerte",
-        "channel": "Partizán",
-        "minutes": 27
-      }
     }
   ]
 }
