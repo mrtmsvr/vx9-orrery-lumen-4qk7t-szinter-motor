@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "5f2a130f-eba1-5947-ab07-0393d6ea0a05",
+      "slug": "2026-11-29-elhunyt-mike-love-a-beach-boys-tarsalapitoja",
+      "url": "/kultura/2026-11-29-elhunyt-mike-love-a-beach-boys-tarsalapitoja/",
+      "title": "Elhunyt Mike Love, a Beach Boys társalapítója",
+      "lead": "Nyolcvanöt éves korában, kaliforniai otthonában elhunyt Mike Love, a rocktörténet egyik legbefolyásosabb formációjának számító Beach Boys énekese és dalszerzője. A zenész évtizedeken át határozta meg a zenekar egyedi hangzásvilágát, amely a huszadik század második felében a popkultúra meghatározó részévé vált.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-11-29",
+      "date_label": "november 29.",
+      "created_at": "2026-11-29T13:47:10+01:00",
+      "published_at": "2026-11-29T13:47:10+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12,
+      "tags": [
+        "zene",
+        "The Beach Boys",
+        "gyászhír",
+        "Mike Love"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/The_Beach_Boys%2C_May_29%2C_2012.jpg/1280px-The_Beach_Boys%2C_May_29%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 875,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Brian Wilson, David Marks, Mike Love, Bruce Johnston and Al Jardine performing at a Beach Boys concert in May 2012."
+      }
+    },
+    {
       "id": "c0503aaa-706c-5155-81fe-d04c28c8f96e",
       "slug": "2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az",
       "url": "/eletmod/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az/",
@@ -4421,37 +4450,7 @@
         "pos": "center",
         "alt": "Hungarian Parliament Building, Budapest, Hungary, 2015."
       }
-    },
-    {
-      "id": "d808db2a-dd6a-5365-816c-4fcad15b8e1d",
-      "slug": "2026-11-16-harom-amerikai-repulogep-hordozo-tornyosul-a-kozel-keleten",
-      "url": "/vilag/2026-11-16-harom-amerikai-repulogep-hordozo-tornyosul-a-kozel-keleten/",
-      "title": "Három amerikai repülőgép-hordozó tornyosul a Közel-Keleten",
-      "lead": "Megérkezett a USS Theodore Roosevelt a Közel-Keletre, így már három amerikai repülőgép-hordozó tartózkodhat egyszerre a térségben. A feszültséget tovább fokozza, hogy az iráni Forradalmi Gárda dróntámadást hajtott végre egy bahreini amerikai létesítmény ellen.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T12:59:23+01:00",
-      "published_at": "2026-11-16T12:59:23+01:00",
-      "reading_time_min": 2,
-      "hot_score": 8.25,
-      "tags": [
-        "Közel-Kelet",
-        "Egyesült Államok",
-        "Irán",
-        "repülőgép-hordozó",
-        "Bahrein"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/USS_Theodore_Roosevelt_at_sea.jpg/1280px-USS_Theodore_Roosevelt_at_sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1680,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "080327-N-2838C-002 ATLANTIC OCEAN (March 27, 2008) The Nimitz-class aircraft carrier USS Theodore Roosevelt (CVN 71) steams in the Atlantic Ocean. Roosevelt and embarked Carrier Air Wing (CVW) 8 are c"
-      }
     }
   ],
-  "updated_at": "2026-11-29T10:52:48+01:00"
+  "updated_at": "2026-11-29T13:47:12+01:00"
 }
