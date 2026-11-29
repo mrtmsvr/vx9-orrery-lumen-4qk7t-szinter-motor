@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "041c1c006e",
-      "art_id": "671f2938-944a-5c35-ac2f-3fb49c46b5a8",
-      "title": "Osztogatás nélkül egyensúlyozna a Tisza-kormány új büdzséje",
-      "url": "/kozelet/2026-10-18-osztogatas-nelkul-egyensulyozna-a-tisza-kormany-uj-budzseje/",
-      "card": "public/img/ig/2026-10-18-osztogatas-nelkul-egyensulyozna-a-tisza-kormany-uj-budzseje.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-18-osztogatas-nelkul-egyensulyozna-a-tisza-kormany-uj-budzseje.jpg",
-      "caption": "Osztogatás nélkül egyensúlyozna a Tisza-kormány új büdzséje\n\nHétfőn nyújtja be az Országgyűlésnek a Tisza-kormány a 2027-es költségvetési törvényjavaslatot, amely a pénzügyi fegyelem és a tervezett fejlesztések közötti egyensúly megteremtésére törekszik. A kabinet az állami kiadások lefaragásával, valamint a legtehetősebb rétegek és a környezetszennyező vállalatok célzott adóztatásával teremtene forrást a kiemelt ágazatok számára.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#költségvetés #magyarpéter #tiszakormány #hírek #kollektíva",
-      "created": "2026-10-18T11:49:09+02:00",
-      "due": "2026-10-18T12:34:09+02:00",
-      "status": "failed",
-      "tg": [
-        7572,
-        7573
-      ],
-      "container": "18130746553718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "6c5789df62",
       "art_id": "057ba041-9954-5a7f-b44e-afa46f45a262",
       "title": "Játékosok helyett az MI kaphatja a legerősebb Nvidia chipet",
@@ -3620,6 +3601,21 @@
       "container": "18141722350718522",
       "media_id": "18138585265669259",
       "posted": "2026-11-28T17:06:08+01:00"
+    },
+    {
+      "id": "6f5a3ad899",
+      "art_id": "afd63e5a-b847-5525-bbad-de115f74c377",
+      "title": "Nem tudták megmenteni a tízemeletesről lezuhant miskolci fiút",
+      "url": "/kozelet/2026-11-28-nem-tudtak-megmenteni-a-tizemeletesrol-lezuhant-miskolci-fiut/",
+      "card": "public/img/ig/2026-11-28-nem-tudtak-megmenteni-a-tizemeletesrol-lezuhant-miskolci-fi.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-11-28-nem-tudtak-megmenteni-a-tizemeletesrol-lezuhant-miskolci-fi.jpg",
+      "caption": "Nem tudták megmenteni a tízemeletesről lezuhant miskolci fiút\n\nÉletét vesztette egy tizenöt éves fiú Miskolcon, miután lezuhant egy tízemeletes lakóház tetejéről csütörtök este. A tragédia körülményeit a hatóságok vizsgálják.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#miskolc #baleset #belföld #hírek #magyarország",
+      "created": "2026-11-29T08:25:28+01:00",
+      "due": "2026-11-29T09:10:28+01:00",
+      "status": "queued",
+      "tg": [
+        10785
+      ]
     }
   ],
   "token": {
