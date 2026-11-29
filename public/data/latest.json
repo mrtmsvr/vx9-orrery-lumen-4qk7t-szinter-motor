@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "c0503aaa-706c-5155-81fe-d04c28c8f96e",
+      "slug": "2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az",
+      "url": "/eletmod/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az/",
+      "title": "Működik a placebo akkor is, ha tudod, hogy az?",
+      "lead": "Évtizedekig hittük, hogy a placebo csak akkor hat, ha hiszünk benne, és becsapnak minket. A legújabb kutatások azonban azt mutatják, hogy a nyíltan vállalt hatóanyagmentes szerek is mérhetően csökkenthetik a fájdalmat.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-11-29",
+      "date_label": "november 29.",
+      "created_at": "2026-11-29T10:52:47+01:00",
+      "published_at": "2026-11-29T10:52:47+01:00",
+      "reading_time_min": 4,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "placebo",
+        "idegtudomány",
+        "egészség",
+        "kutatás",
+        "fájdalomcsillapítás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg/1280px-Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1798,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Dr Williams' 'Pink Pills' were advertised as an iron rich tonic for the blood and nerves to treat anaemia, clinical depression, poor appetite and lack of energy. The tablets were originally advertise"
+      }
+    },
+    {
       "id": "220b5467-517e-5c52-817d-cbc32b50f688",
       "slug": "2026-11-28-radikalis-fordulat-a-mainstream-helyett-a-szelsojobb-fele-huznak-a-fi",
       "url": "/kozelet/2026-11-28-radikalis-fordulat-a-mainstream-helyett-a-szelsojobb-fele-huznak-a-fi/",
@@ -4420,37 +4451,7 @@
         "pos": "top",
         "alt": "080327-N-2838C-002 ATLANTIC OCEAN (March 27, 2008) The Nimitz-class aircraft carrier USS Theodore Roosevelt (CVN 71) steams in the Atlantic Ocean. Roosevelt and embarked Carrier Air Wing (CVW) 8 are c"
       }
-    },
-    {
-      "id": "eede4e46-1cae-58e7-9c7a-7746963f4f69",
-      "slug": "2026-11-16-magyar-peter-temeti-a-fideszt-38-ev-utan-vege-a-kormanypartoknak",
-      "url": "/kozelet/2026-11-16-magyar-peter-temeti-a-fideszt-38-ev-utan-vege-a-kormanypartoknak/",
-      "title": "Magyar Péter temeti a Fideszt: 38 év után vége a kormánypártoknak",
-      "lead": "A parlamenti napirend előtti felszólalások során Magyar Péter kemény szavakkal búcsúztatta a Fidesz-KDNP szövetség eddigi évtizedeit a Seszták Miklós érintettségével zajló eljárás során talált milliárdok árnyékában. A kormányfő szerint a kormánypártok menthetetlenek, míg az ellenzéki padsorokban heves viták bontakoztak ki a lefoglalt készpénzről és a felelősségre vonásról.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T11:42:15+01:00",
-      "published_at": "2026-11-16T11:42:15+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.7,
-      "tags": [
-        "Magyar Péter",
-        "Országgyűlés",
-        "Seszták Miklós",
-        "Fidesz",
-        "Közélet"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Weiler_peter_minden_magyar_szobra_2016.jpg/1280px-Weiler_peter_minden_magyar_szobra_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Minden magyar szobra, Budapest, Parlament"
-      }
     }
   ],
-  "updated_at": "2026-11-29T10:12:37+01:00"
+  "updated_at": "2026-11-29T10:52:48+01:00"
 }

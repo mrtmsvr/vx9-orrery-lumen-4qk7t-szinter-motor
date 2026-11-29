@@ -1,7 +1,155 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:30:43+01:00",
+  "updated_at": "2026-11-29T10:52:47+01:00",
   "articles": [
+    {
+      "id": "c0503aaa-706c-5155-81fe-d04c28c8f96e",
+      "slug": "2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az",
+      "status": "published",
+      "category": "eletmod",
+      "subcategory": "olvasnivalo",
+      "tags": [
+        "placebo",
+        "idegtudomány",
+        "egészség",
+        "kutatás",
+        "fájdalomcsillapítás"
+      ],
+      "title": "Működik a placebo akkor is, ha tudod, hogy az?",
+      "subtitle": null,
+      "lead": "Évtizedekig hittük, hogy a placebo csak akkor hat, ha hiszünk benne, és becsapnak minket. A legújabb kutatások azonban azt mutatják, hogy a nyíltan vállalt hatóanyagmentes szerek is mérhetően csökkenthetik a fájdalmat.",
+      "key_points": [
+        "A placebo nem csupán illúzió, hanem valódi pszichobiológiai esemény, amelyet a teljes gyógyító kontextus vált ki.",
+        "A Scientific Reports című folyóiratban megjelent, 2023-as hálózati metaanalízis szerint a nyílt placebo (OLP) klinikai és nem klinikai környezetben is hasznosnak bizonyult a kezelés nélküli állapottal szemben.",
+        "A kutatások szerint a pozitív elvárások fenntartása továbbra is kulcsfontosságú ahhoz, hogy a nyílt placebók kifejtsék a hatásukat.",
+        "A krónikus derékfájdalom kezelését vizsgáló, 2025-ös szisztematikus áttekintés is szerény fájdalomcsillapító hatást mutatott ki a nyílt placebók esetében.",
+        "Ez a cikk nem helyettesíti az orvosi vagy szakértői véleményt."
+      ],
+      "content": "## A kezdetek: amikor a sóoldat is megmenti az életet\n\nA placebo szót a XVIII. századtól kezdve használják orvosi fogalomként, gyakran kifejezetten negatív kicsengéssel. A fogalom azonban váratlan fordulatot vett a második világháborúban, amikor egy Henry Beecher nevű amerikai aneszteziológus ápolónője – miután a fronton kifogytak a valódi fájdalomcsillapítóból – csupán sima sóoldatot adott be egy súlyosan sebesült katonának. A meglepő eredmény nem maradt el: az álfájdalomcsillapító érezhetően csökkentette a katona fájdalmát, és sikeresen megakadályozta a rettegett sokk kialakulását. A háborút követően Beecher publikációi nyomán a placebo bekerült a modern orvostudomány fősodrába, ahol évtizedekig elsősorban zavaró tényezőként tekintettek rá a gyógyszerek hatékonyságának mérésekor.\n\nA klasszikus meghatározás szerint a placebo olyan anyag vagy eljárás, amely az érintett tudomása szerint képes megváltoztatni bizonyos tüneteket vagy testi észleleteket, miközben valójában nem bír az e változásokhoz szükséges farmakológiai tulajdonságokkal. A legújabb tudományos szemléletmód szerint azonban a placebohatás sokkal több egy egyszerű félreértésnél vagy hiszékenységnél: valódi pszichobiológiai esemény, amelyet a teljes kezelési kontextus, az orvos megjelenése, a rendelő környezete és a tabletta fizikai jellemzői közösen váltanak ki.\n\n## Nyílt kártyákkal: amikor a beteg is tudja, hogy nincs hatóanyag\n\nHosszú ideig szilárd dogma uralkodott a kutatók körében: ahhoz, hogy egy placebo működjön, a betegnek abban a hiszemben kell lennie, hogy igazi gyógyszert kap. Ezt a nézetet azonban az elmúlt évtizedek vizsgálatai alapjaiban rengették meg. Kaptchuk és munkatársai úttörő kísérletükben irritábilisbél-szindrómában (IBS) szenvedő betegeknél mutatták ki, hogy a tünetek szubjektív enyhülése akkor is bekövetkezhet, ha a páciensek pontosan tudják, hogy a kapott tabletta semmilyen hatóanyagot nem tartalmaz.\n\nEzt az irányt erősíti meg egy 2023-as hálózati metaanalízis is, amely a Scientific Reports szaklapban jelent meg, és 36 hivatkozás feldolgozásával elemezte a nyíltan felvállalt placebók (Open-Label Placebos, röviden OLP) hatásait. Az elemzés 37 klinikai és nem klinikai vizsgálat adatait tekintette át, összesen több ezer résztvevő bevonásával. Az eredmények azt mutatták, hogy a nyílt placebók alkalmazása kimutatható előnyökkel járhat a semmilyen kezeléshez képest, bár a kutatók hangsúlyozzák, hogy a pozitív kezelési elvárások továbbra is fontos szerepet játszanak abban, hogy a módszer sikeres legyen.\n\n## Mit mutatnak a számok és a különböző betegségek?\n\nA nyílt placebók hatékonyságát azóta számos területen tesztelték, különös tekintettel a krónikus fájdalmakra és a pszichiátriai állapotokra. Egy friss, 2025-ös szisztematikus áttekintés és metaanalízis a krónikus alsó hátfájással (derékfájással) küzdő betegek gyógyulását vizsgálta négy különböző cikk, összesen 171 nyílt placebót kapó és 161 kontrollpácienst vegyítő kutatás alapján. Az adatok szerény, behatároltan, de statisztikailag kimutatható fájdalomcsökkenést mutattak a numerikus skálán, a medián különbség -0.62 volt. Ugyanakkor a GRADE módszertan szerint az e mögött álló bizonyítékok bizonyossága nagyon alacsony a módszertani korlátok és a lehetséges torzítások miatt, így ezeket az eredményeket óvatosan kell kezelni.\n\nA pszichiátriában és a neurológiában szintén érdekes párhuzamok rajzolódnak ki a nyílt és a vaktesztek között. Például a részletesen vizsgált figyelemhiányos hiperaktivitás-zavar (ADHD) hosszú távú vizsgálatai, valamint a depresszió kezelésére alkalmazott aripiprazol-augmentációs vizsgálatok (mint egy 2014-es, a Psychiatry Investigationben megjelent metaanalízis, vagy a gyermek-bipoláris zavarokat elemző 2012-es kutatás) rámutattak arra, hogy a nyílt elrendezésű vizsgálatok sokszor meglepően pontosan képesek előre jelezni a későbbi, placebokontrollos klinikai vizsgálatok eredményeit.\n\n## A hétköznapok gyakorlata és a jövő irányai\n\n- A placebohatás mértékét befolyásolja az orvos modora, a fehér köpeny, sőt még a tabletta színe és formája is.\n- A nyílt placebo hatása nagyobb mértékben érvényesül klinikai populációknál, mint a nem klinikai mintákban.\n- A beadás módja (például tabletta vagy egyéb forma) önmagában nem döntő hatású a nyílt placebók sikerében.\n- Az etikus orvosi gyakorlatban egyre inkább a placebohatás tudatos és átlátható fokozása a cél, nem pedig annak teljes kizárása.",
+      "content_format": "markdown",
+      "body": [
+        "## A kezdetek: amikor a sóoldat is megmenti az életet",
+        "A placebo szót a XVIII. századtól kezdve használják orvosi fogalomként, gyakran kifejezetten negatív kicsengéssel. A fogalom azonban váratlan fordulatot vett a második világháborúban, amikor egy Henry Beecher nevű amerikai aneszteziológus ápolónője – miután a fronton kifogytak a valódi fájdalomcsillapítóból – csupán sima sóoldatot adott be egy súlyosan sebesült katonának. A meglepő eredmény nem maradt el: az álfájdalomcsillapító érezhetően csökkentette a katona fájdalmát, és sikeresen megakadályozta a rettegett sokk kialakulását. A háborút követően Beecher publikációi nyomán a placebo bekerült a modern orvostudomány fősodrába, ahol évtizedekig elsősorban zavaró tényezőként tekintettek rá a gyógyszerek hatékonyságának mérésekor.",
+        "A klasszikus meghatározás szerint a placebo olyan anyag vagy eljárás, amely az érintett tudomása szerint képes megváltoztatni bizonyos tüneteket vagy testi észleleteket, miközben valójában nem bír az e változásokhoz szükséges farmakológiai tulajdonságokkal. A legújabb tudományos szemléletmód szerint azonban a placebohatás sokkal több egy egyszerű félreértésnél vagy hiszékenységnél: valódi pszichobiológiai esemény, amelyet a teljes kezelési kontextus, az orvos megjelenése, a rendelő környezete és a tabletta fizikai jellemzői közösen váltanak ki.",
+        "## Nyílt kártyákkal: amikor a beteg is tudja, hogy nincs hatóanyag",
+        "Hosszú ideig szilárd dogma uralkodott a kutatók körében: ahhoz, hogy egy placebo működjön, a betegnek abban a hiszemben kell lennie, hogy igazi gyógyszert kap. Ezt a nézetet azonban az elmúlt évtizedek vizsgálatai alapjaiban rengették meg. Kaptchuk és munkatársai úttörő kísérletükben irritábilisbél-szindrómában (IBS) szenvedő betegeknél mutatták ki, hogy a tünetek szubjektív enyhülése akkor is bekövetkezhet, ha a páciensek pontosan tudják, hogy a kapott tabletta semmilyen hatóanyagot nem tartalmaz.",
+        "Ezt az irányt erősíti meg egy 2023-as hálózati metaanalízis is, amely a Scientific Reports szaklapban jelent meg, és 36 hivatkozás feldolgozásával elemezte a nyíltan felvállalt placebók (Open-Label Placebos, röviden OLP) hatásait. Az elemzés 37 klinikai és nem klinikai vizsgálat adatait tekintette át, összesen több ezer résztvevő bevonásával. Az eredmények azt mutatták, hogy a nyílt placebók alkalmazása kimutatható előnyökkel járhat a semmilyen kezeléshez képest, bár a kutatók hangsúlyozzák, hogy a pozitív kezelési elvárások továbbra is fontos szerepet játszanak abban, hogy a módszer sikeres legyen.",
+        "## Mit mutatnak a számok és a különböző betegségek?",
+        "A nyílt placebók hatékonyságát azóta számos területen tesztelték, különös tekintettel a krónikus fájdalmakra és a pszichiátriai állapotokra. Egy friss, 2025-ös szisztematikus áttekintés és metaanalízis a krónikus alsó hátfájással (derékfájással) küzdő betegek gyógyulását vizsgálta négy különböző cikk, összesen 171 nyílt placebót kapó és 161 kontrollpácienst vegyítő kutatás alapján. Az adatok szerény, behatároltan, de statisztikailag kimutatható fájdalomcsökkenést mutattak a numerikus skálán, a medián különbség -0.62 volt. Ugyanakkor a GRADE módszertan szerint az e mögött álló bizonyítékok bizonyossága nagyon alacsony a módszertani korlátok és a lehetséges torzítások miatt, így ezeket az eredményeket óvatosan kell kezelni.",
+        "A pszichiátriában és a neurológiában szintén érdekes párhuzamok rajzolódnak ki a nyílt és a vaktesztek között. Például a részletesen vizsgált figyelemhiányos hiperaktivitás-zavar (ADHD) hosszú távú vizsgálatai, valamint a depresszió kezelésére alkalmazott aripiprazol-augmentációs vizsgálatok (mint egy 2014-es, a Psychiatry Investigationben megjelent metaanalízis, vagy a gyermek-bipoláris zavarokat elemző 2012-es kutatás) rámutattak arra, hogy a nyílt elrendezésű vizsgálatok sokszor meglepően pontosan képesek előre jelezni a későbbi, placebokontrollos klinikai vizsgálatok eredményeit.",
+        "## A hétköznapok gyakorlata és a jövő irányai",
+        "- A placebohatás mértékét befolyásolja az orvos modora, a fehér köpeny, sőt még a tabletta színe és formája is.\n- A nyílt placebo hatása nagyobb mértékben érvényesül klinikai populációknál, mint a nem klinikai mintákban.\n- A beadás módja (például tabletta vagy egyéb forma) önmagában nem döntő hatású a nyílt placebók sikerében.\n- Az etikus orvosi gyakorlatban egyre inkább a placebohatás tudatos és átlátható fokozása a cél, nem pedig annak teljes kizárása."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 4,
+      "word_count": 611,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg/1280px-Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1798,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Dr Williams' 'Pink Pills' were advertised as an iron rich tonic for the blood and nerves to treat anaemia, clinical depression, poor appetite and lack of energy. The tablets were originally advertise",
+        "credit": "ismeretlen szerző / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dr_Williams%27_%27Pink_Pills%27,_London,_England,_1850-1920_Wellcome_A627306.jpg",
+        "vision_score": 9.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://doi.org/10.1038/s41598-023-39123-4",
+          "title": "The roles of expectation, comparator, administration route, and population in open-label placebo effects: a network meta-analysis",
+          "publisher": "Scientific reports, 2023",
+          "license": null,
+          "accessed_at": "2026-11-29T08:53:22+01:00"
+        },
+        {
+          "url": "https://doi.org/10.2147/tcrm.s30762",
+          "title": "Sustained treatment effect in attention-deficit/hyperactivity disorder: focus on long-term placebo-controlled randomized maintenance withdrawal and open-label studies",
+          "publisher": "Therapeutics and clinical risk management, 2013",
+          "license": null,
+          "accessed_at": "2026-11-29T08:53:22+01:00"
+        },
+        {
+          "url": "https://doi.org/10.4306/pi.2014.11.4.371",
+          "title": "A Meta-Analysis Comparing Open-Label versus Placebo-Controlled Clinical Trials for Aripiprazole Augmentation in the Treatment of Major Depressive Disorder: Lessons and Promises",
+          "publisher": "Psychiatry investigation, 2014",
+          "license": null,
+          "accessed_at": "2026-11-29T08:53:22+01:00"
+        },
+        {
+          "url": "https://doi.org/10.4088/jcp.10m06490",
+          "title": "How informative are open-label studies for youth with bipolar disorder? A meta-analysis comparing open-label versus randomized, placebo-controlled clinical trials",
+          "publisher": "The Journal of clinical psychiatry, 2012",
+          "license": null,
+          "accessed_at": "2026-11-29T08:53:22+01:00"
+        },
+        {
+          "url": "https://doi.org/10.1080/17581869.2025.2467025",
+          "title": "Open label placebo for chronic low back pain: a systematic review and meta-analysis of randomized controlled trials",
+          "publisher": "Pain management, 2025",
+          "license": null,
+          "accessed_at": "2026-11-29T08:53:22+01:00"
+        },
+        {
+          "url": "https://hu.wikipedia.org/wiki/Placebo",
+          "title": "Placebo",
+          "publisher": "Wikipédia (hu)",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-11-29T08:53:22+01:00"
+        }
+      ],
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "offtopic-v2-science",
+        "reviewed_by": null,
+        "reviewed_at": "2026-11-29T10:52:47+01:00"
+      },
+      "hot_score": 0,
+      "offtopic": true,
+      "science_based": true,
+      "category_meta": {
+        "source_links": [
+          "https://doi.org/10.1038/s41598-023-39123-4",
+          "https://doi.org/10.2147/tcrm.s30762",
+          "https://doi.org/10.4306/pi.2014.11.4.371",
+          "https://doi.org/10.4088/jcp.10m06490",
+          "https://doi.org/10.1080/17581869.2025.2467025",
+          "https://hu.wikipedia.org/wiki/Placebo"
+        ],
+        "offtopic_id": "placebo"
+      },
+      "date": "2026-11-29",
+      "date_label": "november 29.",
+      "url": "/eletmod/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az/",
+      "seo": {
+        "meta_title": "Működik a placebo akkor is, ha tudod, hogy az?",
+        "meta_description": "Évtizedekig hittük, hogy a placebo csak akkor hat, ha hiszünk benne, és becsapnak minket. A legújabb kutatások azonban azt mutatják, hogy a nyíltan vállalt ható",
+        "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg/1280px-Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "Article"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "dedupe_hash": "134b9e1837b5d9299a2f077494d9fea443df5d246b5a3aecb4a8fe50f3603fa9",
+      "pipeline_run_id": "46237912438",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-11-29T10:52:47+01:00",
+      "updated_at": "2026-11-29T10:52:47+01:00",
+      "published_at": "2026-11-29T10:52:47+01:00",
+      "expires_at": null
+    },
     {
       "id": "220b5467-517e-5c52-817d-cbc32b50f688",
       "slug": "2026-11-28-radikalis-fordulat-a-mainstream-helyett-a-szelsojobb-fele-huznak-a-fi",
@@ -77841,158 +77989,6 @@
       "created_at": "2026-10-21T11:21:35+02:00",
       "updated_at": "2026-10-21T11:27:56+02:00",
       "published_at": "2026-10-21T11:21:35+02:00",
-      "expires_at": null
-    },
-    {
-      "id": "f4a1bb0d-45dd-57b5-92e4-b3b47c33b265",
-      "slug": "2026-10-21-maffiafilmekhez-hasonlitotta-a-politikat-magyar-peter",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "Magyar Péter",
-        "AP",
-        "interjú",
-        "jogállamiság",
-        "vagyonadó"
-      ],
-      "title": "Egymilliárd eurót veszített Magyarország, de idén év végére egyezményt írnának alá",
-      "subtitle": null,
-      "lead": "Interjút adott az AP amerikai hírügynökségnek Magyar Péter, amelyben az elszámoltatás üteméről és az uniós migrációs bírságokról beszélt. A politikus hangsúlyozta, hogy a demokratikus intézmények építése időt vesz igénybe.",
-      "key_points": [
-        "Elindult a törvénytelenül felhasznált javak elszámoltatása, de a folyamatnak a jogállamiság keretei között kell haladnia.",
-        "A migrációs bírságok ügyében Magyar reményei szerint az év végéig egyezség születik."
-      ],
-      "content": "Elindult Magyarországon az előző kormány által törvénytelenül felhasznált javak ügyében kezdeményezett elszámoltatás, a folyamatnak azonban a jogállamiság elve mentén kell haladnia – nyilatkozta Magyar Péter miniszterelnök az AP amerikai hírügynökségnek. A kormányfő kiemelte, hogy a magyar emberek érthető módon látni akarják a felelősök megbüntetését és az ellopott javak visszaszerzését, ám mindennek a jogállamiság keretein belül kell zajlanaik, amelyet az előző kabinet gyakran semmibe vett.\n\nJóllehet a gyanú szerint már több korábbi kormánytisztségviselőt őrizetbe vettek korrupció miatt, a miniszterelnök elismerte, hogy érzi a sürgetést a gyorsabb eredmények elérésére. Hozzátette, hogy a kormány jogállamiságon alapuló, demokratikus országot akar építeni, amely betartja az uniós jogot, ez pedig időbe telik, Orbán Viktor kormányzása idején pedig az ország az EU egyik legszegényebb és legkorruptabb tagállamává vált.\n\nAz Európai Unió Bírósága által a migráció ügyében kiszabott egyszeri 200 millió eurós, valamint a napi egymillió eurós bírságról szólva Magyar megjegyezte, hogy az ítélet óta teljesen új politikai környezet alakult ki az EU-ban. Szerinte Magyarország már így is egymilliárd eurót veszített a büntetés miatt, amit nem tart jogosnak, és reméli, hogy az év végéig egyezség születik az ügyben, amelyet a következő hétéves költségvetési tervhez kötött.",
-      "content_format": "markdown",
-      "body": [
-        "Elindult Magyarországon az előző kormány által törvénytelenül felhasznált javak ügyében kezdeményezett elszámoltatás, a folyamatnak azonban a jogállamiság elve mentén kell haladnia – nyilatkozta Magyar Péter miniszterelnök az AP amerikai hírügynökségnek. A kormányfő kiemelte, hogy a magyar emberek érthető módon látni akarják a felelősök megbüntetését és az ellopott javak visszaszerzését, ám mindennek a jogállamiság keretein belül kell zajlanaik, amelyet az előző kabinet gyakran semmibe vett.",
-        "Jóllehet a gyanú szerint már több korábbi kormánytisztségviselőt őrizetbe vettek korrupció miatt, a miniszterelnök elismerte, hogy érzi a sürgetést a gyorsabb eredmények elérésére. Hozzátette, hogy a kormány jogállamiságon alapuló, demokratikus országot akar építeni, amely betartja az uniós jogot, ez pedig időbe telik, Orbán Viktor kormányzása idején pedig az ország az EU egyik legszegényebb és legkorruptabb tagállamává vált.",
-        "Az Európai Unió Bírósága által a migráció ügyében kiszabott egyszeri 200 millió eurós, valamint a napi egymillió eurós bírságról szólva Magyar megjegyezte, hogy az ítélet óta teljesen új politikai környezet alakult ki az EU-ban. Szerinte Magyarország már így is egymilliárd eurót veszített a büntetés miatt, amit nem tart jogosnak, és reméli, hogy az év végéig egyezség születik az ügyben, amelyet a következő hétéves költségvetési tervhez kötött."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 214,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-ccd87fe0a3.jpg",
-        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/cover-ccd87fe0a3.jpg",
-        "kind": "photo",
-        "alt": "Egymilliárd eurót veszített Magyarország, de idén év végére egyezményt írnának alá",
-        "credit": "Kollektíva",
-        "license": "saját grafika",
-        "source_url": "https://xn--kollektva-m5a.hu/info/#impresszum",
-        "generated": true,
-        "cover": true
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://hvg.hu/itthon/20261021_magyar-peter-ap-interju-elszamoltatas-jogallam-migracio-ukrajna-vagyonado",
-          "title": "Magyar Péter az AP-nek: A maffiafilmeknél sem az első tíz perc a legizgalmasabb",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-10-21T10:54:07+02:00"
-        },
-        {
-          "url": "https://24.hu/belfold/2026/10/21/magyar-peter-ap-hirugynokseg-interju/",
-          "title": "Magyar Péter: A maffiafilmeknél sem az első tíz perc a legizgalmasabb",
-          "publisher": "24.hu",
-          "license": null,
-          "accessed_at": "2026-10-21T10:54:07+02:00"
-        },
-        {
-          "url": "https://index.hu/belfold/2026/10/21/magyar-peter-interju-korrupcio-felelossegre-vonas-migracio/",
-          "title": "„Ezt nevezik emberségnek” – Magyar Péter megindokolta a kormány szociális intézkedéseit",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-10-21T10:54:07+02:00"
-        },
-        {
-          "url": "https://infostart.hu/belfold/2026/10/21/az-emberek-latni-akarjak-az-elszamoltatast-amerikai-hirugynoksegnek-adott-interjut-magyar-peter",
-          "title": "„Az emberek látni akarják az elszámoltatást” – amerikai hírügynökségnek adott interjút Magyar Péter",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-10-21T10:54:07+02:00"
-        },
-        {
-          "url": "https://infostart.hu/belfold/2026/10/21/egy-kavet-miniszterelnok-ur-rumot-igertek-76-masodpercben-magyar-peter-keddi-napja",
-          "title": "„Egy kávét, miniszterelnök úr?” „Rumot ígértek” – 76 másodpercben Magyar Péter keddi napja",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-10-21T10:54:07+02:00"
-        }
-      ],
-      "quote": {
-        "text": "Igyekszem elmagyarázni az embereknek, hogy a maffia- és bűnügyi filmeknél sem az első tíz perc a legizgalmasabb, hanem a közepe és a vége",
-        "who": "Magyar Péter miniszterelnök",
-        "after": 1
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-10-21T10:55:44+02:00"
-      },
-      "hot_score": 11.92,
-      "clickbait_from": 1,
-      "category_meta": {
-        "source_links": [
-          "https://hvg.hu/itthon/20261021_magyar-peter-ap-interju-elszamoltatas-jogallam-migracio-ukrajna-vagyonado",
-          "https://24.hu/belfold/2026/10/21/magyar-peter-ap-hirugynokseg-interju/",
-          "https://index.hu/belfold/2026/10/21/magyar-peter-interju-korrupcio-felelossegre-vonas-migracio/",
-          "https://infostart.hu/belfold/2026/10/21/az-emberek-latni-akarjak-az-elszamoltatast-amerikai-hirugynoksegnek-adott-interjut-magyar-peter"
-        ]
-      },
-      "date": "2026-10-21",
-      "date_label": "október 21.",
-      "url": "/kozelet/2026-10-21-maffiafilmekhez-hasonlitotta-a-politikat-magyar-peter/",
-      "seo": {
-        "meta_title": "Egymilliárd eurót veszített Magyarország, de idén év végére ",
-        "meta_description": "Interjút adott az AP amerikai hírügynökségnek Magyar Péter, amelyben az elszámoltatás üteméről és az uniós migrációs bírságokról beszélt. A miniszterelnök hangs",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-10-21-maffiafilmekhez-hasonlitotta-a-politikat-magyar-peter/",
-        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/cover-ccd87fe0a3.jpg",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "dc85bc29-ca62-5edd-b9ed-452fadcb4182",
-        "38a28d12-0a7e-540a-91ed-c77213a5e539",
-        "82cd954a-2a58-5700-ae1f-2abb4a646324"
-      ],
-      "see_also": [
-        {
-          "title": "Magyar Péter exkluzív vallomása a Karmelitából",
-          "url": "/kozelet/2026-10-11-magyar-peter-exkluziv-vallomasa-a-karmelitabol/",
-          "date": "2026-10-11"
-        },
-        {
-          "title": "Megszólalt a norvég riporter, azonnal lecsapott rá a magyar kormányfő",
-          "url": "/kozelet/2026-10-05-megszolalt-a-norveg-riporter-azonnal-lecsapott-ra-a-magyar-kormanyfo/",
-          "date": "2026-10-05"
-        },
-        {
-          "title": "Magyar Péter a franciaországi zavargásokról: marad a szigor",
-          "url": "/kozelet/2026-10-18-magyar-peter-a-franciaorszagi-zavargasokrol-marad-a-szigor/",
-          "date": "2026-10-18"
-        }
-      ],
-      "thread_id": "38a28d12-0a7e-540a-91ed-c77213a5e539",
-      "dedupe_hash": "6615215f302eb9027c2df54a8e05958fdc5c71bb49f79d6603b23f3679376e8d",
-      "pipeline_run_id": "39569566635",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-21T10:55:44+02:00",
-      "updated_at": "2026-10-25T07:50:13+00:00",
-      "published_at": "2026-10-21T10:55:44+02:00",
       "expires_at": null
     }
   ]

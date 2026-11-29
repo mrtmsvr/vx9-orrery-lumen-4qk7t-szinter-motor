@@ -3813,7 +3813,7 @@
     {
       "id": "c0503aaa-706c-5155-81fe-d04c28c8f96e",
       "slug": "2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -4027,9 +4027,9 @@
       "dedupe_hash": "134b9e1837b5d9299a2f077494d9fea443df5d246b5a3aecb4a8fe50f3603fa9",
       "pipeline_run_id": "46237912438",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-11-29T08:53:22+01:00",
-      "updated_at": "2026-11-29T08:53:22+01:00",
-      "published_at": null,
+      "created_at": "2026-11-29T10:52:47+01:00",
+      "updated_at": "2026-11-29T10:52:47+01:00",
+      "published_at": "2026-11-29T10:52:47+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-11-29T10:52:47+01:00",
@@ -4049,8 +4049,10 @@
         "lead": "Évtizedekig hittük, hogy a placebo csak akkor hat, ha hiszünk benne, és becsapnak minket. A legújabb kutatások azonban azt mutatják, hogy a nyíltan vállalt hatóanyagmentes szerek is mérhetően csökkenthetik a fájdalmat.",
         "ctl_photo": false,
         "control_id": 10786,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     }
   ]
 }
