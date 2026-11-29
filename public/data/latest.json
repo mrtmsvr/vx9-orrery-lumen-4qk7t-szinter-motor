@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "34019a51-02df-5b03-8640-3892d9588bf9",
+      "slug": "2026-11-29-ketoras-veszekedes-utan-sem-kell-netanjahunak-a-kormanyfoi-forgoszinp",
+      "url": "/vilag/2026-11-29-ketoras-veszekedes-utan-sem-kell-netanjahunak-a-kormanyfoi-forgoszinp/",
+      "title": "Kétórás veszekedés után sem kell Netanjahunak a kormányfői forgószínpad",
+      "lead": "Eredmény nélkül zárult Gadi Ejzenkot és Benjámin Netanjahu kétórás vasárnapi megbeszélése Tel-Avivban az egységkormányról. A patthelyzetet hozó október végi választás után az izraeli politikai elit továbbra sem tud dűlőre jutni a hatalom megosztásáról.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-11-29",
+      "date_label": "november 29.",
+      "created_at": "2026-11-29T21:49:06+01:00",
+      "published_at": "2026-11-29T21:49:06+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "Izrael",
+        "Gadi Ejzenkot",
+        "Benjámin Netanjahu",
+        "kormányalakítás",
+        "Közel-Kelet"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1280px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1747,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Official portrait of Israel's 9th Prime Minister, Benjamin Netanyahu"
+      }
+    },
+    {
       "id": "3e77e733-6273-5506-8873-5159cf4a73d4",
       "slug": "2026-11-29-husz-evnyi-csend-es-egy-spanyol-borton-igy-keresi-eltunt-noveret-lea",
       "url": "/kultura/2026-11-29-husz-evnyi-csend-es-egy-spanyol-borton-igy-keresi-eltunt-noveret-lea/",
@@ -4418,37 +4448,7 @@
         "pos": "center",
         "alt": "Bruselas (Bélgica), 19 de Marzo 2012. En el Edificio Berlamont, de la Comisión Europea, el Canciller Ricardo Patiño se reunión con la Vicepresidenta de la Comisión Europea y Alta Representante para la"
       }
-    },
-    {
-      "id": "828a98fd-2b47-56c0-adba-2a313a77ec96",
-      "slug": "2026-11-16-elhallgatott-az-uj-zenei-studio-alapitoja-elhunyt-sary-laszlo-zenesze",
-      "url": "/kultura/2026-11-16-elhallgatott-az-uj-zenei-studio-alapitoja-elhunyt-sary-laszlo-zenesze/",
-      "title": "Elhallgatott az Új Zenei Stúdió alapítója: elhunyt Sáry László zeneszerző",
-      "lead": "Életének 87. évében, november 13-án elhunyt Sáry László Erkel Ferenc- és Bartók–Pásztory-díjas zeneszerző, a magyar kortárs zene meghatározó alakja. A szomorú hírt a Széchenyi Irodalmi és Művészeti Akadémia közölte az MTI-vel.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T13:28:07+01:00",
-      "published_at": "2026-11-16T13:28:07+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Sáry László",
-        "zeneszerző",
-        "kortárs zene",
-        "Katona József Színház",
-        "gyász"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Budapest%2C_Magyar_Tudom%C3%A1nyos_Akad%C3%A9mia_24.jpeg/1280px-Budapest%2C_Magyar_Tudom%C3%A1nyos_Akad%C3%A9mia_24.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 755,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Budapest, Sitz der Ungarischen Akademie der Wissenschaften"
-      }
     }
   ],
-  "updated_at": "2026-11-29T20:30:05+01:00"
+  "updated_at": "2026-11-29T21:49:09+01:00"
 }
