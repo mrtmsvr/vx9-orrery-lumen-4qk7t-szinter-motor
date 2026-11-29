@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "e4e40256-47ff-58f1-9eda-34191967e4c2",
+      "slug": "2026-11-29-tortenelmi-tomeg-spanyolorszagban-soha-nem-szavaztak-meg-ennyien-delu",
+      "url": "/vilag/2026-11-29-tortenelmi-tomeg-spanyolorszagban-soha-nem-szavaztak-meg-ennyien-delu/",
+      "title": "Történelmi tömeg Spanyolországban: soha nem szavaztak még ennyien délután",
+      "lead": "Történelmi csúcsot döntött a választási kedv Spanyolországban, ahol az előrehozott parlamenti választásokon soha nem látott tömeg járult az urnákhoz. A délutáni adatok szerint a szavazók jelentős része már órákkal a kapuk zárása előtt leadta voksát.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-11-29",
+      "date_label": "november 29.",
+      "created_at": "2026-11-29T20:02:08+01:00",
+      "published_at": "2026-11-29T20:02:08+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "Spanyolország",
+        "választás",
+        "rekord",
+        "belügyminisztérium"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Madrid_%2838624991251%29.jpg/1280px-Madrid_%2838624991251%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "A nice view of numerous fine buildings with exterior balconies in Madrid, Spain."
+      }
+    },
+    {
       "id": "5f2a130f-eba1-5947-ab07-0393d6ea0a05",
       "slug": "2026-11-29-elhunyt-mike-love-a-beach-boys-tarsalapitoja",
       "url": "/kultura/2026-11-29-elhunyt-mike-love-a-beach-boys-tarsalapitoja/",
@@ -4420,37 +4449,7 @@
         "pos": "center",
         "alt": "Zetor Crystal on the field"
       }
-    },
-    {
-      "id": "f34ff0b1-f6b6-5dad-8f35-ed16b983c3ec",
-      "slug": "2026-11-16-korhazi-adossagok-es-szuloi-jogok-feszult-adok-kapok-zajlott-a-parlam",
-      "url": "/kozelet/2026-11-16-korhazi-adossagok-es-szuloi-jogok-feszult-adok-kapok-zajlott-a-parlam/",
-      "title": "Kórházi adósságok és szülői jogok: feszült adok-kapok zajlott a parlamentben",
-      "lead": "Feszült hangulatú interpellációk zajlottak az Országgyűlésben, ahol a szülői jogok védelmétől az egészségügyi béremelésekig és a kórházi adósságokig számos vitás ügy került terítékre. A képviselők a nemzetközi egyezmények hatásairól és a költségvetési források elosztásáról is vitáztak.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T13:01:18+01:00",
-      "published_at": "2026-11-16T13:01:18+01:00",
-      "reading_time_min": 2,
-      "hot_score": 6.83,
-      "tags": [
-        "Országgyűlés",
-        "interpelláció",
-        "egészségügy",
-        "gyermekvédelem",
-        "KDNP"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/HUN-2015-Budapest-Hungarian_Parliament_%28Budapest%29_2015-02.jpg/1280px-HUN-2015-Budapest-Hungarian_Parliament_%28Budapest%29_2015-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 675,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Hungarian Parliament Building, Budapest, Hungary, 2015."
-      }
     }
   ],
-  "updated_at": "2026-11-29T13:47:12+01:00"
+  "updated_at": "2026-11-29T20:02:10+01:00"
 }
