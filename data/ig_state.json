@@ -1,23 +1,6 @@
 {
   "posts": [
     {
-      "id": "6c5789df62",
-      "art_id": "057ba041-9954-5a7f-b44e-afa46f45a262",
-      "title": "Játékosok helyett az MI kaphatja a legerősebb Nvidia chipet",
-      "url": "/tech/2026-10-17-jatekosok-helyett-az-mi-kaphatja-a-legerosebb-nvidia-chipet/",
-      "card": "public/img/ig/2026-10-17-jatekosok-helyett-az-mi-kaphatja-a-legerosebb-nvidia-chipet.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-17-jatekosok-helyett-az-mi-kaphatja-a-legerosebb-nvidia-chipet.jpg",
-      "caption": "Játékosok helyett az MI kaphatja a legerősebb Nvidia chipet\n\nA mesterséges intelligencia térnyerése miatt az Nvidia beszüntetheti a csúcskategóriás GeForce RTX 5090 asztali videokártya gyártását. A lépés mögött az áll, hogy a vállalat a nagyobb profitlehetőséget nyújtó adatközpontos chipek felé tereli a kapacitásait.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#nvidia #videokártya #mesterségesintelligencia #hírek #kollektíva",
-      "created": "2026-10-18T12:40:32+02:00",
-      "due": "2026-10-18T13:25:32+02:00",
-      "status": "failed",
-      "tg": [
-        7579,
-        7580
-      ],
-      "error": "a kártya 6 óra alatt sem került ki az oldalra"
-    },
-    {
       "id": "96834e1a35",
       "art_id": "9a8ba9a6-5503-53ce-885c-c334e07c145f",
       "title": "Hirtelen lekapcsolta az ukrán drónokat Elon Musk cége",
@@ -3619,6 +3602,21 @@
       "container": "18141858811718522",
       "media_id": "18202095721384201",
       "posted": "2026-11-29T09:10:29+01:00"
+    },
+    {
+      "id": "03737ee11e",
+      "art_id": "c0503aaa-706c-5155-81fe-d04c28c8f96e",
+      "title": "Működik a placebo akkor is, ha tudod, hogy az?",
+      "url": "/eletmod/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az/",
+      "card": "public/img/ig/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az.jpg",
+      "caption": "Működik a placebo akkor is, ha tudod, hogy az?\n\nÉvtizedekig hittük, hogy a placebo csak akkor hat, ha hiszünk benne, és becsapnak minket. A legújabb kutatások azonban azt mutatják, hogy a nyíltan vállalt hatóanyagmentes szerek is mérhetően csökkenthetik a fájdalmat.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#placebo #idegtudomány #egészség #hírek #magyarország",
+      "created": "2026-11-29T11:05:43+01:00",
+      "due": "2026-11-29T11:50:43+01:00",
+      "status": "queued",
+      "tg": [
+        10787
+      ]
     }
   ],
   "token": {
