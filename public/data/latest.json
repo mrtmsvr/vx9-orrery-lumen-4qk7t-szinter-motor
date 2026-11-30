@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "7c0ceff9-c0fa-525b-9aa1-f98e30b86017",
+      "slug": "2026-11-30-megbukott-a-szocialista-kormanyfo-a-konzervativok-nyertek-a-spanyol-v",
+      "url": "/vilag/2026-11-30-megbukott-a-szocialista-kormanyfo-a-konzervativok-nyertek-a-spanyol-v/",
+      "title": "Megbukott a szocialista kormányfő, a konzervatívok nyerték a spanyol választást",
+      "lead": "A konzervatív Néppárt győzedelmeskedett a vasárnapi előrehozott parlamenti választásokon Spanyolországban, míg a leköszönő szocialista miniszterelnök elismerte vereségét. Az újonnan alakuló törvényhozásban a jobboldali pártok többségbe kerültek.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-11-30",
+      "date_label": "november 30.",
+      "created_at": "2026-11-30T08:31:48+01:00",
+      "published_at": "2026-11-30T08:31:48+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.2,
+      "tags": [
+        "Spanyolország",
+        "választások",
+        "Néppárt",
+        "Pedro Sánchez",
+        "Vox"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_%2853658605930%29_%28cropped%29.jpg/1280px-Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_%2853658605930%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1590,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Spain Prime Minister Pedro Sánchez in Slovenia, April 2024"
+      }
+    },
+    {
       "id": "be19b920-4561-5839-97b4-eafda4d43120",
       "slug": "2026-11-30-kitiltanak-pocs-janost-az-orszaggyulesbol",
       "url": "/kozelet/2026-11-30-kitiltanak-pocs-janost-az-orszaggyulesbol/",
@@ -4420,35 +4450,7 @@
         "pos": "center",
         "alt": "Hősök tere, Mátészalka"
       }
-    },
-    {
-      "id": "b140c709-aab8-5d62-9a7e-2718969dc550",
-      "slug": "2026-11-16-milliardos-keszpenzbotranyba-keveredett-a-fidesz-erdokben-es-madarete",
-      "url": "/kozelet/2026-11-16-milliardos-keszpenzbotranyba-keveredett-a-fidesz-erdokben-es-madarete/",
-      "title": "Milliárdos készpénzbotrány gyanúja: erdőkben és madáretetőkben is keresett a hatóság",
-      "lead": "Közel 6,5 milliárd forint készpénzt találtak a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal rajtaütésein, ami alapjaiban rázta meg a kormánypárti kommunikációt. A korrupció gyanújával indult ügy komoly kihívás elé állítja a Fideszt a növekvő ellenzéki nyomás közepette.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T15:24:24+01:00",
-      "published_at": "2026-11-16T15:24:24+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Seszták-ügy",
-        "korrupció",
-        "Fidesz",
-        "készpénz",
-        "közélet"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-2eb3db7841.jpg",
-        "kind": "photo",
-        "alt": "6,5 milliárd forint – ennyi készpénzt foglaltak le a rajtaütéskor",
-        "card": "num"
-      }
     }
   ],
-  "updated_at": "2026-11-30T06:37:10+01:00"
+  "updated_at": "2026-11-30T08:31:51+01:00"
 }
