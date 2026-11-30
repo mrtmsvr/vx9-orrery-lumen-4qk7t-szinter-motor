@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "a30553c5-4f8e-53e0-ab50-336af01a9f3b",
+      "slug": "2026-11-30-partfogo-felugyelettel-es-karteritessel-zarult-a-444-hu-regi-kozmedia",
+      "url": "/kozelet/2026-11-30-partfogo-felugyelettel-es-karteritessel-zarult-a-444-hu-regi-kozmedia/",
+      "title": "Pártfogó felügyelettel és kártérítéssel zárult a 444.hu régi közmédiás videójának ügye",
+      "lead": "Három év szabadságvesztéssel fenyegető, végül pártfogó felügyelettel és milliós kártérítéssel záruló büntetőeljárás indult a 444.hu szerkesztősége ellen egy korábbi, a közmédiáról szóló riport miatt. Az eset rávilágít arra, milyen jogi ütközések alakulhatnak ki a sajtószabadság és az archív felvételek felhasználása körül.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-11-30",
+      "date_label": "november 30.",
+      "created_at": "2026-11-30T08:34:12+01:00",
+      "published_at": "2026-11-30T08:34:12+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "444.hu",
+        "MTVA",
+        "szerzői jog",
+        "bűnügyi nyomozás",
+        "pártfogó felügyelet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-fbb1fdbf41.jpg",
+        "kind": "photo",
+        "alt": "Bűnügyi nyomozás és pártfogó felügyelet lett a 444 közmédiáról szóló videójából",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "7c0ceff9-c0fa-525b-9aa1-f98e30b86017",
       "slug": "2026-11-30-megbukott-a-szocialista-kormanyfo-a-konzervativok-nyertek-a-spanyol-v",
       "url": "/vilag/2026-11-30-megbukott-a-szocialista-kormanyfo-a-konzervativok-nyertek-a-spanyol-v/",
@@ -4420,37 +4450,7 @@
         "pos": "center",
         "alt": "A budapesti Kölcsey Ferenc Gimnázium udvara és épülete. - Budapest, VI. Munkácsy Mihály u. 26 (helyi védelem: -7928)\n\n\n\n\n\nThis is a photo of a monument in Hungary. Identifier: -7928"
       }
-    },
-    {
-      "id": "628fe9a7-a862-5bbc-a9f2-03231242aa11",
-      "slug": "2026-11-16-felszamoltak-a-kdnp-mateszalkai-szervezetet-a-polgarmester-tavozott",
-      "url": "/kozelet/2026-11-16-felszamoltak-a-kdnp-mateszalkai-szervezetet-a-polgarmester-tavozott/",
-      "title": "Felszámolták a KDNP mátészalkai szervezetét, a polgármester távozott",
-      "lead": "Hanusi Péter, Mátészalka polgármestere bejelentette kilépését a KDNP-ből, miután október végén feloszlatták a párt helyi alapszervezetét. A döntés időzítése egybeesett azzal, hogy a parlamentben a kormányfő – a Seszták-ügy kapcsán – élesen bírálta a kormánypárti politikusokat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T16:43:36+01:00",
-      "published_at": "2026-11-16T16:43:36+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12.25,
-      "tags": [
-        "KDNP",
-        "Mátészalka",
-        "Magyar Péter",
-        "Seszták Miklós",
-        "politika"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Heroes_Square%2C_M%C3%A1t%C3%A9szalka%2C_town_hall.jpg/1280px-Heroes_Square%2C_M%C3%A1t%C3%A9szalka%2C_town_hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Hősök tere, Mátészalka"
-      }
     }
   ],
-  "updated_at": "2026-11-30T08:31:51+01:00"
+  "updated_at": "2026-11-30T08:34:14+01:00"
 }
