@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "be19b920-4561-5839-97b4-eafda4d43120",
+      "slug": "2026-11-30-kitiltanak-pocs-janost-az-orszaggyulesbol",
+      "url": "/kozelet/2026-11-30-kitiltanak-pocs-janost-az-orszaggyulesbol/",
+      "title": "Kitiltanák Pócs Jánost az Országgyűlésből",
+      "lead": "Három ülésnapra tiltaná ki Pócs János fideszes képviselőt Forsthoffer Ágnes házelnök, miután a politikus korábban elmulasztott egy szavazást, majd azt szóban próbálta érvényesíteni. A parlament kedden szavaz a mentelmi bizottság által is jóváhagyott házelnöki indítványról.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-11-30",
+      "date_label": "november 30.",
+      "created_at": "2026-11-30T06:37:07+01:00",
+      "published_at": "2026-11-30T06:37:07+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12,
+      "tags": [
+        "Országgyűlés",
+        "Pócs János",
+        "Forsthoffer Ágnes",
+        "Magyar Péter",
+        "parlamenti kitiltás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/P%C3%B3cs_J%C3%A1nos_J%C3%A1szs%C3%A1g.jpg/1280px-P%C3%B3cs_J%C3%A1nos_J%C3%A1szs%C3%A1g.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Pócs János Országgyűlési képviselő Jászság"
+      }
+    },
+    {
       "id": "34019a51-02df-5b03-8640-3892d9588bf9",
       "slug": "2026-11-29-ketoras-veszekedes-utan-sem-kell-netanjahunak-a-kormanyfoi-forgoszinp",
       "url": "/vilag/2026-11-29-ketoras-veszekedes-utan-sem-kell-netanjahunak-a-kormanyfoi-forgoszinp/",
@@ -4418,37 +4448,7 @@
         "alt": "6,5 milliárd forint – ennyi készpénzt foglaltak le a rajtaütéskor",
         "card": "num"
       }
-    },
-    {
-      "id": "05fa5c8e-cf7c-5313-838d-f000e40771a4",
-      "slug": "2026-11-16-nyolcmilliard-eurot-utalt-at-brusszel-ukrajnanak-az-elvegzett-reformo",
-      "url": "/vilag/2026-11-16-nyolcmilliard-eurot-utalt-at-brusszel-ukrajnanak-az-elvegzett-reformo/",
-      "title": "Nyolcmilliárd eurót utalt át Brüsszel Ukrajnának az elvégzett reformokért",
-      "lead": "Az Európai Unió Tanácsa hétfőn zöld utat adott egy közel nyolcmilliárd eurós kifizetésnek Ukrajna számára. A jelentős összeg felszabadítását az tette lehetővé, hogy Kijev igazolhatóan végrehajtott több mint húsz, korábban vállalt strukturális reformot.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T15:24:10+01:00",
-      "published_at": "2026-11-16T15:24:10+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12.32,
-      "tags": [
-        "Ukrajna",
-        "Európai Unió",
-        "EU-támogatás",
-        "Friedrich Merz",
-        "gazdaság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Reuni%C3%B3n_con_Vicepresidenta_de_la_Comisi%C3%B3n_Europea_y_Alta_Representante_para_la_Pol%C3%ADtica_Exterior_y_de_Seguridad_de_la_UE_%286856953422%29.jpg/1280px-Reuni%C3%B3n_con_Vicepresidenta_de_la_Comisi%C3%B3n_Europea_y_Alta_Representante_para_la_Pol%C3%ADtica_Exterior_y_de_Seguridad_de_la_UE_%286856953422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Bruselas (Bélgica), 19 de Marzo 2012. En el Edificio Berlamont, de la Comisión Europea, el Canciller Ricardo Patiño se reunión con la Vicepresidenta de la Comisión Europea y Alta Representante para la"
-      }
     }
   ],
-  "updated_at": "2026-11-30T00:01:38+01:00"
+  "updated_at": "2026-11-30T06:37:10+01:00"
 }
