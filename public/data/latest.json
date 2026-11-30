@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "bf58e866-d150-51f9-b60a-846749e6f519",
+      "slug": "2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang",
+      "url": "/kultura/2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang/",
+      "title": "Új Péter könyvével és a hazai egészségüggyel jön a Borízű hang",
+      "lead": "Uj Péter, Gazda Albert és Stöckert Gábor a Borízű hang adásában Uj Péter új kötetéről, valamint a hazai egészségügy állapotáról beszélgettek. A szerkesztők a magánklinikák világát és a közélet visszásságait is érintették.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-11-30",
+      "date_label": "november 30.",
+      "created_at": "2026-11-30T23:19:08+01:00",
+      "published_at": "2026-11-30T23:19:08+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Uj Péter",
+        "Borízű hang",
+        "egészségügy",
+        "444.hu",
+        "könyvbemutató"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-73c49431d9.jpg",
+        "kind": "photo",
+        "alt": "Itt az igazi rendszerváltás: a miniszterelnök kézzel ért labdába! | Borízű hang #296",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "8794ecec-166b-52d1-9de2-1c26c5b11630",
       "slug": "2026-11-30-25-szazalekos-beremelest-igert-a-tisza-a-szocialis-szferanak",
       "url": "/kozelet/2026-11-30-25-szazalekos-beremelest-igert-a-tisza-a-szocialis-szferanak/",
@@ -4420,36 +4450,7 @@
         "pos": "center",
         "alt": "2012.gada 10.februāris. Saeimas priekšsēdētāja Solvita Āboltiņa tiekas ar Ukrainas Ministru prezidentu  Mikolu Azarovu (Mykola Azarov).\n\nFoto: Ernests Dinka, Saeimas Kanceleja"
       }
-    },
-    {
-      "id": "e67896d8-df5d-5787-a20f-4fd6097d6f7d",
-      "slug": "2026-11-16-varatlanul-menesztettek-a-sandor-palota-hivatalvezetojet",
-      "url": "/kozelet/2026-11-16-varatlanul-menesztettek-a-sandor-palota-hivatalvezetojet/",
-      "title": "Váratlanul menesztették a Sándor-palota hivatalvezetőjét",
-      "lead": "Baka András köztársasági elnök hétfői hatállyal visszavonta Timár István Szilveszter megbízatását a Sándor-palota hivatalvezetői tisztségéből. A Magyar Közlönyben megjelent határozat szerint a döntés közös megegyezéssel született.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T19:21:37+01:00",
-      "published_at": "2026-11-16T19:21:37+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Sándor-palota",
-        "Baka András",
-        "Timár István Szilveszter",
-        "Magyar Közlöny"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/S%C3%A1ndor-palota_naps%C3%BCt%C3%A9sben.jpg/1280px-S%C3%A1ndor-palota_naps%C3%BCt%C3%A9sben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 795,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Sándor-palota"
-      }
     }
   ],
-  "updated_at": "2026-11-30T18:23:26+01:00"
+  "updated_at": "2026-11-30T23:19:10+01:00"
 }

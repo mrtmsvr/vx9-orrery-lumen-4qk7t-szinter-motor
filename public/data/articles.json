@@ -1,7 +1,120 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T18:23:24+01:00",
+  "updated_at": "2026-11-30T23:19:08+01:00",
   "articles": [
+    {
+      "id": "bf58e866-d150-51f9-b60a-846749e6f519",
+      "slug": "2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang",
+      "status": "published",
+      "category": "kultura",
+      "subcategory": null,
+      "tags": [
+        "Uj Péter",
+        "Borízű hang",
+        "egészségügy",
+        "444.hu",
+        "könyvbemutató"
+      ],
+      "title": "Új Péter könyvével és a hazai egészségüggyel jön a Borízű hang",
+      "subtitle": null,
+      "lead": "Uj Péter, Gazda Albert és Stöckert Gábor a Borízű hang adásában Uj Péter új kötetéről, valamint a hazai egészségügy állapotáról beszélgettek. A szerkesztők a magánklinikák világát és a közélet visszásságait is érintették.",
+      "key_points": [
+        "Uj Péter új könyvének megjelenéséről és a könyvbemutatóról beszélgettek a 444.hu műsorában.",
+        "A szerkesztők érintették a hazai közfinanszírozott és magán-egészségügy, valamint a leletek digitalizálásának kérdéseit.",
+        "Szó esett saját szűrővizsgálati élményekről, tölcséres vizsgálatokról és a jogosítvány-hosszabbítás nehézségeiről is."
+      ],
+      "content": "Új könyvének megjelenéséről és kötetlen közéleti témákról beszélgetett Uj Péter, Gazda Albert és Stöckert Gábor a 444.hu műsorában. A podcasterek terítékre hozták a hazai egészségügy kettősségét is, összevetve a közfinanszírozott ellátást a magánklinikák valóságával.\n\nUj Péter saját szűrővizsgálati élményein keresztül osztotta meg tapasztalatait, külön megemlítve a tölcséres vizsgálatokat és az egészségügyi rendszer anomáliáit, míg a leletek digitalizálása szintén fontos témája volt a beszélgetésnek. A szerkesztők a komolyabb témák mellett a mindennapok abszurditásait is előszeretettel érintették, így terítékre került a QR-kódos étlapok kérdése és a jogosítvány-hosszabbítás nehézségeinek sora is.\n\nA kötetlen hangulatú adásban a közéleti és politikai visszásságok mellett a műsorvezetők sajátos stílusukban kanyarodtak rá a friss megjelenésekre, megágyazva a könyvbemutatónak.",
+      "content_format": "markdown",
+      "body": [
+        "Új könyvének megjelenéséről és kötetlen közéleti témákról beszélgetett Uj Péter, Gazda Albert és Stöckert Gábor a 444.hu műsorában. A podcasterek terítékre hozták a hazai egészségügy kettősségét is, összevetve a közfinanszírozott ellátást a magánklinikák valóságával.",
+        "Uj Péter saját szűrővizsgálati élményein keresztül osztotta meg tapasztalatait, külön megemlítve a tölcséres vizsgálatokat és az egészségügyi rendszer anomáliáit, míg a leletek digitalizálása szintén fontos témája volt a beszélgetésnek. A szerkesztők a komolyabb témák mellett a mindennapok abszurditásait is előszeretettel érintették, így terítékre került a QR-kódos étlapok kérdése és a jogosítvány-hosszabbítás nehézségeinek sora is.",
+        "A kötetlen hangulatú adásban a közéleti és politikai visszásságok mellett a műsorvezetők sajátos stílusukban kanyarodtak rá a friss megjelenésekre, megágyazva a könyvbemutatónak."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 1,
+      "word_count": 145,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-73c49431d9.jpg",
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/vid-73c49431d9.jpg",
+        "kind": "photo",
+        "alt": "Itt az igazi rendszerváltás: a miniszterelnök kézzel ért labdába! | Borízű hang #296",
+        "credit": "A videó előnézeti képe – 444.hu (YouTube)",
+        "license": "a csatorna tulajdona, a beágyazott videó előnézete",
+        "source_url": "https://www.youtube.com/watch?v=OdvUE-e69Wg",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=OdvUE-e69Wg",
+          "title": "Itt az igazi rendszerváltás: a miniszterelnök kézzel ért labdába! | Borízű hang #296",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-11-30T23:17:56+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-11-30T23:19:08+01:00"
+      },
+      "hot_score": 5,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://www.youtube.com/watch?v=OdvUE-e69Wg"
+        ]
+      },
+      "date": "2026-11-30",
+      "date_label": "november 30.",
+      "url": "/kultura/2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang/",
+      "seo": {
+        "meta_title": "Új Péter könyvével és a hazai egészségüggyel jön a Borízű ha",
+        "meta_description": "Uj Péter, Gazda Albert és Stöckert Gábor a Borízű hang adásában Uj Péter új kötetéről, valamint a hazai egészségügy állapotáról beszélgettek. A szerkesztők a ma",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kultura/2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang/",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/vid-73c49431d9.jpg",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [
+        "312c9e0d-0771-5adb-8997-1deccaf29a81"
+      ],
+      "see_also": [
+        {
+          "title": "Mennyit ülnének Orbánért? A Borízű hang adása terítékre tette a NER-es cégek sorsát",
+          "url": "/kozelet/2026-11-02-mennyit-ulnenek-orbanert-a-borizu-hang-adasa-teritekre-tette-a-ner-es/",
+          "date": "2026-11-02"
+        }
+      ],
+      "thread_id": "312c9e0d-0771-5adb-8997-1deccaf29a81",
+      "dedupe_hash": "0860e8d2af62e7a23554b801d9b6141f8b00106cf2dca6cd8afa6e079a68ecb0",
+      "pipeline_run_id": "46520904481",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-11-30T23:19:08+01:00",
+      "updated_at": "2026-11-30T23:19:08+01:00",
+      "published_at": "2026-11-30T23:19:08+01:00",
+      "expires_at": null,
+      "video": {
+        "id": "OdvUE-e69Wg",
+        "title": "Itt az igazi rendszerváltás: a miniszterelnök kézzel ért labdába! | Borízű hang #296",
+        "channel": "444.hu",
+        "minutes": 51
+      }
+    },
     {
       "id": "8794ecec-166b-52d1-9de2-1c26c5b11630",
       "slug": "2026-11-30-25-szazalekos-beremelest-igert-a-tisza-a-szocialis-szferanak",
@@ -77763,167 +77876,6 @@
       "created_at": "2026-10-22T09:28:58+02:00",
       "updated_at": "2026-10-22T09:28:58+02:00",
       "published_at": "2026-10-22T09:28:58+02:00",
-      "expires_at": null
-    },
-    {
-      "id": "d35f60be-d5c5-52b6-8da2-7e2dcf714da9",
-      "slug": "2026-10-22-a-hoszivattyu-rejtelyei-tenyek-es-tevhitek",
-      "status": "published",
-      "category": "tech",
-      "subcategory": "olvasnivalo",
-      "tags": [
-        "hőszivattyú",
-        "fűtés",
-        "megújuló energia",
-        "fenntarthatóság",
-        "energiatakarékosság"
-      ],
-      "title": "A hőszivattyú rejtélyei: tények és tévhitek",
-      "subtitle": null,
-      "lead": "Sokan idegenkednek a hőszivattyúktól a téli fagyok miatt, pedig a modern kutatások szerint még zordabb éghajlaton is meglepő hatékonysággal működnek. Cikkünkben bemutatjuk, hogyan használható ki a termodinamika a háztartások hatékony fűtésére.",
-      "key_points": [
-        "A hőszivattyú nem előállítja a hőt, hanem átviszi azt a környezetből a lakásba.",
-        "A rendszer működéséhez külső munkára, azaz elektromos áramra van szükség.",
-        "A zordabb téli napokon a hatékonyság csökkenhet, de napelemes rendszerekkel ez ellensúlyozható.",
-        "A helyes vezérlési stratégiák és a levegő újrakeringtetése jelentősen javíthatják az energiamegtakarítást."
-      ],
-      "content": "## Hogy lehet több energia annál, mint amit beleinvesktál?\n\nA hőszivattyú alapvetően egy kalorikus gép, amely a fizika és a hűtőgépek jól ismert elveit fordítja meg: nem a hideg oldalon elvont, hanem a meleg oldalon leadott hőt hasznosítja. A termodinamika második főtétele szerint a hő önkéntelenül csak a melegebb helyről áramlik a hidegebb felé, így a hidegebb környezetből való hőátvitelhez külső munkára, vagyis elektromos áramra van szükség. A gőzkompressziós berendezésekben egy zárt csővezetékben keringő hűtőfolyadék gőze áramlik, amely a fűteni kívánt oldalon lecsapódik, és átadja hőjét a lakás levegőjének vagy a fűtővíznek. Ezután a cseppfolyós hűtőközeg egy fojtószelepen át hirtelen elpárolog, lehűl, majd a külső környezet felmelegíti, és a kompresszor ismét összesűríti. Így a berendezés képes arra, hogy a környezet alacsonyabb hőmérsékletű forrásaiból – mint a levegő, a talaj vagy a felszíni vizek – hőt vonjon ki, és azt magasabb hőmérsékletű helyre szállítsa.\n\n## Tévhitek a fagyról: meddig bírják a levegő-víz rendszerek?\n\nAz egyik leggyakoribb aggodalom a hőszivattyúkkal kapcsolatban, hogy a téli fagyokban csődöt mondanak. A Renewable Energy folyóiratban közölt, 2025-ös tanulmány szerint a levegős hőszivattyúk hatékonysága és kapacitása a hidegebb klímán valóban csökken, és ilyenkor magasabb kiegészítő fűtési terhelést igényelnek. Egy 2 tonnás névleges kapacitású, −25 °C-os alsó határra tervezett rendszer esetében a kutatók azt vizsgálták, mi történik, ha a hőszivattyút napenergiával és energiatárolással kombinálják. A vizsgálatok kimutatták, hogy ha a berendezést legalább 300 W/m² napsugárzás és −25 °C feletti külső hőmérséklet mellett működtetik, a teljesítménytényező (COP) 18 százalékkal nő, a hőszivattyú lefedettségi aránya pedig eléri a 94 százalékot, ami 20 százalékos energiamegtakarítást eredményez. Sőt, ha a napenergiát gyűjtő kollektorban a levegőt újrakeringetik, a teljesítmény további 24 százalékkal javul.\n\n## A talajszondás rendszerek és a hosszú távú egyensúly\n\nA levegős rendszerek mellett a talajszondás (földhőalapú) hőszivattyúk szintén népszerűek, ám itt is adódhatnak kihívások, például a talaj termikus egyensúlyának megbomlása a hideg éghajlaton. Egy Applied Thermal Engineeringben megjelent 2025-ös kutatás azt elemezte, hogyan lehet napelemes és hőtároló cölöpökkel javítani a talajszondás rendszerek hatékonyságát. Az eredmények azt mutatják, hogy ha a napenergiát nem közvetlenül a hőszivattyúba küldik, hanem a fűtési vagy hűtési üzemmód szerint osztják el, azzal a talaj hőegyensúlyhiánya −0,27 kelvin/évről csaknem tökéletes, 0,01 kelvin/év körüli szintre hozható vissza. Ezzel a konfigurációval a teljesítmény 6,7 és 19,7 százalék között javul, sőt, a legfejlettebb, 3,5 négyzetméteres kollektormérettel szerelt tesztrendszerek annyi energiát termeltek, ami nemcsak a hőszivattyú működtetéséhez volt elég, hanem még 3,7 megawattóra nettó többletenergiát is biztosított.\n\n## Mit jelent ez a magyar háztartások számára a gyakorlatban?\n\nA mindennapokban a hőszivattyús rendszerek kiválasztásakor érdemes szem előtt tartani a helyi adottságokat és a gazdasági környezetet. A kanadai lakóépületekben végzett, 2025-ös Sustainability tanulmány arra hívja fel a figyelmet, hogy bár a levegős hőszivattyús vízmelegítők jelentősen csökkenthetik az üvegházhatású gázok kibocsátását a hagyományos gázfűtéssel szemben, a jelenlegi gázárak mellett nem mindenhol ezek a legköltséghatékonyabbak. Ugyanakkor a technológia fejlődésével és a megújuló energiaforrások integrálásával a jövőben ezek az arányok javulhatnak. Nem szabad elfelejteni azt sem, hogy a különböző hőszivattyús szárító- vagy kiegészítő rendszerek – mint a 2019-es Energies tanulmányban vizsgált, visszatérő levegővel kevert egységek – akár 39,56 százalékos teljesítménynövekedést is elérhetnek a zárt rendszerű társaikhoz képest.\n\nEz a cikk kizárólag tájékoztató jellegű, és nem helyettesíti a gépészeti, illetve energetikai szakértő személyre szabott véleményét.",
-      "content_format": "markdown",
-      "body": [
-        "## Hogy lehet több energia annál, mint amit beleinvesktál?",
-        "A hőszivattyú alapvetően egy kalorikus gép, amely a fizika és a hűtőgépek jól ismert elveit fordítja meg: nem a hideg oldalon elvont, hanem a meleg oldalon leadott hőt hasznosítja. A termodinamika második főtétele szerint a hő önkéntelenül csak a melegebb helyről áramlik a hidegebb felé, így a hidegebb környezetből való hőátvitelhez külső munkára, vagyis elektromos áramra van szükség. A gőzkompressziós berendezésekben egy zárt csővezetékben keringő hűtőfolyadék gőze áramlik, amely a fűteni kívánt oldalon lecsapódik, és átadja hőjét a lakás levegőjének vagy a fűtővíznek. Ezután a cseppfolyós hűtőközeg egy fojtószelepen át hirtelen elpárolog, lehűl, majd a külső környezet felmelegíti, és a kompresszor ismét összesűríti. Így a berendezés képes arra, hogy a környezet alacsonyabb hőmérsékletű forrásaiból – mint a levegő, a talaj vagy a felszíni vizek – hőt vonjon ki, és azt magasabb hőmérsékletű helyre szállítsa.",
-        "## Tévhitek a fagyról: meddig bírják a levegő-víz rendszerek?",
-        "Az egyik leggyakoribb aggodalom a hőszivattyúkkal kapcsolatban, hogy a téli fagyokban csődöt mondanak. A Renewable Energy folyóiratban közölt, 2025-ös tanulmány szerint a levegős hőszivattyúk hatékonysága és kapacitása a hidegebb klímán valóban csökken, és ilyenkor magasabb kiegészítő fűtési terhelést igényelnek. Egy 2 tonnás névleges kapacitású, −25 °C-os alsó határra tervezett rendszer esetében a kutatók azt vizsgálták, mi történik, ha a hőszivattyút napenergiával és energiatárolással kombinálják. A vizsgálatok kimutatták, hogy ha a berendezést legalább 300 W/m² napsugárzás és −25 °C feletti külső hőmérséklet mellett működtetik, a teljesítménytényező (COP) 18 százalékkal nő, a hőszivattyú lefedettségi aránya pedig eléri a 94 százalékot, ami 20 százalékos energiamegtakarítást eredményez. Sőt, ha a napenergiát gyűjtő kollektorban a levegőt újrakeringetik, a teljesítmény további 24 százalékkal javul.",
-        "## A talajszondás rendszerek és a hosszú távú egyensúly",
-        "A levegős rendszerek mellett a talajszondás (földhőalapú) hőszivattyúk szintén népszerűek, ám itt is adódhatnak kihívások, például a talaj termikus egyensúlyának megbomlása a hideg éghajlaton. Egy Applied Thermal Engineeringben megjelent 2025-ös kutatás azt elemezte, hogyan lehet napelemes és hőtároló cölöpökkel javítani a talajszondás rendszerek hatékonyságát. Az eredmények azt mutatják, hogy ha a napenergiát nem közvetlenül a hőszivattyúba küldik, hanem a fűtési vagy hűtési üzemmód szerint osztják el, azzal a talaj hőegyensúlyhiánya −0,27 kelvin/évről csaknem tökéletes, 0,01 kelvin/év körüli szintre hozható vissza. Ezzel a konfigurációval a teljesítmény 6,7 és 19,7 százalék között javul, sőt, a legfejlettebb, 3,5 négyzetméteres kollektormérettel szerelt tesztrendszerek annyi energiát termeltek, ami nemcsak a hőszivattyú működtetéséhez volt elég, hanem még 3,7 megawattóra nettó többletenergiát is biztosított.",
-        "## Mit jelent ez a magyar háztartások számára a gyakorlatban?",
-        "A mindennapokban a hőszivattyús rendszerek kiválasztásakor érdemes szem előtt tartani a helyi adottságokat és a gazdasági környezetet. A kanadai lakóépületekben végzett, 2025-ös Sustainability tanulmány arra hívja fel a figyelmet, hogy bár a levegős hőszivattyús vízmelegítők jelentősen csökkenthetik az üvegházhatású gázok kibocsátását a hagyományos gázfűtéssel szemben, a jelenlegi gázárak mellett nem mindenhol ezek a legköltséghatékonyabbak. Ugyanakkor a technológia fejlődésével és a megújuló energiaforrások integrálásával a jövőben ezek az arányok javulhatnak. Nem szabad elfelejteni azt sem, hogy a különböző hőszivattyús szárító- vagy kiegészítő rendszerek – mint a 2019-es Energies tanulmányban vizsgált, visszatérő levegővel kevert egységek – akár 39,56 százalékos teljesítménynövekedést is elérhetnek a zárt rendszerű társaikhoz képest.",
-        "Ez a cikk kizárólag tájékoztató jellegű, és nem helyettesíti a gépészeti, illetve energetikai szakértő személyre szabott véleményét."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 3,
-      "word_count": 567,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Heat_pump_model.jpg/1280px-Heat_pump_model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 3280,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Deutsches Museum, Munich.",
-        "credit": "Tiia Monto / Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Heat_pump_model.jpg",
-        "exact": true,
-        "entity": "ground source heat pump",
-        "vision_score": 12.0
-      },
-      "inline_images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Solar_Air_Heat_Collector.JPG/1280px-Solar_Air_Heat_Collector.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "width": 1200,
-          "height": 900,
-          "kind": "photo",
-          "pos": "center",
-          "alt": "Typical residential installation of two Rural Renewable Energy Alliance Solar Powered Furnaces, Model SPF32, glazed, back-pass, flat-plate solar thermal air heat collectors, mounted seamlessly in para",
-          "credit": "Own work / Wikimedia Commons",
-          "license": "Public domain",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Solar_Air_Heat_Collector.JPG",
-          "after": 1,
-          "caption": "A napenergiával kombinált levegős rendszerek hatékonyan veszik fel a küzdelmet a téli hideggel."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://doi.org/10.1016/j.renene.2025.122682",
-          "title": "Influence of control strategy on the energetic performance of an air source heat pump coupled with a solar air collector for domestic hot water in a cold climate",
-          "publisher": "Renewable Energy, 2025",
-          "license": null,
-          "accessed_at": "2026-10-22T07:25:07+02:00"
-        },
-        {
-          "url": "https://doi.org/10.1016/j.applthermaleng.2025.125568",
-          "title": "Performance investigation of a solar-assisted ground source heat pump system coupled with novel offset pipe energy piles and solar PVT collectors for cold climate applications",
-          "publisher": "Applied Thermal Engineering, 2025",
-          "license": null,
-          "accessed_at": "2026-10-22T07:25:07+02:00"
-        },
-        {
-          "url": "https://doi.org/10.3390/en12163125",
-          "title": "Performance Analysis of Heat Pump Dryer with Unit-Room in Cold Climate Regions",
-          "publisher": "Energies, 2019",
-          "license": null,
-          "accessed_at": "2026-10-22T07:25:07+02:00"
-        },
-        {
-          "url": "https://doi.org/10.1016/j.energy.2024.131806",
-          "title": "Development and performance evaluation of a high solar contribution resorption-compression cascade heat pump for cold climates",
-          "publisher": "Energy, 2024",
-          "license": null,
-          "accessed_at": "2026-10-22T07:25:07+02:00"
-        },
-        {
-          "url": "https://doi.org/10.3390/su17052234",
-          "title": "Residential Air Source Heat Pump Water Heater Performance Testing and Feasibility Analysis in Cold Climate",
-          "publisher": "Sustainability, 2025",
-          "license": null,
-          "accessed_at": "2026-10-22T07:25:07+02:00"
-        },
-        {
-          "url": "https://hu.wikipedia.org/wiki/H%C5%91szivatty%C3%BA",
-          "title": "Hőszivattyú",
-          "publisher": "Wikipédia (hu)",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-22T07:25:07+02:00"
-        }
-      ],
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "offtopic-v2-science",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-10-22T07:30:58+02:00"
-      },
-      "hot_score": 0,
-      "offtopic": true,
-      "science_based": true,
-      "category_meta": {
-        "source_links": [
-          "https://doi.org/10.1016/j.renene.2025.122682",
-          "https://doi.org/10.1016/j.applthermaleng.2025.125568",
-          "https://doi.org/10.3390/en12163125",
-          "https://doi.org/10.1016/j.energy.2024.131806",
-          "https://doi.org/10.3390/su17052234",
-          "https://hu.wikipedia.org/wiki/H%C5%91szivatty%C3%BA"
-        ],
-        "offtopic_id": "hoszivattyu"
-      },
-      "date": "2026-10-22",
-      "date_label": "október 22.",
-      "url": "/tech/2026-10-22-a-hoszivattyu-rejtelyei-tenyek-es-tevhitek/",
-      "seo": {
-        "meta_title": "A hőszivattyú rejtélyei: tények és tévhitek",
-        "meta_description": "Sokan idegenkednek a hőszivattyúktól a téli fagyok miatt, pedig a modern kutatások szerint még zordabb éghajlaton is meglepő hatékonysággal működnek. Cikkünkben",
-        "canonical_url": "https://xn--kollektva-m5a.hu/tech/2026-10-22-a-hoszivattyu-rejtelyei-tenyek-es-tevhitek/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Heat_pump_model.jpg/1280px-Heat_pump_model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "Article"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "dedupe_hash": "ca69f4c8e95f2e6ece7e4e8f358d3d2a6e399969b2bd80717709cfe1a2dd89cd",
-      "pipeline_run_id": "39727764366",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-22T07:30:58+02:00",
-      "updated_at": "2026-10-22T07:30:58+02:00",
-      "published_at": "2026-10-22T07:30:58+02:00",
       "expires_at": null
     }
   ]
