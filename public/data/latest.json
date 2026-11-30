@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "78d1d932-b565-57c0-967e-2453e46a45bf",
+      "slug": "2026-11-30-harommilliardos-balhe-nagy-ervin-lemondana-de-magyar-peter-nem-engedi",
+      "url": "/kozelet/2026-11-30-harommilliardos-balhe-nagy-ervin-lemondana-de-magyar-peter-nem-engedi/",
+      "title": "Hárommilliárdos balhé: Nagy Ervin lemondana, de Magyar Péter nem engedi",
+      "lead": "Nem fogadta el Nagy Ervin kulturális államtitkár lemondását Magyar Péter miniszterelnök, miután a tárca pályáztatás nélkül osztott szét hárommilliárd forintot. Az ügyben a fideszes ellenzék azonnal felelősségre vonást követelt.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-11-30",
+      "date_label": "november 30.",
+      "created_at": "2026-11-30T17:32:18+01:00",
+      "published_at": "2026-11-30T17:32:18+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Nagy Ervin",
+        "Magyar Péter",
+        "Tisza Párt",
+        "Kultúra",
+        "Közélet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-6084554f8b.jpg",
+        "kind": "photo",
+        "alt": "Magyar Péter nem fogadta el Nagy Ervin lemondását – elemzés és parlamenti közvetítés",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "8994a232-29c0-5d00-b5f2-0201568d5e94",
       "slug": "2026-11-30-vitezy-david-tobb-mint-negyszaz-mav-kocsin-nincs-zoldhurokrendszer",
       "url": "/kozelet/2026-11-30-vitezy-david-tobb-mint-negyszaz-mav-kocsin-nincs-zoldhurokrendszer/",
@@ -4418,36 +4448,7 @@
         "kind": "photo",
         "alt": "business, stock, finance, market, financial, stock market, investment, success, information, data, exchange, growth, trading, broker, economy, money, stock, stock market, stock market, stock market, s"
       }
-    },
-    {
-      "id": "2644a767-5970-536d-a7d8-0475d24df6fc",
-      "slug": "2026-11-16-288-millios-feketleves-csodeljarast-kert-heves",
-      "url": "/kozelet/2026-11-16-288-millios-feketleves-csodeljarast-kert-heves/",
-      "title": "288 milliós feketeleves: csődeljárást kért Heves",
-      "lead": "Súlyos pénzügyi nehézségek miatt adósságrendezési eljárást kezdeményezett Heves önkormányzata. A lépésre azután szánták el magukat, hogy a Magyar Államkincstár inkasszót hajtott végre a város számláján.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T18:58:27+01:00",
-      "published_at": "2026-11-16T18:58:27+01:00",
-      "reading_time_min": 1,
-      "hot_score": 8.95,
-      "tags": [
-        "Heves",
-        "önkormányzat",
-        "adósságrendezés",
-        "Magyar Államkincstár"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Heves1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 855,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Heves, Hungary, aerialphotography"
-      }
     }
   ],
-  "updated_at": "2026-11-30T17:28:57+01:00"
+  "updated_at": "2026-11-30T17:32:21+01:00"
 }
