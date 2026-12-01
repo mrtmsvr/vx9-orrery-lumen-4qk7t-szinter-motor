@@ -1,6 +1,66 @@
 {
   "articles": [
     {
+      "id": "c8c7c83e-fe3c-572b-99d7-5dca769f3df9",
+      "slug": "2026-12-01-ujabb-kerdeseket-tett-fel-a-mav-vizsgalatarol-a-mezokovesdi-halalos-b",
+      "url": "/kozelet/2026-12-01-ujabb-kerdeseket-tett-fel-a-mav-vizsgalatarol-a-mezokovesdi-halalos-b/",
+      "title": "Újabb kérdéseket tett fel a MÁV vizsgálatáról a mezőkövesdi halálos baleset ügyvédje",
+      "lead": "Részletes vizsgálatot követel a mezőkövesdi vasúti tragédiában elhunyt egyetemista lány családjának jogi képviselője a MÁV előzetes jelentése után. Lichy József ügyvéd szerint tisztázni kell, miért nem nyílt vissza a Hernád InterCity ajtajának biztonsági rendszere, amikor az akadályba ütközött.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "created_at": "2026-12-01T14:37:14+01:00",
+      "published_at": "2026-12-01T14:37:14+01:00",
+      "reading_time_min": 3,
+      "hot_score": 13.18,
+      "tags": [
+        "vasúti baleset",
+        "Mezőkövesd",
+        "MÁV",
+        "Lichy József",
+        "közlekedésbiztonság"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ostbahnhof%2C_Hern%C3%A1d_InterCity%2C_2021_J%C3%B3zsefv%C3%A1ros.jpg/1280px-Ostbahnhof%2C_Hern%C3%A1d_InterCity%2C_2021_J%C3%B3zsefv%C3%A1ros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Eastern Railway Station, (Zemp)LÉN InterCity Hernád departure. - Kerepesi út, Józsefváros, Budapest."
+      }
+    },
+    {
+      "id": "0a75fe84-2fc2-549a-a713-cc4e317f3318",
+      "slug": "2026-12-01-lichy-jozsef-szerint-tisztazatlan-reszletek-kisertek-a-mezokovesdi-tr",
+      "url": "/kozelet/2026-12-01-lichy-jozsef-szerint-tisztazatlan-reszletek-kisertek-a-mezokovesdi-tr/",
+      "title": "Lichy József szerint tisztázatlan részletek kísérték a mezőkövesdi tragédia utolsó perceit",
+      "lead": "Újabb részleteket és tisztázandó kérdéseket fogalmazott meg a mezőkövesdi vonatbalesetben elhunyt lány családjának jogi képviselője. A vizsgálat most azt hivatott kideríteni, hogy a vasúti szerelvény biztonsági rendszerei és a személyzet eljárása megfelelt-e az előírásoknak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "created_at": "2026-12-01T14:37:10+01:00",
+      "published_at": "2026-12-01T14:37:10+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12,
+      "tags": [
+        "vonatbaleset",
+        "Mezőkövesd",
+        "MÁV",
+        "Lichy József",
+        "vasúti biztonság"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vasuttorteneti_park_009.jpg/1280px-Vasuttorteneti_park_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Vasúttörténeti Park"
+      }
+    },
+    {
       "id": "91d0be57-e3f1-5d6f-8c80-f4e0a9d23ccf",
       "slug": "2026-12-01-feltetelesen-szabadulhat-a-vallalkozo-akinek-harom-munkasa-halt-meg-a",
       "url": "/kozelet/2026-12-01-feltetelesen-szabadulhat-a-vallalkozo-akinek-harom-munkasa-halt-meg-a/",
@@ -4392,65 +4452,7 @@
         "pos": "center",
         "alt": "Эмблема Венгерской академии наук, основанная на картине 1831 года Иоганна Непомука Эндера (1973-1854), известной как \"Аллегория Венгерской академии наук\" либо \"From Darkness, the Light\""
       }
-    },
-    {
-      "id": "c1eba06f-84d3-5f9a-a07d-ba7791ec4f5c",
-      "slug": "2026-11-17-a-zoomot-es-az-ikea-t-is-elerte-a-nagyszabasu-hackertamadas",
-      "url": "/tech/2026-11-17-a-zoomot-es-az-ikea-t-is-elerte-a-nagyszabasu-hackertamadas/",
-      "title": "A Zoomot és az IKEA-t is elérte a nagyszabású hackertámadás",
-      "lead": "Kiterjedt kibertámadás során a világ leglátogatottabb weboldalainak felhasználóihoz juttattak el kártékony kódokat. A támadók célja bankkártyaadatok és kriptovaluták megszerzése, valamint iPhone-készülékek megfertőzése volt.",
-      "category": "tech",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T07:36:58+01:00",
-      "published_at": "2026-11-17T07:36:58+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "kiberbiztonság",
-        "adatlopás",
-        "Zoom",
-        "hírek"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Computer_locked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1704,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Apple Power Mac G4 Security lock"
-      }
-    },
-    {
-      "id": "32d7540a-ed10-5a72-ab03-e2b70df35e2a",
-      "slug": "2026-11-17-hetvenket-halott-temetove-valt-az-oroszok-altal-lebombazott-segelykoz",
-      "url": "/vilag/2026-11-17-hetvenket-halott-temetove-valt-az-oroszok-altal-lebombazott-segelykoz/",
-      "title": "Hetvenkét halott: temetővé vált az oroszok által lebombázott segélyközpont",
-      "lead": "Befejeződtek a mentési munkálatok a Zaporizzsja megyei Komisuvahában; a november 2-i orosz támadásban 72 ember vesztette életét. A csapás az ukrajnai háború egyik legvéresebb incidenseként vonult be a történelembe.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T06:59:20+01:00",
-      "published_at": "2026-11-17T06:59:20+01:00",
-      "reading_time_min": 1,
-      "hot_score": 12,
-      "tags": [
-        "Ukrajna",
-        "háború",
-        "Zaporizzsja",
-        "humanitárius válság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%9D%D0%B0%D0%B4_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%BE%D0%BC_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D1%83%D1%80%D0%B3%D1%96%D0%B2.jpg/1280px-%D0%9D%D0%B0%D0%B4_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%BE%D0%BC_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D1%83%D1%80%D0%B3%D1%96%D0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "This is a photo of a monument in Ukraine, number: 23-101-0150"
-      }
     }
   ],
-  "updated_at": "2026-12-01T11:55:40+01:00"
+  "updated_at": "2026-12-01T14:37:16+01:00"
 }
