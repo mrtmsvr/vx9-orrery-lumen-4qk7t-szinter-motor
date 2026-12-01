@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "53b4caa8-30c6-5c65-acd3-e134f70e828b",
+      "slug": "2026-12-01-kulturharc-vonat-es-szelsojobb-ezt-ragta-at-a-konfrontzona",
+      "url": "/kozelet/2026-12-01-kulturharc-vonat-es-szelsojobb-ezt-ragta-at-a-konfrontzona/",
+      "title": "Kultúrharc, vonat és szélsőjobb: ezt rágta át a Konfrontzóna",
+      "lead": "A Szélsőközép című műsorban a hazai közélet friss eseményeit és az európai politikai folyamatokat vitatták meg a meghívott szakértők. A beszélgetésben terítékre került a Nagy Ervin-ügy, a Budapest–Belgrád vasútvonal dokumentumai, valamint a szélsőjobboldal uniós megerősödése is.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "created_at": "2026-12-01T21:50:11+01:00",
+      "published_at": "2026-12-01T21:50:11+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Konfrontzóna",
+        "Nagy Ervin",
+        "Budapest-Belgrád vasútvonal",
+        "szélsőjobboldal",
+        "közélet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-72951cd279.jpg",
+        "kind": "photo",
+        "alt": "Nagy Ervin-ügy; Vitézy terhei; Széljobb erősödés az EU-ban | Konfrontzóna 28",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "97df24c3-0c3e-5270-8ae6-9c2c3a9f4e8b",
       "slug": "2026-12-01-megerkezett-tolnaba-az-afrikai-sertespestis",
       "url": "/kozelet/2026-12-01-megerkezett-tolnaba-az-afrikai-sertespestis/",
@@ -4426,37 +4456,7 @@
         "pos": "center",
         "alt": "Russian Air Force Mikoyan-Gurevich MiG-29S (9-13S)"
       }
-    },
-    {
-      "id": "c0ef0103-5f01-508a-9d7b-2341154af11d",
-      "slug": "2026-11-17-dronok-munkacson-magyar-peter-szerint-vege-a-hallgatasnak",
-      "url": "/vilag/2026-11-17-dronok-munkacson-magyar-peter-szerint-vege-a-hallgatasnak/",
-      "title": "Drónok Munkácson: Magyar Péter szerint vége a hallgatásnak",
-      "lead": "Orosz dróntámadás érte Munkácsot kedden, ami az eddigi legsúlyosabb biztonsági fenyegetést jelenti a kárpátaljai térségben. A történtekre Magyar Péter (Tisza Párt elnöke) is reagált, felszólítva az ellenzéket az eddigi álláspontjuk újragondolására.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T11:13:51+01:00",
-      "published_at": "2026-11-17T11:13:51+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12,
-      "tags": [
-        "Kárpátalja",
-        "Munkács",
-        "háború",
-        "Magyar Péter",
-        "Ukrajna"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mukachevo_City_Council.jpg/1280px-Mukachevo_City_Council.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Mukachevo City Council, Mukachevo city, Transcarpathian region, Ukraine"
-      }
     }
   ],
-  "updated_at": "2026-12-01T21:48:43+01:00"
+  "updated_at": "2026-12-01T21:50:14+01:00"
 }
