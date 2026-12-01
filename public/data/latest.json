@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "97df24c3-0c3e-5270-8ae6-9c2c3a9f4e8b",
+      "slug": "2026-12-01-megerkezett-tolnaba-az-afrikai-sertespestis",
+      "url": "/kozelet/2026-12-01-megerkezett-tolnaba-az-afrikai-sertespestis/",
+      "title": "Megérkezett Tolnába az afrikai sertéspestis",
+      "lead": "Először mutatták ki az afrikai sertéspestis vírusát Tolna megyében, miután Paks térségében három vaddisznónál is igazolták a fertőzést. A hatóságok azonnal módosították a járványügyi besorolásokat, és szigorú intézkedéseket vezettek be.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "created_at": "2026-12-01T21:48:39+01:00",
+      "published_at": "2026-12-01T21:48:39+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "sertéspestis",
+        "Nébih",
+        "Tolna megye",
+        "Paks",
+        "állategészségügy"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wildschwein%2C_N%C3%A4he_Pulverstampftor.jpg/1280px-Wildschwein%2C_N%C3%A4he_Pulverstampftor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "This media shows the nature reserve in Vienna  with the ID 1."
+      }
+    },
+    {
       "id": "4e7232d9-2386-5368-b512-f09e04976641",
       "slug": "2026-12-01-kilencvenharom-eves-koraban-elhunyt-michael-caine-a-filmvilag-legenda",
       "url": "/bulvar/2026-12-01-kilencvenharom-eves-koraban-elhunyt-michael-caine-a-filmvilag-legenda/",
@@ -4426,35 +4456,7 @@
         "pos": "top",
         "alt": "Mukachevo City Council, Mukachevo city, Transcarpathian region, Ukraine"
       }
-    },
-    {
-      "id": "2d8b29ee-15e6-5073-9e22-831d143ba522",
-      "slug": "2026-11-17-ugyvedje-szerint-jellinek-daniel-nem-kotott-vadalkut",
-      "url": "/kozelet/2026-11-17-ugyvedje-szerint-jellinek-daniel-nem-kotott-vadalkut/",
-      "title": "Ügyvédje szerint Jellinek Dániel nem kötött vádalkut",
-      "lead": "Védője szerint Jellinek Dániel sem vádalkut, sem egyezséget nem kötött a hatóságokkal, és semmi köze a Seszták Miklós ügyében lefoglalt 6,5 milliárd forinthoz. Krasznai István ügyvéd azután szólalt meg, hogy a Tisza egyik képviselője nyilvánosan összefüggésbe hozta az üzletember házi őrizetbe kerülését az elrejtett készpénz megtalálásával.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T09:17:16+01:00",
-      "published_at": "2026-11-17T09:17:16+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.16,
-      "tags": [
-        "Jellinek Dániel",
-        "Seszták Miklós",
-        "Dicső Viktória",
-        "bűnügy",
-        "NVVH"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-0a37a068c7.jpg",
-        "kind": "photo",
-        "alt": "Ügyvédje szerint Jellinek Dániel nem kötött vádalkut",
-        "cover": true
-      }
     }
   ],
-  "updated_at": "2026-12-01T18:39:43+01:00"
+  "updated_at": "2026-12-01T21:48:43+01:00"
 }
