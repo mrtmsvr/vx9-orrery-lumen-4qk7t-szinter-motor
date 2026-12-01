@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "2ea1546e-254b-554e-8ac9-ed05db1e7adc",
+      "slug": "2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc",
+      "url": "/vilag/2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc/",
+      "title": "Az EU-kassza feletti harc: Le Pen számlája és Brüsszel legújabb kudarca",
+      "lead": "A hétéves uniós költségvetésről szóló múlt heti brüsszeli csúcstalálkozó teljes kudarcba fulladt, miután a tagállami vezetők sem a felzárkóztatási forrásokról, sem az agrártámogatásokról nem tudtak megállapodni. A helyzetet tovább súlyosbítja, hogy a szakértők attól tartanak: egy esetleges franciaországi kormányváltás és Le Pen hatalomra jutása megfelezheti a francia befizetéseket.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "created_at": "2026-12-01T14:39:15+01:00",
+      "published_at": "2026-12-01T14:39:15+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Európai Unió",
+        "uniós költségvetés",
+        "Magyari Péter",
+        "Brüsszel",
+        "kohéziós források"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d05cffcece.jpg",
+        "kind": "photo",
+        "alt": "Attól tartanak, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "c8c7c83e-fe3c-572b-99d7-5dca769f3df9",
       "slug": "2026-12-01-ujabb-kerdeseket-tett-fel-a-mav-vizsgalatarol-a-mezokovesdi-halalos-b",
       "url": "/kozelet/2026-12-01-ujabb-kerdeseket-tett-fel-a-mav-vizsgalatarol-a-mezokovesdi-halalos-b/",
@@ -4422,37 +4452,7 @@
         "pos": "top",
         "alt": "András Kármán, Hungarian Minister of Finance"
       }
-    },
-    {
-      "id": "4d844ca6-5d78-5e96-8644-10045d0ad5b0",
-      "slug": "2026-11-17-tomegek-kovetelik-a-miniszter-lemondasat-az-uj-kutatohalozati-torveny",
-      "url": "/kozelet/2026-11-17-tomegek-kovetelik-a-miniszter-lemondasat-az-uj-kutatohalozati-torveny/",
-      "title": "Tömegek követelik a miniszter lemondását az új kutatóhálózati törvény miatt",
-      "lead": "Az Akadémiai Dolgozók Fóruma (ADF) a kutatóhálózatot érintő új törvényjavaslat visszavonását, valamint a tudományos és technológiai miniszter, Tanács Zoltán távozását sürgeti. A szervezet szerint a tervezet nem rendezi érdemben a kutatóhálózat problémáit, csupán a korábbi kormányzati korszak hibás gyakorlatát viszi tovább.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T07:54:57+01:00",
-      "published_at": "2026-11-17T07:54:57+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.13,
-      "tags": [
-        "HUN-REN",
-        "MTA",
-        "Tanács Zoltán",
-        "ADF",
-        "kutatóhálózat"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/MTA-logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1586,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Эмблема Венгерской академии наук, основанная на картине 1831 года Иоганна Непомука Эндера (1973-1854), известной как \"Аллегория Венгерской академии наук\" либо \"From Darkness, the Light\""
-      }
     }
   ],
-  "updated_at": "2026-12-01T14:37:16+01:00"
+  "updated_at": "2026-12-01T14:39:18+01:00"
 }

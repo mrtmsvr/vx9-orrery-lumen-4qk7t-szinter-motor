@@ -3441,6 +3441,444 @@
         "note": "⚡ Közélet: jóváhagyás nélkül kiraktam."
       },
       "live": true
+    },
+    {
+      "id": "366536bd-4622-5877-a760-0998c988a960",
+      "slug": "2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye",
+      "status": "pending",
+      "category": "kultura",
+      "subcategory": "olvasnivalo",
+      "tags": [
+        "Rubik-kocka",
+        "magyar találmány",
+        "matematika",
+        "logikai játék",
+        "rekordok"
+      ],
+      "title": "Negyvenhárom trillió lehetséges lépés: a Rubik-kocka rejtélye",
+      "subtitle": null,
+      "lead": "Ifjabb Rubik Ernő 1974-es találmánya nemcsak a matematikusokat bűvölte el, hanem a világ egyik legnépszerűbb logikai játékává is vált. A mechanikus csoda mögött azonban sokkal több rejlik, mint egy egyszerű gyermeki fejtörő.",
+      "key_points": [
+        "Rubik Ernő eredetileg térbeli mozgások szemléltetésére alkotta meg a szerkezetet, és csak a végleges kidolgozás után ismerte fel benne a játékot.",
+        "A kocka 43 252 003 274 489 856 000-féle eltérő állást hozhat létre.",
+        "Hosszú matematikai kutatómunka után 2010-ben bizonyították, hogy elméletileg bármilyen keverés után legfeljebb 20 tekerésből kirakható a kocka.",
+        "A hazai bevezetés után 1980-ban már minden tizedik magyarnak jutott egy bűvös kocka."
+      ],
+      "content": "## A térbeli mozgásoktól a világhírig\n\nIfjabb Rubik Ernő 1974 tavaszán készítette el a ma már ikonikus szerkezet ősi változatát, amelyet a hazai kereskedelemben kezdetben bűvös kockaként ismertek. A feltaláló eredeti célja sokkal inkább egy kézzelfogható oktatási segédeszköz megteremtése volt: a térbeli mozgásokat szerette volna szemléltetni vele. Az első próbálkozások során gumigyűrűkkel és mágnesekkel is kísérletezett a kis kockák összefogására, ám a gumiszalagok elszakadtak, a mágnesekkel pedig szétesett a szerkezet. Végül úgy oldotta meg a problémát, hogy maguk az elemek kaptak olyan sajátos kialakítást, amely az alakjánál fogva tartotta egybe az egészet, így akármilyen irányba forgatták, a játék egy darabban maradt. Saját vallomása szerint csak a konstrukció teljes kidolgozása után döbbent rá arra, hogy ez a tárgy nem csupán oktatásra kiváló, de önálló logikai játékként is megállja a helyét.\n\n## Hogyan épül fel a mechanikus csoda?\n\nA kocka belső szerkezete roppant letisztult, mégis precíz mérnöki munka eredménye. Maga a konstrukció a következő elemekből áll össze:\n\n- 8 darab sarokkocka\n\n- 6 darab oldalkocka\n\n- 12 darab élkocka\n\n- 1 darab középső elem\n\nA középső elem biztosítja azt a belső kohéziót, amely lehetővé teszi az oldallapok szabad elfordulását a lapok középpontjai körül. Az oldalak különböző színekkel való megjelölése pedig azonnal láthatóvá tette a lapok egymáshoz viszonyított mozgását, ami az összekeverés és a rendezés alapját adja.\n\n## Az elképesztő kombinációk és Isten száma\n\nA kocka látszólagos egyszerűsége mögött hatalmas matematikai komplexitás rejlik. A lehetséges variációk száma megközelítőleg 4,3-szor tíz a tizenkilencediken, ami számmal leírva negyvenháromtrillió-kétszázötvenkétbilliárd-hárombillió-kétszázhetvennégymilliárd-négyszáznyolcvankilencmillió-nyolcszázötvenhatezer különböző állást jelent. Nem csoda, hogy a kezdeti időkben szinte reménytelennek tűnt annak a kérdésnek a megválaszolása, hogy vajon mennyi lépésből lehet kirakni bármilyen kevert helyzetből.\n\nA matematikusok évtizedekig keresték azt a legrövidebb algoritmust, amelyet Isten algoritmusának, az ahhoz tartozó maximális lépésszámot pedig Isten számának neveztek el. Az első komolyabb becslést Morwen Thistlethwaite adta 1981-ben ötvenkét forgatással, majd a következő évtizedek számítógépes és elméleti kutatásai folyamatosan csökkentették ezt a felső határt. Michael Reid 1995-ben igazolta, hogy huszonkilenc lépés mindig elegendő, ráadásul bebizonyította a superflip állás pontos húszlépéses rejtélyét is. Végül 2010-ben számítógépes programok segítségével sikerült véglegesen bebizonyítani, hogy a kocka huszonnál több lépést SOHA nem igényel: Isten száma pontosan húsz.\n\n## Nemzetközi karrier és a jubileumok\n\nMiután Rubik Ernő 1975 januárjában benyújtotta a szabadalmi igényét – amelyet végül 1977 végén kapott meg –, a játék önálló életre kelt. Magyarországon 1980-ban megközelítőleg egymillió darabot adtak el belőle, ami azt jelentette, hogy minden tizedik lakos birtokolt egyet. Ezzel párhuzamosan az amerikai Ideal Toy játékcégen keresztül a nemzetközi piacot is meghódította. Az első hivatalos világbajnokságot 1982-ben rendezték meg, 2003 óta pedig kétévente gyűlnek össze a világ leggyorsabb kirakói. A negyvenedik születésnapra időzítve, 2014-ben New Jersey-ben nagyszabású interaktív kiállítás indult Beyond Rubik's Cube címmel, amely a helyi bemutatkozás után hétéves világkörüli útra indult, hirdetve a magyar találmány örök érvényű sikerét.",
+      "content_format": "markdown",
+      "body": [
+        "## A térbeli mozgásoktól a világhírig",
+        "Ifjabb Rubik Ernő 1974 tavaszán készítette el a ma már ikonikus szerkezet ősi változatát, amelyet a hazai kereskedelemben kezdetben bűvös kockaként ismertek. A feltaláló eredeti célja sokkal inkább egy kézzelfogható oktatási segédeszköz megteremtése volt: a térbeli mozgásokat szerette volna szemléltetni vele. Az első próbálkozások során gumigyűrűkkel és mágnesekkel is kísérletezett a kis kockák összefogására, ám a gumiszalagok elszakadtak, a mágnesekkel pedig szétesett a szerkezet. Végül úgy oldotta meg a problémát, hogy maguk az elemek kaptak olyan sajátos kialakítást, amely az alakjánál fogva tartotta egybe az egészet, így akármilyen irányba forgatták, a játék egy darabban maradt. Saját vallomása szerint csak a konstrukció teljes kidolgozása után döbbent rá arra, hogy ez a tárgy nem csupán oktatásra kiváló, de önálló logikai játékként is megállja a helyét.",
+        "## Hogyan épül fel a mechanikus csoda?",
+        "A kocka belső szerkezete roppant letisztult, mégis precíz mérnöki munka eredménye. Maga a konstrukció a következő elemekből áll össze:",
+        "- 8 darab sarokkocka",
+        "- 6 darab oldalkocka",
+        "- 12 darab élkocka",
+        "- 1 darab középső elem",
+        "A középső elem biztosítja azt a belső kohéziót, amely lehetővé teszi az oldallapok szabad elfordulását a lapok középpontjai körül. Az oldalak különböző színekkel való megjelölése pedig azonnal láthatóvá tette a lapok egymáshoz viszonyított mozgását, ami az összekeverés és a rendezés alapját adja.",
+        "## Az elképesztő kombinációk és Isten száma",
+        "A kocka látszólagos egyszerűsége mögött hatalmas matematikai komplexitás rejlik. A lehetséges variációk száma megközelítőleg 4,3-szor tíz a tizenkilencediken, ami számmal leírva negyvenháromtrillió-kétszázötvenkétbilliárd-hárombillió-kétszázhetvennégymilliárd-négyszáznyolcvankilencmillió-nyolcszázötvenhatezer különböző állást jelent. Nem csoda, hogy a kezdeti időkben szinte reménytelennek tűnt annak a kérdésnek a megválaszolása, hogy vajon mennyi lépésből lehet kirakni bármilyen kevert helyzetből.",
+        "A matematikusok évtizedekig keresték azt a legrövidebb algoritmust, amelyet Isten algoritmusának, az ahhoz tartozó maximális lépésszámot pedig Isten számának neveztek el. Az első komolyabb becslést Morwen Thistlethwaite adta 1981-ben ötvenkét forgatással, majd a következő évtizedek számítógépes és elméleti kutatásai folyamatosan csökkentették ezt a felső határt. Michael Reid 1995-ben igazolta, hogy huszonkilenc lépés mindig elegendő, ráadásul bebizonyította a superflip állás pontos húszlépéses rejtélyét is. Végül 2010-ben számítógépes programok segítségével sikerült véglegesen bebizonyítani, hogy a kocka huszonnál több lépést SOHA nem igényel: Isten száma pontosan húsz.",
+        "## Nemzetközi karrier és a jubileumok",
+        "Miután Rubik Ernő 1975 januárjában benyújtotta a szabadalmi igényét – amelyet végül 1977 végén kapott meg –, a játék önálló életre kelt. Magyarországon 1980-ban megközelítőleg egymillió darabot adtak el belőle, ami azt jelentette, hogy minden tizedik lakos birtokolt egyet. Ezzel párhuzamosan az amerikai Ideal Toy játékcégen keresztül a nemzetközi piacot is meghódította. Az első hivatalos világbajnokságot 1982-ben rendezték meg, 2003 óta pedig kétévente gyűlnek össze a világ leggyorsabb kirakói. A negyvenedik születésnapra időzítve, 2014-ben New Jersey-ben nagyszabású interaktív kiállítás indult Beyond Rubik's Cube címmel, amely a helyi bemutatkozás után hétéves világkörüli útra indult, hirdetve a magyar találmány örök érvényű sikerét."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 3,
+      "word_count": 497,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rubiks_cube_by_keqs.jpg/1280px-Rubiks_cube_by_keqs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1200,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Rubik's Cube scrambled",
+        "credit": "Lars Karlsson (Keqs) / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_by_keqs.jpg",
+        "vision_score": 10.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://hu.wikipedia.org/wiki/Rubik-kocka",
+          "title": "Rubik-kocka",
+          "publisher": "Wikipédia (hu)",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-12-01T14:37:40+01:00"
+        }
+      ],
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "offtopic-v2-science",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "hot_score": 0,
+      "offtopic": true,
+      "offtopic_topic": {
+        "id": "rubik",
+        "section": "kultura",
+        "topic": "A Rubik-kocka története",
+        "angle": "Hogyan született, rekordok, speedcubing",
+        "wiki_hu": [
+          "Rubik-kocka"
+        ],
+        "wiki_en": [
+          "Rubik's Cube"
+        ],
+        "images": [
+          "Rubik's Cube"
+        ]
+      },
+      "science_based": false,
+      "title_options": [
+        "Negyvenhárom trillió lehetséges lépés: a Rubik-kocka rejtélye",
+        "Hogyan hódította meg a világot a bűvös kocka?",
+        "A huszadik lépés: ezért lehetséges mindig kirakni a Rubik-kockát"
+      ],
+      "image_options": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rubiks_cube_by_keqs.jpg/1280px-Rubiks_cube_by_keqs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 1200,
+          "kind": "photo",
+          "pos": "top",
+          "alt": "Rubik's Cube scrambled",
+          "credit": "Lars Karlsson (Keqs) / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_by_keqs.jpg",
+          "vision_score": 10.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Solved_Rubik%27s_cube.jpg/1280px-Solved_Rubik%27s_cube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 1658,
+          "kind": "photo",
+          "pos": "top",
+          "alt": "Solved Rubik's cube at dawn",
+          "credit": "Alessandro Di Pretoro / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Solved_Rubik%27s_cube.jpg",
+          "vision_score": 9.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rubik%27s_cube%2C_CN_II.jpg/1280px-Rubik%27s_cube%2C_CN_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 800,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Studioaufnahme eines Zauberwürfels (Rubik's cube)",
+          "credit": "kaʁstn Disk/Cat / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rubik%27s_cube,_CN_II.jpg",
+          "vision_score": 8.0
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Rubiks_cube_solved.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1200,
+          "height": 1200,
+          "kind": "photo",
+          "pos": "top",
+          "alt": "Solved Rubik's Cube. July 2008: Swapped the green and blue channels to make the colouring consistent with the other Rubik's Cube image on the Wikipedia article -- Korax1214 (talk) 11:22, 2 July 2008 (",
+          "credit": "Mike Gonzalez (TheCoffee) / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg",
+          "vision_score": 8.0
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rubik%27s_Cube_variants.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1200,
+          "height": 744,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Rubik's Cube variants from 2×2×2 all the way to 7×7×7. Inspired by Rubik's cube variations.",
+          "credit": "Hellbus / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rubik%27s_Cube_variants.jpg",
+          "vision_score": 7.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rubik%27s_Cube_Collection_%284214513596%29.jpg/1280px-Rubik%27s_Cube_Collection_%284214513596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 886,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "My whole collection so far (nothing missing this time).\n\nSee notes for details.",
+          "credit": "Gerwin Sturm from Vienna, Austria / Wikimedia Commons",
+          "license": "CC BY-SA 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rubik%27s_Cube_Collection_(4214513596).jpg",
+          "vision_score": 6.0
+        }
+      ],
+      "category_meta": {
+        "source_links": [
+          "https://hu.wikipedia.org/wiki/Rubik-kocka"
+        ],
+        "offtopic_id": "rubik"
+      },
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "url": "/kultura/2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye/",
+      "seo": {
+        "meta_title": "Negyvenhárom trillió lehetséges lépés: a Rubik-kocka rejtély",
+        "meta_description": "Ifjabb Rubik Ernő 1974-es találmánya nemcsak a matematikusokat bűvölte el, hanem a világ egyik legnépszerűbb logikai játékává is vált. A mechanikus csoda mögött",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kultura/2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rubiks_cube_by_keqs.jpg/1280px-Rubiks_cube_by_keqs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "Article"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "dedupe_hash": "32ed201b5ee4d0f48b506ad4c819f469919cc1ca78b9c20c4db27d6d6ebf5e09",
+      "pipeline_run_id": "46653546620",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-01T14:37:40+01:00",
+      "updated_at": "2026-12-01T14:37:40+01:00",
+      "published_at": null,
+      "expires_at": null,
+      "schedule": {
+        "earliest": "2026-12-01T16:37:18+01:00",
+        "deadline": "2026-12-01T21:30:00+01:00"
+      },
+      "legal": {
+        "level": 0,
+        "issues": []
+      },
+      "review": {
+        "title": 0,
+        "image": 0,
+        "sent_at": "2026-12-01T13:37:42+00:00",
+        "head": "🗓 SAJÁT (időzített) · <b>Kultúra &amp; Ajánló</b> · forróság 0 · 1 forrás\n\n1) Negyvenhárom trillió lehetséges lépés: a Rubik-kocka rejtélye\n2) Hogyan hódította meg a világot a bűvös kocka?\n3) A huszadik lépés: ezért lehetséges mindig kirakni a Rubik-kockát\n\n<b>Források:</b> Wikipédia (hu)\n\n⚖️ Jogi ellenőrzés: 🟢 nincs jelzés",
+        "lead": "Ifjabb Rubik Ernő 1974-es találmánya nemcsak a matematikusokat bűvölte el, hanem a világ egyik legnépszerűbb logikai játékává is vált. A mechanikus csoda mögött azonban sokkal több rejlik, mint egy egyszerű gyermeki fejtörő.",
+        "ctl_photo": true,
+        "control_id": 10832,
+        "msg_ids": []
+      }
+    },
+    {
+      "id": "2ea1546e-254b-554e-8ac9-ed05db1e7adc",
+      "slug": "2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc",
+      "status": "published",
+      "category": "vilag",
+      "subcategory": null,
+      "tags": [
+        "Európai Unió",
+        "uniós költségvetés",
+        "Magyari Péter",
+        "Brüsszel",
+        "kohéziós források"
+      ],
+      "title": "Az EU-kassza feletti harc: Le Pen számlája és Brüsszel legújabb kudarca",
+      "subtitle": null,
+      "lead": "A hétéves uniós költségvetésről szóló múlt heti brüsszeli csúcstalálkozó teljes kudarcba fulladt, miután a tagállami vezetők sem a felzárkóztatási forrásokról, sem az agrártámogatásokról nem tudtak megállapodni. A helyzetet tovább súlyosbítja, hogy a szakértők attól tartanak: egy esetleges franciaországi kormányváltás és Le Pen hatalomra jutása megfelezheti a francia befizetéseket.",
+      "key_points": [
+        "Minden várakozást alulmúlt a múlt heti uniós csúcstalálkozó a hétéves költségvetés ügyében.",
+        "Magyarország számára elvárás, hogy a kohéziós és agrártámogatásokat ne csökkentsék.",
+        "December 16-án újabb brüsszeli csúcson próbálnak megegyezést elérni a felek.",
+        "Marine Le Pen esetleges hatalomra jutása Franciaországban az egész uniós költségvetést felboríthatja."
+      ],
+      "content": "A hétévente megújuló uniós költségvetési tárgyalások az egymással szemben álló tagállami érdekek miatt rendkívül nehezen haladnak, a múlt heti brüsszeli csúcstalálkozó pedig minden várakozást alulmúlt. A Telex.hu videójában Magyari Péter külpolitikai újságíró – aki a Telex.hu videójában Rédli Balázs vendégeként értékelte a helyzetet – elmondta, hogy a tagállami vezetők sem a felzárkóztatási forrásokról, sem az agrártámogatásokról, sem pedig Ukrajna finanszírozásáról nem tudtak megegyezni. A beszélgetés során rávilágítottak arra a visszatérő mintázatra, hogy a homlokegyenest ellenkező álláspontokat képviselő vezető politikusok rendre úgy távoznak az asztaltól, hogy győztesként könyvelik el magukat a hazai közönség előtt, miközben a brüsszeli gépezet komoly cselekvési nehézségekkel küzd.\n\nA december 16-ára tervezett brüsszeli csúcstalálkozón a felek újra megpróbálják elérni a kompromisszumot, ám Magyarország szempontjából alapvető elvárás, hogy nem lehet csökkenteni a kohéziós forrásokra, valamint a közös agrárpolitikára szánt pénzeket. Emellett csak olyan új források bevezetése jöhet szóba, amelyek nem terhelik meg túlzottan a magyar költségvetést. A hazai érdekérvényesítés ezen pontjai szigorú keretek közé szorítják a magyar diplomáciát, hiszen a hétéves pénzügyi keret véglegesítése közvetlenül érinti a gazdasági mozgásteret és a mezőgazdasági támogatások kifizetését.\n\nA költségvetési viták mellett a franciaországi politikai helyzet is komoly aggodalmakat szül Brüsszelben, amit a Telex.hu műsorában részletesen elemeztek a szakértők. Az elemzés szerint komoly kockázatot jelent, ha Marine Le Pen kerül hatalomra Franciaországban, mivel ez a becslések szerint a felére is visszavághatja a francia uniós befizetéseket, ez pedig az egész uniós költségvetést felboríthatja. a tagállamok közötti éles érdekellentétek miatt az egység elérése jelenleg rendkívül nehéz feladat, a jövőbeli megállapodások kimenetele pedig teljesen bizonytalan maradt.",
+      "content_format": "markdown",
+      "body": [
+        "A hétévente megújuló uniós költségvetési tárgyalások az egymással szemben álló tagállami érdekek miatt rendkívül nehezen haladnak, a múlt heti brüsszeli csúcstalálkozó pedig minden várakozást alulmúlt. A Telex.hu videójában Magyari Péter külpolitikai újságíró – aki a Telex.hu videójában Rédli Balázs vendégeként értékelte a helyzetet – elmondta, hogy a tagállami vezetők sem a felzárkóztatási forrásokról, sem az agrártámogatásokról, sem pedig Ukrajna finanszírozásáról nem tudtak megegyezni. A beszélgetés során rávilágítottak arra a visszatérő mintázatra, hogy a homlokegyenest ellenkező álláspontokat képviselő vezető politikusok rendre úgy távoznak az asztaltól, hogy győztesként könyvelik el magukat a hazai közönség előtt, miközben a brüsszeli gépezet komoly cselekvési nehézségekkel küzd.",
+        "A december 16-ára tervezett brüsszeli csúcstalálkozón a felek újra megpróbálják elérni a kompromisszumot, ám Magyarország szempontjából alapvető elvárás, hogy nem lehet csökkenteni a kohéziós forrásokra, valamint a közös agrárpolitikára szánt pénzeket. Emellett csak olyan új források bevezetése jöhet szóba, amelyek nem terhelik meg túlzottan a magyar költségvetést. A hazai érdekérvényesítés ezen pontjai szigorú keretek közé szorítják a magyar diplomáciát, hiszen a hétéves pénzügyi keret véglegesítése közvetlenül érinti a gazdasági mozgásteret és a mezőgazdasági támogatások kifizetését.",
+        "A költségvetési viták mellett a franciaországi politikai helyzet is komoly aggodalmakat szül Brüsszelben, amit a Telex.hu műsorában részletesen elemeztek a szakértők. Az elemzés szerint komoly kockázatot jelent, ha Marine Le Pen kerül hatalomra Franciaországban, mivel ez a becslések szerint a felére is visszavághatja a francia uniós befizetéseket, ez pedig az egész uniós költségvetést felboríthatja. a tagállamok közötti éles érdekellentétek miatt az egység elérése jelenleg rendkívül nehéz feladat, a jövőbeli megállapodások kimenetele pedig teljesen bizonytalan maradt."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 301,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d05cffcece.jpg",
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/vid-d05cffcece.jpg",
+        "kind": "photo",
+        "alt": "Attól tartanak, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
+        "credit": "A videó előnézeti képe – Telex․hu (YouTube)",
+        "license": "a csatorna tulajdona, a beágyazott videó előnézete",
+        "source_url": "https://www.youtube.com/watch?v=W4n2r2PImK8",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=W4n2r2PImK8",
+          "title": "Attól tartanak, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
+          "publisher": "Telex․hu",
+          "license": null,
+          "accessed_at": "2026-12-01T14:38:00+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "hot_score": 5,
+      "title_options": [
+        "Az EU-kassza feletti harc: Le Pen számlája és Brüsszel legújabb kudarca",
+        "Megfelezett francia milliók: ettől tartanak az uniós költségvetési vitában",
+        "Brüsszelben semmiről sem tudtak megállapodni, miközben Le Pen árnyéka vetül a büdzsére",
+        "Ezt a brüsszeli bukást nem teszik ki az uniós óriásplakátokra",
+        "Összeomolhat a közös kassza, ha ez a francia politikus kerülné el a kasszát",
+        "Semmi pénzről nem tudtak megegyezni az uniós vezetőink a legutóbbi csúcson"
+      ],
+      "clickbait_from": 3,
+      "image_options": [
+        {
+          "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d05cffcece.jpg",
+          "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/vid-d05cffcece.jpg",
+          "kind": "photo",
+          "alt": "Attól tartanak, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
+          "credit": "A videó előnézeti képe – Telex․hu (YouTube)",
+          "license": "a csatorna tulajdona, a beágyazott videó előnézete",
+          "source_url": "https://www.youtube.com/watch?v=W4n2r2PImK8",
+          "card": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%D0%9C%D0%B0%D1%80%D0%B8%D0%BD_%D0%9B%D0%B5_%D0%9F%D0%B5%D0%BD_%2828-01-2022%29.jpg/1280px-%D0%9C%D0%B0%D1%80%D0%B8%D0%BD_%D0%9B%D0%B5_%D0%9F%D0%B5%D0%BD_%2828-01-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 1520,
+          "kind": "photo",
+          "pos": "top",
+          "alt": "Santiago Abascal y Marine Le Pen en la «Cumbre de Madrid» organizada por VOX",
+          "credit": "VOX España / Wikimedia Commons",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D0%BD_%D0%9B%D0%B5_%D0%9F%D0%B5%D0%BD_(28-01-2022).jpg",
+          "exact": true,
+          "entity": "Marine Le Pen",
+          "vision_score": 13.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Marine_Le_Pen_2011.jpg/1280px-Marine_Le_Pen_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 816,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Marine Le Pen, le 11 janvier 2011 à Paris.",
+          "credit": "Nicolas Richoffer / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2011.jpg",
+          "vision_score": 10.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Marine_Le_Pen_%282017-03-24%29_01_cropped.jpg/1280px-Marine_Le_Pen_%282017-03-24%29_01_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 1601,
+          "kind": "photo",
+          "pos": "top",
+          "alt": "Marine Le Pen during the meeting with Vladimir Putin.",
+          "credit": "The Russian Presidential Press and Information Office / Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_(2017-03-24)_01_cropped.jpg",
+          "vision_score": 10.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/1280px-Flag_of_Europe.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 800,
+          "kind": "graphic",
+          "pos": "center",
+          "alt": "The Flag of Europe is the flag and emblem of the European Union (EU) and Council of Europe (CoE). It consists of a circle of 12 golden (yellow) stars on a blue background. It was created in 1955 by th",
+          "credit": "User:Verdy p, User:-xfi-, User:Paddu, User:Nightstallion, User:Funakoshi, User:J / Wikimedia Commons",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg",
+          "exact": true,
+          "entity": "European Union flag",
+          "vision_score": 8.0
+        }
+      ],
+      "story": [
+        {
+          "title": "Attól tartanak, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
+          "link": "https://www.youtube.com/watch?v=W4n2r2PImK8",
+          "summary": "Magyari Péter külpolitikai újságíró a múlt heti uniós csúcstalálkozó kudarcmát, a hétéves uniós költségvetés vitáit és a francia politikai helyzet uniós hatásait elemzi.",
+          "source": "Telex․hu",
+          "related": null,
+          "hot_score": null
+        }
+      ],
+      "category_meta": {
+        "source_links": [
+          "https://www.youtube.com/watch?v=W4n2r2PImK8"
+        ]
+      },
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "url": "/vilag/2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc/",
+      "seo": {
+        "meta_title": "Az EU-kassza feletti harc: Le Pen számlája és Brüsszel legúj",
+        "meta_description": "A hétéves uniós költségvetésről szóló múlt heti brüsszeli csúcstalálkozó teljes kudarcba fulladt, miután a tagállami vezetők sem a felzárkóztatási forrásokról, ",
+        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc/",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d05cffcece.jpg",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [
+        "84b9f561-2865-5141-a0bc-55884e2fb96f"
+      ],
+      "see_also": [
+        {
+          "title": "Isztambuli Egyezmény: Dublinból villantott váratlan nőjogi fordulatot Magyar Péter",
+          "url": "/kozelet/2026-11-12-isztambuli-egyezmeny-dublinbol-villantott-varatlan-nojogi-fordulatot/",
+          "date": "2026-11-12"
+        }
+      ],
+      "thread_id": null,
+      "dedupe_hash": "3e1ce1dd65f06906ed79c0ec24b42929f289cb39f61e3756fbd108f7d8a2a18f",
+      "pipeline_run_id": "46653546620",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-01T14:39:15+01:00",
+      "updated_at": "2026-12-01T14:39:15+01:00",
+      "published_at": "2026-12-01T14:39:15+01:00",
+      "expires_at": null,
+      "video": {
+        "id": "W4n2r2PImK8",
+        "title": "Attól tartanak, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
+        "channel": "Telex․hu",
+        "minutes": 45
+      },
+      "legal": {
+        "level": 1,
+        "issues": [
+          "🟡 kép licence ellenőrizendő: a csatorna tulajdona, a beágyazott videó előnézete"
+        ]
+      },
+      "review": {
+        "title": 0,
+        "image": 0,
+        "sent_at": "2026-12-01T13:38:51+00:00",
+        "head": "🎬 VIDEÓBÓL (Telex․hu, 45 perces videó) · <b>Világ</b> · forróság 5 · 1 forrás\n\n1) Az EU-kassza feletti harc: Le Pen számlája és Brüsszel legújabb kudarca\n2) Megfelezett francia milliók: ettől tartanak az uniós költségvetési vitában\n3) Brüsszelben semmiről sem tudtak megállapodni, miközben Le Pen árnyéka vetül a büdzsére\n🔥 4) Ezt a brüsszeli bukást nem teszik ki az uniós óriásplakátokra\n🔥 5) Összeomolhat a közös kassza, ha ez a francia politikus kerülné el a kasszát\n🔥 6) Semmi pénzről nem tudtak megegyezni az uniós vezetőink a legutóbbi csúcson\n\n<b>Források:</b> Telex․hu\n\n⚖️ Jogi ellenőrzés: 🟡 nézd át",
+        "lead": "A hétéves uniós költségvetésről szóló múlt heti brüsszeli csúcstalálkozó teljes kudarcba fulladt, miután a tagállami vezetők sem a felzárkóztatási forrásokról, sem az agrártámogatásokról nem tudtak megállapodni. A helyzetet tovább súlyosbítja, hogy a szakértők attól tartanak: egy esetleges franciaországi kormányváltás és Le Pen hatalomra jutása megfelezheti a francia befizetéseket.",
+        "ctl_photo": true,
+        "control_id": 10834,
+        "msg_ids": [],
+        "note": "⚡ Világ: jóváhagyás nélkül kiraktam."
+      },
+      "live": true
     }
   ]
 }
