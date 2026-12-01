@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "23aa2c24-5793-5b39-a921-2e72902d643c",
+      "slug": "2026-12-01-macsai-pal-nem-akartam-iro-lenni-megis-konyvet-irtam",
+      "url": "/kultura/2026-12-01-macsai-pal-nem-akartam-iro-lenni-megis-konyvet-irtam/",
+      "title": "Mácsai Pál: Nem akartam író lenni, mégis könyvet írtam",
+      "lead": "A Telex.hu Buksó című műsorában Mácsai Pál színész, rendező és színházigazgató mesélt új, Két kép között című kötetéről. A Magvető Kiadónál megjelent mű az apairodalom, a memoár és a színházi kulisszatitkok jegyeit hordozza.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "created_at": "2026-12-01T22:17:05+01:00",
+      "published_at": "2026-12-01T22:17:05+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Mácsai Pál",
+        "Két kép között",
+        "Magvető Kiadó",
+        "Buksó",
+        "irodalom"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-4cdde823c0.jpg",
+        "kind": "photo",
+        "alt": "Mácsai Pál: A gondolkodás cselekvés",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "53b4caa8-30c6-5c65-acd3-e134f70e828b",
       "slug": "2026-12-01-kulturharc-vonat-es-szelsojobb-ezt-ragta-at-a-konfrontzona",
       "url": "/kozelet/2026-12-01-kulturharc-vonat-es-szelsojobb-ezt-ragta-at-a-konfrontzona/",
@@ -4426,37 +4456,7 @@
         "pos": "top",
         "alt": "Head office building of MBH Bank in Budapest"
       }
-    },
-    {
-      "id": "2f0b7008-606d-55a3-80e6-f88a12741de5",
-      "slug": "2026-11-17-lezuhant-egy-mig-29-es-a-vajdasagban-szornyethalt-a-pilota",
-      "url": "/vilag/2026-11-17-lezuhant-egy-mig-29-es-a-vajdasagban-szornyethalt-a-pilota/",
-      "title": "Lezuhant egy MiG-29-es a Vajdaságban, szörnyethalt a pilóta",
-      "lead": "Tragikus repülőbaleset történt kedd reggel a vajdasági Ópazova közelében, ahol a szerb hadsereg egyik MiG–29-es vadászgépe a földbe csapódott. A balesetben a gép pilótája életét vesztette.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T11:28:01+01:00",
-      "published_at": "2026-11-17T11:28:01+01:00",
-      "reading_time_min": 1,
-      "hot_score": 12,
-      "tags": [
-        "Szerbia",
-        "repülőbaleset",
-        "hadtudomány",
-        "MiG-29",
-        "Balkán"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Russian_Air_Force_Mikoyan-Gurevich_MiG-29S_Naumenko-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Russian Air Force Mikoyan-Gurevich MiG-29S (9-13S)"
-      }
     }
   ],
-  "updated_at": "2026-12-01T21:50:14+01:00"
+  "updated_at": "2026-12-01T22:17:08+01:00"
 }
