@@ -1,7 +1,107 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T06:03:46+01:00",
+  "updated_at": "2026-12-01T11:55:38+01:00",
   "articles": [
+    {
+      "id": "91d0be57-e3f1-5d6f-8c80-f4e0a9d23ccf",
+      "slug": "2026-12-01-feltetelesen-szabadulhat-a-vallalkozo-akinek-harom-munkasa-halt-meg-a",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "Miskolc",
+        "bíróság",
+        "pinceomlás",
+        "munkahelyi baleset",
+        "jogerős ítélet"
+      ],
+      "title": "Feltételesen szabadulhat a vállalkozó, akinek három munkása halt meg a pinceomlásban",
+      "subtitle": null,
+      "lead": "Két év fogházbüntetésre enyhítette a Miskolci Törvényszék annak az építési vállalkozónak a büntetését, akinek három munkása vesztette életét egy 2022-es pinceomlásban. A bíróság döntése értelmében a férfi a büntetés felének letöltése után feltételesen szabadulhat.",
+      "key_points": [
+        "Három többgyermekes apa halt meg a 2022 augusztusában történt miskolci pinceomlásban.",
+        "A Miskolci Törvényszék másodfokon két év fogházra és öt év építőipari eltiltásra ítélte a vállalkozót.",
+        "A férfi semmilyen munkavédelmi előírást, geológiai vizsgálatot vagy megtámasztást nem biztosított a munkásoknak."
+      ],
+      "content": "Két év fogházbüntetésre és öt év, az építőipari tevékenységre kiterjedő foglalkozástól eltiltásra enyhítette a Miskolci Törvényszék annak az építési vállalkozónak a büntetését, akinek három munkása halt meg a 2022 augusztusában történt miskolci pinceomlásban. A jogerős ítélet szerint a 48 éves férfi a büntetés felének letöltése után bocsátható legkorábban feltételesen szabadságra, ami azt jelenti, hogy akár egy év múlva otthon lehet.\n\nA tragédiában egy 26, egy 29 és egy 35 éves férfi vesztette életét, miután rájuk szakadt egy több tonnás kőtömb; mindegyik áldozat több gyermeket hagyott maga után. A baleset napján a munkások egy meglévő pinceág kialakításán dolgoztak, ám vésés közben a pincefödém beomlott, és a boltozatról leszakadó kőzetdarab a helyszínen eltemette őket.\n\nA bíróság által feltárt tényállás szerint a vállalkozó 2022-ben szóbeli szerződést kötött a megbízójával a pince bővítésére és felújítására, a munkásokkal pedig szintén szóban állapodott meg. A kivitelezés során azonban semmilyen egyéni védőeszközt nem biztosított, munkavédelmi oktatást nem tartott, a pincerészt nem látta el megtámasztásokkal, valamint nem készíttetett előzetes geológiai, hidrológiai, talajmechanikai és biztonsági terveket sem.\n\nAz elsőfokú bíróság korábban két és fél év szabadságvesztésre ítélte a férfit, és hét évre tiltotta el az építőipartól. A Miskolci Törvényszék a másodfokú eljárásban szakértők bevonásával egészítette ki a tényállást, és ennek alapján osztotta az elsőfokú bíróság következtetését a vádlott büntetőjogi felelősségéről, de a büntetést mérsékelte.",
+      "content_format": "markdown",
+      "body": [
+        "Két év fogházbüntetésre és öt év, az építőipari tevékenységre kiterjedő foglalkozástól eltiltásra enyhítette a Miskolci Törvényszék annak az építési vállalkozónak a büntetését, akinek három munkása halt meg a 2022 augusztusában történt miskolci pinceomlásban. A jogerős ítélet szerint a 48 éves férfi a büntetés felének letöltése után bocsátható legkorábban feltételesen szabadságra, ami azt jelenti, hogy akár egy év múlva otthon lehet.",
+        "A tragédiában egy 26, egy 29 és egy 35 éves férfi vesztette életét, miután rájuk szakadt egy több tonnás kőtömb; mindegyik áldozat több gyermeket hagyott maga után. A baleset napján a munkások egy meglévő pinceág kialakításán dolgoztak, ám vésés közben a pincefödém beomlott, és a boltozatról leszakadó kőzetdarab a helyszínen eltemette őket.",
+        "A bíróság által feltárt tényállás szerint a vállalkozó 2022-ben szóbeli szerződést kötött a megbízójával a pince bővítésére és felújítására, a munkásokkal pedig szintén szóban állapodott meg. A kivitelezés során azonban semmilyen egyéni védőeszközt nem biztosított, munkavédelmi oktatást nem tartott, a pincerészt nem látta el megtámasztásokkal, valamint nem készíttetett előzetes geológiai, hidrológiai, talajmechanikai és biztonsági terveket sem.",
+        "Az elsőfokú bíróság korábban két és fél év szabadságvesztésre ítélte a férfit, és hét évre tiltotta el az építőipartól. A Miskolci Törvényszék a másodfokú eljárásban szakértők bevonásával egészítette ki a tényállást, és ennek alapján osztotta az elsőfokú bíróság következtetését a vádlott büntetőjogi felelősségéről, de a büntetést mérsékelte."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 251,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Miskolc_Fazekas2_02.jpg/1280px-Miskolc_Fazekas2_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1687,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Former Finance Palace, now Building of County Archives and Labour Court, 2 Fazekas Street, Miskolc, Hungary",
+        "credit": "Szalax / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Miskolc_Fazekas2_02.jpg",
+        "vision_score": 8.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://24.hu/belfold/2026/12/01/miskolc-pinceomlas-vallalkozo-itelet/",
+          "title": "Egy év múlva szabadulhat az építési vállalkozó, aki miatt meghalt három többgyermekes apa",
+          "publisher": "24.hu",
+          "license": null,
+          "accessed_at": "2026-12-01T11:54:41+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-01T11:55:38+01:00"
+      },
+      "hot_score": 12,
+      "clickbait_from": 2,
+      "category_meta": {
+        "source_links": [
+          "https://24.hu/belfold/2026/12/01/miskolc-pinceomlas-vallalkozo-itelet/"
+        ]
+      },
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "url": "/kozelet/2026-12-01-feltetelesen-szabadulhat-a-vallalkozo-akinek-harom-munkasa-halt-meg-a/",
+      "seo": {
+        "meta_title": "Feltételesen szabadulhat a vállalkozó, akinek három munkása ",
+        "meta_description": "Két év fogházbüntetésre enyhítette a Miskolci Törvényszék annak az építési vállalkozónak a büntetését, akinek három munkása vesztette életét egy 2022-es pinceom",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-01-feltetelesen-szabadulhat-a-vallalkozo-akinek-harom-munkasa-halt-meg-a/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Miskolc_Fazekas2_02.jpg/1280px-Miskolc_Fazekas2_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "f817cc71df553cd210f0d226eb22aa2f8db2ad8b01002005befd1fc246eabdb3",
+      "pipeline_run_id": "46627275013",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-01T11:55:38+01:00",
+      "updated_at": "2026-12-01T11:55:38+01:00",
+      "published_at": "2026-12-01T11:55:38+01:00",
+      "expires_at": null
+    },
     {
       "id": "5f174cfd-2f0b-54a5-8381-7ce79e3474a5",
       "slug": "2026-12-01-fenyegeto-uzenet-miatt-uritettek-ki-a-trieri-kozepkori-piacot",
@@ -77722,125 +77822,6 @@
       "created_at": "2026-10-22T11:27:19+02:00",
       "updated_at": "2026-10-22T11:27:19+02:00",
       "published_at": "2026-10-22T11:27:19+02:00",
-      "expires_at": null
-    },
-    {
-      "id": "649ce2ec-257c-5794-9ef3-011c461bcf7d",
-      "slug": "2026-10-22-ket-napra-sotetbe-borul-a-magyarorszag-hu-egy-globalis-szoftverhiba-m",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "kiberbiztonság",
-        "magyarorszag.hu",
-        "Tanács Zoltán",
-        "informatikai biztonság",
-        "PHP"
-      ],
-      "title": "Két napra sötétbe borul a magyarorszag.hu egy globális szoftverhiba miatt",
-      "subtitle": null,
-      "lead": "Átmenetileg leállította a kormány a magyarorszag.hu portált és több más digitális közszolgáltatást egy nemzetközi szinten is kritikus szoftverhiba miatt. A Tanács Zoltán által irányított tárca elővigyázatosságból korlátozta a rendszereket, hogy megvédje az állampolgárok adatait.",
-      "key_points": [
-        "A magyarorszag.hu oldalon keresztüli ügyintézés várhatóan negyvennyolc óráig szünetel.",
-        "A Nemzeti Kiberbiztonsági Intézet 9,2-es súlyossági értékű, kritikus riasztást adott ki szerdán.",
-        "A problémát a világszerte elterjedt PHP programozási nyelvben felfedezett két súlyos biztonsági rés okozta."
-      ],
-      "content": "Csütörtökön több európai országhoz hasonlóan Magyarországon is korlátozták egyes digitális közszolgáltatások elérését, miután a PHP programozási nyelvben mesterséges intelligencia segítségével, több mint egy évtized után felfedeztek két rendkívül súlyos biztonsági rést. A kritikus informatikai biztonsági kockázat miatt a magyar kormány az éjszaka során elővigyázatosságból átmenetileg leállította a magyarorszag.hu oldalt és néhány további kormányzati weboldal elérését is. A Magyarországhoz hasonlóan Hollandiában, Finnországban, Dániában és Franciaországban is kénytelenek voltak ideiglenesen leállítani több kormányzati, illetve közszolgáltatási rendszert, ráadásul a biztonsági hiba miatt a Wikipédia és a BBC egyes szolgáltatásai is elérhetetlenné váltak.\n\nTanács Zoltán tudományért és technológiáért felelős miniszter a közösségi oldalán közölte, hogy az intézkedést az állampolgárok adatainak védelme, valamint a kormányzati informatikai rendszerek biztonságos működésének garantálása indokolta. A tárcavezető hangsúlyozta, hogy egyelőre nem észleltek kibertámadásra utaló jeleket a rendszerekben, a magyarorszag.hu portálon keresztüli ügyintézés pedig a biztonsági probléma elhárításáig és a szükséges javítások végrehajtásáig várhatóan 48 órán keresztül szünetel. A miniszter külön megköszönte az ügyfelek türelmét és megértését a kellemetlenségek miatt.\n\nA Nemzeti Kiberbiztonsági Intézet már október 21-én, szerdán 9,2-es súlyossági értékű, kritikus besorolású riasztást adott ki az ügyben, és a biztonsági javítások haladéktalan telepítését javasolta az érintett rendszereken; ahol ez nem oldható meg azonnal, ott az intézkedés az átmeneti korlátozást tartja indokoltnak. Mivel a hibás technológiát világszerte a weboldalak mintegy 70 százalékánál alkalmazzák, Tanács Zoltán arra kérte a hazai vállalkozásokat, hogy informatikai vagy információbiztonsági szakértőikkel haladéktalanul vizsgáltassák meg saját rendszereiket, és gondoskodjanak a javítások mielőbbi elvégzéséről.\n\nA programozási nyelv fejlesztői ugyancsak szerdán közzétették a hibák hivatalos javításait, ám ezeket a rengeteg érintett rendszerben még végre kell hajtani. A feltárt biztonsági rések mibenléte azt jelenti, hogy az illetéktelenek elméletileg kódokat, programokat futtathattak a szervereken jelszó nélkül, távolról is, emellett adatokat vihettek el, vagy akár törölhették is a különböző tartalmakat.",
-      "content_format": "markdown",
-      "body": [
-        "Csütörtökön több európai országhoz hasonlóan Magyarországon is korlátozták egyes digitális közszolgáltatások elérését, miután a PHP programozási nyelvben mesterséges intelligencia segítségével, több mint egy évtized után felfedeztek két rendkívül súlyos biztonsági rést. A kritikus informatikai biztonsági kockázat miatt a magyar kormány az éjszaka során elővigyázatosságból átmenetileg leállította a magyarorszag.hu oldalt és néhány további kormányzati weboldal elérését is. A Magyarországhoz hasonlóan Hollandiában, Finnországban, Dániában és Franciaországban is kénytelenek voltak ideiglenesen leállítani több kormányzati, illetve közszolgáltatási rendszert, ráadásul a biztonsági hiba miatt a Wikipédia és a BBC egyes szolgáltatásai is elérhetetlenné váltak.",
-        "Tanács Zoltán tudományért és technológiáért felelős miniszter a közösségi oldalán közölte, hogy az intézkedést az állampolgárok adatainak védelme, valamint a kormányzati informatikai rendszerek biztonságos működésének garantálása indokolta. A tárcavezető hangsúlyozta, hogy egyelőre nem észleltek kibertámadásra utaló jeleket a rendszerekben, a magyarorszag.hu portálon keresztüli ügyintézés pedig a biztonsági probléma elhárításáig és a szükséges javítások végrehajtásáig várhatóan 48 órán keresztül szünetel. A miniszter külön megköszönte az ügyfelek türelmét és megértését a kellemetlenségek miatt.",
-        "A Nemzeti Kiberbiztonsági Intézet már október 21-én, szerdán 9,2-es súlyossági értékű, kritikus besorolású riasztást adott ki az ügyben, és a biztonsági javítások haladéktalan telepítését javasolta az érintett rendszereken; ahol ez nem oldható meg azonnal, ott az intézkedés az átmeneti korlátozást tartja indokoltnak. Mivel a hibás technológiát világszerte a weboldalak mintegy 70 százalékánál alkalmazzák, Tanács Zoltán arra kérte a hazai vállalkozásokat, hogy informatikai vagy információbiztonsági szakértőikkel haladéktalanul vizsgáltassák meg saját rendszereiket, és gondoskodjanak a javítások mielőbbi elvégzéséről.",
-        "A programozási nyelv fejlesztői ugyancsak szerdán közzétették a hibák hivatalos javításait, ám ezeket a rengeteg érintett rendszerben még végre kell hajtani. A feltárt biztonsági rések mibenléte azt jelenti, hogy az illetéktelenek elméletileg kódokat, programokat futtathattak a szervereken jelszó nélkül, távolról is, emellett adatokat vihettek el, vagy akár törölhették is a különböző tartalmakat."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 328,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-d3eeceb16b.jpg",
-        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/num-d3eeceb16b.jpg",
-        "kind": "photo",
-        "alt": "48 óra – ennyi ideig szünetel a magyarorszag.hu",
-        "credit": "Kollektíva grafika",
-        "license": "saját grafika",
-        "source_url": "https://xn--kollektva-m5a.hu/info/#impresszum",
-        "generated": true,
-        "card": "num"
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://index.hu/belfold/2026/10/22/weboldal-leallas-kormany-kockazat-informatika/",
-          "title": "Leállt több kormányzati oldal, Tanács Zoltán informatikai kockázatra figyelmeztetett",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-10-22T11:21:37+02:00"
-        },
-        {
-          "url": "https://hvg.hu/itthon/20261022_magyarorszag-hu-weboldal-leallitas-php-hiba-kiberbiztonsag-tanacs-zoltan-kormany",
-          "title": "A kormány leállította a magyarorszag.hu weboldalt egy több országot érintő, veszélyes kiberbiztonsági hiba miatt",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-10-22T11:21:37+02:00"
-        },
-        {
-          "url": "https://infostart.hu/belfold/2026/10/22/leallt-a-magyarorszaghu-es-tobb-kormanyzati-portal-vilagszerte-nagy-gondok-vannak-a-nettel",
-          "title": "Leállt a magyarorszag.hu és több kormányzati portál, világszerte nagy gondok vannak a nettel",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-10-22T11:21:37+02:00"
-        }
-      ],
-      "quote": {
-        "text": "Több európai országhoz hasonlóan azért döntöttünk egyes kormányzati internetes szolgáltatások leállítása vagy korlátozása mellett, mert az állampolgárok adatainak védelme és a kormányzati digitális szolgáltatások biztonságos működésének biztosítása elsődleges számunkra",
-        "who": "Tanács Zoltán tudományos és technológiai miniszter",
-        "after": 1
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-10-22T11:23:28+02:00"
-      },
-      "hot_score": 13.39,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://index.hu/belfold/2026/10/22/weboldal-leallas-kormany-kockazat-informatika/",
-          "https://hvg.hu/itthon/20261022_magyarorszag-hu-weboldal-leallitas-php-hiba-kiberbiztonsag-tanacs-zoltan-kormany",
-          "https://infostart.hu/belfold/2026/10/22/leallt-a-magyarorszaghu-es-tobb-kormanyzati-portal-vilagszerte-nagy-gondok-vannak-a-nettel"
-        ]
-      },
-      "date": "2026-10-22",
-      "date_label": "október 22.",
-      "url": "/kozelet/2026-10-22-ket-napra-sotetbe-borul-a-magyarorszag-hu-egy-globalis-szoftverhiba-m/",
-      "seo": {
-        "meta_title": "Két napra sötétbe borul a magyarorszag.hu egy globális szoft",
-        "meta_description": "Átmenetileg leállította a kormány a magyarorszag.hu portált és több más digitális közszolgáltatást egy nemzetközi szinten is kritikus szoftverhiba miatt. A Taná",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-10-22-ket-napra-sotetbe-borul-a-magyarorszag-hu-egy-globalis-szoftverhiba-m/",
-        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/cover-3b53b07092.jpg",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "66b5cf0864b9f3530ebe6e4308836bda48a1f64fd0a2c1e6cde63481f59fccf9",
-      "pipeline_run_id": "39754686127",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-22T11:23:28+02:00",
-      "updated_at": "2026-10-24T10:06:04+00:00",
-      "published_at": "2026-10-22T11:23:28+02:00",
       "expires_at": null
     }
   ]
