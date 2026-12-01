@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "5f174cfd-2f0b-54a5-8381-7ce79e3474a5",
+      "slug": "2026-12-01-fenyegeto-uzenet-miatt-uritettek-ki-a-trieri-kozepkori-piacot",
+      "url": "/vilag/2026-12-01-fenyegeto-uzenet-miatt-uritettek-ki-a-trieri-kozepkori-piacot/",
+      "title": "Fenyegető üzenet miatt ürítették ki a trieri középkori piacot",
+      "lead": "Biztonsági kockázatokra hivatkozva ideiglenesen bezárta a trieri karácsonyi vásárt a német rendőrség hétfőn. A hatóságok egy közösségi médiás bejegyzés alapján azonosítottak egy fenyegetést jelentő, a gyanú szerint 22 éves jordániai diákot.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "created_at": "2026-12-01T06:03:46+01:00",
+      "published_at": "2026-12-01T06:03:46+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.34,
+      "tags": [
+        "Németország",
+        "Trier",
+        "karácsonyi vásár",
+        "rendőrség",
+        "biztonsági intézkedés"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Weihnachtsmarkt_Trier_BW_1.JPG/1280px-Weihnachtsmarkt_Trier_BW_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 853,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Christmas market in Trier, Germany"
+      }
+    },
+    {
       "id": "bf58e866-d150-51f9-b60a-846749e6f519",
       "slug": "2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang",
       "url": "/kultura/2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang/",
@@ -4420,37 +4450,7 @@
         "pos": "center",
         "alt": "Budapest és a Duna madártávlatból"
       }
-    },
-    {
-      "id": "b12a903a-1a6e-5ea9-8fa4-543e0c6ab493",
-      "slug": "2026-11-16-pokolgeppel-akartak-megolni-moszkvaban-az-ukran-exkormanyfo-volt-tana",
-      "url": "/vilag/2026-11-16-pokolgeppel-akartak-megolni-moszkvaban-az-ukran-exkormanyfo-volt-tana/",
-      "title": "Pokolgéppel akarták megölni Moszkvában az ukrán exkormányfő volt tanácsadóját",
-      "lead": "Pokolgépes merénylet célpontja lett Szergej Zavorotnij, Mikola Azarov korábbi ukrán miniszterelnök volt tanácsadója Moszkvában. Az orosz hatóságok őrizetbe vettek egy huszonegy éves nőt az ügyben.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-16",
-      "date_label": "november 16.",
-      "created_at": "2026-11-16T20:18:56+01:00",
-      "published_at": "2026-11-16T20:18:56+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Moszkva",
-        "merénylet",
-        "FSZB",
-        "Ukrajna",
-        "Mikola Azarov"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mykola_Azarov_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1664,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "2012.gada 10.februāris. Saeimas priekšsēdētāja Solvita Āboltiņa tiekas ar Ukrainas Ministru prezidentu  Mikolu Azarovu (Mykola Azarov).\n\nFoto: Ernests Dinka, Saeimas Kanceleja"
-      }
     }
   ],
-  "updated_at": "2026-12-01T00:37:43+01:00"
+  "updated_at": "2026-12-01T06:03:48+01:00"
 }
