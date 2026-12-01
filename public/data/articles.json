@@ -1,7 +1,117 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:39:15+01:00",
+  "updated_at": "2026-12-01T16:37:23+01:00",
   "articles": [
+    {
+      "id": "366536bd-4622-5877-a760-0998c988a960",
+      "slug": "2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye",
+      "status": "published",
+      "category": "kultura",
+      "subcategory": "olvasnivalo",
+      "tags": [
+        "Rubik-kocka",
+        "magyar találmány",
+        "matematika",
+        "logikai játék",
+        "rekordok"
+      ],
+      "title": "Negyvenhárom trillió lehetséges lépés: a Rubik-kocka rejtélye",
+      "subtitle": null,
+      "lead": "Ifjabb Rubik Ernő 1974-es találmánya nemcsak a matematikusokat bűvölte el, hanem a világ egyik legnépszerűbb logikai játékává is vált. A mechanikus csoda mögött azonban sokkal több rejlik, mint egy egyszerű gyermeki fejtörő.",
+      "key_points": [
+        "Rubik Ernő eredetileg térbeli mozgások szemléltetésére alkotta meg a szerkezetet, és csak a végleges kidolgozás után ismerte fel benne a játékot.",
+        "A kocka 43 252 003 274 489 856 000-féle eltérő állást hozhat létre.",
+        "Hosszú matematikai kutatómunka után 2010-ben bizonyították, hogy elméletileg bármilyen keverés után legfeljebb 20 tekerésből kirakható a kocka.",
+        "A hazai bevezetés után 1980-ban már minden tizedik magyarnak jutott egy bűvös kocka."
+      ],
+      "content": "## A térbeli mozgásoktól a világhírig\n\nIfjabb Rubik Ernő 1974 tavaszán készítette el a ma már ikonikus szerkezet ősi változatát, amelyet a hazai kereskedelemben kezdetben bűvös kockaként ismertek. A feltaláló eredeti célja sokkal inkább egy kézzelfogható oktatási segédeszköz megteremtése volt: a térbeli mozgásokat szerette volna szemléltetni vele. Az első próbálkozások során gumigyűrűkkel és mágnesekkel is kísérletezett a kis kockák összefogására, ám a gumiszalagok elszakadtak, a mágnesekkel pedig szétesett a szerkezet. Végül úgy oldotta meg a problémát, hogy maguk az elemek kaptak olyan sajátos kialakítást, amely az alakjánál fogva tartotta egybe az egészet, így akármilyen irányba forgatták, a játék egy darabban maradt. Saját vallomása szerint csak a konstrukció teljes kidolgozása után döbbent rá arra, hogy ez a tárgy nem csupán oktatásra kiváló, de önálló logikai játékként is megállja a helyét.\n\n## Hogyan épül fel a mechanikus csoda?\n\nA kocka belső szerkezete roppant letisztult, mégis precíz mérnöki munka eredménye. Maga a konstrukció a következő elemekből áll össze:\n\n- 8 darab sarokkocka\n\n- 6 darab oldalkocka\n\n- 12 darab élkocka\n\n- 1 darab középső elem\n\nA középső elem biztosítja azt a belső kohéziót, amely lehetővé teszi az oldallapok szabad elfordulását a lapok középpontjai körül. Az oldalak különböző színekkel való megjelölése pedig azonnal láthatóvá tette a lapok egymáshoz viszonyított mozgását, ami az összekeverés és a rendezés alapját adja.\n\n## Az elképesztő kombinációk és Isten száma\n\nA kocka látszólagos egyszerűsége mögött hatalmas matematikai komplexitás rejlik. A lehetséges variációk száma megközelítőleg 4,3-szor tíz a tizenkilencediken, ami számmal leírva negyvenháromtrillió-kétszázötvenkétbilliárd-hárombillió-kétszázhetvennégymilliárd-négyszáznyolcvankilencmillió-nyolcszázötvenhatezer különböző állást jelent. Nem csoda, hogy a kezdeti időkben szinte reménytelennek tűnt annak a kérdésnek a megválaszolása, hogy vajon mennyi lépésből lehet kirakni bármilyen kevert helyzetből.\n\nA matematikusok évtizedekig keresték azt a legrövidebb algoritmust, amelyet Isten algoritmusának, az ahhoz tartozó maximális lépésszámot pedig Isten számának neveztek el. Az első komolyabb becslést Morwen Thistlethwaite adta 1981-ben ötvenkét forgatással, majd a következő évtizedek számítógépes és elméleti kutatásai folyamatosan csökkentették ezt a felső határt. Michael Reid 1995-ben igazolta, hogy huszonkilenc lépés mindig elegendő, ráadásul bebizonyította a superflip állás pontos húszlépéses rejtélyét is. Végül 2010-ben számítógépes programok segítségével sikerült véglegesen bebizonyítani, hogy a kocka huszonnál több lépést SOHA nem igényel: Isten száma pontosan húsz.\n\n## Nemzetközi karrier és a jubileumok\n\nMiután Rubik Ernő 1975 januárjában benyújtotta a szabadalmi igényét – amelyet végül 1977 végén kapott meg –, a játék önálló életre kelt. Magyarországon 1980-ban megközelítőleg egymillió darabot adtak el belőle, ami azt jelentette, hogy minden tizedik lakos birtokolt egyet. Ezzel párhuzamosan az amerikai Ideal Toy játékcégen keresztül a nemzetközi piacot is meghódította. Az első hivatalos világbajnokságot 1982-ben rendezték meg, 2003 óta pedig kétévente gyűlnek össze a világ leggyorsabb kirakói. A negyvenedik születésnapra időzítve, 2014-ben New Jersey-ben nagyszabású interaktív kiállítás indult Beyond Rubik's Cube címmel, amely a helyi bemutatkozás után hétéves világkörüli útra indult, hirdetve a magyar találmány örök érvényű sikerét.",
+      "content_format": "markdown",
+      "body": [
+        "## A térbeli mozgásoktól a világhírig",
+        "Ifjabb Rubik Ernő 1974 tavaszán készítette el a ma már ikonikus szerkezet ősi változatát, amelyet a hazai kereskedelemben kezdetben bűvös kockaként ismertek. A feltaláló eredeti célja sokkal inkább egy kézzelfogható oktatási segédeszköz megteremtése volt: a térbeli mozgásokat szerette volna szemléltetni vele. Az első próbálkozások során gumigyűrűkkel és mágnesekkel is kísérletezett a kis kockák összefogására, ám a gumiszalagok elszakadtak, a mágnesekkel pedig szétesett a szerkezet. Végül úgy oldotta meg a problémát, hogy maguk az elemek kaptak olyan sajátos kialakítást, amely az alakjánál fogva tartotta egybe az egészet, így akármilyen irányba forgatták, a játék egy darabban maradt. Saját vallomása szerint csak a konstrukció teljes kidolgozása után döbbent rá arra, hogy ez a tárgy nem csupán oktatásra kiváló, de önálló logikai játékként is megállja a helyét.",
+        "## Hogyan épül fel a mechanikus csoda?",
+        "A kocka belső szerkezete roppant letisztult, mégis precíz mérnöki munka eredménye. Maga a konstrukció a következő elemekből áll össze:",
+        "- 8 darab sarokkocka",
+        "- 6 darab oldalkocka",
+        "- 12 darab élkocka",
+        "- 1 darab középső elem",
+        "A középső elem biztosítja azt a belső kohéziót, amely lehetővé teszi az oldallapok szabad elfordulását a lapok középpontjai körül. Az oldalak különböző színekkel való megjelölése pedig azonnal láthatóvá tette a lapok egymáshoz viszonyított mozgását, ami az összekeverés és a rendezés alapját adja.",
+        "## Az elképesztő kombinációk és Isten száma",
+        "A kocka látszólagos egyszerűsége mögött hatalmas matematikai komplexitás rejlik. A lehetséges variációk száma megközelítőleg 4,3-szor tíz a tizenkilencediken, ami számmal leírva negyvenháromtrillió-kétszázötvenkétbilliárd-hárombillió-kétszázhetvennégymilliárd-négyszáznyolcvankilencmillió-nyolcszázötvenhatezer különböző állást jelent. Nem csoda, hogy a kezdeti időkben szinte reménytelennek tűnt annak a kérdésnek a megválaszolása, hogy vajon mennyi lépésből lehet kirakni bármilyen kevert helyzetből.",
+        "A matematikusok évtizedekig keresték azt a legrövidebb algoritmust, amelyet Isten algoritmusának, az ahhoz tartozó maximális lépésszámot pedig Isten számának neveztek el. Az első komolyabb becslést Morwen Thistlethwaite adta 1981-ben ötvenkét forgatással, majd a következő évtizedek számítógépes és elméleti kutatásai folyamatosan csökkentették ezt a felső határt. Michael Reid 1995-ben igazolta, hogy huszonkilenc lépés mindig elegendő, ráadásul bebizonyította a superflip állás pontos húszlépéses rejtélyét is. Végül 2010-ben számítógépes programok segítségével sikerült véglegesen bebizonyítani, hogy a kocka huszonnál több lépést SOHA nem igényel: Isten száma pontosan húsz.",
+        "## Nemzetközi karrier és a jubileumok",
+        "Miután Rubik Ernő 1975 januárjában benyújtotta a szabadalmi igényét – amelyet végül 1977 végén kapott meg –, a játék önálló életre kelt. Magyarországon 1980-ban megközelítőleg egymillió darabot adtak el belőle, ami azt jelentette, hogy minden tizedik lakos birtokolt egyet. Ezzel párhuzamosan az amerikai Ideal Toy játékcégen keresztül a nemzetközi piacot is meghódította. Az első hivatalos világbajnokságot 1982-ben rendezték meg, 2003 óta pedig kétévente gyűlnek össze a világ leggyorsabb kirakói. A negyvenedik születésnapra időzítve, 2014-ben New Jersey-ben nagyszabású interaktív kiállítás indult Beyond Rubik's Cube címmel, amely a helyi bemutatkozás után hétéves világkörüli útra indult, hirdetve a magyar találmány örök érvényű sikerét."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 3,
+      "word_count": 497,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rubiks_cube_by_keqs.jpg/1280px-Rubiks_cube_by_keqs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1200,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Rubik's Cube scrambled",
+        "credit": "Lars Karlsson (Keqs) / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_by_keqs.jpg",
+        "vision_score": 10.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://hu.wikipedia.org/wiki/Rubik-kocka",
+          "title": "Rubik-kocka",
+          "publisher": "Wikipédia (hu)",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-12-01T14:37:40+01:00"
+        }
+      ],
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "offtopic-v2-science",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-01T16:37:23+01:00"
+      },
+      "hot_score": 0,
+      "offtopic": true,
+      "science_based": false,
+      "category_meta": {
+        "source_links": [
+          "https://hu.wikipedia.org/wiki/Rubik-kocka"
+        ],
+        "offtopic_id": "rubik"
+      },
+      "date": "2026-12-01",
+      "date_label": "december 1.",
+      "url": "/kultura/2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye/",
+      "seo": {
+        "meta_title": "Negyvenhárom trillió lehetséges lépés: a Rubik-kocka rejtély",
+        "meta_description": "Ifjabb Rubik Ernő 1974-es találmánya nemcsak a matematikusokat bűvölte el, hanem a világ egyik legnépszerűbb logikai játékává is vált. A mechanikus csoda mögött",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kultura/2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rubiks_cube_by_keqs.jpg/1280px-Rubiks_cube_by_keqs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "Article"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "dedupe_hash": "32ed201b5ee4d0f48b506ad4c819f469919cc1ca78b9c20c4db27d6d6ebf5e09",
+      "pipeline_run_id": "46653546620",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-01T16:37:23+01:00",
+      "updated_at": "2026-12-01T16:37:23+01:00",
+      "published_at": "2026-12-01T16:37:23+01:00",
+      "expires_at": null
+    },
     {
       "id": "2ea1546e-254b-554e-8ac9-ed05db1e7adc",
       "slug": "2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc",
@@ -77669,124 +77779,6 @@
         "channel": "Telex․hu",
         "minutes": 51
       }
-    },
-    {
-      "id": "ca6c09fe-ac55-5c3f-9d75-eda331602fad",
-      "slug": "2026-10-22-oriasi-uzlet-a-futureal-felvasarolta-a-premier-outletet",
-      "status": "published",
-      "category": "penzvilag",
-      "subcategory": null,
-      "tags": [
-        "Futureal",
-        "Premier Outlet",
-        "Biatorbágy",
-        "ingatlanpiac",
-        "befektetés"
-      ],
-      "title": "Óriási üzlet: a Futureal felvásárolta a Premier Outletet",
-      "subtitle": null,
-      "lead": "Felvásárolta Magyarország legnagyobb outletközpontját, a biatorbágyi Premier Outlet Budapestet a Futureal-csoport. Az októberben lezárult tranzakció jól mutatja, hogy a cég az eddigi ingatlanfejlesztések helyett a stabilan működő kereskedelmi ingatlanok felé nyit.",
-      "key_points": [
-        "A Futureal-csoport felvásárolta a biatorbágyi Premier Outlet Budapestet.",
-        "A tranzakció az eddigi ingatlanfejlesztési irányváltást jelzi a cégnél.",
-        "A 2004 óta működő komplexum 23 ezer négyzetméteren, 99,7 százalékos bérbeadottsággal üzemel."
-      ],
-      "content": "Új irányt vett a hazai ingatlanpiacon az eddig tisztán fejlesztőként ismert Futureal-csoport, amely az októberben lezárult tranzakcióval megszerezte az ország legnagyobb outletközpontját. A biatorbágyi Premier Outlet Budapest akvizíciója nem csupán jelentős cégtörténeti mérföldkő, hanem a kereskedelmi ingatlanok piacán is komoly átrendeződést jelez, hiszen a vállalat a jövőben a stabil bevételt termelő, már működő létesítmények felvásárlására és azok értékének növelésére fókuszál. A komplexum vagyonkezelési feladatait a jövőben a Futureal látja el, míg a napi szintű üzemeltetésért továbbra is a FREY felel.\n\nA stratégiaváltás hátterében a hazai makrogazdasági és befektetői klíma kedvező elmozdulása áll, amely az áprilisi választások óta vált markánssá. Futó Gábor, a Futureal-csoport társalapítója és tulajdonosa rámutatott arra, hogy a nemzetközi tőke érdeklődése ismét felerősödött Magyarország iránt, amit a csökkenő országkockázati felárak és az erősödő forint is alátámasztanak. Ezt a folyamatot felismerve a cégcsoport a jövőben az új beruházások indítása mellett a közvetlen ingatlanbefektetésekre is nagy hangsúlyt fektet.\n\nA piaci környezet kiszámíthatóbbá válása új megvilágításba helyezi a hozamok alakulását is. Treiber Olivér befektetési igazgató kifejtette, hogy a stabilan termelő kereskedelmi egységek árazása jelenleg kifejezetten vonzó kockázat-hozam arányt nyújt a befektetők számára egy zöldmezős projekt elindításához képest. A 2004-ben átadott Premier Outlet Budapest stabil piaci helyzetét jól mutatja, hogy 23 ezer négyzetméteres alapterületén 99,7 százalékos bérbeadottsággal üzemel, és több mint kilencven különböző üzletnek biztosít helyszínt.\n\nA magyar gazdasági térben időközben más területeken is jelentős mozgások rajzolódnak ki, amelyek közvetve vagy közvetlenül a lakosságot és a vállalkozásokat is érintik.\n\nA technológiai és vállalkozói szféra kihívásai szintén éreztetik hatásukat a mindennapokban, amit a bankszektorban végbemenő változások is illusztrálnak.\n\nA hazai infrastruktúra és városfejlesztés terén is ambiciózus elképzelések látnak napvilágot, amelyek átrajzolhatják a fővárosi ingázási szokásokat.",
-      "content_format": "markdown",
-      "body": [
-        "Új irányt vett a hazai ingatlanpiacon az eddig tisztán fejlesztőként ismert Futureal-csoport, amely az októberben lezárult tranzakcióval megszerezte az ország legnagyobb outletközpontját. A biatorbágyi Premier Outlet Budapest akvizíciója nem csupán jelentős cégtörténeti mérföldkő, hanem a kereskedelmi ingatlanok piacán is komoly átrendeződést jelez, hiszen a vállalat a jövőben a stabil bevételt termelő, már működő létesítmények felvásárlására és azok értékének növelésére fókuszál. A komplexum vagyonkezelési feladatait a jövőben a Futureal látja el, míg a napi szintű üzemeltetésért továbbra is a FREY felel.",
-        "A stratégiaváltás hátterében a hazai makrogazdasági és befektetői klíma kedvező elmozdulása áll, amely az áprilisi választások óta vált markánssá. Futó Gábor, a Futureal-csoport társalapítója és tulajdonosa rámutatott arra, hogy a nemzetközi tőke érdeklődése ismét felerősödött Magyarország iránt, amit a csökkenő országkockázati felárak és az erősödő forint is alátámasztanak. Ezt a folyamatot felismerve a cégcsoport a jövőben az új beruházások indítása mellett a közvetlen ingatlanbefektetésekre is nagy hangsúlyt fektet.",
-        "A piaci környezet kiszámíthatóbbá válása új megvilágításba helyezi a hozamok alakulását is. Treiber Olivér befektetési igazgató kifejtette, hogy a stabilan termelő kereskedelmi egységek árazása jelenleg kifejezetten vonzó kockázat-hozam arányt nyújt a befektetők számára egy zöldmezős projekt elindításához képest. A 2004-ben átadott Premier Outlet Budapest stabil piaci helyzetét jól mutatja, hogy 23 ezer négyzetméteres alapterületén 99,7 százalékos bérbeadottsággal üzemel, és több mint kilencven különböző üzletnek biztosít helyszínt.",
-        "A magyar gazdasági térben időközben más területeken is jelentős mozgások rajzolódnak ki, amelyek közvetve vagy közvetlenül a lakosságot és a vállalkozásokat is érintik.",
-        "A technológiai és vállalkozói szféra kihívásai szintén éreztetik hatásukat a mindennapokban, amit a bankszektorban végbemenő változások is illusztrálnak.",
-        "A hazai infrastruktúra és városfejlesztés terén is ambiciózus elképzelések látnak napvilágot, amelyek átrajzolhatják a fővárosi ingázási szokásokat."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 309,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Biatorb%C3%A1gy_viadukt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 828,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "La viadukto.",
-        "credit": "Civertan / Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Biatorb%C3%A1gy_viadukt.jpg",
-        "exact": true,
-        "entity": "Biatorbágy",
-        "vision_score": 5.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.portfolio.hu/ingatlan/20261022/oriasi-uzlet-magyarorszagon-a-futureal-vasarolta-meg-az-egyik-legnepszerubb-hazai-outletet-871410",
-          "title": "Óriási üzlet Magyarországon: a Futureal vásárolta meg az egyik legnépszerűbb hazai outletet",
-          "publisher": "portfolio.hu",
-          "license": null,
-          "accessed_at": "2026-10-22T11:29:06+02:00"
-        }
-      ],
-      "quote": null,
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-10-22T12:39:19+02:00"
-      },
-      "hot_score": 5.74,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.portfolio.hu/ingatlan/20261022/oriasi-uzlet-magyarorszagon-a-futureal-vasarolta-meg-az-egyik-legnepszerubb-hazai-outletet-871410"
-        ]
-      },
-      "date": "2026-10-22",
-      "date_label": "október 22.",
-      "url": "/penzvilag/2026-10-22-oriasi-uzlet-a-futureal-felvasarolta-a-premier-outletet/",
-      "seo": {
-        "meta_title": "Óriási üzlet: a Futureal felvásárolta a Premier Outletet",
-        "meta_description": "Felvásárolta Magyarország legnagyobb outletközpontját, a biatorbágyi Premier Outlet Budapestet a Futureal-csoport. Az októberben lezárult tranzakció jól mutatja",
-        "canonical_url": "https://xn--kollektva-m5a.hu/penzvilag/2026-10-22-oriasi-uzlet-a-futureal-felvasarolta-a-premier-outletet/",
-        "og_image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Biatorb%C3%A1gy_viadukt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "8bc6b5b3-87f9-5a01-b566-0a8475d919ed",
-        "96e2669c-f84d-5308-afb4-3f2d0064a0a3"
-      ],
-      "see_also": [
-        {
-          "title": "Története legnagyobb bukójába futhatott bele az egyik legismertebb magyar bank",
-          "url": "/penzvilag/2026-10-13-tortenete-legnagyobb-bukojaba-futhatott-bele-az-egyik-legismertebb-ma/",
-          "date": "2026-10-13"
-        },
-        {
-          "title": "Milliárdos rácalmási földügylet miatt indult nyomozás Rákay Philip cége ellen",
-          "url": "/kozelet/2026-10-10-milliardos-racalmasi-foldugylet-miatt-indult-nyomozas-rakay-philip-ce/",
-          "date": "2026-10-10"
-        }
-      ],
-      "thread_id": null,
-      "dedupe_hash": "9fce92d31c05c708036c6ccb47619ec1189a1a069297c74ffa7d24e0faa869ce",
-      "pipeline_run_id": "39754686127",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-22T12:39:19+02:00",
-      "updated_at": "2026-10-22T12:39:19+02:00",
-      "published_at": "2026-10-22T12:39:19+02:00",
-      "expires_at": null
     }
   ]
 }
