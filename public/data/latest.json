@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "e4f799a6-7d48-588d-8f8d-bd773d7a4766",
+      "slug": "2026-12-02-szocialis-szfera-beremeles-igeretek-es-a-valosag",
+      "url": "/penzvilag/2026-12-02-szocialis-szfera-beremeles-igeretek-es-a-valosag/",
+      "title": "Szociális szféra béremelés: ígéretek és a valóság",
+      "lead": "A szociális szférában dolgozóknak április 6-án 25 százalékos bérfejlesztést ígértek, a pontos időpont azonban a kampányígéretek szintjén maradt. A szektor évtizedek óta súlyos munkaerőhiánnyal és alulfinanszírozottsággal küzd, miközben a korábbi intézkedések szinte kizárólag a minimálbérhez kötött emelésekben merültek ki.",
+      "category": "penzvilag",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T23:30:54+01:00",
+      "published_at": "2026-12-02T23:30:54+01:00",
+      "reading_time_min": 2,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "szociális szféra béremelés",
+        "szociális dolgozók fizetése",
+        "bérfejlesztés",
+        "szociális szektor"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Solidaris_employees_and_trade_unionists_gather_in_front_of_the_UNMS-NVSM_building%2C_non-profit_sector_demonstration%2C_Brussels%2C_May_22%2C_2025.jpg/1280px-Solidaris_employees_and_trade_unionists_gather_in_front_of_the_UNMS-NVSM_building%2C_non-profit_sector_demonstration%2C_Brussels%2C_May_22%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 707,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Solidaris employees and trade unionists gather in front of the UNMS-NVSM building, non-profit sector demonstration, Brussels, May 22, 2025"
+      }
+    },
+    {
       "id": "b94d6176-5fd3-57b5-80bc-13c62eb1db28",
       "slug": "2026-12-02-suzukival-a-27-tonnas-banyagep-ellen-igy-lazadt-fel-a-homokhatsag",
       "url": "/kozelet/2026-12-02-suzukival-a-27-tonnas-banyagep-ellen-igy-lazadt-fel-a-homokhatsag/",
@@ -4424,37 +4454,7 @@
         "pos": "center",
         "alt": "Paks Nuclear Power Plant, Hungary"
       }
-    },
-    {
-      "id": "2629b711-1176-5c40-846c-5c45c156f8e4",
-      "slug": "2026-11-17-felfuggesztett-bortont-kapott-a-tiktokon-orban-viktor-megolesevel-fen",
-      "url": "/kozelet/2026-11-17-felfuggesztett-bortont-kapott-a-tiktokon-orban-viktor-megolesevel-fen/",
-      "title": "Felfüggesztett börtönt kapott a TikTokon Orbán Viktor megölésével fenyegetőző férfi",
-      "lead": "Jogerősen egy év két hónap, próbaidőre felfüggesztett börtönbüntetésre ítélték azt a férfit, aki 2025-ben TikTok-videókban fenyegette meg Orbán Viktor miniszterelnököt. Az ítélet értelmében a vádlottnak távol kell tartania magát a sértettől, és nem tehet közzé nyilvános tartalmakat az interneten.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T19:08:38+01:00",
-      "published_at": "2026-11-17T19:08:38+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.78,
-      "tags": [
-        "bűnügy",
-        "bíróság",
-        "Orbán Viktor",
-        "fenyegetőzés",
-        "TikTok"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/TikTok_app_%28Wikinews%29.jpg/1280px-TikTok_app_%28Wikinews%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1201,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "TikTok app icon on a mobile phone"
-      }
     }
   ],
-  "updated_at": "2026-12-02T23:13:53+01:00"
+  "updated_at": "2026-12-02T23:30:56+01:00"
 }
