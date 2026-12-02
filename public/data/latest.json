@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "fc5ff094-5b52-56cf-a2f1-4bb156966635",
+      "slug": "2026-12-02-kilencmilliard-forintos-vagyonzar-sujtja-sesztak-miklos-kisvardai-bir",
+      "url": "/kozelet/2026-12-02-kilencmilliard-forintos-vagyonzar-sujtja-sesztak-miklos-kisvardai-bir/",
+      "title": "Kilencmilliárd forintos vagyonzár sújtja Seszták Miklós kisvárdai birodalmát",
+      "lead": "Több mint kilencmilliárd forint erejéig rendeltek el vagyonzárat a hatóságok a jelenleg is letartóztatásban lévő Seszták Miklós volt nemzeti fejlesztési miniszter ellen. A korrupciós és vesztegetési ügyekben érintett politikus kisvárdai ingatlana mellett az autószalonját is zár alá vették.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T20:32:45+01:00",
+      "published_at": "2026-12-02T20:32:45+01:00",
+      "reading_time_min": 3,
+      "hot_score": 5,
+      "tags": [
+        "Seszták Miklós",
+        "vagyonzár",
+        "korrupció",
+        "Kisvárda",
+        "bűnügy"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kisv%C3%A1rda%2C_f%C5%91t%C3%A9r_2.JPG/1280px-Kisv%C3%A1rda%2C_f%C5%91t%C3%A9r_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Kisvárda, main square with adjoining park"
+      }
+    },
+    {
       "id": "1a92ba75-35e4-5434-ad0d-122909655fae",
       "slug": "2026-12-02-igy-epult-be-az-orosz-titkosszolgalat-a-magyar-hatalmi-strukturaba",
       "url": "/kozelet/2026-12-02-igy-epult-be-az-orosz-titkosszolgalat-a-magyar-hatalmi-strukturaba/",
@@ -4424,37 +4454,7 @@
         "pos": "center",
         "alt": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Gulf raffinaderij, Rozenburg\nDatum : 17 augustus 1971\nLocatie : Rozenburg\nTrefwoorden : raffinaderijen\nPersoon"
       }
-    },
-    {
-      "id": "ba72c655-741d-516e-8b00-dc750008c2cf",
-      "slug": "2026-11-17-evek-ota-soprik-a-szonyeg-ala-a-piliscsabai-pap-bantalmazasi-ugyet",
-      "url": "/kozelet/2026-11-17-evek-ota-soprik-a-szonyeg-ala-a-piliscsabai-pap-bantalmazasi-ugyet/",
-      "title": "Évek óta söprik a szőnyeg alá a piliscsabai pap bántalmazási ügyét",
-      "lead": "Súlyos gyermekbántalmazási és szexuális zaklatási vádak övezik Szűcs Balázs pap tevékenységét, akinek ügyében a hatósági eljárások évek óta nem hoztak eredményt. A 444.hu riportja feltárja, hogyan próbálta elhallgatni a közösség a történteket, és milyen gátak állnak a trauma feldolgozása előtt.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T18:40:30+01:00",
-      "published_at": "2026-11-17T18:40:30+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "piliscsaba",
-        "gyermekbántalmazás",
-        "egyház",
-        "rendőrség",
-        "szexuális zaklatás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Piliscsaba%2C_r%C3%B3mai_katolikus_templom_2021_01.jpg/1280px-Piliscsaba%2C_r%C3%B3mai_katolikus_templom_2021_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1875,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Roman Catholic church in Piliscsaba, Hungary"
-      }
     }
   ],
-  "updated_at": "2026-12-02T19:50:37+01:00"
+  "updated_at": "2026-12-02T20:32:46+01:00"
 }
