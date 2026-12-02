@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "96747de4-22ec-57e1-9f82-a0be34bd7086",
+      "slug": "2026-12-02-csak-a-felet-ismerte-el-a-vaci-uti-feluljaron-halalos-balesetet-okozo",
+      "url": "/kozelet/2026-12-02-csak-a-felet-ismerte-el-a-vaci-uti-feluljaron-halalos-balesetet-okozo/",
+      "title": "Csak a felét ismerte el a Váci úti felüljárón halálos balesetet okozó sofőr",
+      "lead": "Előkészítő ülést tartott a Pesti Központi Kerületi Bíróság szerdán az áprilisi Váci úti halálos baleset ügyében, ahol a vádlott csak részben ismerte el bűnösségét. Az ügyészség tíz év börtönt indítványozott a beismerés fejében.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T12:46:51+01:00",
+      "published_at": "2026-12-02T12:46:51+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Váci út",
+        "halálos baleset",
+        "bíróság",
+        "közúti veszélyeztetés",
+        "Pesti Központi Kerületi Bíróság"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/V%C3%A1ci_%C3%BAt_2018-05-20.jpg/1280px-V%C3%A1ci_%C3%BAt_2018-05-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Váci út at its intersection with Árbóc utca. The street is closed because of the construction of Agora Budapest. The overpass bridge over Róbert Károly körút is on the left."
+      }
+    },
+    {
       "id": "68503f21-ba6e-5f43-ac67-cd93d307e2ce",
       "slug": "2026-12-02-elhunyt-warren-buffett-az-omahai-tozsdei-legenda",
       "url": "/penzvilag/2026-12-02-elhunyt-warren-buffett-az-omahai-tozsdei-legenda/",
@@ -4426,37 +4456,7 @@
         "pos": "center",
         "alt": "András Stohl at the play \"King Lear\" of the Hungarian National Theatre."
       }
-    },
-    {
-      "id": "aebc9b68-1337-5ec3-aede-f456f424d1a4",
-      "slug": "2026-11-17-verfurdo-a-hidon-ket-vonat-utkozott-pragaban-tucatnyi-serult",
-      "url": "/vilag/2026-11-17-verfurdo-a-hidon-ket-vonat-utkozott-pragaban-tucatnyi-serult/",
-      "title": "Vérfürdő a hídon: két vonat ütközött Prágában, tucatnyi sérült",
-      "lead": "Két személyvonat ütközött össze kedd reggel Prágában, a főpályaudvar közelében található hídon, aminek következtében negyvenhatan megsérültek. A baleset súlyos fennakadásokat okozott a cseh vasúti közlekedésben, az érintett szakaszt lezárták.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T12:51:04+01:00",
-      "published_at": "2026-11-17T12:51:04+01:00",
-      "reading_time_min": 2,
-      "hot_score": 7.81,
-      "tags": [
-        "Csehország",
-        "Prága",
-        "vonatbaleset",
-        "vasút",
-        "baleset"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD_%28celkov%C3%BD_pohled%29.jpg/1280px-Praha_hlavn%C3%AD_n%C3%A1dra%C5%BE%C3%AD_%28celkov%C3%BD_pohled%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Prague main railway station from the South."
-      }
     }
   ],
-  "updated_at": "2026-12-02T06:02:41+01:00"
+  "updated_at": "2026-12-02T12:46:54+01:00"
 }
