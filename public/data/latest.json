@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "1a92ba75-35e4-5434-ad0d-122909655fae",
+      "slug": "2026-12-02-igy-epult-be-az-orosz-titkosszolgalat-a-magyar-hatalmi-strukturaba",
+      "url": "/kozelet/2026-12-02-igy-epult-be-az-orosz-titkosszolgalat-a-magyar-hatalmi-strukturaba/",
+      "title": "Így épült be az orosz titkosszolgálat a magyar hatalmi struktúrába",
+      "lead": "Új könyv részletezi az orosz titkosszolgálat magyarországi jelenlétét és a hatalom titkait. A kötet szerzője a lehallgatás elleni védekezés kulisszatitkaiba is beavatja az olvasókat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T19:50:33+01:00",
+      "published_at": "2026-12-02T19:50:33+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Panyi Szabolcs",
+        "titkosszolgálat",
+        "Oroszország",
+        "könyvbemutató",
+        "külpolitika"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-c71dda854b.jpg",
+        "kind": "photo",
+        "alt": "Vendégünk Panyi Szabolcs: Putyin szolgálói és szolgálatai | Totem Show #62",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "272e9443-b201-5bfe-b8dd-481367c2174b",
       "slug": "2026-12-02-felelemben-es-ehezve-tartottak-a-diakokat-a-roma-melletti-humanista-m",
       "url": "/vilag/2026-12-02-felelemben-es-ehezve-tartottak-a-diakokat-a-roma-melletti-humanista-m/",
@@ -4424,37 +4454,7 @@
         "pos": "top",
         "alt": "Roman Catholic church in Piliscsaba, Hungary"
       }
-    },
-    {
-      "id": "2ea33f5f-8aac-532c-ad00-0127a2a0adcc",
-      "slug": "2026-11-17-dragoman-gyorgy-igy-maszik-be-a-diktatura-a-haloszobankba",
-      "url": "/kultura/2026-11-17-dragoman-gyorgy-igy-maszik-be-a-diktatura-a-haloszobankba/",
-      "title": "Dragomán György: Így mászik be a diktatúra a hálószobánkba",
-      "lead": "A hatalom és az írói felelősség viszonyát járja körül legújabb, Igazat kérdezni című kötetében Dragomán György. A József Attila-díjas író szerint a diktatúrákban a hatalom nemcsak az államot, de a családok intimitását is igyekszik kisajátítani.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T18:19:27+01:00",
-      "published_at": "2026-11-17T18:19:27+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "irodalom",
-        "Dragomán György",
-        "könyv",
-        "hatalom",
-        "interjú"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d91e13c311.jpg",
-        "kind": "photo",
-        "alt": "Dragomán György: Az igazán durva diktatúrában a diktátor apafiguraként jelenik meg",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-02T19:48:36+01:00"
+  "updated_at": "2026-12-02T19:50:37+01:00"
 }

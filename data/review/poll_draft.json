@@ -1,35 +1,35 @@
 {
-  "id": "cbecb64bef",
-  "date": "2026-11-30",
+  "id": "86a942a5ee",
+  "date": "2026-12-02",
   "status": "pending",
-  "article_url": "/kozelet/2026-11-30-kitiltanak-pocs-janost-az-orszaggyulesbol/",
-  "article_title": "Kitiltanák Pócs Jánost az Országgyűlésből",
+  "article_url": "/kozelet/2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt/",
+  "article_title": "A püspökök beszálltak a genderharcba, Magyar Péter visszaszólt",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint helyes-e az Országgyűlésből való kitiltás?",
+      "question": "Ön szerint szükséges-e az isztambuli egyezmény ratifikációja Magyarországon?",
       "options": [
-        "Igen, a szabályszegést büntetni kell",
-        "Nem, túlzó ez a szankció",
+        "Igen, fontos jogi védelmet nyújt",
+        "Nem szükséges, a meglévő törvények elegendőek",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Szigorítani kellene a képviselők parlamenti fegyelmi szabályait?",
+      "question": "Helyesnek tartja-e, hogy egyházi vezetők közéleti kérdésekben állást foglalnak?",
       "options": [
-        "Igen, szigorúbb szabályok kellenének",
-        "Nem, a jelenlegiek is elegendőek",
+        "Igen, a morális iránymutatás elengedhetetlen",
+        "Nem, az egyház és az állam legyen szétválasztva",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Helyes-e, ha a politikusokat szigorúbban számonérik a szavazásokon?",
+      "question": "Mit tart fontosabbnak a családon belüli erőszak megelőzésében?",
       "options": [
-        "Igen, a képviselőktől elvárható a fegyelem",
-        "Nem, ez túlzott bürokratikus teher",
+        "Nemzetközi egyezményekhez való csatlakozást",
+        "Hazai intézmények és támogatások fejlesztését",
         "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 10813
+  "msg_id": 10858
 }
