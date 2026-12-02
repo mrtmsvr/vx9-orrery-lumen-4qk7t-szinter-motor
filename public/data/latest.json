@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "272e9443-b201-5bfe-b8dd-481367c2174b",
+      "slug": "2026-12-02-felelemben-es-ehezve-tartottak-a-diakokat-a-roma-melletti-humanista-m",
+      "url": "/vilag/2026-12-02-felelemben-es-ehezve-tartottak-a-diakokat-a-roma-melletti-humanista-m/",
+      "title": "Félelemben és éhezve tartották a diákokat a Róma melletti humanista magániskolában",
+      "lead": "Rabszolgatartás, zsarolás és szexuális erőszak gyanújával vett őrizetbe a nápolyi ügyészség öt embert egy Róma környéki oktatási intézményben. Az eljárás egy volt diáklány feljelentése nyomán indult, az érintettek között pedig egy magyar állampolgár is szerepel.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T19:48:33+01:00",
+      "published_at": "2026-12-02T19:48:33+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.34,
+      "tags": [
+        "Olaszország",
+        "bűnügy",
+        "oktatás",
+        "letartóztatás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Frascati_1_BW.JPG/1280px-Frascati_1_BW.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Kirche San Pietro Apostolo in Frascati"
+      }
+    },
+    {
       "id": "adeeed0d-47d5-536d-921e-8c54c95dc98e",
       "slug": "2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt",
       "url": "/kozelet/2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt/",
@@ -4425,37 +4454,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "cb6d9aa7-205c-5c9c-98aa-dd6958a3077a",
-      "slug": "2026-11-17-dorner-gyorgyot-inditja-a-mi-hazank",
-      "url": "/kozelet/2026-11-17-dorner-gyorgyot-inditja-a-mi-hazank/",
-      "title": "Dörner Györgyöt indítja a Mi Hazánk",
-      "lead": "A Mi Hazánk Mozgalom Dörner György színművészt jelölte a Független Közmédia Testületbe (FKT). A párt a döntéstől a közmédia kiegyensúlyozottabbá tételét reméli, miután két korábbi jelöltjük is elbukott a parlamenti szavazáson.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T18:13:02+01:00",
-      "published_at": "2026-11-17T18:13:02+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.26,
-      "tags": [
-        "Mi Hazánk",
-        "Dörner György",
-        "közmédia",
-        "Független Közmédia Testület",
-        "belpolitika"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/BudapestArtDecoBuilding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1315,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "New Theater (Új színház), earlier: Parisiana, Paulay Ede utca 35, 1061 Budapest (Béla Lajta, 1909)"
-      }
     }
   ],
-  "updated_at": "2026-12-02T17:16:58+01:00"
+  "updated_at": "2026-12-02T19:48:36+01:00"
 }
