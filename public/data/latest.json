@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "68503f21-ba6e-5f43-ac67-cd93d307e2ce",
+      "slug": "2026-12-02-elhunyt-warren-buffett-az-omahai-tozsdei-legenda",
+      "url": "/penzvilag/2026-12-02-elhunyt-warren-buffett-az-omahai-tozsdei-legenda/",
+      "title": "Elhunyt Warren Buffett, az omahai tőzsdei legenda",
+      "lead": "Kedden éjjel, 96 éves korában elhunyt Warren Buffett amerikai befektető; halálával egy korszak zárul le a Berkshire Hathaway történetében. A Föld egyik leggazdagabb emberének vagyonát 158 milliárd dollárra becsülték.",
+      "category": "penzvilag",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T06:02:38+01:00",
+      "published_at": "2026-12-02T06:02:38+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "gazdaság",
+        "befektetés"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1599,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Warren Buffett at the 2015 SelectUSA Investment Summit"
+      }
+    },
+    {
       "id": "23aa2c24-5793-5b39-a921-2e72902d643c",
       "slug": "2026-12-01-macsai-pal-nem-akartam-iro-lenni-megis-konyvet-irtam",
       "url": "/kultura/2026-12-01-macsai-pal-nem-akartam-iro-lenni-megis-konyvet-irtam/",
@@ -4427,36 +4456,7 @@
         "pos": "center",
         "alt": "Prague main railway station from the South."
       }
-    },
-    {
-      "id": "e5673eff-e756-59b4-8f2a-3dfcf6d7f7fd",
-      "slug": "2026-11-17-tobb-mint-143-milliardos-nyereseget-hozott-ossze-az-mbh-bank-iden",
-      "url": "/penzvilag/2026-11-17-tobb-mint-143-milliardos-nyereseget-hozott-ossze-az-mbh-bank-iden/",
-      "title": "Több mint 143 milliárdos nyereséget hozott össze az MBH Bank idén",
-      "lead": "Több mint 143 milliárd forintos korrigált adózás előtti eredménnyel zárta 2026 első három negyedévét az MBH Bank. A pénzintézet stabil tőke- és likviditási pozíció mellett növelte lakossági hitelállományát.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T12:47:06+01:00",
-      "published_at": "2026-11-17T12:47:06+01:00",
-      "reading_time_min": 3,
-      "hot_score": 8.36,
-      "tags": [
-        "MBH Bank",
-        "banki eredmények",
-        "hitelezés",
-        "gazdaság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Budapest_MBH_HQ.jpg/1280px-Budapest_MBH_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1145,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Head office building of MBH Bank in Budapest"
-      }
     }
   ],
-  "updated_at": "2026-12-02T00:02:51+01:00"
+  "updated_at": "2026-12-02T06:02:41+01:00"
 }
