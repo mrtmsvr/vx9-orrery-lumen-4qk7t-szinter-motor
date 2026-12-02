@@ -1,23 +1,6 @@
 {
   "posts": [
     {
-      "id": "8976a028c5",
-      "art_id": "e18d1410-b5d9-5b65-9991-d5b6d597acb8",
-      "title": "Nem szent a Szentírás, ha Bödőcs Tibor veszi kezelésbe",
-      "url": "/kultura/2026-10-19-nem-szent-a-szentiras-ha-bodocs-tibor-veszi-kezelesbe/",
-      "card": "public/img/ig/2026-10-19-nem-szent-a-szentiras-ha-bodocs-tibor-veszi-kezelesbe.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-nem-szent-a-szentiras-ha-bodocs-tibor-veszi-kezelesbe.jpg",
-      "caption": "Nem szent a Szentírás, ha Bödőcs Tibor veszi kezelésbe\n\nBödőcs Tibor humorista és író legújabb kötetében a teremtett világ sorsát és az Apokalipszist veszi górcső alá, miközben Jézust országjárásra indítja. A Jézus a hegyen 3 az 1-ben című könyv három fejezetre bontva ötvözi az ókori szövegeket a mai kor híreivel és a szerző egyedi látásmódjával.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#bödőcstibor #könyvajánló #kortársirodalom #hírek #kollektíva",
-      "created": "2026-10-19T10:19:38+02:00",
-      "due": "2026-10-19T11:04:38+02:00",
-      "status": "failed",
-      "tg": [
-        7939,
-        7940
-      ],
-      "error": "a kártya 6 óra alatt sem került ki az oldalra"
-    },
-    {
       "id": "bdfc404ec7",
       "art_id": "6beed81a-7a1e-5cd6-aab7-ca54e1a7c780",
       "title": "Kilencvenhat éves volt: elhunyt a magyar filmtörténet legendás alakja",
@@ -3633,6 +3616,21 @@
       "container": "18142460122718522",
       "media_id": "17995537278079972",
       "posted": "2026-12-02T14:15:15+01:00"
+    },
+    {
+      "id": "a6c2c31764",
+      "art_id": "adeeed0d-47d5-536d-921e-8c54c95dc98e",
+      "title": "A püspökök beszálltak a genderharcba, Magyar Péter visszaszólt",
+      "url": "/kozelet/2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt/",
+      "card": "public/img/ig/2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszo.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszo.jpg",
+      "caption": "A püspökök beszálltak a genderharcba, Magyar Péter visszaszólt\n\nHatározottan visszautasította Magyar Péter a Magyar Katolikus Püspöki Konferencia legfrissebb állásfoglalását, amelyben a testület bírálta az isztambuli egyezmény ratifikációját és az esemény utáni tabletta vénykötelességének eltörlését. A miniszterelnök szerint a püspökök ideológiai kérdések mögé bújva támadják a nők védelmét szolgáló jogszabályokat.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#magyarpéter #isztambuliegyezmény #belföld #hírek #magyarország",
+      "created": "2026-12-02T16:11:09+01:00",
+      "due": "2026-12-02T16:56:09+01:00",
+      "status": "queued",
+      "tg": [
+        10855
+      ]
     }
   ],
   "token": {
