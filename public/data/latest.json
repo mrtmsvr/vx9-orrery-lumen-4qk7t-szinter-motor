@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "adeeed0d-47d5-536d-921e-8c54c95dc98e",
+      "slug": "2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt",
+      "url": "/kozelet/2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt/",
+      "title": "A püspökök beszálltak a genderharcba, Magyar Péter visszaszólt",
+      "lead": "Határozottan visszautasította Magyar Péter a Magyar Katolikus Püspöki Konferencia legfrissebb állásfoglalását, amelyben a testület bírálta az isztambuli egyezmény ratifikációját és az esemény utáni tabletta vénykötelességének eltörlését. A miniszterelnök szerint a püspökök ideológiai kérdések mögé bújva támadják a nők védelmét szolgáló jogszabályokat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T15:12:51+01:00",
+      "published_at": "2026-12-02T15:12:51+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Magyar Péter",
+        "Isztambuli Egyezmény",
+        "Magyar Katolikus Püspöki Konferencia",
+        "belpolitika",
+        "egyház és állam"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/1280px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 799,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Facing Saint Peter's basilica, Rome, Italy, Vatican City."
+      }
+    },
+    {
       "id": "be347648-beb5-50bd-b94c-2315240fb681",
       "slug": "2026-12-02-tetten-ertek-a-millios-zsarolassal-megvadolt-orosz-mihaly-zoltant",
       "url": "/kozelet/2026-12-02-tetten-ertek-a-millios-zsarolassal-megvadolt-orosz-mihaly-zoltant/",
@@ -4425,36 +4455,7 @@
         "pos": "top",
         "alt": "New Theater (Új színház), earlier: Parisiana, Paulay Ede utca 35, 1061 Budapest (Béla Lajta, 1909)"
       }
-    },
-    {
-      "id": "fe6979d2-9261-5d56-a4b8-d1419e305189",
-      "slug": "2026-11-17-cibalo-torkok-a-parlamentben-drontamadassal-es-milliardokkal-vagott-v",
-      "url": "/kozelet/2026-11-17-cibalo-torkok-a-parlamentben-drontamadassal-es-milliardokkal-vagott-v/",
-      "title": "„Cibáló torkok a Parlamentben: dróntámadással és milliárdokkal vágott vissza Magyar Péter”",
-      "lead": "Magyar Péter napirend előtti felszólalásában bírálta az ellenzéket a munkácsi orosz dróntámadás nyomán, miközben a 2027-es költségvetés és a vagyonvisszaszerzési ügyek is szóba kerültek. A kormányfő a kárpátaljai magyarok melletti kiállásra szólította fel a képviselőket.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T14:07:30+01:00",
-      "published_at": "2026-11-17T14:07:30+01:00",
-      "reading_time_min": 2,
-      "hot_score": 13.44,
-      "tags": [
-        "Magyar Péter",
-        "Országgyűlés",
-        "Munkács",
-        "költségvetés",
-        "Bóka János"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/40d7db82065610a3.jpg",
-        "width": 5918,
-        "height": 3945,
-        "kind": "photo",
-        "alt": "parliament, building, illuminated, nature, architecture, budapest, city, night sky, hungary, river, night, urban, danube, cityscape, landmark, evening, europe, sky, capital"
-      }
     }
   ],
-  "updated_at": "2026-12-02T13:03:52+01:00"
+  "updated_at": "2026-12-02T15:12:53+01:00"
 }
