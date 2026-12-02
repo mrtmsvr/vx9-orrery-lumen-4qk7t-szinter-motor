@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "be347648-beb5-50bd-b94c-2315240fb681",
+      "slug": "2026-12-02-tetten-ertek-a-millios-zsarolassal-megvadolt-orosz-mihaly-zoltant",
+      "url": "/kozelet/2026-12-02-tetten-ertek-a-millios-zsarolassal-megvadolt-orosz-mihaly-zoltant/",
+      "title": "Tetten érték a milliós zsarolással megvádolt Orosz Mihály Zoltánt",
+      "lead": "Zsarolás bűntettének gyanúja miatt őrizetbe vették Orosz Mihály Zoltánt, Érpatak korábbi polgármesterét, miután a gyanú szerint több millió forintot próbált kicsalni egy vállalkozótól Nagykállón. Az akció végén, a pénz átadásakor érték tetten a hatóságok.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-02",
+      "date_label": "december 2.",
+      "created_at": "2026-12-02T13:03:49+01:00",
+      "published_at": "2026-12-02T13:03:49+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "Orosz Mihály Zoltán",
+        "Érpatak",
+        "zsarolás",
+        "rendőrség",
+        "Nagykálló"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/map-c7deadbf6e.jpg",
+        "kind": "photo",
+        "alt": "Térkép: Nagykálló",
+        "card": "map"
+      }
+    },
+    {
       "id": "96747de4-22ec-57e1-9f82-a0be34bd7086",
       "slug": "2026-12-02-csak-a-felet-ismerte-el-a-vaci-uti-feluljaron-halalos-balesetet-okozo",
       "url": "/kozelet/2026-12-02-csak-a-felet-ismerte-el-a-vaci-uti-feluljaron-halalos-balesetet-okozo/",
@@ -4426,37 +4454,7 @@
         "kind": "photo",
         "alt": "parliament, building, illuminated, nature, architecture, budapest, city, night sky, hungary, river, night, urban, danube, cityscape, landmark, evening, europe, sky, capital"
       }
-    },
-    {
-      "id": "2d35c169-b060-5eb2-8900-318d35a1d622",
-      "slug": "2026-11-17-vege-a-kisertesnek-ekkor-indul-a-tv2-nagy-oszi-musorvaltozasa",
-      "url": "/bulvar/2026-11-17-vege-a-kisertesnek-ekkor-indul-a-tv2-nagy-oszi-musorvaltozasa/",
-      "title": "Vége a Kísértésnek: ekkor indul a TV2 nagy őszi műsorváltozása",
-      "lead": "Alaposan átalakul a TV2 műsorrendje a következő hetekben, miután véget ér A Kísértés és az Ázsia Expressz. A helyükre érkező produkciók között ott lesz az Újratervezés és a Kincsvadászok is.",
-      "category": "bulvar",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T12:55:18+01:00",
-      "published_at": "2026-11-17T12:55:18+01:00",
-      "reading_time_min": 2,
-      "hot_score": 6.66,
-      "tags": [
-        "TV2",
-        "Újratervezés",
-        "Kincsvadászok",
-        "Gelencsér Tímea",
-        "Stohl András"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Stohl_Andr%C3%A1s_2007-02-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1800,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "András Stohl at the play \"King Lear\" of the Hungarian National Theatre."
-      }
     }
   ],
-  "updated_at": "2026-12-02T12:46:54+01:00"
+  "updated_at": "2026-12-02T13:03:52+01:00"
 }
