@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "a7fb452c-f9a7-5d51-9951-035c6a25994e",
+      "slug": "2026-12-03-baka-andrasnak-adott-igazat-az-alkotmanybirosag-a-vagyonvedelmi-torve",
+      "url": "/kozelet/2026-12-03-baka-andrasnak-adott-igazat-az-alkotmanybirosag-a-vagyonvedelmi-torve/",
+      "title": "Baka Andrásnak adott igazat az Alkotmánybíróság a vagyonvédelmi törvény ügyében",
+      "lead": "Egyhangú döntéssel alaptörvény-ellenesnek nyilvánította az Alkotmánybíróság az állami vagyon védelméről szóló törvényt, amelyet korábban Baka András köztársasági elnök nem írt alá. A jogszabály így visszakerül az Országgyűlés elé, amelynek ki kell javítania a kifogásolt pontokat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-03",
+      "date_label": "december 3.",
+      "created_at": "2026-12-03T12:14:57+01:00",
+      "published_at": "2026-12-03T12:14:57+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Alkotmánybíróság",
+        "Baka András",
+        "állami vagyon",
+        "normakontroll",
+        "Országgyűlés"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Constitutional_Court_of_Hungary.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "The office of the Constitutional Court of Hungary. - Budapest, I. Donáti utca. 35-45."
+      }
+    },
+    {
       "id": "645a4af3-3d11-540d-b71b-2397cf50d3c6",
       "slug": "2026-12-03-nyolcvanhat-evesen-elhunyt-glatz-ferenc-tortenesz",
       "url": "/kozelet/2026-12-03-nyolcvanhat-evesen-elhunyt-glatz-ferenc-tortenesz/",
@@ -4425,37 +4455,7 @@
         "pos": "center",
         "alt": "Antonov An-12 reg. EW-275TI of Ruby Star at Prague Václav Havel airport (PRG)."
       }
-    },
-    {
-      "id": "d8057170-4232-54e0-aa69-ee540fa66a87",
-      "slug": "2026-11-17-horvath-mihaly-fedonev-pecsetelte-meg-a-honvedelmi-miniszterium-allam",
-      "url": "/kozelet/2026-11-17-horvath-mihaly-fedonev-pecsetelte-meg-a-honvedelmi-miniszterium-allam/",
-      "title": "Horváth Mihály fedőnév pecsételte meg a Honvédelmi Minisztérium államtitkárának sorsát",
-      "lead": "Saját kérésére távozott posztjáról Szőnyegi János, a Honvédelmi Minisztérium védelempolitikáért és haderőfejlesztésért felelős helyettes államtitkára. A lemondás hátterében a nyilvánosságra hozott ügynökakták adatai állhatnak.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_label": "november 17.",
-      "created_at": "2026-11-17T20:24:16+01:00",
-      "published_at": "2026-11-17T20:24:16+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "Honvédelmi Minisztérium",
-        "Szőnyegi János",
-        "ügynökakták",
-        "Ruszin-Szendi Romulusz",
-        "belföld"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Romolusz_Ruszin-Szendi.jpg/1280px-Romolusz_Ruszin-Szendi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Ruszin-Szendi Romolusz vezérkari főnök 2020 novemberében"
-      }
     }
   ],
-  "updated_at": "2026-12-03T09:17:50+01:00"
+  "updated_at": "2026-12-03T12:14:58+01:00"
 }
