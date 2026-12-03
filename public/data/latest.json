@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "286ea057-9590-56a7-ac12-b7d823efc2f0",
+      "slug": "2026-12-03-megint-nyomoznak-a-tiborcz-istvanhoz-kotheto-elios-ugyben",
+      "url": "/kozelet/2026-12-03-megint-nyomoznak-a-tiborcz-istvanhoz-kotheto-elios-ugyben/",
+      "title": "Megint nyomoznak a Tiborcz Istvánhoz köthető Elios-ügyben",
+      "lead": "Újraindul a nyomozás a Tiborcz Istvánhoz köthető Elios-ügyben Costopulos Orestes legfőbb ügyészhelyettes bejelentése nyomán. A hatóságok új bizonyítékok és gyanús körülmények felmerülése miatt vizsgálják újra a közvilágítási projekteket.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-03",
+      "date_label": "december 3.",
+      "created_at": "2026-12-03T23:32:47+01:00",
+      "published_at": "2026-12-03T23:32:47+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Elios-ügy",
+        "Tiborcz István",
+        "legfőbb ügyészség",
+        "korrupció",
+        "közbeszerzés"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-9c4019fb34.jpg",
+        "kind": "photo",
+        "alt": "Tiborcz első milliárdjainak története | Az Elios-ügy",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "65091e00-2a89-538e-ae9f-a2c0052d8e62",
       "slug": "2026-12-03-igy-daralta-be-a-politika-a-magyar-focit-tizenhat-ev-alatt",
       "url": "/kozelet/2026-12-03-igy-daralta-be-a-politika-a-magyar-focit-tizenhat-ev-alatt/",
@@ -4424,36 +4454,7 @@
         "pos": "center",
         "alt": "Skyline in Shenzhen"
       }
-    },
-    {
-      "id": "9a2311f1-3e4c-51bb-9907-1f2fa78ab3b0",
-      "slug": "2026-11-18-viharos-szerda-az-egesz-orszagra-elsofoku-riasztast-adtak-ki",
-      "url": "/kozelet/2026-11-18-viharos-szerda-az-egesz-orszagra-elsofoku-riasztast-adtak-ki/",
-      "title": "Viharos szerda: az egész országra elsőfokú riasztást adtak ki",
-      "lead": "Szerdán az ország szinte teljes területére elsőfokú figyelmeztetést adtak ki a zivatarveszély miatt. A HungaroMet előrejelzése szerint az érkező csapadékot helyenként viharos széllökések is kísérhetik.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T07:57:51+01:00",
-      "published_at": "2026-11-18T07:57:51+01:00",
-      "reading_time_min": 2,
-      "hot_score": 8.84,
-      "tags": [
-        "időjárás",
-        "HungaroMet",
-        "zivatar",
-        "előrejelzés"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wetterkarte_genau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 846,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Wetterkarte DWD"
-      }
     }
   ],
-  "updated_at": "2026-12-03T23:03:45+01:00"
+  "updated_at": "2026-12-03T23:32:49+01:00"
 }
