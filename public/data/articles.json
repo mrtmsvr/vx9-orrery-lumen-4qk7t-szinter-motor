@@ -37,17 +37,17 @@
       "word_count": 394,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/f280c86f800e7957.jpg",
-        "width": 4788,
-        "height": 3234,
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Warsaw_Old_Town_Market_Square_10.JPG/1280px-Warsaw_Old_Town_Market_Square_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 788,
         "kind": "photo",
-        "alt": "automobile, blur, car, police car, car wallpapers, police tape, vehicle, black car, black police",
-        "credit": "Pexels / Pixabay",
-        "license": "Pixabay License",
-        "source_url": "https://pixabay.com/photos/automobile-blur-car-police-car-1850065/",
-        "vision_score": 7.0,
-        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/f280c86f800e7957.jpg",
-        "orig_url": "https://pixabay.com/get/g2268c30b6e4a68f9c01e4eb15aea8d2877e68e34811ebf40542e58b98db3d883329b55cbcce4c916522cc6e8384b8531b7e55dc757c4ee834fd85d117decb0c8_1280.jpg"
+        "pos": "center",
+        "alt": "Old Town Market Square in Warsaw, view on Barss and Dekert sides",
+        "credit": "Adrian Grycuk / Wikimedia Commons",
+        "license": "CC BY-SA 3.0 pl",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town_Market_Square_10.JPG",
+        "exact": true,
+        "entity": "Lengyelország"
       },
       "inline_images": [],
       "sources": [
@@ -116,7 +116,7 @@
       "pipeline_run_id": "47120828053",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
       "created_at": "2026-12-03T15:45:38+01:00",
-      "updated_at": "2026-12-03T15:45:38+01:00",
+      "updated_at": "2026-12-03T14:51:01+00:00",
       "published_at": "2026-12-03T15:45:38+01:00",
       "expires_at": null
     },
