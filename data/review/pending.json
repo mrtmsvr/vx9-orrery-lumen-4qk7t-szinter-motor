@@ -3722,7 +3722,7 @@
     {
       "id": "a1cb938b-8604-5305-af3d-539e71def488",
       "slug": "2026-12-04-mi-van-az-elios-uggyel-ujraindult-a-nyomozas",
-      "status": "pending",
+      "status": "published",
       "category": "kozelet",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -3909,9 +3909,9 @@
       "dedupe_hash": "c399f2ddf2adb423221ae4d39f5f0bf17ffb170ba5d974ec919f87fa43af8a2c",
       "pipeline_run_id": "47304803491",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-04T10:42:25+01:00",
-      "updated_at": "2026-12-04T10:42:25+01:00",
-      "published_at": null,
+      "created_at": "2026-12-04T12:41:54+01:00",
+      "updated_at": "2026-12-04T12:41:54+01:00",
+      "published_at": "2026-12-04T12:41:54+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-04T12:41:30+01:00",
@@ -3929,8 +3929,10 @@
         "lead": "A Legfőbb Ügyészség elrendelte az Elios Zrt.-hez köthető, korábban lezárt nyomozás folytatását. A hatóságok szerint az ügyet érintő korábbi határozatok megalapozottsága kérdéses volt, és új bizonyítékok, illetve eddig feltáratlan körülmények kerültek elő.",
         "ctl_photo": false,
         "control_id": 10892,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "ad95fd8f-043c-52c0-b6d0-9469dd6daf0f",
