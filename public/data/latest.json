@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "6d2bb77f-2348-5950-854d-c2c34e0ddce7",
+      "slug": "2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-tragediaban",
+      "url": "/kozelet/2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-tragediaban/",
+      "title": "Négy magyar üzletember halt meg a trieszti autópálya-tragédiában",
+      "lead": "Csütörtök délután négy magyar férfi vesztette életét egy súlyos közúti balesetben az észak-olaszországi Trieszt környékén, az A4-es autópályán. A Külügyminisztérium megerősítette a tragikus hírt, a konzulátus pedig felvette a kapcsolatot a hozzátartozókkal.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_label": "december 4.",
+      "created_at": "2026-12-04T07:01:58+01:00",
+      "published_at": "2026-12-04T07:01:58+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "baleset",
+        "Olaszország",
+        "Trieszt",
+        "Külügyminisztérium",
+        "tragédia"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-b478755c5d.jpg",
+        "kind": "photo",
+        "alt": "4 férfi – életét vesztette a trieszti karambolban",
+        "card": "num"
+      }
+    },
+    {
       "id": "b67c66c6-3e94-5f6d-bd75-877c40a154fc",
       "slug": "2026-12-04-talarban-vonul-a-kuria-varga-zs-andras-elnok-rendkivuli-ulest-hivott",
       "url": "/kozelet/2026-12-04-talarban-vonul-a-kuria-varga-zs-andras-elnok-rendkivuli-ulest-hivott/",
@@ -4421,38 +4449,7 @@
         "pos": "center",
         "alt": "Bucharest Skyline, view from the Intercontinental Hotel\nIn the front view: University Square, Bucharest Faculty of Letters and the Bucharest Faculty of Architecture.\n\nIn the back view: BCR - Romanian"
       }
-    },
-    {
-      "id": "c5a62daa-cc7c-5bd1-99eb-88d2d72585f3",
-      "slug": "2026-11-18-bor-sor-vagy-tomeny-meglepo-egeszsegugyi-kulonbsegek",
-      "url": "/eletmod/2026-11-18-bor-sor-vagy-tomeny-meglepo-egeszsegugyi-kulonbsegek/",
-      "title": "Bor, sör vagy tömény? Meglepő egészségügyi különbségek",
-      "lead": "Egy több mint 340 000 felnőtt adatait feldolgozó nagyszabású kutatás rámutatott, hogy a mérsékelt borfogyasztás összefüggésben állhat a szív- és érrendszeri halálozás alacsonyabb kockázatával, miközben más alkoholos italoknál ez nem így van. Az eredmények tovább árnyalják mindazt, amit eddig az alkohol és az egészség kapcsolatáról gondoltunk.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T09:30:06+01:00",
-      "published_at": "2026-11-18T09:30:06+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "alkohol",
-        "borfogyasztás",
-        "szív- és érrendszer",
-        "kutatás",
-        "egészség"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Red_Wine_Glass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 2243,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "This image shows a red wine glass."
-      }
     }
   ],
-  "updated_at": "2026-12-04T06:51:26+01:00"
+  "updated_at": "2026-12-04T07:01:59+01:00"
 }
