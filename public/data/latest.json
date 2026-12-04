@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "a0bc1ebf-e875-58c1-a45b-c6b3679d04a0",
+      "slug": "2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetben",
+      "url": "/vilag/2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetben/",
+      "title": "Öt halott a szarovi titkos atomközpontban történt balesetben",
+      "lead": "Öt ember vesztette életét csütörtök este a Nyizsnyij Novgorod-i területen található szarovi nukleáris központban bekövetkezett súlyos üzemi balesetben. A hatóságok közlése szerint a lakosságot és a környezetet nem fenyegeti veszély.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_label": "december 4.",
+      "created_at": "2026-12-04T10:19:54+01:00",
+      "published_at": "2026-12-04T10:19:54+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Oroszország",
+        "atomkutatás",
+        "Szarov",
+        "baleset",
+        "nukleáris energia"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/VNIITF_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1126,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Logo  of RFNC-VNIITF"
+      }
+    },
+    {
       "id": "6d2bb77f-2348-5950-854d-c2c34e0ddce7",
       "slug": "2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-tragediaban",
       "url": "/kozelet/2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-tragediaban/",
@@ -4419,37 +4449,7 @@
         "pos": "top",
         "alt": "US Rep Mary Sattler Peltola (D-AK)"
       }
-    },
-    {
-      "id": "0cfd625a-8e7b-509e-82aa-9c7b0cc3094d",
-      "slug": "2026-11-18-szerda-hajnalban-csapott-le-az-utobbi-evek-legnagyobb-romaniai-foldre",
-      "url": "/vilag/2026-11-18-szerda-hajnalban-csapott-le-az-utobbi-evek-legnagyobb-romaniai-foldre/",
-      "title": "Szerda hajnalban csapott le az utóbbi évek legnagyobb romániai földrengése",
-      "lead": "Közepes, 5,7-es erősségű földrengés rázta meg szerda hajnalban Románia délkeleti részét. A katasztrófavédelem adatai szerint ez az utóbbi évek legerősebb szeizmikus mozgása volt az országban. A rengés következtében ketten megsérültek, amikor menekülés közben rájuk esett egy bútordarab, és többen pánikrohamot kaptak.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T11:09:51+01:00",
-      "published_at": "2026-11-18T11:09:51+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "földrengés",
-        "Románia",
-        "Vrancea",
-        "Bukarest",
-        "természeti katasztrófa"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bucharest-Skyline-01.jpg/1280px-Bucharest-Skyline-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 675,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Bucharest Skyline, view from the Intercontinental Hotel\nIn the front view: University Square, Bucharest Faculty of Letters and the Bucharest Faculty of Architecture.\n\nIn the back view: BCR - Romanian"
-      }
     }
   ],
-  "updated_at": "2026-12-04T07:01:59+01:00"
+  "updated_at": "2026-12-04T10:19:56+01:00"
 }
