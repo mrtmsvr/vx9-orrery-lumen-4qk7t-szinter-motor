@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "99043c88-d90c-5c72-8942-28a38ba91880",
+      "slug": "2026-12-04-nemcsak-atmeneti-hobort-a-radikalis-jobboldal-eloretorese",
+      "url": "/vilag/2026-12-04-nemcsak-atmeneti-hobort-a-radikalis-jobboldal-eloretorese/",
+      "title": "Nemcsak átmeneti hóbort a radikális jobboldal előretörése",
+      "lead": "Az európai politika alappilléreinek számító tűzfalak látványosan repedeznek, miközben a radikális jobboldal egyre több országban tör be a hatalmi centrumokba. A folyamat nem csupán kampányidőszaki lázálom, hanem egy hosszabb távú strukturális átalakulás része.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_label": "december 4.",
+      "created_at": "2026-12-04T10:21:27+01:00",
+      "published_at": "2026-12-04T10:21:27+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Európai Unió",
+        "politika",
+        "jobboldal",
+        "választások"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-c7c7b4af3a.jpg",
+        "kind": "photo",
+        "alt": "Mindeközben a tűzfal mögött nő a tűz, és kérdés, mikor jön az a pillanat, hogy elsöpri a falat",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "a0bc1ebf-e875-58c1-a45b-c6b3679d04a0",
       "slug": "2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetben",
       "url": "/vilag/2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetben/",
@@ -4419,37 +4448,7 @@
         "kind": "photo",
         "alt": "filing cabinet, invoices, accounting, archives, documents, accounting, accounting, accounting, accounting, accounting, documents"
       }
-    },
-    {
-      "id": "5912f5a3-2313-562d-bd58-476bfe00437f",
-      "slug": "2026-11-18-peltola-gyozelmevel-megvan-az-56-mandatum",
-      "url": "/vilag/2026-11-18-peltola-gyozelmevel-megvan-az-56-mandatum/",
-      "title": "Peltola győzelmével megvan az 56. mandátum",
-      "lead": "A demokrata Mary Peltola győzelmével lezárult az alaszkai szenátusi választás, így a demokraták 56 mandátumot szereztek a százfős felsőházban. Ezzel a Kongresszus teljes irányítása a demokraták kezébe került a következő két évre.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T12:03:53+01:00",
-      "published_at": "2026-11-18T12:03:53+01:00",
-      "reading_time_min": 3,
-      "hot_score": 10.08,
-      "tags": [
-        "Alaszka",
-        "Egyesült Államok",
-        "szenátus",
-        "választás",
-        "demokraták"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mary_Peltola_Congressional_Member_Portrait_%282%29.jpeg/1280px-Mary_Peltola_Congressional_Member_Portrait_%282%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1500,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "US Rep Mary Sattler Peltola (D-AK)"
-      }
     }
   ],
-  "updated_at": "2026-12-04T10:19:56+01:00"
+  "updated_at": "2026-12-04T10:21:30+01:00"
 }
