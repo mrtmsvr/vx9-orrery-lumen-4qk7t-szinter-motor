@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "64d87407-cfee-5698-b93f-b09a4ccc17b5",
+      "slug": "2026-12-04-maratoni-tajekoztatot-tartott-magyar-peter-a-kormanyzati-dontesekrol",
+      "url": "/kozelet/2026-12-04-maratoni-tajekoztatot-tartott-magyar-peter-a-kormanyzati-dontesekrol/",
+      "title": "Maratoni tájékoztatót tartott Magyar Péter a kormányzati döntésekről",
+      "lead": "Magyar Péter maratoni sajtótájékoztatót tartott, amelyen élesen bírált több médiumot, és részletesen beszélt az alkotmányozásról, valamint a kormányzati döntésekről. A kormányfő kijelentette, hogy nem fogadnak el erkölcsi kioktatást a propagandasajtónak nevezett lapoktól.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_label": "december 4.",
+      "created_at": "2026-12-04T23:47:44+01:00",
+      "published_at": "2026-12-04T23:47:44+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Magyar Péter",
+        "sajtótájékoztató",
+        "kormány",
+        "alkotmány",
+        "Telex"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-0662a0d8b2.jpg",
+        "kind": "photo",
+        "alt": "Önöktől nem fogadunk el se erkölcsi, semmilyen kioktatást – Magyar Péter vs. propagandasajtó",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "7f125c19-bbc2-5f0b-a197-9bac91f7fabb",
       "slug": "2026-12-04-nem-zart-egyseg-a-ner-hanyatlasanak-anatomiaja",
       "url": "/kozelet/2026-12-04-nem-zart-egyseg-a-ner-hanyatlasanak-anatomiaja/",
@@ -4424,35 +4454,7 @@
         "pos": "center",
         "alt": "Hayden Panettiere attending \"The 6th Annual Hollywood Style Awards\" at the Beverly Hills Hilton in Beverly Hills on Oct. 10, 2009 - Photo by Glenn Francis of PacificProDigital.com"
       }
-    },
-    {
-      "id": "bad10ba8-0cb9-5a3f-a6db-f5b98c123dd3",
-      "slug": "2026-11-18-januartol-elesedik-radnai-mark-uj-politikai-fuggetlenseget-igero-inte",
-      "url": "/kozelet/2026-11-18-januartol-elesedik-radnai-mark-uj-politikai-fuggetlenseget-igero-inte/",
-      "title": "Januártól élesedik Radnai Márk új, politikai függetlenséget ígérő intézménye",
-      "lead": "Benyújtották az Országgyűlésnek a Működő és Emberséges Magyarország Intézet (MEMI) létrehozásáról szóló törvényjavaslatot. Az intézmény célja a társadalmi tapasztalatok közvetítése és a döntéshozatal támogatása.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T15:38:51+01:00",
-      "published_at": "2026-11-18T15:38:51+01:00",
-      "reading_time_min": 3,
-      "hot_score": 11.82,
-      "tags": [
-        "Radnai Márk",
-        "Tisza Párt",
-        "parlament",
-        "közélet",
-        "Magyarország Hangja Program"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-3b64c37f3b.jpg",
-        "kind": "photo",
-        "alt": "2200 – bekapcsolt észrevételek",
-        "card": "num"
-      }
     }
   ],
-  "updated_at": "2026-12-04T23:21:11+01:00"
+  "updated_at": "2026-12-04T23:47:46+01:00"
 }
