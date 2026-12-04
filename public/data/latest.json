@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ad95fd8f-043c-52c0-b6d0-9469dd6daf0f",
+      "slug": "2026-12-04-meguszta-a-lemondast-nagy-ervin-a-felresikerult-szinhazi-tamogatasok",
+      "url": "/kozelet/2026-12-04-meguszta-a-lemondast-nagy-ervin-a-felresikerult-szinhazi-tamogatasok/",
+      "title": "Megúszta a lemondást Nagy Ervin a félresikerült színházi támogatások után",
+      "lead": "Nem fogadta el Nagy Ervin lemondását Magyar Péter miniszterelnök, miután a kultúráért felelős államtitkár a gyanú szerint elismerte, hogy hiba történt a független színházaknak szánt hárommilliárd forintos támogatás előkészítése során. A vitatott programot leállították, az összeg visszakerül a költségvetésbe, a források elosztásáról pedig 2027-ben új pályázaton döntenek.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_label": "december 4.",
+      "created_at": "2026-12-04T11:10:38+01:00",
+      "published_at": "2026-12-04T11:10:38+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Magyar Péter",
+        "Nagy Ervin",
+        "kormányzati sajtótájékoztató",
+        "kulturális támogatás",
+        "színház"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Magyar_P%C3%A9ter_%28dobos%29.jpg/1280px-Magyar_P%C3%A9ter_%28dobos%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1800,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Magyar Péter (1964. február 12. – 2018. május 19.) zenész, dobos, a magyar underground zenei élet jellegzetes alakja."
+      }
+    },
+    {
       "id": "99043c88-d90c-5c72-8942-28a38ba91880",
       "slug": "2026-12-04-nemcsak-atmeneti-hobort-a-radikalis-jobboldal-eloretorese",
       "url": "/vilag/2026-12-04-nemcsak-atmeneti-hobort-a-radikalis-jobboldal-eloretorese/",
@@ -4420,35 +4450,7 @@
         "pos": "center",
         "alt": "Bélapátfalva from the side of Bél-kő hill"
       }
-    },
-    {
-      "id": "17f6c80b-a663-5e02-b10c-d8cc5339fb09",
-      "slug": "2026-11-18-vagja-a-gordiuszi-csomot-a-kormany-felmondjak-a-23-ezermilliardos-aut",
-      "url": "/kozelet/2026-11-18-vagja-a-gordiuszi-csomot-a-kormany-felmondjak-a-23-ezermilliardos-aut/",
-      "title": "Vágja a gordiuszi csomót a kormány: felmondják a 23 ezermilliárdos autópálya-bizniszt",
-      "lead": "A kormány szerdai ülésén végleges döntést hoz a 35 évre szóló, összesen 23 ezer milliárd forintos autópálya-koncessziós szerződések megszüntetéséről. A kabinet ezzel egy olyan konstrukciót kíván felszámolni, amelyet a gyanú szerint az állam számára előnytelennek minősítettek.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T12:58:02+01:00",
-      "published_at": "2026-11-18T12:58:02+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "Magyar Péter",
-        "kormányülés",
-        "autópálya-koncesszió",
-        "költségvetés"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/29a5a78ae49f7aeb.jpg",
-        "width": 3805,
-        "height": 2592,
-        "kind": "photo",
-        "alt": "filing cabinet, invoices, accounting, archives, documents, accounting, accounting, accounting, accounting, accounting, documents"
-      }
     }
   ],
-  "updated_at": "2026-12-04T10:21:30+01:00"
+  "updated_at": "2026-12-04T11:10:41+01:00"
 }
