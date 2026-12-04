@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "b3933337f3",
-      "art_id": "883d6e8b-b6e0-5187-aab2-f1aab64763c5",
-      "title": "Bombafenyegetés miatt szakította meg útját Szófiában az Austrian Airlines gépe",
-      "url": "/vilag/2026-10-19-bombafenyegetes-miatt-szakitotta-meg-utjat-szofiaban-az-austrian-airl/",
-      "card": "public/img/ig/2026-10-19-bombafenyegetes-miatt-szakitotta-meg-utjat-szofiaban-az-aus.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-bombafenyegetes-miatt-szakitotta-meg-utjat-szofiaban-az-aus.jpg",
-      "caption": "Bombafenyegetés miatt szakította meg útját Szófiában az Austrian Airlines gépe\n\nFenyegetés miatt vasárnap este Szófiában szakította meg útját az Austrian Airlines Tel-Avivból Bécsbe tartó járata, amelyet a bolgár légierő vadászgépe kísért a földre. Az incidens hátterében egy bombafenyegetés állt, amely miatt válságstábot hívtak össze.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#austrianairlines #bombafenyegetés #kényszerleszállás #hírek #kollektíva",
-      "created": "2026-10-19T15:23:34+02:00",
-      "due": "2026-10-19T16:08:34+02:00",
-      "status": "failed",
-      "tg": [
-        8095,
-        8096
-      ],
-      "container": "18131227930718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "df2818da9f",
       "art_id": "e77e248a-48bf-5fe5-8616-dc4920b085e3",
       "title": "Váratlan vezetőcsere a Nemzeti Innovációs Ügynökségnél",
@@ -3635,6 +3616,21 @@
       "container": "18142807897718522",
       "media_id": "18132088834857135",
       "posted": "2026-12-04T09:14:00+01:00"
+    },
+    {
+      "id": "68a50a7c5a",
+      "art_id": "a0bc1ebf-e875-58c1-a45b-c6b3679d04a0",
+      "title": "Öt halott a szarovi titkos atomközpontban történt balesetben",
+      "url": "/vilag/2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetben/",
+      "card": "public/img/ig/2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetbe.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetbe.jpg",
+      "caption": "Öt halott a szarovi titkos atomközpontban történt balesetben\n\nÖt ember vesztette életét csütörtök este a Nyizsnyij Novgorod-i területen található szarovi nukleáris központban bekövetkezett súlyos üzemi balesetben. A hatóságok közlése szerint a lakosságot és a környezetet nem fenyegeti veszély.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#oroszország #atomkutatás #külföld #hírek #magyarország",
+      "created": "2026-12-04T11:08:10+01:00",
+      "due": "2026-12-04T11:53:10+01:00",
+      "status": "queued",
+      "tg": [
+        10893
+      ]
     }
   ],
   "token": {
