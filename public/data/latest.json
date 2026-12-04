@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "7f125c19-bbc2-5f0b-a197-9bac91f7fabb",
+      "slug": "2026-12-04-nem-zart-egyseg-a-ner-hanyatlasanak-anatomiaja",
+      "url": "/kozelet/2026-12-04-nem-zart-egyseg-a-ner-hanyatlasanak-anatomiaja/",
+      "title": "Nem zárt egység: a NER hanyatlásának anatómiája",
+      "lead": "A Nemzeti Együttműködés Rendszerének másfél évtizedét elemzi Csunderlik Péter és Pető Péter közös kötete. A könyvbemutatón a korszak politikai, kulturális és sajtóbeli összefüggéseit vették górcső alá.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_label": "december 4.",
+      "created_at": "2026-12-04T23:21:09+01:00",
+      "published_at": "2026-12-04T23:21:09+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "NER",
+        "politika",
+        "könyvbemutató",
+        "Csunderlik Péter",
+        "Pető Péter"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/95._Feier_Buchwoche%2C_Podiumsdiskussion_%C3%81rp%C3%A1d_W._T%C3%B3th_und_M%C3%A1rton_Gergely%2C_2024_Lip%C3%B3tv%C3%A1ros.jpg/1280px-95._Feier_Buchwoche%2C_Podiumsdiskussion_%C3%81rp%C3%A1d_W._T%C3%B3th_und_M%C3%A1rton_Gergely%2C_2024_Lip%C3%B3tv%C3%A1ros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "95th 'Celebration Book Week' (Est. 1929) Date: 13-16 June, 2024. An outdoor yearly book fair/festival. In addition to the current new books are showed here and there are signings, and talks with prin"
+      }
+    },
+    {
       "id": "a1cb938b-8604-5305-af3d-539e71def488",
       "slug": "2026-12-04-mi-van-az-elios-uggyel-ujraindult-a-nyomozas",
       "url": "/kozelet/2026-12-04-mi-van-az-elios-uggyel-ujraindult-a-nyomozas/",
@@ -4422,37 +4452,7 @@
         "alt": "2200 – bekapcsolt észrevételek",
         "card": "num"
       }
-    },
-    {
-      "id": "f8facbad-1eef-5d1a-9d50-1764f4efb0fe",
-      "slug": "2026-11-18-atomkatasztrofaval-fenyegetik-az-ukran-eromuveket-az-ujabb-orosz-rake",
-      "url": "/vilag/2026-11-18-atomkatasztrofaval-fenyegetik-az-ukran-eromuveket-az-ujabb-orosz-rake/",
-      "title": "Atomkatasztrófával fenyegetik az ukrán erőműveket az újabb orosz rakéták",
-      "lead": "Harmincnyolc ország nukleáris hatósága adott ki figyelmeztetést az ukrajnai energetikai infrastruktúrát érő orosz támadások miatt. A szakértők szerint a téli hónapokban jelentősen megnőhet az atombalesetek bekövetkezésének kockázata.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T13:02:55+01:00",
-      "published_at": "2026-11-18T13:02:55+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5.03,
-      "tags": [
-        "atomenergia",
-        "Ukrajna",
-        "Oroszország",
-        "nukleáris biztonság",
-        "háború"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kernkraftwerk_Saporischschja.JPG/1280px-Kernkraftwerk_Saporischschja.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 867,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Two power stations at Enerhodar, about 50 km from Zaporozhye in Ukraine, viewed from across the Kakhovka Reservoir on the river Dnieper. Photo taken from the \"Nikopol\" shore. The nearer power station"
-      }
     }
   ],
-  "updated_at": "2026-12-04T13:17:38+01:00"
+  "updated_at": "2026-12-04T23:21:11+01:00"
 }
