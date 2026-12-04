@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "0870bca072",
-      "art_id": "f4d8f43c-28f1-537d-8d39-b0517f5392db",
-      "title": "Fekete-Győr András elhagyja a Momentumot",
-      "url": "/kozelet/2026-10-19-fekete-gyor-andras-elhagyja-a-momentumot/",
-      "card": "public/img/ig/2026-10-19-fekete-gyor-andras-elhagyja-a-momentumot.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-fekete-gyor-andras-elhagyja-a-momentumot.jpg",
-      "caption": "Fekete-Győr András elhagyja a Momentumot\n\nFekete-Győr András hétfőn bejelentette, hogy huszonnégy órával korábban kilépett az általa alapított Momentumból, de független politikusként a közéletben marad. A döntés hátterében a párttal korábban kialakult politikai konfliktusok állnak.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#feketegyőrandrás #momentum #belpolitika #hírek #kollektíva",
-      "created": "2026-10-19T14:49:25+02:00",
-      "due": "2026-10-19T15:34:25+02:00",
-      "status": "failed",
-      "tg": [
-        8093,
-        8094
-      ],
-      "container": "18131227882718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "b3933337f3",
       "art_id": "883d6e8b-b6e0-5187-aab2-f1aab64763c5",
       "title": "Bombafenyegetés miatt szakította meg útját Szófiában az Austrian Airlines gépe",
@@ -3636,6 +3617,21 @@
       "container": "18142681855718522",
       "media_id": "18096636608215366",
       "posted": "2026-12-03T17:03:22+01:00"
+    },
+    {
+      "id": "78a8323dc9",
+      "art_id": "6d2bb77f-2348-5950-854d-c2c34e0ddce7",
+      "title": "Négy magyar üzletember halt meg a trieszti autópálya-tragédiában",
+      "url": "/kozelet/2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-tragediaban/",
+      "card": "public/img/ig/2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-traged.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-traged.jpg",
+      "caption": "Négy magyar üzletember halt meg a trieszti autópálya-tragédiában\n\nCsütörtök délután négy magyar férfi vesztette életét egy súlyos közúti balesetben az észak-olaszországi Trieszt környékén, az A4-es autópályán. A Külügyminisztérium megerősítette a tragikus hírt, a konzulátus pedig felvette a kapcsolatot a hozzátartozókkal.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#baleset #olaszország #belföld #hírek #magyarország",
+      "created": "2026-12-04T08:26:57+01:00",
+      "due": "2026-12-04T09:11:57+01:00",
+      "status": "queued",
+      "tg": [
+        10886
+      ]
     }
   ],
   "token": {
