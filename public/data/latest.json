@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "b67c66c6-3e94-5f6d-bd75-877c40a154fc",
+      "slug": "2026-12-04-talarban-vonul-a-kuria-varga-zs-andras-elnok-rendkivuli-ulest-hivott",
+      "url": "/kozelet/2026-12-04-talarban-vonul-a-kuria-varga-zs-andras-elnok-rendkivuli-ulest-hivott/",
+      "title": "Talárban vonul a Kúria: Varga Zs. András elnök rendkívüli ülést hívott össze",
+      "lead": "Rendkívüli teljes ülést hívott össze december 9-re Varga Zs. András, a Kúria elnöke, miután az Országos Bírói Tanács hat tagja a köztársasági elnöknél kezdeményezte méltatlanságának vizsgálatát. A legfelsőbb bírósági szerv vezetője arra kérte a bírókat, hogy talárban jelenjenek meg az eseményen.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_label": "december 4.",
+      "created_at": "2026-12-04T06:51:24+01:00",
+      "published_at": "2026-12-04T06:51:24+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Kúria",
+        "Országos Bírói Tanács",
+        "Varga Zs. András",
+        "bírói kar",
+        "belpolitika"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-937d13c0d1.jpg",
+        "kind": "photo",
+        "alt": "Talárban vonul a Kúria: Varga Zs. András elnök rendkívüli ülést hívott össze",
+        "cover": true
+      }
+    },
+    {
       "id": "286ea057-9590-56a7-ac12-b7d823efc2f0",
       "slug": "2026-12-03-megint-nyomoznak-a-tiborcz-istvanhoz-kotheto-elios-ugyben",
       "url": "/kozelet/2026-12-03-megint-nyomoznak-a-tiborcz-istvanhoz-kotheto-elios-ugyben/",
@@ -4424,37 +4452,7 @@
         "pos": "center",
         "alt": "This image shows a red wine glass."
       }
-    },
-    {
-      "id": "9c30c336-d189-59bc-9aea-6b85aab49bdf",
-      "slug": "2026-11-18-putyin-hszi-es-trump-sencsenben-dol-el-ukrajna-sorsa",
-      "url": "/vilag/2026-11-18-putyin-hszi-es-trump-sencsenben-dol-el-ukrajna-sorsa/",
-      "title": "Putyin, Hszi és Trump: Sencsenben dől el Ukrajna sorsa",
-      "lead": "Megkezdődött Vlagyimir Putyin és Hszi Csin-ping találkozója a sencseni APEC-csúcson, amelyhez csütörtökön a korábbi amerikai elnök, Donald Trump is csatlakozik. A példátlan háromoldalú csúcstalálkozó alapjaiban írhatja át a geopolitikai erőviszonyokat, és érdemben befolyásolhatja az ukrajnai konfliktus jövőjét is.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T07:59:39+01:00",
-      "published_at": "2026-11-18T07:59:39+01:00",
-      "reading_time_min": 2,
-      "hot_score": 7.15,
-      "tags": [
-        "APEC",
-        "Vlagyimir Putyin",
-        "Hszi Csin-ping",
-        "Donald Trump",
-        "Ukrajna"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Skyline_in_Shenzhen_%2820250327%29.jpg/1280px-Skyline_in_Shenzhen_%2820250327%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Skyline in Shenzhen"
-      }
     }
   ],
-  "updated_at": "2026-12-04T01:05:02+01:00"
+  "updated_at": "2026-12-04T06:51:26+01:00"
 }
