@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "d8c5449f-422e-5a20-bec8-8eddc886acff",
+      "slug": "2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollerszabalyok",
+      "url": "/kozelet/2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollerszabalyok/",
+      "title": "Bukósisak, robogótempó, zéró tolerancia: megjöttek a rollerszabályok",
+      "lead": "Megjelent a Magyar Közlönyben a motoros rollerek régóta várt közúti szabályozása, amely január elsejétől lép hatályba. A jogszabály kis- és nagy teljesítményű kategóriákra bontja az eszközöket, és pontosan meghatározza a korhatárt, a védőfelszerelést, valamint a sebességhatárokat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-05",
+      "date_label": "december 5.",
+      "created_at": "2026-12-05T07:25:45+01:00",
+      "published_at": "2026-12-05T07:25:45+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12.51,
+      "tags": [
+        "roller",
+        "KRESZ",
+        "közlekedés",
+        "Magyar Közlöny",
+        "Vitézy Dávid"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Elektrische-tretroller.jpg/1280px-Elektrische-tretroller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Xiaomi 365 und Ninebot ES2 in Ulm"
+      }
+    },
+    {
       "id": "4f85a3c8-a0e7-5a2a-b020-e07827cac4fd",
       "slug": "2026-12-05-halalos-tuzvesz-zart-el-egy-alagutat-kinaban-huszonhatan-vesztettek-e",
       "url": "/vilag/2026-12-05-halalos-tuzvesz-zart-el-egy-alagutat-kinaban-huszonhatan-vesztettek-e/",
@@ -4425,36 +4455,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "7e7db36d-6bd5-5366-b1f7-4f9ff0ba50d5",
-      "slug": "2026-11-18-borton-helyett-luxus-szabadon-vedekezhet-a-halalos-m3-as-buszbaleset",
-      "url": "/kozelet/2026-11-18-borton-helyett-luxus-szabadon-vedekezhet-a-halalos-m3-as-buszbaleset/",
-      "title": "Börtön helyett luxus: szabadon védekezhet a halálos M3-as buszbaleset lengyel sofőrje",
-      "lead": "Megszüntette a Miskolci Törvényszék az augusztusi halálos buszbalesetet okozó lengyel sofőr letartóztatását. A férfi december 18-ig bűnügyi felügyelet alatt marad, miközben Lengyelország kezdeményezte a büntetőeljárás átvételét.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T17:00:13+01:00",
-      "published_at": "2026-11-18T17:00:13+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.21,
-      "tags": [
-        "buszbaleset",
-        "M3-as autópálya",
-        "bűnügyi felügyelet",
-        "bírósági döntés"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/HB691_accident_scene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 675,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "HB691 accident scene"
-      }
     }
   ],
-  "updated_at": "2026-12-05T07:20:44+01:00"
+  "updated_at": "2026-12-05T07:25:47+01:00"
 }
