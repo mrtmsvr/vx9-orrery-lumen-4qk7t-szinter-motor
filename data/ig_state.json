@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "36f1683e4d",
-      "art_id": "94a035a1-edcc-5362-8da1-3c7000c55baf",
-      "title": "Változik a számlázás: decembertől kivezeti az MVM a Díjnetet",
-      "url": "/penzvilag/2026-10-19-valtozik-a-szamlazas-decembertol-kivezeti-az-mvm-a-dijnetet/",
-      "card": "public/img/ig/2026-10-19-valtozik-a-szamlazas-decembertol-kivezeti-az-mvm-a-dijnetet.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-valtozik-a-szamlazas-decembertol-kivezeti-az-mvm-a-dijnetet.jpg",
-      "caption": "Változik a számlázás: decembertől kivezeti az MVM a Díjnetet\n\nAz MVM Next megszünteti a Díjnet rendszerén keresztüli elektronikus számlázást és fizetést, így 2026 végétől a gáz- és villanyszámlák kizárólag a cég saját digitális felületein lesznek elérhetők. A változás az egyetemes szolgáltatásban lévő ügyfelek 3 százalékát érinti, akiknek december 1-jéig át kell térniük az új rendszerre.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#mvm #díjnet #rezsi #hírek #kollektíva",
-      "created": "2026-10-19T19:03:17+02:00",
-      "due": "2026-10-19T19:48:17+02:00",
-      "status": "failed",
-      "tg": [
-        8152,
-        8153
-      ],
-      "container": "18131228320718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "bd05b1b3c1",
       "art_id": "33a4c492-aff0-5ca0-a6c4-90a357ad0975",
       "title": "Fény derült a radnaimark.hu titkáraira és a fekete kampányra",
@@ -3634,6 +3615,21 @@
       "container": "18143005549718522",
       "media_id": "17986256753908578",
       "posted": "2026-12-05T11:44:25+01:00"
+    },
+    {
+      "id": "d8a5e5d0e3",
+      "art_id": "4f85a3c8-a0e7-5a2a-b020-e07827cac4fd",
+      "title": "Halálos tűzvész zárt el egy alagutat Kínában: huszonhatan vesztették életüket",
+      "url": "/vilag/2026-12-05-halalos-tuzvesz-zart-el-egy-alagutat-kinaban-huszonhatan-vesztettek-e/",
+      "card": "public/img/ig/2026-12-05-halalos-tuzvesz-zart-el-egy-alagutat-kinaban-huszonhatan-ve.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-05-halalos-tuzvesz-zart-el-egy-alagutat-kinaban-huszonhatan-ve.jpg",
+      "caption": "Halálos tűzvész zárt el egy alagutat Kínában: huszonhatan vesztették életüket\n\nLegalább huszonhat ember életét vesztette, miután lángra kapott egy nyerges vontató egy dél-kínai autópálya-alagútban péntek késő este. A tragédia következtében a sűrű füst eltorlaszolta a kivezető utat, a gyanú szerint a sofőr pedig a pótkocsit hátrahagyva elmenekült a helyszínről.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#kína #baleset #külföld #hírek #magyarország",
+      "created": "2026-12-05T13:40:11+01:00",
+      "due": "2026-12-05T14:25:11+01:00",
+      "status": "queued",
+      "tg": [
+        10917
+      ]
     }
   ],
   "token": {
