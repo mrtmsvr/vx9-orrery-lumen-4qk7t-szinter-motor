@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "4f85a3c8-a0e7-5a2a-b020-e07827cac4fd",
+      "slug": "2026-12-05-halalos-tuzvesz-zart-el-egy-alagutat-kinaban-huszonhatan-vesztettek-e",
+      "url": "/vilag/2026-12-05-halalos-tuzvesz-zart-el-egy-alagutat-kinaban-huszonhatan-vesztettek-e/",
+      "title": "Halálos tűzvész zárt el egy alagutat Kínában: huszonhatan vesztették életüket",
+      "lead": "Legalább huszonhat ember életét vesztette, miután lángra kapott egy nyerges vontató egy dél-kínai autópálya-alagútban péntek késő este. A tragédia következtében a sűrű füst eltorlaszolta a kivezető utat, a gyanú szerint a sofőr pedig a pótkocsit hátrahagyva elmenekült a helyszínről.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-05",
+      "date_label": "december 5.",
+      "created_at": "2026-12-05T07:20:42+01:00",
+      "published_at": "2026-12-05T07:20:42+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Kína",
+        "baleset",
+        "tűz",
+        "autópálya",
+        "Fucsien"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-a05efab984.jpg",
+        "kind": "photo",
+        "alt": "Halálos tűzvész zárt el egy alagutat Kínában: huszonhatan vesztették életüket",
+        "cover": true
+      }
+    },
+    {
       "id": "e6677cd0-dbb0-5784-b2f4-a5e4fa4979c4",
       "slug": "2026-12-05-magyar-peter-szerint-orban-viktor-buntetojogi-felelossege-is-felmerul",
       "url": "/kozelet/2026-12-05-magyar-peter-szerint-orban-viktor-buntetojogi-felelossege-is-felmerul/",
@@ -4426,36 +4454,7 @@
         "pos": "center",
         "alt": "HB691 accident scene"
       }
-    },
-    {
-      "id": "050f5965-4e87-5754-a40f-ca9f0201da4d",
-      "slug": "2026-11-18-rezsirobbanas-arsapkaval-es-adocsokkentessel-menti-meg-a-nemeteket-me",
-      "url": "/vilag/2026-11-18-rezsirobbanas-arsapkaval-es-adocsokkentessel-menti-meg-a-nemeteket-me/",
-      "title": "Rezsirobbanás: ársapkával és adócsökkentéssel menti meg a németeket Merz",
-      "lead": "A német kormánykoalíció maratoni tárgyalássorozatot követően döntött az energiaárak mérsékléséről, hogy tehermentesítse a lakosságot és a vállalkozásokat. Az intézkedéscsomag célja, hogy kezelje az Irán elleni háború okozta drasztikus energiaár-emelkedés hatásait.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T16:14:41+01:00",
-      "published_at": "2026-11-18T16:14:41+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Németország",
-        "Friedrich Merz",
-        "energiaválság",
-        "gazdaság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg/1280px-2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1675,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024: Friedrich Merz (CDU-Parteivorsitzender)"
-      }
     }
   ],
-  "updated_at": "2026-12-05T01:23:23+01:00"
+  "updated_at": "2026-12-05T07:20:44+01:00"
 }
