@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "7d16bc8e41",
-      "art_id": "37da9d11-2c8c-5d05-a560-ee71c9fee291",
-      "title": "Tízmilliárd forint jut az iskolák korszerűsítésére 2027-ben",
-      "url": "/kozelet/2026-10-19-tizmilliard-forint-jut-az-iskolak-korszerusitesere-2027-ben/",
-      "card": "public/img/ig/2026-10-19-tizmilliard-forint-jut-az-iskolak-korszerusitesere-2027-ben.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-tizmilliard-forint-jut-az-iskolak-korszerusitesere-2027-ben.jpg",
-      "caption": "Tízmilliárd forint jut az iskolák korszerűsítésére 2027-ben\n\nTízmilliárd forintos iskolafejlesztési programot indít a kormány 2027-től az oktatási intézmények korszerűsítésére. A bejelentés célja a korábbi egyenlőtlenségek felszámolása és a tanulási környezet modernizálása.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#lannertjudit #oktatás #iskolafejlesztés #hírek #kollektíva",
-      "created": "2026-10-19T17:32:53+02:00",
-      "due": "2026-10-19T18:17:53+02:00",
-      "status": "failed",
-      "tg": [
-        8146,
-        8147
-      ],
-      "container": "18131228194718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "7d9dbf3a3f",
       "art_id": "fccd105a-d5af-5cf4-b386-5a19018550ca",
       "title": "Emmanuel Macron mégsem utazik el a magyar állami ünnepségre",
@@ -3636,6 +3617,21 @@
       "container": "18142877743718522",
       "media_id": "18201854377399038",
       "posted": "2026-12-04T17:21:03+01:00"
+    },
+    {
+      "id": "8dbba4e8a9",
+      "art_id": "d8c5449f-422e-5a20-bec8-8eddc886acff",
+      "title": "Bukósisak, robogótempó, zéró tolerancia: megjöttek a rollerszabályok",
+      "url": "/kozelet/2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollerszabalyok/",
+      "card": "public/img/ig/2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollersza.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollersza.jpg",
+      "caption": "Bukósisak, robogótempó, zéró tolerancia: megjöttek a rollerszabályok\n\nMegjelent a Magyar Közlönyben a motoros rollerek régóta várt közúti szabályozása, amely január elsejétől lép hatályba. A jogszabály kis- és nagy teljesítményű kategóriákra bontja az eszközöket, és pontosan meghatározza a korhatárt, a védőfelszerelést, valamint a sebességhatárokat.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#roller #kresz #belföld #hírek #magyarország",
+      "created": "2026-12-05T08:17:18+01:00",
+      "due": "2026-12-05T09:02:18+01:00",
+      "status": "queued",
+      "tg": [
+        10909
+      ]
     }
   ],
   "token": {
