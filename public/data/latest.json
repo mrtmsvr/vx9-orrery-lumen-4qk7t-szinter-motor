@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "3530f8fb-86fa-5a00-a747-a81b83dfa54f",
+      "slug": "2026-12-05-igy-szuletett-a-ner-2012-es-iratokat-dobott-be-a-kormany",
+      "url": "/kozelet/2026-12-05-igy-szuletett-a-ner-2012-es-iratokat-dobott-be-a-kormany/",
+      "title": "Így született a NER: 2012-es iratokat dobott be a kormány",
+      "lead": "Nyilvánosságra hozta a kormány a 2012-es kabinetülések összefoglalóit, amelyek részletesen bemutatják a rezsicsökkentés, a földtörvény és az oktatási rendszer átalakításának előzményeit. A dokumentumokból kiderül, milyen háttérfolyamatok zajlottak a Nemzeti Együttműködés Rendszerének kiépítési időszakában.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-05",
+      "date_label": "december 5.",
+      "created_at": "2026-12-05T14:08:57+01:00",
+      "published_at": "2026-12-05T14:08:57+01:00",
+      "reading_time_min": 2,
+      "hot_score": 14.04,
+      "tags": [
+        "kormányülés",
+        "NER",
+        "rezsicsökkentés",
+        "történelem",
+        "politika"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Viktor_Orb%C3%A1n_2023.jpg/1280px-Viktor_Orb%C3%A1n_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1666,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Santiago Abascal se reúne con Viktor Orbán y Eduardo Bolsonaro en ocasión de la asistencia de la jura como presidente de Argentina de Javier Milei en Buenos Aires."
+      }
+    },
+    {
       "id": "bd7f86a9-12c2-5699-967a-4fa4f50a50e1",
       "slug": "2026-12-05-dronhajoval-mentettek-ki-a-hormuzi-szorosnal-katapultalo-amerikai-pil",
       "url": "/vilag/2026-12-05-dronhajoval-mentettek-ki-a-hormuzi-szorosnal-katapultalo-amerikai-pil/",
@@ -4426,37 +4456,7 @@
         "pos": "center",
         "alt": "Commissioner of Democracy, Justice, the Rule of Law and Consumer Protection Michael McGrath is on a day mission to Hungary, Budapest on June 2, 2026. Meeting with Balint Ruff Minister of the Prime Min"
       }
-    },
-    {
-      "id": "4aa20854-117c-528b-8291-b4ef12c159e6",
-      "slug": "2026-11-18-modernizacios-kudarc-3-2-milliard-forintos-buntetest-kapott-a-rheinme",
-      "url": "/vilag/2026-11-18-modernizacios-kudarc-3-2-milliard-forintos-buntetest-kapott-a-rheinme/",
-      "title": "Modernizációs kudarc: 3,2 milliárd forintos büntetést kapott a Rheinmetall",
-      "lead": "Szerződésszegésre hivatkozva szabott ki többmilliárd forintos bírságot a román védelmi tárca a Rheinmetallra a késedelmes szállítások miatt. A német hadiipari óriás akadozó teljesítése hátrányosan érinti a román haderő légvédelmi képességeit.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-18",
-      "date_label": "november 18.",
-      "created_at": "2026-11-18T18:49:30+01:00",
-      "published_at": "2026-11-18T18:49:30+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5.77,
-      "tags": [
-        "Rheinmetall",
-        "Románia",
-        "hadiipar",
-        "légvédelem",
-        "honvédelem"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20171003-103447-ministry-of-defence-romania.jpg/1280px-20171003-103447-ministry-of-defence-romania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 675,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Ministry of National Defence of Romania"
-      }
     }
   ],
-  "updated_at": "2026-12-05T10:26:44+01:00"
+  "updated_at": "2026-12-05T14:09:00+01:00"
 }
