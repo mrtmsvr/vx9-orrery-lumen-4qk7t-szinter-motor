@@ -3047,7 +3047,7 @@
     {
       "id": "59b3b006-3fd4-5f45-8f4b-0418cd254657",
       "slug": "2026-12-05-a-halogatas-nem-lustasag-hanem-erzelmi-vihar",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -3088,7 +3088,7 @@
       "word_count": 600,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://pixabay.com/get/gdfe8545c763c8c3fc3b4a16263296e8717a9fea02b4d22c74af2646dd0b5293a798448aec048879f391771adb72df66f747b6de7eb826a51b76271a5b7180280_1280.jpg",
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/dac90d3b93e746ec.jpg",
         "width": 3888,
         "height": 2592,
         "kind": "photo",
@@ -3096,7 +3096,9 @@
         "credit": "geralt / Pixabay",
         "license": "Pixabay License",
         "source_url": "https://pixabay.com/photos/woman-face-bullying-stress-shame-2696408/",
-        "vision_score": 10.0
+        "vision_score": 10.0,
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/dac90d3b93e746ec.jpg",
+        "orig_url": "https://pixabay.com/get/gdfe8545c763c8c3fc3b4a16263296e8717a9fea02b4d22c74af2646dd0b5293a798448aec048879f391771adb72df66f747b6de7eb826a51b76271a5b7180280_1280.jpg"
       },
       "inline_images": [],
       "sources": [
@@ -3235,7 +3237,7 @@
         "meta_title": "A halogatás nem lustaság, hanem érzelmi vihar",
         "meta_description": "Amikor órákon át halogatunk egy fontos feladatot, hajlamosak vagyunk lustaembernek bélyegezni magunkat. A legújabb kutatások azonban azt mutatják, hogy a késlek",
         "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2026-12-05-a-halogatas-nem-lustasag-hanem-erzelmi-vihar/",
-        "og_image": "https://pixabay.com/get/gdfe8545c763c8c3fc3b4a16263296e8717a9fea02b4d22c74af2646dd0b5293a798448aec048879f391771adb72df66f747b6de7eb826a51b76271a5b7180280_1280.jpg",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/px/dac90d3b93e746ec.jpg",
         "noindex": false,
         "schema_type": "Article"
       },
@@ -3250,9 +3252,9 @@
       "dedupe_hash": "db1e8e3ed743655e132f9078efaeb1988691a6a716decae4f5dbd7a0d2d28fbd",
       "pipeline_run_id": "47486687306",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-05T07:26:25+01:00",
-      "updated_at": "2026-12-05T07:26:25+01:00",
-      "published_at": null,
+      "created_at": "2026-12-05T09:51:48+01:00",
+      "updated_at": "2026-12-05T09:51:48+01:00",
+      "published_at": "2026-12-05T09:51:48+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-05T09:25:45+01:00",
@@ -3270,8 +3272,10 @@
         "lead": "Amikor órákon át halogatunk egy fontos feladatot, hajlamosak vagyunk lustaembernek bélyegezni magunkat. A legújabb kutatások azonban azt mutatják, hogy a késlekedés mögött nem a munkakedv hiánya, hanem egy bonyolult érzelemszabályozási zavar áll.",
         "ctl_photo": true,
         "control_id": 10908,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "aa4b6e76-ef83-51f9-ae50-bbf0683d731a",
@@ -3488,6 +3492,312 @@
         "lead": "Éjszakai vitákba és az EU-csúcs elhalasztásába torkollt az unió hétéves költségvetésének ügye, amelyen a nettó befizetők és a felzárkóztatásra váró régiók feszülnek egymásnak. A Partizán műsorában elemezett adatok szerint a kohéziós és mezőgazdasági források elosztása évtizedek óta a feszültségek fő forrása.",
         "ctl_photo": true,
         "control_id": 10911,
+        "msg_ids": [],
+        "note": "⚡ Világ: jóváhagyás nélkül kiraktam."
+      },
+      "live": true
+    },
+    {
+      "id": "bd7f86a9-12c2-5699-967a-4fa4f50a50e1",
+      "slug": "2026-12-05-dronhajoval-mentettek-ki-a-hormuzi-szorosnal-katapultalo-amerikai-pil",
+      "status": "published",
+      "category": "vilag",
+      "subcategory": null,
+      "tags": [
+        "Hormuzi-szoros",
+        "F-16",
+        "Donald Trump",
+        "Egyesült Államok",
+        "Irán"
+      ],
+      "title": "Drónhajóval mentették ki a Hormuzi-szorosnál katapultáló amerikai pilótát",
+      "subtitle": null,
+      "lead": "Pénteken bevetés közben lezuhant az amerikai fegyveres erők egyik F-16-os vadászgépe a Hormuzi-szoros térségében, a katapultáló pilótát egy drónhajó segítségével sikerült épségben kimenteni. Az incidens tovább szítja a feszültséget a világkereskedelem szempontjából kulcsfontosságú tengeri folyosón, ahol a kőolajárak emelkedése közvetlenül fenyegeti az európai és a magyar gazdaságot.",
+      "key_points": [
+        "Az amerikai F-16-os Omán partjai közelében zuhant le, a pilóta sikeresen katapultált, és jó állapotban van.",
+        "A hatóságok vizsgálják, hogy műszaki hiba történt-e, vagy az iráni légvédelem föld-levegő rakétája találta el a gépet.",
+        "A szorosban pénteken egy iráni tengeri drónt is megsemmisítettek, amellyel vízi aknákat próbáltak elhelyezni.",
+        "A kilenc hónapja zajló konfliktusban már több mint 80 amerikai drón vagy repülőgép veszett oda, vadászgép elvesztésére azonban ritkán akad példa."
+      ],
+      "content": "Bevetés közben lezuhant egy amerikai F-16-os vadászbombázó pénteken a Hormuzi-szoros közelében. A pilótának sikerült katapultálnia az ománi partoknál, majd egy automata drónhajó segítségével épségben kiemelték a vízből. A kaliforniai Simi Valley-ben tartózkodó Donald Trump amerikai elnök megerősítette a pilóta kimentését, a gép lezuhanásának pontos okát azonban hivatalos vizsgálat hivatott felderíteni.\n\nBár az amerikai Középső Parancsnokság (CENTCOM) egyelőre vizsgálja, hogy műszaki meghibásodás vagy ellenséges találat vezetett a gép elvesztéséhez, a CBS hírcsatornának nyilatkozó amerikai tisztviselő szerint komoly a gyanú, hogy a vadászgépet egy föld-levegő rakéta találta el. Alig néhány órával korábban a CENTCOM egy iráni tengeri drónt semmisített meg, amellyel aknákat kíséreltek meg telepíteni a szoros hajózóútvonalán; a héten ez már a második hasonló művelet volt az amerikai flotta részéről.\n\nA Hormuzi-szoros a világ energiahordozó-kereskedelmének legfontosabb szűk keresztmetszete, amelyen a globális kőolajexport jelentős hányada halad keresztül. Az Egyesült Államok és Izrael több mint kilenc hónapja indított katonai akciót Irán ellen, a konfliktus eszkalálódása pedig lényegében megbénította a megszokott kereskedelmi hajózást. Bár júniusra körvonalazódott egy előzetes megállapodás a szoros újranyitásáról, a békéltetési folyamat villámgyorsan összeomlott: Teherán újraindította a tartályhajók elleni csapásokat, Washington pedig válaszul visszaállította az iráni kikötők tengeri blokádját.\n\nA diplomáciai megoldás egyre távolabb kerül: a közvetítők a közelmúltban egy hétpontos kompromisszumos tervezetet vitattak meg – amely a befagyasztott iráni vagyon feloldását és a blokád megszüntetését irányozta elő a hajózási útvonalak biztosításáért cserébe –, ám Teherán pénteken bejelentette, hogy a feltételei nem képezhetik alku tárgyát. A feszültség fokozódása Magyarország szempontjából is húsbavágó kérdés. A globális olajpiac azonnal beárazza a szállítási kockázatokat: a tankerhajók elleni támadások és a vadászgépek elvesztése felfelé hajtja a nyersolaj hordónkénti árát, ami közvetlenül növeli az európai és a hazai üzemanyagárakat, táplálva az inflációs nyomást.\n\nAz amerikai Kongresszusi Kutatószolgálat adatai alapján a kilenc hónapja tartó összecsapásokban több mint 80 amerikai repülőeszköz vagy drón sérült, illetve semmisült meg, a rendkívül drága modern vadászbombázók elvesztése azonban továbbra is ritkaságszámba megy. Elemzők mindazonáltal arra számítanak, hogy a Trump-kormány arányos, célzott lépésekkel reagál a veszteségre, elkerülve a regionális háború kontrollálhatatlan kiszélesedését.",
+      "content_format": "markdown",
+      "body": [
+        "Bevetés közben lezuhant egy amerikai F-16-os vadászbombázó pénteken a Hormuzi-szoros közelében. A pilótának sikerült katapultálnia az ománi partoknál, majd egy automata drónhajó segítségével épségben kiemelték a vízből. A kaliforniai Simi Valley-ben tartózkodó Donald Trump amerikai elnök megerősítette a pilóta kimentését, a gép lezuhanásának pontos okát azonban hivatalos vizsgálat hivatott felderíteni.",
+        "Bár az amerikai Középső Parancsnokság (CENTCOM) egyelőre vizsgálja, hogy műszaki meghibásodás vagy ellenséges találat vezetett a gép elvesztéséhez, a CBS hírcsatornának nyilatkozó amerikai tisztviselő szerint komoly a gyanú, hogy a vadászgépet egy föld-levegő rakéta találta el. Alig néhány órával korábban a CENTCOM egy iráni tengeri drónt semmisített meg, amellyel aknákat kíséreltek meg telepíteni a szoros hajózóútvonalán; a héten ez már a második hasonló művelet volt az amerikai flotta részéről.",
+        "A Hormuzi-szoros a világ energiahordozó-kereskedelmének legfontosabb szűk keresztmetszete, amelyen a globális kőolajexport jelentős hányada halad keresztül. Az Egyesült Államok és Izrael több mint kilenc hónapja indított katonai akciót Irán ellen, a konfliktus eszkalálódása pedig lényegében megbénította a megszokott kereskedelmi hajózást. Bár júniusra körvonalazódott egy előzetes megállapodás a szoros újranyitásáról, a békéltetési folyamat villámgyorsan összeomlott: Teherán újraindította a tartályhajók elleni csapásokat, Washington pedig válaszul visszaállította az iráni kikötők tengeri blokádját.",
+        "A diplomáciai megoldás egyre távolabb kerül: a közvetítők a közelmúltban egy hétpontos kompromisszumos tervezetet vitattak meg – amely a befagyasztott iráni vagyon feloldását és a blokád megszüntetését irányozta elő a hajózási útvonalak biztosításáért cserébe –, ám Teherán pénteken bejelentette, hogy a feltételei nem képezhetik alku tárgyát. A feszültség fokozódása Magyarország szempontjából is húsbavágó kérdés. A globális olajpiac azonnal beárazza a szállítási kockázatokat: a tankerhajók elleni támadások és a vadászgépek elvesztése felfelé hajtja a nyersolaj hordónkénti árát, ami közvetlenül növeli az európai és a hazai üzemanyagárakat, táplálva az inflációs nyomást.",
+        "Az amerikai Kongresszusi Kutatószolgálat adatai alapján a kilenc hónapja tartó összecsapásokban több mint 80 amerikai repülőeszköz vagy drón sérült, illetve semmisült meg, a rendkívül drága modern vadászbombázók elvesztése azonban továbbra is ritkaságszámba megy. Elemzők mindazonáltal arra számítanak, hogy a Trump-kormány arányos, célzott lépésekkel reagál a veszteségre, elkerülve a regionális háború kontrollálhatatlan kiszélesedését."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 385,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Defense.gov_News_Photo_070720-F-5502S-003.jpg/1280px-Defense.gov_News_Photo_070720-F-5502S-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "An F-16 Fighting Falcon aircraft from the 18th Fighter Squadron positions itself behind a KC-135 Stratotanker aircraft during exercise Red Flag in Alaska on July 20, 2007. More than 80 aircraft and 1,",
+        "credit": "Capt. Tana R.H. Stevenson, U.S. Air Force / Wikimedia Commons",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070720-F-5502S-003.jpg",
+        "exact": true,
+        "entity": "General Dynamics F-16 Fighting Falcon",
+        "vision_score": 13.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://24.hu/kulfold/2026/12/05/lezuhant-amerikai-f-16-os-hormuzi-szoros/",
+          "title": "Lezuhant egy amerikai F-16-os vadászbombázó a Hormuzi-szorosnál",
+          "publisher": "24.hu",
+          "license": null,
+          "accessed_at": "2026-12-05T09:38:28+01:00"
+        },
+        {
+          "url": "https://hvg.hu/vilag/20261205_lezuhant-f-16-hormuzi-szoros",
+          "title": "Lezuhant egy amerikai vadászbombázó a Hormuzi-szorosnál",
+          "publisher": "hvg.hu",
+          "license": null,
+          "accessed_at": "2026-12-05T09:38:28+01:00"
+        },
+        {
+          "url": "https://444.hu/2026/12/05/lezuhant-egy-amerikai-vadaszgep-a-hormuzi-szorosnal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "title": "Lezuhant egy amerikai vadászgép a Hormuzi-szorosnál",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-05T09:38:28+01:00"
+        },
+        {
+          "url": "https://infostart.hu/kulfold/2026/12/05/fajdalmas-amerikai-veszteseg-a-hormuzi-szorosnal",
+          "title": "Fájdalmas amerikai veszteség a Hormuzi-szorosnál",
+          "publisher": "infostart.hu",
+          "license": null,
+          "accessed_at": "2026-12-05T09:38:28+01:00"
+        },
+        {
+          "url": "https://telex.hu/kulfold/2026/12/05/hormuzi-szoros-f-16-amerikai-vadaszgep-lezuhant-katapultalt-iran",
+          "title": "Lezuhant egy amerikai F-16-os vadászgép a Hormuzi-szorosban",
+          "publisher": "telex.hu",
+          "license": null,
+          "accessed_at": "2026-12-05T09:38:28+01:00"
+        }
+      ],
+      "quote": {
+        "text": "senki sem tudja pontosan, mi történt a repülőgéppel",
+        "who": "Donald Trump amerikai elnök",
+        "after": 0
+      },
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "hot_score": 12.35,
+      "title_options": [
+        "Drónhajóval mentették ki a Hormuzi-szorosnál katapultáló amerikai pilótát",
+        "Föld-levegő rakéta érhette a Hormuzi-szorosnál lezuhant F-16-ost",
+        "Gépveszteség a világ legveszélyesebb szorosában: mi történt az amerikai F-16-ossal?",
+        "Drónhajó sietett a katapultáló amerikai vadászpilóta segítségére Omán partjainál",
+        "Rakétatalálat vagy műszaki hiba: rejtély övezi a lezuhant amerikai F-16-ost"
+      ],
+      "clickbait_from": 2,
+      "image_options": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Defense.gov_News_Photo_070720-F-5502S-003.jpg/1280px-Defense.gov_News_Photo_070720-F-5502S-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 800,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "An F-16 Fighting Falcon aircraft from the 18th Fighter Squadron positions itself behind a KC-135 Stratotanker aircraft during exercise Red Flag in Alaska on July 20, 2007. More than 80 aircraft and 1,",
+          "credit": "Capt. Tana R.H. Stevenson, U.S. Air Force / Wikimedia Commons",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070720-F-5502S-003.jpg",
+          "exact": true,
+          "entity": "General Dynamics F-16 Fighting Falcon",
+          "vision_score": 13.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 829,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "A U.S. Air Force F-16 Fighting Falcon Block 40 aircraft after receiving fuel from a KC-135 Stratotanker aircraft during a mission over Iraq on 10 June 2008.  This F-16 is assigned to the 34th EFS Bala",
+          "credit": "Master Sgt. Andy Dunaway / Wikimedia Commons",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg",
+          "vision_score": 9.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Strait_of_Hormuz_OSM.webp/1280px-Strait_of_Hormuz_OSM.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 836,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Strait of Hormuz topographic map",
+          "credit": "OpenStreetMap / Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_OSM.webp",
+          "vision_score": 8.0
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/%D8%AA%D8%A7%D8%A8%D8%B4_%D8%A2%D9%81%D8%AA%D8%A7%D8%A8_%D8%A7%D8%B2_%D8%A8%DB%8C%D9%86_%D8%A7%D8%A8%D8%B1%D9%87%D8%A7_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1200,
+          "height": 900,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Strait of Hormuz near Bandar Abbas, Iran",
+          "credit": "Ali khodabakhsh / Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%D8%AA%D8%A7%D8%A8%D8%B4_%D8%A2%D9%81%D8%AA%D8%A7%D8%A8_%D8%A7%D8%B2_%D8%A8%DB%8C%D9%86_%D8%A7%D8%A8%D8%B1%D9%87%D8%A7_-_panoramio.jpg",
+          "exact": true,
+          "entity": "Strait of Hormuz",
+          "vision_score": 7.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/RDAF_General_Dynamics_F-16AM_Fighting_Falcon_E-006_Royal_International_Air_Tattoo_2024_01.jpg/1280px-RDAF_General_Dynamics_F-16AM_Fighting_Falcon_E-006_Royal_International_Air_Tattoo_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 750,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Royal Danish Air Force (RDAF) General Dynamics F-16AM Fighting Falcon (E-006) at the Royal International Air Tattoo 2024.",
+          "credit": "Julian Herzog (Website) / Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:RDAF_General_Dynamics_F-16AM_Fighting_Falcon_E-006_Royal_International_Air_Tattoo_2024_01.jpg",
+          "vision_score": 7.0
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 1600,
+          "kind": "photo",
+          "pos": "top",
+          "alt": "Official Presidential Portrait of President Donald J. Trump in his second term",
+          "credit": "Daniel Torok / Wikimedia Commons",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+          "exact": true,
+          "entity": "Donald Trump",
+          "vision_score": 5.0
+        },
+        {
+          "url": "https://xn--kollektva-m5a.hu/public/img/gen/map-7e55dfc454.jpg",
+          "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/map-7e55dfc454.jpg",
+          "kind": "photo",
+          "alt": "Térkép: Hormuzi-szoros",
+          "credit": "Térkép: © OpenStreetMap közreműködők",
+          "license": "ODbL",
+          "source_url": "https://www.openstreetmap.org/copyright",
+          "generated": true,
+          "card": "map",
+          "zoom": 8
+        }
+      ],
+      "story": [
+        {
+          "title": "Lezuhant egy amerikai F-16-os vadászbombázó a Hormuzi-szorosnál",
+          "link": "https://24.hu/kulfold/2026/12/05/lezuhant-amerikai-f-16-os-hormuzi-szoros/",
+          "summary": "Pénteken lezuhant egy amerikai F-16-os repülőgép a Hormuzi-szoros közelében, a pilótát sikerült kimenteni – tájékoztatott az AP hírügynökség. Egyelőre nem világos, meghibásodás történt-e vagy esetleg lelőtték a vádászgépet – mondta Donald Trump amerikai elnök, aki szerint a pilóta „kiváló állapotban van”. A pilótát – aki a Wall Street Journal szerint egy bevetésen vett részt – a katapultálást követően egy drónhajó segítségével mentették ki Omán partjai közelében. Az incidenst vizsgálják. Az Amerikai Egyesült Államok Izraellel együtt több mint kilenc hónapja indított támadást Irán ellen . Ennek",
+          "source": "24.hu",
+          "related": null,
+          "hot_score": 12.35
+        },
+        {
+          "title": "Lezuhant egy amerikai vadászbombázó a Hormuzi-szorosnál",
+          "link": "https://hvg.hu/vilag/20261205_lezuhant-f-16-hormuzi-szoros",
+          "summary": "A pilótát kimentették, egyelőre nem világos, hogy a bevetésen részt vevő F-16-os műszaki hiba vagy találat miatt zuhant le.",
+          "source": "hvg.hu",
+          "related": null,
+          "hot_score": null
+        },
+        {
+          "title": "Lezuhant egy amerikai vadászgép a Hormuzi-szorosnál",
+          "link": "https://444.hu/2026/12/05/lezuhant-egy-amerikai-vadaszgep-a-hormuzi-szorosnal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "summary": "Lezuhant egy amerikai F-16-os repülőgép a Hormuzi-szoros közelében pénteken, a pilótát kimentették. A Wall Street Journal szerint a pilóta bevetésen vett részt, amikor lezuhant a repülőgépe. Jelenleg vizsgálják, hogy a repülőgép katasztrófáját találat, vagy műszaki hiba okozta. Az amerikai Középső Parancsnokság (CENTCOM) közleménye szerint a pilótát az ománi partoknál végrehajtott vészhelyzeti katapultálást követően mentették ki. Donald Trump amerikai elnök szerint pilóta életben van, jó állapotban van, de „senki sem tudja pontosan, mi történt a repülőgéppel”. Egy amerikai tisztviselő a CBS-ne",
+          "source": "444.hu",
+          "related": null,
+          "hot_score": null
+        },
+        {
+          "title": "Fájdalmas amerikai veszteség a Hormuzi-szorosnál",
+          "link": "https://infostart.hu/kulfold/2026/12/05/fajdalmas-amerikai-veszteseg-a-hormuzi-szorosnal",
+          "summary": "Lezuhant egy amerikai F-16-os repülőgép a Hormuzi-szoros közelében pénteken, a pilótát kimentették.",
+          "source": "infostart.hu",
+          "related": null,
+          "hot_score": null
+        },
+        {
+          "title": "Lezuhant egy amerikai F-16-os vadászgép a Hormuzi-szorosban",
+          "link": "https://telex.hu/kulfold/2026/12/05/hormuzi-szoros-f-16-amerikai-vadaszgep-lezuhant-katapultalt-iran",
+          "summary": "A pilóta katapultált, és vizsgálják, mi történt. Amerikai lapok szerint a gépet feltehetően egy föld-levegő rakéta lőhette le.",
+          "source": "telex.hu",
+          "related": true,
+          "hot_score": null
+        }
+      ],
+      "category_meta": {
+        "source_links": [
+          "https://24.hu/kulfold/2026/12/05/lezuhant-amerikai-f-16-os-hormuzi-szoros/",
+          "https://hvg.hu/vilag/20261205_lezuhant-f-16-hormuzi-szoros",
+          "https://444.hu/2026/12/05/lezuhant-egy-amerikai-vadaszgep-a-hormuzi-szorosnal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "https://infostart.hu/kulfold/2026/12/05/fajdalmas-amerikai-veszteseg-a-hormuzi-szorosnal"
+        ]
+      },
+      "date": "2026-12-05",
+      "date_label": "december 5.",
+      "url": "/vilag/2026-12-05-dronhajoval-mentettek-ki-a-hormuzi-szorosnal-katapultalo-amerikai-pil/",
+      "seo": {
+        "meta_title": "Drónhajóval mentették ki a Hormuzi-szorosnál katapultáló ame",
+        "meta_description": "Pénteken bevetés közben lezuhant az amerikai fegyveres erők egyik F-16-os vadászgépe a Hormuzi-szoros térségében, a katapultáló pilótát egy drónhajó segítségéve",
+        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-12-05-dronhajoval-mentettek-ki-a-hormuzi-szorosnal-katapultalo-amerikai-pil/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Defense.gov_News_Photo_070720-F-5502S-003.jpg/1280px-Defense.gov_News_Photo_070720-F-5502S-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [
+        "cea972d1-c6a0-5863-a64a-8212515b9bfa"
+      ],
+      "see_also": [
+        {
+          "title": "Trumpék azt akarják, hogy Orbán legyen az ENSZ főtitkára",
+          "url": "/vilag/2026-10-26-trumpek-azt-akarjak-hogy-orban-legyen-az-ensz-fotitkara/",
+          "date": "2026-10-26"
+        }
+      ],
+      "thread_id": null,
+      "dedupe_hash": "9daf37776d1a64b4e863e9f109dcbe292fd526a6f3030ee639ebbce7ceb946a3",
+      "pipeline_run_id": "47497713475",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-05T09:51:48+01:00",
+      "updated_at": "2026-12-05T09:51:48+01:00",
+      "published_at": "2026-12-05T09:51:48+01:00",
+      "expires_at": null,
+      "legal": {
+        "level": 1,
+        "issues": [
+          "🟡 kép licence ellenőrizendő: ODbL"
+        ]
+      },
+      "review": {
+        "title": 0,
+        "image": 0,
+        "sent_at": "2026-12-05T08:49:23+00:00",
+        "head": "🆕 ÚJ · <b>Világ</b> · forróság 12.35 · 5 forrás\n\n1) Drónhajóval mentették ki a Hormuzi-szorosnál katapultáló amerikai pilótát\n2) Föld-levegő rakéta érhette a Hormuzi-szorosnál lezuhant F-16-ost\n🔥 3) Gépveszteség a világ legveszélyesebb szorosában: mi történt az amerikai F-16-ossal?\n🔥 4) Drónhajó sietett a katapultáló amerikai vadászpilóta segítségére Omán partjainál\n🔥 5) Rakétatalálat vagy műszaki hiba: rejtély övezi a lezuhant amerikai F-16-ost\n\n<b>Források:</b> 24.hu, hvg.hu, 444.hu, infostart.hu, telex.hu\n\n⚖️ Jogi ellenőrzés: 🟡 nézd át",
+        "lead": "Pénteken bevetés közben lezuhant az amerikai fegyveres erők egyik F-16-os vadászgépe a Hormuzi-szoros térségében, a katapultáló pilótát egy drónhajó segítségével sikerült épségben kimenteni. Az incidens tovább szítja a feszültséget a világkereskedelem szempontjából kulcsfontosságú tengeri folyosón, ahol a kőolajárak emelkedése közvetlenül fenyegeti az európai és a magyar gazdaságot.",
+        "ctl_photo": false,
+        "control_id": 10913,
         "msg_ids": [],
         "note": "⚡ Világ: jóváhagyás nélkül kiraktam."
       },
