@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "bd05b1b3c1",
-      "art_id": "33a4c492-aff0-5ca0-a6c4-90a357ad0975",
-      "title": "Fény derült a radnaimark.hu titkáraira és a fekete kampányra",
-      "url": "/kozelet/2026-10-19-feny-derult-a-radnaimark-hu-titkaraira-es-a-fekete-kampanyra/",
-      "card": "public/img/ig/2026-10-19-feny-derult-a-radnaimark-hu-titkaraira-es-a-fekete-kampanyr.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-feny-derult-a-radnaimark-hu-titkaraira-es-a-fekete-kampanyr.jpg",
-      "caption": "Fény derült a radnaimark.hu titkáraira és a fekete kampányra\n\nA radnaimark.hu weboldal megjelenését és a hálószobás fotók mögött álló fekete kampány részleteit elemezte a 444.hu legutóbbi podcastja. A kormánypárti akció célja az volt, hogy megingassa a választók bizalmát Magyar Péterben.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#magyarpéter #fidesz #kampány #hírek #kollektíva",
-      "created": "2026-10-19T19:55:02+02:00",
-      "due": "2026-10-19T20:40:02+02:00",
-      "status": "failed",
-      "tg": [
-        8161,
-        8162
-      ],
-      "container": "18131242591718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "b847f93e18",
       "art_id": "e0a65e13-af8b-5a5a-904c-59a980555dc1",
       "title": "Karácsony Gergely: Fellélegezhetnek az önkormányzatok 2027-ben",
@@ -3633,6 +3614,21 @@
       "container": "18143030248718522",
       "media_id": "18027825452714790",
       "posted": "2026-12-05T14:26:25+01:00"
+    },
+    {
+      "id": "1e00cd276c",
+      "art_id": "3530f8fb-86fa-5a00-a747-a81b83dfa54f",
+      "title": "Így született a NER: 2012-es iratokat dobott be a kormány",
+      "url": "/kozelet/2026-12-05-igy-szuletett-a-ner-2012-es-iratokat-dobott-be-a-kormany/",
+      "card": "public/img/ig/2026-12-05-igy-szuletett-a-ner-2012-es-iratokat-dobott-be-a-kormany.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-05-igy-szuletett-a-ner-2012-es-iratokat-dobott-be-a-kormany.jpg",
+      "caption": "Így született a NER: 2012-es iratokat dobott be a kormány\n\nNyilvánosságra hozta a kormány a 2012-es kabinetülések összefoglalóit, amelyek részletesen bemutatják a rezsicsökkentés, a földtörvény és az oktatási rendszer átalakításának előzményeit. A dokumentumokból kiderül, milyen háttérfolyamatok zajlottak a Nemzeti Együttműködés Rendszerének kiépítési időszakában.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#kormányülés #ner #belföld #hírek #magyarország",
+      "created": "2026-12-05T16:22:01+01:00",
+      "due": "2026-12-05T17:07:01+01:00",
+      "status": "queued",
+      "tg": [
+        10919
+      ]
     }
   ],
   "token": {
