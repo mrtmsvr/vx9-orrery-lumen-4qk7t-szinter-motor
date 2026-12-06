@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "d79ab652-3493-5cc0-8675-4455e8108f46",
+      "slug": "2026-12-06-mar-gyilkosnak-belyegzik-a-kalauzokat-vedelmet-ker-a-vasutas-szakszer",
+      "url": "/kozelet/2026-12-06-mar-gyilkosnak-belyegzik-a-kalauzokat-vedelmet-ker-a-vasutas-szakszer/",
+      "title": "Már gyilkosnak bélyegzik a kalauzokat, védelmet kér a vasutas-szakszervezet",
+      "lead": "Tarthatatlanná vált a feszültség a vasúti járatokon a nemrég történt mezőkövesdi tragédia nyomán, az utazóközönség egy része ugyanis a gyanú szerint nyíltan gyilkosnak nevezi és szidalmazza a jegyvizsgálókat, valamint a mozdonyvezetőket. A Vasutasok Szakszervezete határozott fellépést és nyilvános kiállást követel a MÁV legfelsőbb vezetésétől, mert attól tartanak, hogy a verbális agresszió hamarosan tettlegességig fajul.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-06",
+      "date_label": "december 6.",
+      "created_at": "2026-12-06T10:32:29+01:00",
+      "published_at": "2026-12-06T10:32:29+01:00",
+      "reading_time_min": 2,
+      "hot_score": 13.68,
+      "tags": [
+        "MÁV",
+        "vasút",
+        "szakszervezet",
+        "Mezőkövesd",
+        "közlekedés"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/c79b05b8423b7cdc.jpg",
+        "width": 4000,
+        "height": 2667,
+        "kind": "photo",
+        "alt": "russia, railway, train, rail, woman, service, platform, perspective, transportation, railroad, hair, trans-siberian, trans-siberian, trans-siberian, trans-siberian, trans-siberian, trans-siberian"
+      }
+    },
+    {
       "id": "72323c5c-28ab-5d02-a7b6-f16cac04f628",
       "slug": "2026-12-05-felnottek-is-olvassak-errol-beszelgettek-a-hazai-ifjusagi-irok",
       "url": "/kultura/2026-12-05-felnottek-is-olvassak-errol-beszelgettek-a-hazai-ifjusagi-irok/",
@@ -4426,37 +4455,7 @@
         "pos": "center",
         "alt": "Photo shows an operating theatre."
       }
-    },
-    {
-      "id": "bd39b0d1-8679-509b-b317-58f85f70de34",
-      "slug": "2026-11-19-hegedus-zsolt-rendreutasitotta-a-miniszterelnok-intim-multjan-lovaglo",
-      "url": "/kozelet/2026-11-19-hegedus-zsolt-rendreutasitotta-a-miniszterelnok-intim-multjan-lovaglo/",
-      "title": "Hegedűs Zsolt rendreutasította a miniszterelnök intim múltján lovagló főorvost",
-      "lead": "Az eset után az egészségügyi miniszter is bírálta a szakorvos megnyilvánulását.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T08:00:03+01:00",
-      "published_at": "2026-11-19T08:00:03+01:00",
-      "reading_time_min": 3,
-      "hot_score": 11.83,
-      "tags": [
-        "Magyar Péter",
-        "Hegedűs Zsolt",
-        "Semmelweis Egyetem",
-        "orvosetika",
-        "közélet"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Semmelweis-Ulloi26.JPG/1280px-Semmelweis-Ulloi26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 798,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Semmelweis University Faculty of Medicine, Üllői út 26, Budapest, Hungary"
-      }
     }
   ],
-  "updated_at": "2026-12-06T01:11:57+01:00"
+  "updated_at": "2026-12-06T10:32:30+01:00"
 }
