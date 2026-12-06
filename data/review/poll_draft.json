@@ -1,35 +1,35 @@
 {
-  "id": "17f957f049",
-  "date": "2026-12-04",
+  "id": "70d7b79d08",
+  "date": "2026-12-06",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-03-baka-andrasnak-adott-igazat-az-alkotmanybirosag-a-vagyonvedelmi-torve/",
-  "article_title": "Baka Andrásnak adott igazat az Alkotmánybíróság a vagyonvédelmi törvény ügyében",
+  "article_url": "/kozelet/2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollerszabalyok/",
+  "article_title": "Bukósisak, robogótempó, zéró tolerancia: megjöttek a rollerszabályok",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint helyes döntés volt az Alkotmánybíróság határozata?",
+      "question": "Ön támogatja a motoros rollerek kötelező bukósisakját?",
       "options": [
-        "Igen, helyes döntés született",
-        "Nem, helytelen volt a döntés",
-        "Nem tudom / nincs véleményem"
+        "Igen, minden esetben kötelező lenne.",
+        "Nem, ez felesleges túlszabályozás.",
+        "Nem tudom / nincs véleményem."
       ]
     },
     {
-      "question": "Mit tart fontosabbnak a vagyonvédelmi szabályozásban?",
+      "question": "Helyesnek tartja a rollerek sebességének korlátozását?",
       "options": [
-        "Az állami vagyon szigorú védelmét",
-        "Az alkotmányos jogok biztosítását",
-        "Nem tudom / nincs véleményem"
+        "Igen, a gyalogosok védelme miatt.",
+        "Nem, a gyors közlekedést akadályozza.",
+        "Nem tudom / nincs véleményem."
       ]
     },
     {
-      "question": "Hogyan értékeli a köztársasági elnök szerepét az ügyben?",
+      "question": "Megfelelőnek tartja a rollerek új kategóriákba sorolását?",
       "options": [
-        "Helyesen jelzett vissza",
-        "Nem kellett volna vitatni",
-        "Nem tudom / nincs véleményem"
+        "Igen, átláthatóbbá teszi a közlekedést.",
+        "Nem, túl bonyolult a rendszer.",
+        "Nem tudom / nincs véleményem."
       ]
     }
   ],
-  "msg_id": 10887
+  "msg_id": 10925
 }
