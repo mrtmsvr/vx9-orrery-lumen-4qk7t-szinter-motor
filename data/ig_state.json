@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "b847f93e18",
-      "art_id": "e0a65e13-af8b-5a5a-904c-59a980555dc1",
-      "title": "Karácsony Gergely: Fellélegezhetnek az önkormányzatok 2027-ben",
-      "url": "/kozelet/2026-10-19-karacsony-gergely-fellelegezhetnek-az-onkormanyzatok-2027-ben/",
-      "card": "public/img/ig/2026-10-19-karacsony-gergely-fellelegezhetnek-az-onkormanyzatok-2027-b.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-karacsony-gergely-fellelegezhetnek-az-onkormanyzatok-2027-b.jpg",
-      "caption": "Karácsony Gergely: Fellélegezhetnek az önkormányzatok 2027-ben\n\nKarácsony Gergely főpolgármester üdvözölte a 2027-es költségvetési tervezetet, amely szerinte az elmúlt hét év pénzügyi nehézségei után végre fellélegzést hozhat a településeknek. A büdzsé emelkedő normatív támogatásokat és mérséklődő szolidaritási hozzájárulást ígér.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#karácsonygergely #költségvetés #önkormányzatok #hírek #kollektíva",
-      "created": "2026-10-19T20:47:32+02:00",
-      "due": "2026-10-19T21:32:32+02:00",
-      "status": "failed",
-      "tg": [
-        8221,
-        8222
-      ],
-      "container": "18131256739718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "20360c9305",
       "art_id": "50af2293-a46c-5781-97c0-cb2930fae901",
       "title": "Nem bírnak a fosztogatókkal: korlátozások jönnek Franciaországban",
@@ -3632,6 +3613,21 @@
       "container": "18143054533718522",
       "media_id": "18086840969397673",
       "posted": "2026-12-05T17:07:42+01:00"
+    },
+    {
+      "id": "d0dc34a789",
+      "art_id": "72323c5c-28ab-5d02-a7b6-f16cac04f628",
+      "title": "Felnőttek is olvassák: erről beszélgettek a hazai ifjúsági írók",
+      "url": "/kultura/2026-12-05-felnottek-is-olvassak-errol-beszelgettek-a-hazai-ifjusagi-irok/",
+      "card": "public/img/ig/2026-12-05-felnottek-is-olvassak-errol-beszelgettek-a-hazai-ifjusagi-i.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-05-felnottek-is-olvassak-errol-beszelgettek-a-hazai-ifjusagi-i.jpg",
+      "caption": "Felnőttek is olvassák: erről beszélgettek a hazai ifjúsági írók\n\nA hazai ifjúsági irodalom kulisszatitkairól beszélgettek népszerű szerzők a Karakter Kortárs Minifesztiválon. A rendezvényen szó esett az írói módszerekről, a korhatárokról és a közösségi média hatásáról is.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#irodalom #ifjúságikönyv #kultúra #hírek #magyarország",
+      "created": "2026-12-06T08:05:09+01:00",
+      "due": "2026-12-06T08:50:09+01:00",
+      "status": "queued",
+      "tg": [
+        10922
+      ]
     }
   ],
   "token": {
