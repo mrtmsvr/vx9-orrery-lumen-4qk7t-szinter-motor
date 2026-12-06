@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "bb4a117e-3cb0-5cd8-9e3d-bc16ae1c4987",
+      "slug": "2026-12-06-a-gyermekotthonbol-az-alberletbe-a-nagykorusag-legnehezebb-napjai",
+      "url": "/kozelet/2026-12-06-a-gyermekotthonbol-az-alberletbe-a-nagykorusag-legnehezebb-napjai/",
+      "title": "A gyermekotthonból az albérletbe: a nagykorúság legnehezebb napjai",
+      "lead": "A 18. életévük betöltésével hirtelen önálló életre kényszerülő, állami gondozásból kikerülő fiatalok gyakran mindenféle családi és anyagi háttér nélkül szembesülnek a mindennapokkal. A 444.hu videójában szereplő egykori gondozottak és szakemberek szerint a rendszerből fájdalmasan hiányzik a valódi emberi támasz.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-06",
+      "date_label": "december 6.",
+      "created_at": "2026-12-06T23:24:20+01:00",
+      "published_at": "2026-12-06T23:24:20+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "állami gondozás",
+        "gyermekvédelem",
+        "Világszép Alapítvány",
+        "utógondozás",
+        "szociális ügyek"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-769b94f4a8.jpg",
+        "kind": "photo",
+        "alt": "„Amikor egyedül lettem, nem tudtam mást csinálni, csak elsírtam magam”",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "4298bcce-a051-5cfa-b87c-9de40008a1be",
       "slug": "2026-12-06-fegyveres-megemlekezes-helyett-orizetbe-vetel-bondi-beachen",
       "url": "/vilag/2026-12-06-fegyveres-megemlekezes-helyett-orizetbe-vetel-bondi-beachen/",
@@ -4424,37 +4454,7 @@
         "pos": "center",
         "alt": "Belgium - Brussels - Schuman - Berlaymont - Seat of the European Commission"
       }
-    },
-    {
-      "id": "1b86cf8d-e97e-53af-a23b-862acace1e4d",
-      "slug": "2026-11-19-maratoni-ules-jon-a-parlamentben-magyar-peter-mentelmi-joga-is-terite",
-      "url": "/kozelet/2026-11-19-maratoni-ules-jon-a-parlamentben-magyar-peter-mentelmi-joga-is-terite/",
-      "title": "Maratoni ülés jön a parlamentben: Magyar Péter mentelmi joga is terítéken",
-      "lead": "Jövő hétfőtől kezdődően hat napon át ülésezik a parlament, amely huszonhét előterjesztést tárgyal, köztük Magyar Péter mentelmi jogának ügyét is. Az Országgyűlés munkáját a tiszás indítványok mellett számos gazdasági és közigazgatási törvényjavaslat is feszíti majd.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T12:04:02+01:00",
-      "published_at": "2026-11-19T12:04:02+01:00",
-      "reading_time_min": 3,
-      "hot_score": 10.33,
-      "tags": [
-        "Országgyűlés",
-        "Magyar Péter",
-        "mentelmi jog",
-        "parlamenti ülés",
-        "törvényjavaslat"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Viktor_Orb%C3%A1n_adressing_the_House_of_Commons_-_2015.09.21_%281%29.JPG/1280px-Viktor_Orb%C3%A1n_adressing_the_House_of_Commons_-_2015.09.21_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Live on the 21st   of  September, 2015.  House of Commons,  Budapest, Hungary.  On this day  Autumn  Session of  the Parliament, first day.  Viktor Orbán adressing the House:  Dealing with  mass migra"
-      }
     }
   ],
-  "updated_at": "2026-12-06T17:33:01+01:00"
+  "updated_at": "2026-12-06T23:24:23+01:00"
 }
