@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "20360c9305",
-      "art_id": "50af2293-a46c-5781-97c0-cb2930fae901",
-      "title": "Nem bírnak a fosztogatókkal: korlátozások jönnek Franciaországban",
-      "url": "/vilag/2026-10-19-nem-birnak-a-fosztogatokkal-korlatozasok-jonnek-franciaorszagban/",
-      "card": "public/img/ig/2026-10-19-nem-birnak-a-fosztogatokkal-korlatozasok-jonnek-franciaorsz.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-19-nem-birnak-a-fosztogatokkal-korlatozasok-jonnek-franciaorsz.jpg",
-      "caption": "Nem bírnak a fosztogatókkal: korlátozások jönnek Franciaországban\n\nRészleges és helyi kijárási tilalmakat vezetnek be egyes francia városokban hétfő este a megélhetési tüntetések nyomán elszabadult erőszak megfékezésére. A kaotikus hétvégi zavargások és a tömeges fosztogatások komoly politikai válságot idéztek elő a kabinetben.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#franciaország #tüntetés #kijárásitilalom #hírek #kollektíva",
-      "created": "2026-10-19T21:18:17+02:00",
-      "due": "2026-10-19T22:03:17+02:00",
-      "status": "failed",
-      "tg": [
-        8223,
-        8224
-      ],
-      "container": "18131269801718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "45bd4e1346",
       "art_id": "6abc267f-6ca4-5c5d-9887-8e36cb088cba",
       "title": "Kétórás parlamenti rekordot döntött, és adócsökkentést ígért Magyar Péter",
@@ -3631,6 +3612,21 @@
       "container": "18143169073718522",
       "media_id": "17986453458136813",
       "posted": "2026-12-06T08:50:29+01:00"
+    },
+    {
+      "id": "3e01ce13fb",
+      "art_id": "d79ab652-3493-5cc0-8675-4455e8108f46",
+      "title": "Már gyilkosnak bélyegzik a kalauzokat, védelmet kér a vasutas-szakszervezet",
+      "url": "/kozelet/2026-12-06-mar-gyilkosnak-belyegzik-a-kalauzokat-vedelmet-ker-a-vasutas-szakszer/",
+      "card": "public/img/ig/2026-12-06-mar-gyilkosnak-belyegzik-a-kalauzokat-vedelmet-ker-a-vasuta.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-06-mar-gyilkosnak-belyegzik-a-kalauzokat-vedelmet-ker-a-vasuta.jpg",
+      "caption": "Már gyilkosnak bélyegzik a kalauzokat, védelmet kér a vasutas-szakszervezet\n\nTarthatatlanná vált a feszültség a vasúti járatokon a nemrég történt mezőkövesdi tragédia nyomán, az utazóközönség egy része ugyanis a gyanú szerint nyíltan gyilkosnak nevezi és szidalmazza a jegyvizsgálókat, valamint a mozdonyvezetőket. A Vasutasok Szakszervezete határozott fellépést és nyilvános kiállást követel a MÁV legfelsőbb vezetésétől, mert attól tartanak, hogy a verbális agresszió hamarosan tettlegességig fajul.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#máv #vasút #belföld #hírek #magyarország",
+      "created": "2026-12-06T10:47:26+01:00",
+      "due": "2026-12-06T11:32:26+01:00",
+      "status": "queued",
+      "tg": [
+        10926
+      ]
     }
   ],
   "token": {
