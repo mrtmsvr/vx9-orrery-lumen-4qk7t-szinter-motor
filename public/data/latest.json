@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "c20768e7-e57d-5e4a-8c79-35de26c9647d",
+      "slug": "2026-12-06-elhunyt-pocs-tamas-a-magyar-mohakutatas-doyenje",
+      "url": "/kozelet/2026-12-06-elhunyt-pocs-tamas-a-magyar-mohakutatas-doyenje/",
+      "title": "Elhunyt Pócs Tamás, a magyar mohakutatás doyenje",
+      "lead": "Életének 93. évében elhunyt Pócs Tamás Széchenyi-díjas botanikus, a Magyar Tudományos Akadémia rendes tagja. A tudós halálhírét az Eszterházy Károly Katolikus Egyetem Biológiai Intézete tudatta.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-06",
+      "date_label": "december 6.",
+      "created_at": "2026-12-06T11:17:13+01:00",
+      "published_at": "2026-12-06T11:17:13+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "gyász",
+        "Pócs Tamás",
+        "tudomány",
+        "botanika",
+        "MTA"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/10_%C3%A9ves_a_Wikip%C3%A9dia_konferencia_043.jpg/1280px-10_%C3%A9ves_a_Wikip%C3%A9dia_konferencia_043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1805,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Pócs Tamás (\"Ten years of Wikipedia\" conference, 2011, Buda Castle, National Széchényi Library)"
+      }
+    },
+    {
       "id": "d79ab652-3493-5cc0-8675-4455e8108f46",
       "slug": "2026-12-06-mar-gyilkosnak-belyegzik-a-kalauzokat-vedelmet-ker-a-vasutas-szakszer",
       "url": "/kozelet/2026-12-06-mar-gyilkosnak-belyegzik-a-kalauzokat-vedelmet-ker-a-vasutas-szakszer/",
@@ -4425,37 +4455,7 @@
         "pos": "center",
         "alt": "Crimean Bridge"
       }
-    },
-    {
-      "id": "a738a0f8-02e6-5171-bee1-dd7dde80f7d3",
-      "slug": "2026-11-19-30-szazalekos-premiummal-tuntetne-el-a-kormany-a-hirhedt-korhazi-varo",
-      "url": "/kozelet/2026-11-19-30-szazalekos-premiummal-tuntetne-el-a-kormany-a-hirhedt-korhazi-varo/",
-      "title": "30 százalékos prémiummal tüntetné el a kormány a hírhedt kórházi várólistákat",
-      "lead": "Új programmal veszi fel a harcot a kormány a hónapok óta húzódó műtéti várakozási időkkel, különös tekintettel a csípő- és térdprotézisekre. A Magyar Közlönyben megjelent részletek szerint a kórházak az alapfinanszírozás 130 százalékát kapják a várólistáról elvégzett beavatkozásokért.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T08:02:27+01:00",
-      "published_at": "2026-11-19T08:02:27+01:00",
-      "reading_time_min": 3,
-      "hot_score": 9.69,
-      "tags": [
-        "egészségügy",
-        "várólista",
-        "kórház",
-        "Magyar Közlöny",
-        "kormány"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Operating_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 901,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Photo shows an operating theatre."
-      }
     }
   ],
-  "updated_at": "2026-12-06T10:33:08+01:00"
+  "updated_at": "2026-12-06T11:17:15+01:00"
 }
