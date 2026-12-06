@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "4298bcce-a051-5cfa-b87c-9de40008a1be",
+      "slug": "2026-12-06-fegyveres-megemlekezes-helyett-orizetbe-vetel-bondi-beachen",
+      "url": "/vilag/2026-12-06-fegyveres-megemlekezes-helyett-orizetbe-vetel-bondi-beachen/",
+      "title": "Fegyveres megemlékezés helyett őrizetbe vétel Bondi Beachen",
+      "lead": "Fokozott rendőri készültség közepette vettek őrizetbe egy 32 éves férfit vasárnap az ausztráliai Bondi Beachen. Az intézkedésre a tavalyi, tizenöt halálos áldozatot követelő terrortámadás első évfordulója előtt néhány órával került sor.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-06",
+      "date_label": "december 6.",
+      "created_at": "2026-12-06T14:19:25+01:00",
+      "published_at": "2026-12-06T14:19:25+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Ausztrália",
+        "Sydney",
+        "terrorizmus",
+        "rendőrség",
+        "Bondi Beach"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2022-10-22_Bondi_Beach.jpg/1280px-2022-10-22_Bondi_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 627,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Bondi Beach, Sydney, NSW"
+      }
+    },
+    {
       "id": "1a9849d4-f714-5e21-852c-77578865d374",
       "slug": "2026-12-06-ideiglenes-tuzszunet-a-zaporizzsjai-atomeromunel-dizelgeneratorok-men",
       "url": "/vilag/2026-12-06-ideiglenes-tuzszunet-a-zaporizzsjai-atomeromunel-dizelgeneratorok-men/",
@@ -4424,38 +4454,7 @@
         "pos": "center",
         "alt": "Live on the 21st   of  September, 2015.  House of Commons,  Budapest, Hungary.  On this day  Autumn  Session of  the Parliament, first day.  Viktor Orbán adressing the House:  Dealing with  mass migra"
       }
-    },
-    {
-      "id": "5b5ca419-5f65-54f4-bdc6-b1f70f3217a1",
-      "slug": "2026-11-19-korhazi-varolistak-premiummal-harcol-a-kormany-a-varakozasi-ido-csokk",
-      "url": "/penzvilag/2026-11-19-korhazi-varolistak-premiummal-harcol-a-kormany-a-varakozasi-ido-csokk/",
-      "title": "Kórházi várólisták: prémiummal harcol a kormány a várakozási idő csökkentéséért",
-      "lead": "A kormány új programmal veszi fel a harcot a csípő- és térdprotézis-műtétek hosszú várakozási idejével: a kórházak az alapfinanszírozás 130 százalékát kapják a beavatkozásokért, aminek 80 százalékát kötelezően a dolgozók díjazására kell fordítani. A Nemzeti Egészségbiztosítási Alapkezelő 2026. júniusi adatai szerint ez a két terület teszi ki a legalább fél éve húzódó esetek több mint 90 százalékát.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T11:18:40+01:00",
-      "published_at": "2026-11-19T11:18:40+01:00",
-      "reading_time_min": 2,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "kórházi várólisták",
-        "műtéti várakozási idő",
-        "csípőprotézis",
-        "térdprotézis",
-        "egészségügyi finanszírozás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/US_Army%2C_Burundian_orthopedic_surgeons_work_together_in_the_operating_room_%288558543%29.jpg/1280px-US_Army%2C_Burundian_orthopedic_surgeons_work_together_in_the_operating_room_%288558543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 915,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Dr. Muryango Dauphin, a Burundian orthopedic surgeon, left, and U.S. Army Maj. Christopher Wallace, an orthopedic surgeon (61M) assigned to the 30th Medical Brigade, perform a surgery during the medic"
-      }
     }
   ],
-  "updated_at": "2026-12-06T13:31:00+01:00"
+  "updated_at": "2026-12-06T14:19:27+01:00"
 }
