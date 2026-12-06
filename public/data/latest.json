@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "8b6146f7-9873-5b4d-8ec6-15ce9937652c",
+      "slug": "2026-12-06-meglettek-a-borzsonyben-eltunt-fiatalok-vasarnap-delelott-epsegben-el",
+      "url": "/kozelet/2026-12-06-meglettek-a-borzsonyben-eltunt-fiatalok-vasarnap-delelott-epsegben-el/",
+      "title": "Meglettek a Börzsönyben eltűnt fiatalok: vasárnap délelőtt épségben előkerültek",
+      "lead": "Megtalálták a Börzsönyben eltűnt két fiatal túrázót, akiket szombat délután óta kerestek a hatóságok és a hegyimentők. A keresés sikeresen zárult, a fiatalok épségben és sértetlenül előkerültek.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-06",
+      "date_label": "december 6.",
+      "created_at": "2026-12-06T11:45:25+01:00",
+      "published_at": "2026-12-06T11:45:25+01:00",
+      "reading_time_min": 2,
+      "hot_score": 14.15,
+      "tags": [
+        "Börzsöny",
+        "eltűnés",
+        "hegyimentők",
+        "rendőrség",
+        "túra"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cs%C3%B3v%C3%A1nyos_-_Szab%C3%B3-k%C3%B6vek_-_panoramio.jpg/1280px-Cs%C3%B3v%C3%A1nyos_-_Szab%C3%B3-k%C3%B6vek_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Csóványos + Szabó-kövek"
+      }
+    },
+    {
       "id": "c20768e7-e57d-5e4a-8c79-35de26c9647d",
       "slug": "2026-12-06-elhunyt-pocs-tamas-a-magyar-mohakutatas-doyenje",
       "url": "/kozelet/2026-12-06-elhunyt-pocs-tamas-a-magyar-mohakutatas-doyenje/",
@@ -4426,36 +4456,7 @@
         "pos": "center",
         "alt": "Puskas's Real Madrid player licence"
       }
-    },
-    {
-      "id": "60a373a9-7a82-5b82-b6f5-90861d5999d2",
-      "slug": "2026-11-19-harom-nap-alatt-harom-csapas-ismet-leallt-a-krimi-hid",
-      "url": "/vilag/2026-11-19-harom-nap-alatt-harom-csapas-ismet-leallt-a-krimi-hid/",
-      "title": "Három nap alatt három csapás: ismét leállt a krími híd",
-      "lead": "Újabb dróntámadás érte csütörtökre virradó éjjel a Krími hidat, aminek következtében a hatóságok azonnal leállították a vasúti forgalmat. A stratégiai jelentőségű átkelőt érő folyamatos csapások súlyos taktikai és szimbolikus vereséget jelentenek az orosz vezetés számára.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T08:03:30+01:00",
-      "published_at": "2026-11-19T08:03:30+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.39,
-      "tags": [
-        "Krími híd",
-        "Ukrajna",
-        "Oroszország",
-        "háború"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 871,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Crimean Bridge"
-      }
     }
   ],
-  "updated_at": "2026-12-06T11:17:15+01:00"
+  "updated_at": "2026-12-06T11:45:27+01:00"
 }
