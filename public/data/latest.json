@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "1a9849d4-f714-5e21-852c-77578865d374",
+      "slug": "2026-12-06-ideiglenes-tuzszunet-a-zaporizzsjai-atomeromunel-dizelgeneratorok-men",
+      "url": "/vilag/2026-12-06-ideiglenes-tuzszunet-a-zaporizzsjai-atomeromunel-dizelgeneratorok-men/",
+      "title": "Ideiglenes tűzszünet a zaporizzsjai atomerőműnél: dízelgenerátorok mentik a fűtést",
+      "lead": "Helyi és ideiglenes tűzszünet lépett életbe a zaporizzsjai atomerőműnél, hogy megjavítsák a hűtéshez elengedhetetlen külső áramvezetéket. A nukleáris létesítmény november óta vészhelyzeti dízelgenerátorokból kénytelen fedezni a biztonsági rendszerek energiaigényét.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-06",
+      "date_label": "december 6.",
+      "created_at": "2026-12-06T12:38:11+01:00",
+      "published_at": "2026-12-06T12:38:11+01:00",
+      "reading_time_min": 3,
+      "hot_score": 10.47,
+      "tags": [
+        "Zaporizzsja",
+        "atomerőmű",
+        "tűzszünet",
+        "NAÜ",
+        "háború"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/IAEA_Mission_to_Zaporizhzhya_%282022%29_F.jpg/1280px-IAEA_Mission_to_Zaporizhzhya_%282022%29_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "The IAEA Support and Assistance Mission to Zaporizhzhya (ISAMZ) arrives at the Zaporizhzhya nuclear power plant in Ukraine, comprising IAEA nuclear safety, security, and safeguards staff. \nPhoto credi"
+      }
+    },
+    {
       "id": "8b6146f7-9873-5b4d-8ec6-15ce9937652c",
       "slug": "2026-12-06-meglettek-a-borzsonyben-eltunt-fiatalok-vasarnap-delelott-epsegben-el",
       "url": "/kozelet/2026-12-06-meglettek-a-borzsonyben-eltunt-fiatalok-vasarnap-delelott-epsegben-el/",
@@ -4425,38 +4455,7 @@
         "pos": "center",
         "alt": "Dr. Muryango Dauphin, a Burundian orthopedic surgeon, left, and U.S. Army Maj. Christopher Wallace, an orthopedic surgeon (61M) assigned to the 30th Medical Brigade, perform a surgery during the medic"
       }
-    },
-    {
-      "id": "ca3fbfbe-dbf3-50b1-aa63-6bc67042d42b",
-      "slug": "2026-11-19-a-vagta-ornagy-akirol-kevesebbet-tudunk-mint-hisszuk",
-      "url": "/kultura/2026-11-19-a-vagta-ornagy-akirol-kevesebbet-tudunk-mint-hisszuk/",
-      "title": "A vágta őrnagy, akiről kevesebbet tudunk, mint hisszük",
-      "lead": "Kevesen tudják, hogy a sportág első nemzetközi szupersztárja nehéz sorsú kispesti gyerekként kezdte pályáját, hogy aztán a futballtörténelem egyik legfényesebb karrierjét építse fel. Puskás Ferenc élete nemcsak gólok sorozata, hanem a huszadik század viharainak és a túlélésnek a krónikája is.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T09:33:35+01:00",
-      "published_at": "2026-11-19T09:33:35+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "Puskás Ferenc",
-        "Aranycsapat",
-        "Real Madrid",
-        "Honvéd",
-        "labdarúgás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ferenc_Puskas_player_licence.jpg/1280px-Ferenc_Puskas_player_licence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 751,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Puskas's Real Madrid player licence"
-      }
     }
   ],
-  "updated_at": "2026-12-06T11:45:27+01:00"
+  "updated_at": "2026-12-06T12:38:12+01:00"
 }
