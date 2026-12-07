@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "1f65e237-6414-56d0-99f2-191e2636ce3e",
+      "slug": "2026-12-08-adventi-naptar-helyett-millios-kotegekkel-porog-a-hazai-kozelet",
+      "url": "/kozelet/2026-12-08-adventi-naptar-helyett-millios-kotegekkel-porog-a-hazai-kozelet/",
+      "title": "Adventi naptár helyett milliós kötegekkel pörög a hazai közélet",
+      "lead": "A Borkai-jachtozás óta nem látott mértékű botrányról és tízmilliós pénzkötegekről beszélgettek a Telex.hu stúdiójában a szakértők. A választások közeledtével egyre élesebb online csatákra számíthatunk a pártok között.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T00:33:03+01:00",
+      "published_at": "2026-12-08T00:33:03+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Telex",
+        "közélet",
+        "kommunikáció",
+        "választások",
+        "botrány"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Eurovision_Song_Contest_1980_-_Telex.jpg/1280px-Eurovision_Song_Contest_1980_-_Telex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 796,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Deelnemers Eurovisie Song Festival in Den Haag ; Telex (Belgie)\nDatum : 22 april 1980\nLocatie : België, Den Ha"
+      }
+    },
+    {
       "id": "3db76776-753e-5b88-b1db-093a678fe914",
       "slug": "2026-12-08-az-eromu-halala-utan-drasztikusan-megvagtak-halmajugra-szocialis-tamo",
       "url": "/kozelet/2026-12-08-az-eromu-halala-utan-drasztikusan-megvagtak-halmajugra-szocialis-tamo/",
@@ -4427,37 +4457,7 @@
         "pos": "center",
         "alt": "Budapest, Dózsa György út, Nemzeti Adó- és Vámhivatal székház"
       }
-    },
-    {
-      "id": "defc45f2-b4fb-5f8f-95d9-350f19a36691",
-      "slug": "2026-11-19-hamuval-teritettek-be-az-eu-egeszsegugyi-biztosat-egy-konferencian",
-      "url": "/kozelet/2026-11-19-hamuval-teritettek-be-az-eu-egeszsegugyi-biztosat-egy-konferencian/",
-      "title": "Hamuval terítették be az EU egészségügyi biztosát egy konferencián",
-      "lead": "Aktivisták közelítették meg és szórták le hamuval Várhelyi Olivér egészségügyi biztost egy rákkutatási konferencián. Az akcióval a növényvédőszerek szabályozását enyhítő uniós javaslat ellen tiltakoztak.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T18:49:07+01:00",
-      "published_at": "2026-11-19T18:49:07+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.08,
-      "tags": [
-        "Várhelyi Olivér",
-        "Európai Bizottság",
-        "tüntetés",
-        "egészségügy",
-        "növényvédőszerek"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/P060002-42133_%28cropped%29.jpg/1280px-P060002-42133_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1517,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Olivér Várhelyi"
-      }
     }
   ],
-  "updated_at": "2026-12-08T00:07:43+01:00"
+  "updated_at": "2026-12-08T00:33:04+01:00"
 }
