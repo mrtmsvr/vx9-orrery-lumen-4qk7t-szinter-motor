@@ -1,7 +1,132 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T20:45:14+01:00",
+  "updated_at": "2026-12-07T23:12:20+01:00",
   "articles": [
+    {
+      "id": "ccc82237-b890-5445-aea0-c2bf45848983",
+      "slug": "2026-12-07-kover-madach-ertelmezesetol-a-bortonebresztoig-jutott-a-borizu-hang",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "Borízű Hang",
+        "444.hu",
+        "közélet",
+        "podcast",
+        "Kövér László"
+      ],
+      "title": "Kövér Madách-értelmezésétől a börtönébresztőig jutott a Borízű Hang",
+      "subtitle": null,
+      "lead": "A hűvös időjárástól Winkler Róbert birkáján át egészen Kövér László szavaiig számtalan témát érintett a Borízű LIVE 297. adása. A 444.hu műsorában a közélet visszásságai mellett a gasztronómia és a mindennapok abszurd hírei is terítékre kerültek.",
+      "key_points": [
+        "Uj Péter, Péter és Márton humoros, kötetlen beszélgetést folytatott a közélet legfurcsább híreiről.",
+        "A gasztronómiai témák mellett a hajnali ébresztőkről és börtönhelyzetekről is szó esett.",
+        "A műsorban kielemezték Kövér László szavait és a hazai gazdasági helyzetet."
+      ],
+      "content": "A 444.hu műsorában Uj Péter, Péter és Márton legújabb adásában a mindennapok legfurcsább hírei mellett a hazai közélet abszurd pillanatai is terítékre kerültek. A könnyednek tűnő, mégis éles kritikát megfogalmazó beszélgetésben a hideg időjárás és Winkler Róbert birkája mellett olyan különleges témák is szerepet kaptak, mint a jeti-vásárlási lehetőségek vagy a hallgatók által felvetett kérdések.\n\nA gasztronómia terén a szereplők megvitatták a lángos és a hagyományos magyar smash burger koncepcióját, valamint a bribacsakommunikáció sajátosságait. Ezzel párhuzamosan a komolyabb közéleti témák sem maradtak el: szó esett a hajnali ébresztőkről a börtönökben és a kórházakban, a magyar bírók viselkedéséről, valamint a vádlottak szemüvegesítésében segédkező jó ügyvédekről.\n\nA műsorban Uj Péter említést tett arról, hogy elengedte Orbán Viktort, miközben részletesen kielemezték Kövér László szavait és Madách-értelmezését. Ezenfelül Lázár János és a Tiborcz–Lázár-hálózatok működését, valamint a visszaszerezhető összegeket is boncolgatták a külföldi és hazai gazdasági helyzet áttekintése mellett.",
+      "content_format": "markdown",
+      "body": [
+        "A 444.hu műsorában Uj Péter, Péter és Márton legújabb adásában a mindennapok legfurcsább hírei mellett a hazai közélet abszurd pillanatai is terítékre kerültek. A könnyednek tűnő, mégis éles kritikát megfogalmazó beszélgetésben a hideg időjárás és Winkler Róbert birkája mellett olyan különleges témák is szerepet kaptak, mint a jeti-vásárlási lehetőségek vagy a hallgatók által felvetett kérdések.",
+        "A gasztronómia terén a szereplők megvitatták a lángos és a hagyományos magyar smash burger koncepcióját, valamint a bribacsakommunikáció sajátosságait. Ezzel párhuzamosan a komolyabb közéleti témák sem maradtak el: szó esett a hajnali ébresztőkről a börtönökben és a kórházakban, a magyar bírók viselkedéséről, valamint a vádlottak szemüvegesítésében segédkező jó ügyvédekről.",
+        "A műsorban Uj Péter említést tett arról, hogy elengedte Orbán Viktort, miközben részletesen kielemezték Kövér László szavait és Madách-értelmezését. Ezenfelül Lázár János és a Tiborcz–Lázár-hálózatok működését, valamint a visszaszerezhető összegeket is boncolgatták a külföldi és hazai gazdasági helyzet áttekintése mellett."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 1,
+      "word_count": 186,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d65fd6d3ef.jpg",
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/vid-d65fd6d3ef.jpg",
+        "kind": "photo",
+        "alt": "Lángos bribacsával, nemezelés Kövér Lászlóval | Borízű LIVE #297",
+        "credit": "A videó előnézeti képe – 444.hu (YouTube)",
+        "license": "a csatorna tulajdona, a beágyazott videó előnézete",
+        "source_url": "https://www.youtube.com/watch?v=TfW7-lyZwRo",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=TfW7-lyZwRo",
+          "title": "Lángos bribacsával, nemezelés Kövér Lászlóval | Borízű LIVE #297",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-07T23:10:45+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-07T23:12:20+01:00"
+      },
+      "hot_score": 5,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://www.youtube.com/watch?v=TfW7-lyZwRo"
+        ]
+      },
+      "date": "2026-12-07",
+      "date_label": "december 7.",
+      "url": "/kozelet/2026-12-07-kover-madach-ertelmezesetol-a-bortonebresztoig-jutott-a-borizu-hang/",
+      "seo": {
+        "meta_title": "Kövér Madách-értelmezésétől a börtönébresztőig jutott a Borí",
+        "meta_description": "A hűvös időjárástól Winkler Róbert birkáján át egészen Kövér László szavaiig számtalan témát érintett a Borízű LIVE 297. adása. A 444.hu műsorában a közélet vis",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-07-kover-madach-ertelmezesetol-a-bortonebresztoig-jutott-a-borizu-hang/",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d65fd6d3ef.jpg",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [
+        "bf58e866-d150-51f9-b60a-846749e6f519",
+        "312c9e0d-0771-5adb-8997-1deccaf29a81",
+        "3162d148-7170-5d85-8533-f4f4f1838b85"
+      ],
+      "see_also": [
+        {
+          "title": "Új Péter könyvével és a hazai egészségüggyel jön a Borízű hang",
+          "url": "/kultura/2026-11-30-uj-peter-konyvevel-es-a-hazai-egeszseguggyel-jon-a-borizu-hang/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Mennyit ülnének Orbánért? A Borízű hang adása terítékre tette a NER-es cégek sorsát",
+          "url": "/kozelet/2026-11-02-mennyit-ulnenek-orbanert-a-borizu-hang-adasa-teritekre-tette-a-ner-es/",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Bengáli tigrisekkel felelt Kövér László a tiszások ünnepére",
+          "url": "/kozelet/2026-10-26-bengali-tigrisekkel-felelt-kover-laszlo-a-tiszasok-unnepere/",
+          "date": "2026-10-26"
+        }
+      ],
+      "thread_id": "312c9e0d-0771-5adb-8997-1deccaf29a81",
+      "dedupe_hash": "66917d4f65bb25171b60504ab3418065d90959f99af90fc025f24b611afad2d6",
+      "pipeline_run_id": "47926449713",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-07T23:12:20+01:00",
+      "updated_at": "2026-12-07T23:12:20+01:00",
+      "published_at": "2026-12-07T23:12:20+01:00",
+      "expires_at": null,
+      "video": {
+        "id": "TfW7-lyZwRo",
+        "title": "Lángos bribacsával, nemezelés Kövér Lászlóval | Borízű LIVE #297",
+        "channel": "444.hu",
+        "minutes": 61
+      }
+    },
     {
       "id": "f712510f-5a08-552d-808c-b2254fc2b95e",
       "slug": "2026-12-07-horvatorszagba-szol-a-hivatalos-utja-kimentette-magat-balog-zoltan-a",
@@ -77762,129 +77887,6 @@
       "created_at": "2026-10-24T08:44:45+02:00",
       "updated_at": "2026-10-24T08:44:45+02:00",
       "published_at": "2026-10-24T08:44:45+02:00",
-      "expires_at": null
-    },
-    {
-      "id": "5c6c3f12-3033-5ea9-b714-8294c12ca0de",
-      "slug": "2026-10-24-tulelesi-tippek-az-oraatallitashoz",
-      "status": "published",
-      "category": "eletmod",
-      "subcategory": "olvasnivalo",
-      "tags": [
-        "Óraátállítás (téli időszámítás)",
-        "óraátállítás",
-        "alvásritmus",
-        "cirkadián ritmus",
-        "zeitgeber",
-        "egészség"
-      ],
-      "title": "Túlélési tippek az óraátállításhoz",
-      "subtitle": null,
-      "lead": "Az évi kétszeri óraátállítás alaposan felboríthatja a belső ritmusunkat, mivel a szervezetünk nehezen alkalmazkodik a hirtelen időbeli ugrásokhoz. Ebből a cikkből megtudhatja, hogyan készítheti fel tudományos alapon a biológiai óráját a váltásra.",
-      "key_points": [
-        "A Föld lakosságának közel egynegyedét érinti a nyári időszámítás rendszere.",
-        "A belső óra számára a legerősebb külső szinkronizáló jel, a zeitgeber a fényhatás.",
-        "A kanadai közegészségügyi folyóiratban megjelent tanulmány is a biológiai ritmusok védelmének fontosságát hangsúlyozza."
-      ],
-      "content": "## Miért ráz meg minket egyetlen óra is?\n\nA modern társadalmakban az óraátállítás szinte észrevétlenül olvad bele az évszakok váltakozásába, biológiai szinten azonban komoly kihívást jelent. A nyári időszámítás – angol nevén daylight saving time, vagyis DST – során a helyi időt tavasszal egy órával előre állítják, majd ősszel a standard időhöz képest vissza. Ez a rendszer a Föld népességének közelítőleg a negyedét érinti. Bár eredetileg energiamegtakarítási célból javasolták a napfényes órák jobb kihasználása érdekében, a tudományos életben folyamatos viták övezik. Az ellenzők rámutatnak, hogy a biológiai óra és az alvási ciklusok megzavarása károsan hathat az emberi egészségre. Egy 2024-ben a Canadian Journal of Public Health szaklapban megjelent tanulmány is elemzi az évi kétszeri időváltozás alvásra és cirkadián ritmusokra gyakorolt hatásait, kiemelve a lakosság jólétének védelmét.\n\n## Hogyan igazodik a szervezet a nap járásához?\n\nAz emberi test nem a faliórához, hanem a természethez igazodik. A biológiai óránk szinkronizálásában kulcsszerepet játszanak azok a külső ingerek, amelyeket a német kronobiológia úttörője, Jürgen Aschoff nyomán zeitgebernek, azaz időadónak nevezünk. A legerősebb zeitgeber minden élőlény, így az ember számára is a fényhatás. A fény mellett a hangok, a hőmérséklet, a társas interakciók, a hormonális hatások és a táplálkozási minták szintén jelzéseket küldenek a belső óránknak. Míg a mezőgazdasági társadalmak életritmusa szorosan követte a nap járását, az iparosodás és a városodás során ez az összhang megbomlott. Ezzel szemben a mai merev időzónák és az óraátállítások arra kényszerítik a szervezetünket, hogy mesterségesen ugorjon egy órát.\n\n## Gyakorlati lépések az alvási ritmus megőrzésére\n\nA kutatási eredmények és a szakmai szervezetek állásfoglalásai arra hívják fel a figyelmet, hogy érdemes tudatosan kezelni az átállás napjait. Mivel a fény a legfőbb zeitgeber, a reggeli és esti fényviszonyok tudatos megváltoztatása segíthet a szervezetnek az alkalmazkodásban. A kanadai alváskutatók és kronobiológusok által is támogatott szemlélet szerint a biológiai ritmusunk stabilizálása érdekében érdemes az alvási higiéniára fókuszálni.\n\n- Fényhatás szabályozása: Ébredés után törekedjünk a természetes fényre, este pedig csökkentsük a képernyők kék fényét, amely késleltetheti a melatonin termelődését.\n\n- Fokozatos eltolódás: Az átállás előtti napokban érdemes tizenöt-húsz perccel korábban vagy később feküdni, igazodva a közelgő óraforgatáshoz.\n\n- Rendszeres étkezési minták: Mivel az evés maga is zeitgeberként hat a belső órára, az étkezések időpontjának állandósága segíti a ritmus megőrzését.\n\n## A történelem és a jövő nyitott kérdései\n\nAz óraátállítás története évszázadokra nyúlik vissza. Bár a nyári időszámítás ötletét gyakran Benjamin Franklinnak tulajdonítják egy 1784-es szatirikus írása miatt, ő valójában csak a világítás költségeinek csökkentése érdekében buzdította korai kelésre az embereket. A modern kori óraátállítást először George Vernon Hudson új-zélandi rovarszakértő javasolta 1895-ben, akinek kétórás átállítási terve a wellingtoni társasághoz futott be. A ma ismert európai rendszert az első világháború alatt, 1916-ban vezették be először a Német Császárság és az Osztrák-Magyar Monarchia területén. Az Európai Unió 1996-ban egységesítette a szabályokat, Magyarországon pedig ekkor vált szokássá, hogy október utolsó vasárnapján ér véget a nyári időszámítás. Az Európai Bizottság 2018-ban javaslatot tett az óraátállítás eltörlésére, ám a döntést a tagállamoknak nehéz volt meghozni, a határidők tolódtak, majd a Covid-19 pandémia és az ukrajnai háború miatt a téma háttérbe szorult. Jelenleg a tudományos közösség egy része – köztük kanadai és nemzetközi alváskutató egyesületek – a permanens standard idő mellett foglal állást, de a kérdés végleges rendezése még várat magára.",
-      "content_format": "markdown",
-      "body": [
-        "## Miért ráz meg minket egyetlen óra is?",
-        "A modern társadalmakban az óraátállítás szinte észrevétlenül olvad bele az évszakok váltakozásába, biológiai szinten azonban komoly kihívást jelent. A nyári időszámítás – angol nevén daylight saving time, vagyis DST – során a helyi időt tavasszal egy órával előre állítják, majd ősszel a standard időhöz képest vissza. Ez a rendszer a Föld népességének közelítőleg a negyedét érinti. Bár eredetileg energiamegtakarítási célból javasolták a napfényes órák jobb kihasználása érdekében, a tudományos életben folyamatos viták övezik. Az ellenzők rámutatnak, hogy a biológiai óra és az alvási ciklusok megzavarása károsan hathat az emberi egészségre. Egy 2024-ben a Canadian Journal of Public Health szaklapban megjelent tanulmány is elemzi az évi kétszeri időváltozás alvásra és cirkadián ritmusokra gyakorolt hatásait, kiemelve a lakosság jólétének védelmét.",
-        "## Hogyan igazodik a szervezet a nap járásához?",
-        "Az emberi test nem a faliórához, hanem a természethez igazodik. A biológiai óránk szinkronizálásában kulcsszerepet játszanak azok a külső ingerek, amelyeket a német kronobiológia úttörője, Jürgen Aschoff nyomán zeitgebernek, azaz időadónak nevezünk. A legerősebb zeitgeber minden élőlény, így az ember számára is a fényhatás. A fény mellett a hangok, a hőmérséklet, a társas interakciók, a hormonális hatások és a táplálkozási minták szintén jelzéseket küldenek a belső óránknak. Míg a mezőgazdasági társadalmak életritmusa szorosan követte a nap járását, az iparosodás és a városodás során ez az összhang megbomlott. Ezzel szemben a mai merev időzónák és az óraátállítások arra kényszerítik a szervezetünket, hogy mesterségesen ugorjon egy órát.",
-        "## Gyakorlati lépések az alvási ritmus megőrzésére",
-        "A kutatási eredmények és a szakmai szervezetek állásfoglalásai arra hívják fel a figyelmet, hogy érdemes tudatosan kezelni az átállás napjait. Mivel a fény a legfőbb zeitgeber, a reggeli és esti fényviszonyok tudatos megváltoztatása segíthet a szervezetnek az alkalmazkodásban. A kanadai alváskutatók és kronobiológusok által is támogatott szemlélet szerint a biológiai ritmusunk stabilizálása érdekében érdemes az alvási higiéniára fókuszálni.",
-        "- Fényhatás szabályozása: Ébredés után törekedjünk a természetes fényre, este pedig csökkentsük a képernyők kék fényét, amely késleltetheti a melatonin termelődését.",
-        "- Fokozatos eltolódás: Az átállás előtti napokban érdemes tizenöt-húsz perccel korábban vagy később feküdni, igazodva a közelgő óraforgatáshoz.",
-        "- Rendszeres étkezési minták: Mivel az evés maga is zeitgeberként hat a belső órára, az étkezések időpontjának állandósága segíti a ritmus megőrzését.",
-        "## A történelem és a jövő nyitott kérdései",
-        "Az óraátállítás története évszázadokra nyúlik vissza. Bár a nyári időszámítás ötletét gyakran Benjamin Franklinnak tulajdonítják egy 1784-es szatirikus írása miatt, ő valójában csak a világítás költségeinek csökkentése érdekében buzdította korai kelésre az embereket. A modern kori óraátállítást először George Vernon Hudson új-zélandi rovarszakértő javasolta 1895-ben, akinek kétórás átállítási terve a wellingtoni társasághoz futott be. A ma ismert európai rendszert az első világháború alatt, 1916-ban vezették be először a Német Császárság és az Osztrák-Magyar Monarchia területén. Az Európai Unió 1996-ban egységesítette a szabályokat, Magyarországon pedig ekkor vált szokássá, hogy október utolsó vasárnapján ér véget a nyári időszámítás. Az Európai Bizottság 2018-ban javaslatot tett az óraátállítás eltörlésére, ám a döntést a tagállamoknak nehéz volt meghozni, a határidők tolódtak, majd a Covid-19 pandémia és az ukrajnai háború miatt a téma háttérbe szorult. Jelenleg a tudományos közösség egy része – köztük kanadai és nemzetközi alváskutató egyesületek – a permanens standard idő mellett foglal állást, de a kérdés végleges rendezése még várat magára."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 3,
-      "word_count": 562,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/London_Big_Ben_Inner_Clock_Face_1070925-PSD.jpg/1280px-London_Big_Ben_Inner_Clock_Face_1070925-PSD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1161,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "The clock-face of Big Ben (Elizabeth Tower) as it looked in 2009 before being renovated and restored.[1] The clock-face framework has since been restored to its original color of Prussian blue, and th",
-        "credit": "Ermell / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:London_Big_Ben_Inner_Clock_Face_1070925-PSD.jpg",
-        "unverified": true
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://doi.org/10.17269/s41997-024-00870-0",
-          "title": "The practice of Daylight Saving Time in Canada: Its suitability with respect to sleep and circadian rhythms",
-          "publisher": "Canadian Journal of Public Health, 2024",
-          "license": null,
-          "accessed_at": "2026-10-24T07:48:35+02:00"
-        },
-        {
-          "url": "https://hu.wikipedia.org/wiki/Ny%C3%A1ri_id%C5%91sz%C3%A1m%C3%ADt%C3%A1s",
-          "title": "Nyári időszámítás",
-          "publisher": "Wikipédia (hu)",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-24T07:48:35+02:00"
-        },
-        {
-          "url": "https://hu.wikipedia.org/wiki/Zeitgeber",
-          "title": "Zeitgeber",
-          "publisher": "Wikipédia (hu)",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-24T07:48:35+02:00"
-        }
-      ],
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "offtopic-v2-science",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-10-24T08:25:24+02:00"
-      },
-      "hot_score": 0,
-      "offtopic": true,
-      "science_based": true,
-      "category_meta": {
-        "source_links": [
-          "https://doi.org/10.17269/s41997-024-00870-0",
-          "https://hu.wikipedia.org/wiki/Ny%C3%A1ri_id%C5%91sz%C3%A1m%C3%ADt%C3%A1s",
-          "https://hu.wikipedia.org/wiki/Zeitgeber"
-        ],
-        "offtopic_id": "oraatallitas-osz-oraatallitas-alvas-tippek-2026"
-      },
-      "date": "2026-10-24",
-      "date_label": "október 24.",
-      "url": "/eletmod/2026-10-24-tulelesi-tippek-az-oraatallitashoz/",
-      "seo": {
-        "meta_title": "Túlélési tippek az óraátállításhoz",
-        "meta_description": "Az évi kétszeri óraátállítás alaposan felboríthatja a belső ritmusunkat, mivel a szervezetünk nehezen alkalmazkodik a hirtelen időbeli ugrásokhoz. Ebből a cikkb",
-        "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2026-10-24-tulelesi-tippek-az-oraatallitashoz/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/London_Big_Ben_Inner_Clock_Face_1070925-PSD.jpg/1280px-London_Big_Ben_Inner_Clock_Face_1070925-PSD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "Article"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "dedupe_hash": "71d954998b16ca6819e50c66a34c1430cce4f6dbb9a6434ed8f19741d8ab3578",
-      "pipeline_run_id": "40067633176",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-24T08:25:24+02:00",
-      "updated_at": "2026-10-24T09:29:20+00:00",
-      "published_at": "2026-10-24T08:25:24+02:00",
       "expires_at": null
     }
   ]

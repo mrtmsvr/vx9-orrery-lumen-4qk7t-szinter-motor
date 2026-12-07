@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ccc82237-b890-5445-aea0-c2bf45848983",
+      "slug": "2026-12-07-kover-madach-ertelmezesetol-a-bortonebresztoig-jutott-a-borizu-hang",
+      "url": "/kozelet/2026-12-07-kover-madach-ertelmezesetol-a-bortonebresztoig-jutott-a-borizu-hang/",
+      "title": "Kövér Madách-értelmezésétől a börtönébresztőig jutott a Borízű Hang",
+      "lead": "A hűvös időjárástól Winkler Róbert birkáján át egészen Kövér László szavaiig számtalan témát érintett a Borízű LIVE 297. adása. A 444.hu műsorában a közélet visszásságai mellett a gasztronómia és a mindennapok abszurd hírei is terítékre kerültek.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_label": "december 7.",
+      "created_at": "2026-12-07T23:12:20+01:00",
+      "published_at": "2026-12-07T23:12:20+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Borízű Hang",
+        "444.hu",
+        "közélet",
+        "podcast",
+        "Kövér László"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d65fd6d3ef.jpg",
+        "kind": "photo",
+        "alt": "Lángos bribacsával, nemezelés Kövér Lászlóval | Borízű LIVE #297",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "f712510f-5a08-552d-808c-b2254fc2b95e",
       "slug": "2026-12-07-horvatorszagba-szol-a-hivatalos-utja-kimentette-magat-balog-zoltan-a",
       "url": "/kozelet/2026-12-07-horvatorszagba-szol-a-hivatalos-utja-kimentette-magat-balog-zoltan-a/",
@@ -4426,37 +4456,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "4dba3f19-2c2c-5e74-926f-7ff6769889e9",
-      "slug": "2026-11-19-szazeves-jeg-a-varosligetben-penteken-nyit-a-mujeg",
-      "url": "/kultura/2026-11-19-szazeves-jeg-a-varosligetben-penteken-nyit-a-mujeg/",
-      "title": "Százéves jég a Városligetben: pénteken nyit a Műjég",
-      "lead": "Péntek reggel kilenckor elrajtol a jubileumi korcsolyaszezon a Városligeti Műjégpályán, ahol a műjégkészítés centenáriumát ünneplik. A létesítmény a technikai nehézségek ellenére ismét készen áll a közönség fogadására.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T17:04:51+01:00",
-      "published_at": "2026-11-19T17:04:51+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.59,
-      "tags": [
-        "Városliget",
-        "műjégpálya",
-        "Budapest",
-        "tél",
-        "korcsolyázás"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/M%C5%B1jegpalyabp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 804,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Ice Rink Budapest, aerial photography"
-      }
     }
   ],
-  "updated_at": "2026-12-07T20:55:29+01:00"
+  "updated_at": "2026-12-07T23:12:22+01:00"
 }
