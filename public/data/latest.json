@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "f712510f-5a08-552d-808c-b2254fc2b95e",
+      "slug": "2026-12-07-horvatorszagba-szol-a-hivatalos-utja-kimentette-magat-balog-zoltan-a",
+      "url": "/kozelet/2026-12-07-horvatorszagba-szol-a-hivatalos-utja-kimentette-magat-balog-zoltan-a/",
+      "title": "Horvátországba szól a hivatalos útja: kimentette magát Balog Zoltán a bizottság elől",
+      "lead": "Balog Zoltán református püspök és volt emberi erőforrásokért felelős miniszter külföldi püspöki kötelezettségére hivatkozva kimentését kérte a kegyelmi ügyet feltáró vizsgálóbizottság pénteki meghallgatásáról. Az MTI-hez eljuttatott hétfői levelében jelezte, hogy egy új időpontban a testület rendelkezésére áll.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_label": "december 7.",
+      "created_at": "2026-12-07T20:45:14+01:00",
+      "published_at": "2026-12-07T20:45:14+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Balog Zoltán",
+        "kegyelmi ügy",
+        "vizsgálóbizottság",
+        "református egyház",
+        "Bicskei gyermekotthon"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Balog_Zolt%C3%A1n_2019.jpg/1280px-Balog_Zolt%C3%A1n_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1294,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Zoltán Balog. Taken on the 5th of December, 2019. Párbeszéd vagy monológ. Az Európai Unió jövője? Petőfi Irodalmi Múzeum, Budapest."
+      }
+    },
+    {
       "id": "bda38e49-cd58-550a-b4f4-dc825d5d2391",
       "slug": "2026-12-07-a-pentagon-kisopri-a-barati-tuz-kifejezest-a-sajat-gepuk-lelovese-uta",
       "url": "/vilag/2026-12-07-a-pentagon-kisopri-a-barati-tuz-kifejezest-a-sajat-gepuk-lelovese-uta/",
@@ -4426,37 +4456,7 @@
         "pos": "center",
         "alt": "Ice Rink Budapest, aerial photography"
       }
-    },
-    {
-      "id": "c96808ab-9c30-583b-8e69-f177a4a60120",
-      "slug": "2026-11-19-megvan-brusszel-aldasa-lehivhato-a-2000-milliardos-magyar-vedelmi-hit",
-      "url": "/kozelet/2026-11-19-megvan-brusszel-aldasa-lehivhato-a-2000-milliardos-magyar-vedelmi-hit/",
-      "title": "Megvan Brüsszel áldása: lehívható a 2000 milliárdos magyar védelmi hitel",
-      "lead": "Az Európai Unió Tanácsa jóváhagyta Magyarország felülvizsgált védelmi beruházási tervét, amellyel megnyílt a lehetőség az 5,4 milliárd eurós, mintegy 2000 milliárd forintos SAFE-hitel lehívására. A döntés az utolsó feltétele volt a források elérésének, bár a tényleges pénzmozgáshoz még a hitelszerződés aláírása szükséges.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T15:35:46+01:00",
-      "published_at": "2026-11-19T15:35:46+01:00",
-      "reading_time_min": 3,
-      "hot_score": 11.41,
-      "tags": [
-        "EU",
-        "védelmi ipar",
-        "hitel",
-        "Magyarország",
-        "költségvetés"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/European_Council_%2838185339475%29.jpg/1280px-European_Council_%2838185339475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Photo: Tauno Tõhk (EU2017EE)"
-      }
     }
   ],
-  "updated_at": "2026-12-07T12:51:50+01:00"
+  "updated_at": "2026-12-07T20:45:15+01:00"
 }
