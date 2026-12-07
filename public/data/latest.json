@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "3db76776-753e-5b88-b1db-093a678fe914",
+      "slug": "2026-12-08-az-eromu-halala-utan-drasztikusan-megvagtak-halmajugra-szocialis-tamo",
+      "url": "/kozelet/2026-12-08-az-eromu-halala-utan-drasztikusan-megvagtak-halmajugra-szocialis-tamo/",
+      "title": "Az erőmű halála után drasztikusan megvágták Halmajugra szociális támogatásait",
+      "lead": "Az évtizedek óta milliárdos iparűzési adóból gazdálkodó, Mátra alatti Halmajugra a Mátrai Erőmű leállása miatt a szociális hálója drasztikus leépítésére kényszerült. A település polgármestere a Partizán riportjában beszélt a helyi integrációs kihívásokról és a kiszámíthatatlan uniós forrásokról.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T00:07:40+01:00",
+      "published_at": "2026-12-08T00:07:40+01:00",
+      "reading_time_min": 3,
+      "hot_score": 5,
+      "tags": [
+        "Halmajugra",
+        "Mátrai Erőmű",
+        "szociális támogatás",
+        "integráció",
+        "Partizán"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-bd81549102.jpg",
+        "kind": "photo",
+        "alt": "Munkát adott a Fidesz a romáknak? Mi is ugyanolyan lakosok vagyunk | Riport Halmajugrán",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "9bf16db0-5ad1-5a69-ad7d-c20512332b4f",
       "slug": "2026-12-07-puzserek-szerint-orban-viktornak-nem-a-patriarchatus-hanem-a-hatalom",
       "url": "/kultura/2026-12-07-puzserek-szerint-orban-viktornak-nem-a-patriarchatus-hanem-a-hatalom/",
@@ -4427,36 +4457,7 @@
         "pos": "top",
         "alt": "Olivér Várhelyi"
       }
-    },
-    {
-      "id": "360c4a30-c7db-570b-b344-dc7a6294abf2",
-      "slug": "2026-11-19-huszonnegy-eves-peceli-fenyo-disziti-majd-az-orszaghazat",
-      "url": "/kozelet/2026-11-19-huszonnegy-eves-peceli-fenyo-disziti-majd-az-orszaghazat/",
-      "title": "Huszonnégy éves péceli fenyő díszíti majd az Országházat",
-      "lead": "Pécelről érkezik idén az ország karácsonyfája, amelyet a hagyományoknak megfelelően a budapesti Kossuth téren állítanak majd fel. A Parlament sajtóirodájának tájékoztatása szerint egy huszonnégy éves jegenyefenyő nyerte el a címet az ország minden tájáról beérkező felajánlások közül.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T18:45:14+01:00",
-      "published_at": "2026-11-19T18:45:14+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.75,
-      "tags": [
-        "karácsonyfa",
-        "Pécel",
-        "Kossuth tér",
-        "Országgyűlés"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kossuth_square_Christimas_tree_2022_02.jpg/1280px-Kossuth_square_Christimas_tree_2022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Christmas tree at Kossuth square, Budapest (December 2022)"
-      }
     }
   ],
-  "updated_at": "2026-12-07T23:39:29+01:00"
+  "updated_at": "2026-12-08T00:07:43+01:00"
 }
