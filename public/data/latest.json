@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "e0d2b6eb-83e0-52f2-b8d2-4733fe5cacc1",
+      "slug": "2026-12-07-szazmilliardos-osztalek-es-parlamenti-vitak-kezdemenyezi-a-tavaszi-ko",
+      "url": "/kozelet/2026-12-07-szazmilliardos-osztalek-es-parlamenti-vitak-kezdemenyezi-a-tavaszi-ko/",
+      "title": "Százmilliárdos osztalék és parlamenti viták: kezdeményezi a tavaszi költségvetést a Ház",
+      "lead": "Rendkívüli parlamenti üléssel veszi kezdetét a hét, ahol a képviselők szavaznak a 2027-es központi költségvetés megalapozásáról és Pócs János fideszes országgyűlési képviselő mentelmi ügyéről, illetve kitiltásáról. Az üléssorozat komoly anyagi átrendezéseket, valamint a Gazdasági Versenyhivatal átalakítását is napirendre tűzi.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_label": "december 7.",
+      "created_at": "2026-12-07T07:11:53+01:00",
+      "published_at": "2026-12-07T07:11:53+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "parlament",
+        "költségvetés",
+        "Pócs János",
+        "Gazdasági Versenyhivatal",
+        "Magyar Péter"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hungarian_Parliament_Building_2023-9.jpg/1280px-Hungarian_Parliament_Building_2023-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 675,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Hungarian Parliament Building is the seat of the National Assembly of Hungary, a notable landmark of Hungary"
+      }
+    },
+    {
       "id": "bb4a117e-3cb0-5cd8-9e3d-bc16ae1c4987",
       "slug": "2026-12-06-a-gyermekotthonbol-az-alberletbe-a-nagykorusag-legnehezebb-napjai",
       "url": "/kozelet/2026-12-06-a-gyermekotthonbol-az-alberletbe-a-nagykorusag-legnehezebb-napjai/",
@@ -4424,37 +4454,7 @@
         "alt": "Magyar Péter segítségét kéri a PDSZ a botrányos oktatási költségvetés miatt",
         "cover": true
       }
-    },
-    {
-      "id": "25373e5c-80c1-5e4f-8e16-572254b1c2c3",
-      "slug": "2026-11-19-igy-benitott-meg-tiz-napra-egy-ai-eszkoz-az-europai-bizottsagot",
-      "url": "/tech/2026-11-19-igy-benitott-meg-tiz-napra-egy-ai-eszkoz-az-europai-bizottsagot/",
-      "title": "Így bénított meg tíz napra egy AI-eszköz az Európai Bizottságot",
-      "lead": "Nyilvánosan elérhető mesterséges intelligenciát bevetve hajtottak végre kibertámadást az Európai Bizottság ellen, amely tíz napon keresztül okozott zavarokat a brüsszeli intézmény rendszereiben. Az incidens során a belső HR-platformok és a fordítószolgáltatások is akadoztak, miközben a hatóságok még vizsgálják az esetleges adatszivárgást.",
-      "category": "tech",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T12:53:54+01:00",
-      "published_at": "2026-11-19T12:53:54+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.86,
-      "tags": [
-        "Európai Bizottság",
-        "kibertámadás",
-        "mesterséges intelligencia",
-        "kiberbiztonság",
-        "Brüsszel"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 670,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Belgium - Brussels - Schuman - Berlaymont - Seat of the European Commission"
-      }
     }
   ],
-  "updated_at": "2026-12-07T00:16:48+01:00"
+  "updated_at": "2026-12-07T07:11:55+01:00"
 }
