@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "9bf16db0-5ad1-5a69-ad7d-c20512332b4f",
+      "slug": "2026-12-07-puzserek-szerint-orban-viktornak-nem-a-patriarchatus-hanem-a-hatalom",
+      "url": "/kultura/2026-12-07-puzserek-szerint-orban-viktornak-nem-a-patriarchatus-hanem-a-hatalom/",
+      "title": "Puzsérék szerint Orbán Viktornak nem a patriarchátus, hanem a hatalom számít",
+      "lead": "Puzsér Róbert és Farkas Attila Márton a nők helyzetéről, a cenzúráról és a NER kulturális narratívájáról vitatkozott a Szélsőközép legutóbbi adásában. A beszélgetés során az iszlám világ struktúrái mellett a modern kori szimbolikus tiltakozások hatásait is elemezték.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_label": "december 7.",
+      "created_at": "2026-12-07T23:39:28+01:00",
+      "published_at": "2026-12-07T23:39:28+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Puzsér Róbert",
+        "Farkas Attila Márton",
+        "Szélsőközép",
+        "patriarchátus",
+        "kulturális antropológia"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Enough_with_the_intimidation%21_%28003%29_-_R%C3%B3bert_Puzs%C3%A9r_interview.jpg/1280px-Enough_with_the_intimidation%21_%28003%29_-_R%C3%B3bert_Puzs%C3%A9r_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Róbert Puzsér being interviewed at the Enough with the intimidation! protest"
+      }
+    },
+    {
       "id": "ccc82237-b890-5445-aea0-c2bf45848983",
       "slug": "2026-12-07-kover-madach-ertelmezesetol-a-bortonebresztoig-jutott-a-borizu-hang",
       "url": "/kozelet/2026-12-07-kover-madach-ertelmezesetol-a-bortonebresztoig-jutott-a-borizu-hang/",
@@ -4426,37 +4456,7 @@
         "pos": "top",
         "alt": "Christmas tree at Kossuth square, Budapest (December 2022)"
       }
-    },
-    {
-      "id": "4525ac25-f046-5b2d-9d13-63d3184a3ff5",
-      "slug": "2026-11-19-valodi-butorokbol-es-diszletekbol-elesztettek-ujja-a-macskafogo-vilag",
-      "url": "/kultura/2026-11-19-valodi-butorokbol-es-diszletekbol-elesztettek-ujja-a-macskafogo-vilag/",
-      "title": "Valódi bútorokból és díszletekből élesztették újjá a Macskafogó világát",
-      "lead": "Valódi bútorokból, egyedi kellékekből és kézműves megoldásokkal élesztették újjá a negyvenéves Macskafogó világát. A Partizán videójában a háttéruniverzum megalkotásának részleteibe is beavatják a nézőket.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T18:19:36+01:00",
-      "published_at": "2026-11-19T18:19:36+01:00",
-      "reading_time_min": 1,
-      "hot_score": 5,
-      "tags": [
-        "Macskafogó",
-        "Partizán",
-        "díszlet",
-        "kulturális ajánló",
-        "film"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-cbaafbe766.jpg",
-        "kind": "photo",
-        "alt": "Így kelt életre Mr. Teufel dolgozószobája | MACSKAFOGÓ 40",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-07T23:12:22+01:00"
+  "updated_at": "2026-12-07T23:39:29+01:00"
 }
