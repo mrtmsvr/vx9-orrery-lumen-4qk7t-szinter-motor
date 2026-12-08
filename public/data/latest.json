@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ec9ecdfd-8450-5c18-9c50-f19915d1a9f4",
+      "slug": "2026-12-08-mikor-lepnek-eletbe-az-uj-rollerszabalyok-es-milyen-felszereles-kell",
+      "url": "/eletmod/2026-12-08-mikor-lepnek-eletbe-az-uj-rollerszabalyok-es-milyen-felszereles-kell/",
+      "title": "Mikor lépnek életbe az új rollerszabályok, és milyen felszerelés kell?",
+      "lead": "Az új, motoros rollerekre vonatkozó KRESZ-szabályok január 1-jén lépnek hatályba, és kötelező védőfelszereléseket, valamint sebességkorlátozásokat írnak elő. A módosítás két teljesítménykategóriára bontja a járműveket, pontos korhatárhoz és közlekedési szabályokhoz kötve a használatukat.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T16:28:28+01:00",
+      "published_at": "2026-12-08T16:28:28+01:00",
+      "reading_time_min": 2,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "elektromos roller",
+        "KRESZ",
+        "közlekedésbiztonság",
+        "új rollerszabályok"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hualjnogi_elektryczne_blinkee_city_w_parku_miejskim_Kuronia_w_Sosnowcu%2C_dzielnica_Kazimierz.jpg/1280px-Hualjnogi_elektryczne_blinkee_city_w_parku_miejskim_Kuronia_w_Sosnowcu%2C_dzielnica_Kazimierz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 799,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Blinkee city electric scooters in the Kuronia city park in Sosnowiec, Kazimierz district"
+      }
+    },
+    {
       "id": "675fbcf6-9b6c-5f4b-b049-266645d08dcf",
       "slug": "2026-12-08-novak-katalin-felelt-a-gyermekvedelmi-bizottsag-elott",
       "url": "/kozelet/2026-12-08-novak-katalin-felelt-a-gyermekvedelmi-bizottsag-elott/",
@@ -4428,37 +4458,7 @@
         "pos": "center",
         "alt": "Child sitting on the floor next to her meal and homework. She is using a low cost Android OS based tablet computer. The image was taken at Ko Lanta Thailand."
       }
-    },
-    {
-      "id": "54dcf181-1fd1-56d7-a4ef-764c97b54c1e",
-      "slug": "2026-11-20-megvan-a-dontes-berlinben-igy-szall-be-europa-az-oroszorszaggal-zajlo",
-      "url": "/vilag/2026-11-20-megvan-a-dontes-berlinben-igy-szall-be-europa-az-oroszorszaggal-zajlo/",
-      "title": "Megvan a döntés Berlinben: így száll be Európa az Oroszországgal zajló békefolyamatba",
-      "lead": "Berlinben olyan döntés született, amelynek értelmében Európa is hivatalosan részt vesz majd az Oroszországgal a háború lezárásáról folytatott tárgyalásokon. A bejelentés hátterében az áll, hogy Ukrajna szorgalmazta a legaktívabban az európai jelenlétet minden egyeztetésen.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T08:06:26+01:00",
-      "published_at": "2026-11-20T08:06:26+01:00",
-      "reading_time_min": 3,
-      "hot_score": 9.83,
-      "tags": [
-        "Volodimir Zelenszkij",
-        "orosz-ukrán háború",
-        "békétárgyalás",
-        "Európai Unió",
-        "Németország"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Volodymyr_Zelenskyy_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1662,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "President of Ukraine Volodymyr Zelenskyy"
-      }
     }
   ],
-  "updated_at": "2026-12-08T15:22:42+01:00"
+  "updated_at": "2026-12-08T16:28:29+01:00"
 }

@@ -3127,7 +3127,7 @@
     {
       "id": "ec9ecdfd-8450-5c18-9c50-f19915d1a9f4",
       "slug": "2026-12-08-mikor-lepnek-eletbe-az-uj-rollerszabalyok-es-milyen-felszereles-kell",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -3300,9 +3300,9 @@
       "dedupe_hash": "3a8bafb0e46e95cc29cb9310f8f07215098f90046833b97406f513f11ead06d4",
       "pipeline_run_id": "48065536461",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-08T14:29:12+01:00",
-      "updated_at": "2026-12-08T14:29:12+01:00",
-      "published_at": null,
+      "created_at": "2026-12-08T16:28:28+01:00",
+      "updated_at": "2026-12-08T16:28:28+01:00",
+      "published_at": "2026-12-08T16:28:28+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-08T16:27:39+01:00",
@@ -3320,8 +3320,10 @@
         "lead": "Az új, motoros rollerekre vonatkozó KRESZ-szabályok január 1-jén lépnek hatályba, és kötelező védőfelszereléseket, valamint sebességkorlátozásokat írnak elő. A módosítás két teljesítménykategóriára bontja a járműveket, pontos korhatárhoz és közlekedési szabályokhoz kötve a használatukat.",
         "ctl_photo": false,
         "control_id": 10973,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "49e4604d-0cc4-574f-b7c7-5dd73fdf498b",
