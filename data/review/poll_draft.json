@@ -1,35 +1,35 @@
 {
-  "id": "70d7b79d08",
-  "date": "2026-12-06",
+  "id": "3ae6e2e9f2",
+  "date": "2026-12-08",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollerszabalyok/",
-  "article_title": "Bukósisak, robogótempó, zéró tolerancia: megjöttek a rollerszabályok",
+  "article_url": "/kozelet/2026-12-07-szazmilliardos-osztalek-es-parlamenti-vitak-kezdemenyezi-a-tavaszi-ko/",
+  "article_title": "Százmilliárdos osztalék és parlamenti viták: kezdeményezi a tavaszi költségvetést a Ház",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön támogatja a motoros rollerek kötelező bukósisakját?",
+      "question": "Ön szerint indokolt a tavaszi költségvetés soron kívüli tárgyalása a Parlamentben?",
       "options": [
-        "Igen, minden esetben kötelező lenne.",
-        "Nem, ez felesleges túlszabályozás.",
-        "Nem tudom / nincs véleményem."
+        "Igen, a gazdasági helyzet miatt szükséges",
+        "Nem, jobb lett volna halasztani",
+        "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Helyesnek tartja a rollerek sebességének korlátozását?",
+      "question": "Helyesli-e, hogy a képviselők szavaznak a mentelmi ügyekről a költségvetéssel egyszerre?",
       "options": [
-        "Igen, a gyalogosok védelme miatt.",
-        "Nem, a gyors közlekedést akadályozza.",
-        "Nem tudom / nincs véleményem."
+        "Igen, ez a normális parlamenti ügymenet része",
+        "Nem, külön kellene kezelni ezeket az ügyeket",
+        "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Megfelelőnek tartja a rollerek új kategóriákba sorolását?",
+      "question": "Mit tart most fontosabbnak a parlamenti vitákban?",
       "options": [
-        "Igen, átláthatóbbá teszi a közlekedést.",
-        "Nem, túl bonyolult a rendszer.",
-        "Nem tudom / nincs véleményem."
+        "A jövő évi költségvetés részleteinek tisztázását",
+        "A politikai felelősségválasztási ügyeket",
+        "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 10925
+  "msg_id": 10970
 }
