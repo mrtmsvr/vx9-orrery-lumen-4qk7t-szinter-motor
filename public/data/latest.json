@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "49e4604d-0cc4-574f-b7c7-5dd73fdf498b",
+      "slug": "2026-12-08-miert-dol-ossze-a-belso-orank-telen",
+      "url": "/eletmod/2026-12-08-miert-dol-ossze-a-belso-orank-telen/",
+      "title": "Miért dől össze a belső óránk télen?",
+      "lead": "Ahogy csökken a napfény mennyisége, sokan érezzük magunkat folyamatosan fáradtnak és lehangoltnak. A jelenség mögött nem pusztán a rossz kedv, hanem a cirkadián ritmusunk és a fény hiánya közötti finom biológiai egyensúly felborulása áll.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T16:54:36+01:00",
+      "published_at": "2026-12-08T16:54:36+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "Karácsony",
+        "alvás",
+        "cirkadián ritmus",
+        "téli fáradtság",
+        "kronobiológia",
+        "egészség"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_master_circadian_clock_in_the_human_brain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1696,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "The master circadian clock in the human brain. \nCircadian systems need to be considered in relation to three differing levels of organization of information and operation. First is the way in which th"
+      }
+    },
+    {
       "id": "ec9ecdfd-8450-5c18-9c50-f19915d1a9f4",
       "slug": "2026-12-08-mikor-lepnek-eletbe-az-uj-rollerszabalyok-es-milyen-felszereles-kell",
       "url": "/eletmod/2026-12-08-mikor-lepnek-eletbe-az-uj-rollerszabalyok-es-milyen-felszereles-kell/",
@@ -4427,38 +4459,7 @@
         "pos": "top",
         "alt": "Krisztina Baranyi, politician"
       }
-    },
-    {
-      "id": "28e62c3e-dee8-5d5b-9ac3-2e76caf7b9b4",
-      "slug": "2026-11-20-a-kepernyoido-uj-arca-amikor-a-kutyu-nem-art",
-      "url": "/eletmod/2026-11-20-a-kepernyoido-uj-arca-amikor-a-kutyu-nem-art/",
-      "title": "A képernyőidő új arca: amikor a kütyü nem árt",
-      "lead": "A magyar szülők mindennapos dilemmája a gyerekek kütyüzése, ám egy friss, nyolc éven át tartó kutatás szerint a képernyőidő önmagában nem ellenség. A vizsgálat eredményei rávilágítanak arra, hogy a tizenévesek kognitív feldolgozási képességei bizonyos esetekben kifejezetten javulhatnak a képernyő előtt töltött idő hatására.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T09:36:33+01:00",
-      "published_at": "2026-11-20T09:36:33+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "képernyőidő",
-        "kognitív tudomány",
-        "gyereknevelés",
-        "kutatás",
-        "egészség"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Child_using_a_low_cost_tablet_computer_in_Thailand.png/1280px-Child_using_a_low_cost_tablet_computer_in_Thailand.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 836,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Child sitting on the floor next to her meal and homework. She is using a low cost Android OS based tablet computer. The image was taken at Ko Lanta Thailand."
-      }
     }
   ],
-  "updated_at": "2026-12-08T16:28:29+01:00"
+  "updated_at": "2026-12-08T16:54:37+01:00"
 }

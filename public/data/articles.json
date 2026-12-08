@@ -1,7 +1,114 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T16:28:28+01:00",
+  "updated_at": "2026-12-08T16:54:36+01:00",
   "articles": [
+    {
+      "id": "49e4604d-0cc4-574f-b7c7-5dd73fdf498b",
+      "slug": "2026-12-08-miert-dol-ossze-a-belso-orank-telen",
+      "status": "published",
+      "category": "eletmod",
+      "subcategory": "olvasnivalo",
+      "tags": [
+        "Karácsony",
+        "alvás",
+        "cirkadián ritmus",
+        "téli fáradtság",
+        "kronobiológia",
+        "egészség"
+      ],
+      "title": "Miért dől össze a belső óránk télen?",
+      "subtitle": null,
+      "lead": "Ahogy csökken a napfény mennyisége, sokan érezzük magunkat folyamatosan fáradtnak és lehangoltnak. A jelenség mögött nem pusztán a rossz kedv, hanem a cirkadián ritmusunk és a fény hiánya közötti finom biológiai egyensúly felborulása áll.",
+      "key_points": [
+        "A cirkadián ritmus szakértők meghatározása szerint egy nagyjából 24 órás belső biológiai ciklus, amelyet a napfény szinkronizál.",
+        "A belső óra létezését már a 18. században is igazolták növényeken végzett sötétszobás kísérletekkel.",
+        "A fényérzékeny mechanizmusok ősi eredetűek, eredetileg a DNS védelmét szolgálták az UV-sugárzástól.",
+        "Télen a külső ingerek hiánya miatt a belső biológiai óra nehezebben igazodik a helyi időhöz."
+      ],
+      "content": "## Mi az a cirkadián ritmus, ami mindent irányít?\n\nA szakirodalmi leírások szerint a cirkadián ritmus egy olyan, nagyjából 24 órás ciklus, amely az élőlények biokémiai, fiziológiai folyamataiban és viselkedésében figyelhető meg. A „cirkadián” elnevezés Franz Halbergtől származik, és a latin circa (körül), valamint dies (nap) szavakból ered. Ez a belső biológiai óra teszi lehetővé, hogy alkalmazkodni tudjunk a környezeti körülmények szabályos váltakozásaihoz. A ritmust egy belső időmérő rendszer vezérli, amelyet külső, szinkronizáló stimulusok – úgynevezett zeitgeberek – segítenek. Ezek közül a legfontosabb a napfény, amely megmondja a szervezetünknek, hogy éppen hol tartunk a napban.\n\n## Hogyan jöttek rá a tudósok a belső óra létezésére?\n\nA biológiai ciklusok kutatása régre nyúlik vissza: az első dokumentált megfigyelés Androszthenészhez fűződik a Kr. e. 4. századból, aki Nagy Sándor hadjáratai során leírt egy tamarinduszfa leveleinek napi mozgását. Az első modern, belső eredetű megfigyelés Jean-Jacques d'Ortous de Mairan nevéhez fűződik az 1700-as évekből. Ő észrevette, hogy a szemérmes mimóza leveleinek 24 órás mozgási mintázata akkor sem szűnik meg, ha a növényt teljes sötétségben tartva megfosztják a külső fényhatástól. Később, 1832-ben de Candolle pontosította, hogy a mimóza szabadon futó ritmusa 22-23 óra között mozog, és megmutatta azt is, hogy a ritmus a fény és a sötétség váltakozásának megfordításával átállítható. 1918-ban pedig J. S. Szymanski kimutatta, hogy az állatok is képesek fenntartani a 24 órás alvás-ébrenlét ciklust a külső fény- és hőmérséklet-változások elvonása után is.\n\n## Mitől lesz valami valódi cirkadián ritmus?\n\nAhhoz, hogy egy biológiai folyamatot valódi, endogén cirkadián ritmusnak tekintsünk, három szigorú feltételnek kell teljesülnie.\n- Az első, hogy a ritmus külső stimulusok nélkül, állandó körülmények között is fennmarad, körülbelül 24 órás periódusidővel.\n- A második, hogy a ritmus hőmérséklet-független, vagyis különböző hőmérsékleti tartományokban is megőrzi a periódusidejét, elkerülve a puszta kémiai reakciók véletlen egybeeséseit.\n- A harmadik pedig az, hogy a ciklus külső stimulus hatására újraindítható vagy átállítható a helyi időnek megfelelően.\n\n## Miért alakult ki ez az egész a törzsfejlődés során?\n\nA fényérzékeny fehérjék és a cirkadián ritmusok a legősibb sejtekben jelentek meg. Elsődleges feladatuk az volt, hogy megóvják a DNS replikációjának érzékeny folyamatát a nap közbeni magas ultraibolya sugárzás káros hatásaitól, így a sejtosztódás eredetileg sötétben zajlott. A recens Neurospora gombában ez az időzítési mechanizmus a mai napig jelen van. Később a ritmusok nemcsak a környezethez való igazodásban, hanem az egyeden belüli ciklikus biokémiai folyamatok szabályozásában is kulcsszerepet kaptak, amit ecetmuslicákon és japán fürjeken végzett vizsgálatok is igazoltak.\n\n## Mit jelent mindez a sötét téli napokon?\n\nA téli hónapokban a természetes fényforrások drasztikus csökkenése miatt a szervezetünk nehezebben kapja meg a pontos külső szinkronizáló jeleket. Amikor a belső óra és a környezeti idő elcsúszik egymástól, az pontosan ahhoz az állapothoz hasonlít, amit a zónák közötti utazáskor tapasztalunk jetlag formájában. A fényhiány közvetlenül befolyásolja az éberségünket és az alvásminőségünket, magyarázatot adva arra, miért érezzük magunkat folyamatosan lehangoltnak és nehézkesnek a legrövidebb napokon. Ez a cikk nem helyettesíti az orvosi vagy szakértői véleményt.",
+      "content_format": "markdown",
+      "body": [
+        "## Mi az a cirkadián ritmus, ami mindent irányít?",
+        "A szakirodalmi leírások szerint a cirkadián ritmus egy olyan, nagyjából 24 órás ciklus, amely az élőlények biokémiai, fiziológiai folyamataiban és viselkedésében figyelhető meg. A „cirkadián” elnevezés Franz Halbergtől származik, és a latin circa (körül), valamint dies (nap) szavakból ered. Ez a belső biológiai óra teszi lehetővé, hogy alkalmazkodni tudjunk a környezeti körülmények szabályos váltakozásaihoz. A ritmust egy belső időmérő rendszer vezérli, amelyet külső, szinkronizáló stimulusok – úgynevezett zeitgeberek – segítenek. Ezek közül a legfontosabb a napfény, amely megmondja a szervezetünknek, hogy éppen hol tartunk a napban.",
+        "## Hogyan jöttek rá a tudósok a belső óra létezésére?",
+        "A biológiai ciklusok kutatása régre nyúlik vissza: az első dokumentált megfigyelés Androszthenészhez fűződik a Kr. e. 4. századból, aki Nagy Sándor hadjáratai során leírt egy tamarinduszfa leveleinek napi mozgását. Az első modern, belső eredetű megfigyelés Jean-Jacques d'Ortous de Mairan nevéhez fűződik az 1700-as évekből. Ő észrevette, hogy a szemérmes mimóza leveleinek 24 órás mozgási mintázata akkor sem szűnik meg, ha a növényt teljes sötétségben tartva megfosztják a külső fényhatástól. Később, 1832-ben de Candolle pontosította, hogy a mimóza szabadon futó ritmusa 22-23 óra között mozog, és megmutatta azt is, hogy a ritmus a fény és a sötétség váltakozásának megfordításával átállítható. 1918-ban pedig J. S. Szymanski kimutatta, hogy az állatok is képesek fenntartani a 24 órás alvás-ébrenlét ciklust a külső fény- és hőmérséklet-változások elvonása után is.",
+        "## Mitől lesz valami valódi cirkadián ritmus?",
+        "Ahhoz, hogy egy biológiai folyamatot valódi, endogén cirkadián ritmusnak tekintsünk, három szigorú feltételnek kell teljesülnie.\n- Az első, hogy a ritmus külső stimulusok nélkül, állandó körülmények között is fennmarad, körülbelül 24 órás periódusidővel.\n- A második, hogy a ritmus hőmérséklet-független, vagyis különböző hőmérsékleti tartományokban is megőrzi a periódusidejét, elkerülve a puszta kémiai reakciók véletlen egybeeséseit.\n- A harmadik pedig az, hogy a ciklus külső stimulus hatására újraindítható vagy átállítható a helyi időnek megfelelően.",
+        "## Miért alakult ki ez az egész a törzsfejlődés során?",
+        "A fényérzékeny fehérjék és a cirkadián ritmusok a legősibb sejtekben jelentek meg. Elsődleges feladatuk az volt, hogy megóvják a DNS replikációjának érzékeny folyamatát a nap közbeni magas ultraibolya sugárzás káros hatásaitól, így a sejtosztódás eredetileg sötétben zajlott. A recens Neurospora gombában ez az időzítési mechanizmus a mai napig jelen van. Később a ritmusok nemcsak a környezethez való igazodásban, hanem az egyeden belüli ciklikus biokémiai folyamatok szabályozásában is kulcsszerepet kaptak, amit ecetmuslicákon és japán fürjeken végzett vizsgálatok is igazoltak.",
+        "## Mit jelent mindez a sötét téli napokon?",
+        "A téli hónapokban a természetes fényforrások drasztikus csökkenése miatt a szervezetünk nehezebben kapja meg a pontos külső szinkronizáló jeleket. Amikor a belső óra és a környezeti idő elcsúszik egymástól, az pontosan ahhoz az állapothoz hasonlít, amit a zónák közötti utazáskor tapasztalunk jetlag formájában. A fényhiány közvetlenül befolyásolja az éberségünket és az alvásminőségünket, magyarázatot adva arra, miért érezzük magunkat folyamatosan lehangoltnak és nehézkesnek a legrövidebb napokon. Ez a cikk nem helyettesíti az orvosi vagy szakértői véleményt."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 3,
+      "word_count": 509,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_master_circadian_clock_in_the_human_brain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1696,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "The master circadian clock in the human brain. \nCircadian systems need to be considered in relation to three differing levels of organization of information and operation. First is the way in which th",
+        "credit": "Ian B Hickie, Sharon L Naismith, Rébecca Robillard, Elizabeth M Scott, and Danie / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_master_circadian_clock_in_the_human_brain.jpg",
+        "vision_score": 9.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://hu.wikipedia.org/wiki/Cirkadi%C3%A1n_ritmus",
+          "title": "Cirkadián ritmus",
+          "publisher": "Wikipédia (hu)",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-12-08T14:55:46+01:00"
+        }
+      ],
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "offtopic-v2-science",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-08T16:54:36+01:00"
+      },
+      "hot_score": 0,
+      "offtopic": true,
+      "science_based": false,
+      "category_meta": {
+        "source_links": [
+          "https://hu.wikipedia.org/wiki/Cirkadi%C3%A1n_ritmus"
+        ],
+        "offtopic_id": "karacsony-teli-alvas-eletmod-2026"
+      },
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "url": "/eletmod/2026-12-08-miert-dol-ossze-a-belso-orank-telen/",
+      "seo": {
+        "meta_title": "Miért dől össze a belső óránk télen?",
+        "meta_description": "Ahogy csökken a napfény mennyisége, sokan érezzük magunkat folyamatosan fáradtnak és lehangoltnak. A jelenség mögött nem pusztán a rossz kedv, hanem a cirkadián",
+        "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2026-12-08-miert-dol-ossze-a-belso-orank-telen/",
+        "og_image": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_master_circadian_clock_in_the_human_brain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "noindex": false,
+        "schema_type": "Article"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "dedupe_hash": "7f8ac20085fda53eb81c771ebea37b99e03527380a0e6613ab4522b4b0dba812",
+      "pipeline_run_id": "48069940742",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-08T16:54:36+01:00",
+      "updated_at": "2026-12-08T16:54:36+01:00",
+      "published_at": "2026-12-08T16:54:36+01:00",
+      "expires_at": null
+    },
     {
       "id": "ec9ecdfd-8450-5c18-9c50-f19915d1a9f4",
       "slug": "2026-12-08-mikor-lepnek-eletbe-az-uj-rollerszabalyok-es-milyen-felszereles-kell",
@@ -77755,119 +77862,6 @@
         "title": "Az USA politikája ‘56-ban rettenetesen felelőtlen volt | Interjú Békés Csaba történésszel",
         "channel": "Partizán",
         "minutes": 53
-      }
-    },
-    {
-      "id": "933196df-9cd4-5e0f-b6a4-d7e7d12ad670",
-      "slug": "2026-10-24-itt-a-reszletes-lista-ekkor-nyilik-a-nyitottaktak-hu",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "ÁBTL",
-        "ügynökakták",
-        "történelem",
-        "levéltár",
-        "adatbázis"
-      ],
-      "title": "Itt a részletes lista: ekkor nyílik a nyitottaktak.hu",
-      "subtitle": null,
-      "lead": "November 4-én indul az Állambiztonsági Szolgálatok Történeti Levéltárának első ügynökaktás adatbázisa és keresőrendszere a nyitottaktak.hu oldalon. Az online felületen keresztül a hálózati nyilvántartások adatai is elérhetővé válnak.",
-      "key_points": [
-        "November 4-én élesedik a nyitottaktak.hu weboldal.",
-        "A rendszerben hatos kartonok, B-naplók és mágnes-szalagok adatai is kereshetők lesznek."
-      ],
-      "content": "November 4-től a nyitottaktak.hu oldalon lesz elérhető az Állambiztonsági Szolgálatok Történeti Levéltárának első ügynökaktás adatbázisa és keresőrendszere – beszélt erről Cseh Gergő Bendegúz, az Állambiztonsági Szolgálatok Történeti Levéltárának főigazgatója a Partizán műsorában. A honlapon edukációs anyagokkal, gyakorlati kérdésekkel, videókkal és szakkifejezésekkel segítik az olvasók eligazodását, hogy pontosan megértsék, mit fognak látni a képernyőn.\n\nA weboldal leglátogatottabb pontja valószínűleg a keresőmenüpont lesz, ahol névre, anyagnévre, születési helyre és születési időre is lehet majd szűrni. A találati táblázat utolsó oszlopában szereplő linken keresztül a releváns iratok digitális formában is elérhetővé válnak az érdeklődők számára.\n\nA listán az összes hatos kartonnal rendelkező személy neve, az állambiztonság saját hálózati nyilvántartásának adatai, a B-naplók, vagyis a beszervezési dossziék naplói, valamint az elhíresült mágnes-szalagok adatai szerepelnek majd egy egységes keresőrendszerben. Maguk a dossziék egy későbbi időpontban csatlakoznak a rendszerhez, azaz a november 4-i induláskor a fenti adatokból álló összetett nyilvánosság indul el.\n\nA főigazgató hangsúlyozta, hogy egyetlen név vagy karton alapján sem szabad elítélkezni, mivel a hatos kartonok mögött különböző szervezési körülmények, beszervezési okok és módok állhatnak, emellett az is látható lesz, hogy az illetőnek volt-e munkadossziéja vagy jelentése, és mettől meddig tartott a beszervezése. A rendszer használatakor tehát nem elég csupán a puszta nevet nézni, hanem a mögötte álló iratokat és a kontextust is vizsgálni kell.\n\nAz online adatbázis működése során egy határidős időszakot is figyelembe kell venni, mivel a tervek szerint ez alatt több ezer beszervezési dosszié kerül fel a rendszerbe, így a november eleji és az azt követő időszak lépéseit összekapcsolják. A levéltár jogszabálykövető szervként végzi a feladatát, miközben a jogszabályvédelem előírásai – különösen a nem hálózati személyek védelme, mivel minden beszervezési dossziéban sok más emberről is szó van – rendkívül komoly feladatot rónak a munkatársakra a dossziék kutatása, olvasása és ellenőrzése során.",
-      "content_format": "markdown",
-      "body": [
-        "November 4-től a nyitottaktak.hu oldalon lesz elérhető az Állambiztonsági Szolgálatok Történeti Levéltárának első ügynökaktás adatbázisa és keresőrendszere – beszélt erről Cseh Gergő Bendegúz, az Állambiztonsági Szolgálatok Történeti Levéltárának főigazgatója a Partizán műsorában. A honlapon edukációs anyagokkal, gyakorlati kérdésekkel, videókkal és szakkifejezésekkel segítik az olvasók eligazodását, hogy pontosan megértsék, mit fognak látni a képernyőn.",
-        "A weboldal leglátogatottabb pontja valószínűleg a keresőmenüpont lesz, ahol névre, anyagnévre, születési helyre és születési időre is lehet majd szűrni. A találati táblázat utolsó oszlopában szereplő linken keresztül a releváns iratok digitális formában is elérhetővé válnak az érdeklődők számára.",
-        "A listán az összes hatos kartonnal rendelkező személy neve, az állambiztonság saját hálózati nyilvántartásának adatai, a B-naplók, vagyis a beszervezési dossziék naplói, valamint az elhíresült mágnes-szalagok adatai szerepelnek majd egy egységes keresőrendszerben. Maguk a dossziék egy későbbi időpontban csatlakoznak a rendszerhez, azaz a november 4-i induláskor a fenti adatokból álló összetett nyilvánosság indul el.",
-        "A főigazgató hangsúlyozta, hogy egyetlen név vagy karton alapján sem szabad elítélkezni, mivel a hatos kartonok mögött különböző szervezési körülmények, beszervezési okok és módok állhatnak, emellett az is látható lesz, hogy az illetőnek volt-e munkadossziéja vagy jelentése, és mettől meddig tartott a beszervezése. A rendszer használatakor tehát nem elég csupán a puszta nevet nézni, hanem a mögötte álló iratokat és a kontextust is vizsgálni kell.",
-        "Az online adatbázis működése során egy határidős időszakot is figyelembe kell venni, mivel a tervek szerint ez alatt több ezer beszervezési dosszié kerül fel a rendszerbe, így a november eleji és az azt követő időszak lépéseit összekapcsolják. A levéltár jogszabálykövető szervként végzi a feladatát, miközben a jogszabályvédelem előírásai – különösen a nem hálózati személyek védelme, mivel minden beszervezési dossziéban sok más emberről is szó van – rendkívül komoly feladatot rónak a munkatársakra a dossziék kutatása, olvasása és ellenőrzése során."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 322,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Budapest_%C3%A9s_a_Duna_mad%C3%A1rt%C3%A1vlatb%C3%B3l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 800,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Budapest és a Duna madártávlatból",
-        "credit": "Civertan / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Budapest_%C3%A9s_a_Duna_mad%C3%A1rt%C3%A1vlatb%C3%B3l.jpg",
-        "exact": true,
-        "entity": "Budapest",
-        "vision_score": 8.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=-E1FgGSRP7o",
-          "title": "Ne ítélkezzünk egy név vagy egy karton alapján! | Interjú az ÁBTL főigazgatójával",
-          "publisher": "Partizán",
-          "license": null,
-          "accessed_at": "2026-10-24T12:09:36+02:00"
-        }
-      ],
-      "quote": {
-        "text": "ha például egy hatos kartont látunk, akkor mi megpróbáljuk és erre nagyon sok eszközzel megpróbálunk készülni, megpróbáljuk elmagyarázni, hogy mit lehet egy hatos kartonból kikövetkeztetni",
-        "who": "Cseh Gergő Bendegúz főigazgató",
-        "after": 3
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-10-24T12:19:20+02:00"
-      },
-      "hot_score": 5,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.youtube.com/watch?v=-E1FgGSRP7o"
-        ]
-      },
-      "date": "2026-10-24",
-      "date_label": "október 24.",
-      "url": "/kozelet/2026-10-24-itt-a-reszletes-lista-ekkor-nyilik-a-nyitottaktak-hu/",
-      "seo": {
-        "meta_title": "Itt a részletes lista: ekkor nyílik a nyitottaktak.hu",
-        "meta_description": "November 4-én indul az Állambiztonsági Szolgálatok Történeti Levéltárának első ügynökaktás adatbázisa és keresőrendszere a nyitottaktak.hu oldalon. Az online fe",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-10-24-itt-a-reszletes-lista-ekkor-nyilik-a-nyitottaktak-hu/",
-        "og_image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Budapest_%C3%A9s_a_Duna_mad%C3%A1rt%C3%A1vlatb%C3%B3l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "407876f2b63c24fc4a3dc7ec1fb96f886c8413e878a6365edf2d96f7da9bfe10",
-      "pipeline_run_id": "40084354226",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-24T12:19:20+02:00",
-      "updated_at": "2026-10-24T12:19:20+02:00",
-      "published_at": "2026-10-24T12:19:20+02:00",
-      "expires_at": null,
-      "hold": true,
-      "video": {
-        "id": "-E1FgGSRP7o",
-        "title": "Ne ítélkezzünk egy név vagy egy karton alapján! | Interjú az ÁBTL főigazgatójával",
-        "channel": "Partizán",
-        "minutes": 22
       }
     }
   ]
