@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "78a68111-2580-5446-a6b4-5765566a7dd9",
+      "slug": "2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a-menesztet",
+      "url": "/kozelet/2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a-menesztet/",
+      "title": "Ismerős arc a Külügyi Intézet élén: Romsics Gergely váltja a menesztett Feledy Botondot",
+      "lead": "Romsics Gergely veszi át a Magyar Külügyi Intézet irányítását a november elején bizalomvesztés miatt azonnal menesztett Feledy Botond helyett. A kinevezést Orbán Anita külügyminiszter jelentette be kedden.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T19:01:22+01:00",
+      "published_at": "2026-12-08T19:01:22+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Romsics Gergely",
+        "Magyar Külügyi Intézet",
+        "Orbán Anita",
+        "Feledy Botond",
+        "Külügyminisztérium"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Anita_Orb%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Am 21. Mai 2026 empfing Außenministerin Beate Meinl-Reisinger die ungarische Außenministerin Anita Orban in Wien. Foto: © BMEIA/ Michael Gruber"
+      }
+    },
+    {
       "id": "49e4604d-0cc4-574f-b7c7-5dd73fdf498b",
       "slug": "2026-12-08-miert-dol-ossze-a-belso-orank-telen",
       "url": "/eletmod/2026-12-08-miert-dol-ossze-a-belso-orank-telen/",
@@ -4429,37 +4459,7 @@
         "pos": "center",
         "alt": "Political scientist Anna Unger, the President of the National Asset Recovery and Protection Office"
       }
-    },
-    {
-      "id": "c6387029-1050-5e03-b5b0-bd6e5d8a264e",
-      "slug": "2026-11-20-ferencvaros-polgarmestere-szerint-hatba-szurta-a-keruleteket-karacson",
-      "url": "/kozelet/2026-11-20-ferencvaros-polgarmestere-szerint-hatba-szurta-a-keruleteket-karacson/",
-      "title": "Ferencváros polgármestere szerint hátba szúrta a kerületeket Karácsony Gergely",
-      "lead": "Súlyos bizalmi válság alakult ki a főváros és a kerületek között a parkolási bevételek elvonása miatt, Baranyi Krisztina ferencvárosi polgármester szerint pedig a kormány sem váltotta be a hozzá fűzött reményeket.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T12:04:20+01:00",
-      "published_at": "2026-11-20T12:04:20+01:00",
-      "reading_time_min": 3,
-      "hot_score": 11.4,
-      "tags": [
-        "Baranyi Krisztina",
-        "Karácsony Gergely",
-        "Budapest",
-        "önkormányzat",
-        "parkolás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Baranyi_Krisztina_%28cropped%29_2.jpg/1280px-Baranyi_Krisztina_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1481,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Krisztina Baranyi, politician"
-      }
     }
   ],
-  "updated_at": "2026-12-08T17:04:12+01:00"
+  "updated_at": "2026-12-08T19:01:24+01:00"
 }
