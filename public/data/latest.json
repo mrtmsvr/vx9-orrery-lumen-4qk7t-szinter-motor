@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "939e84ac-dbbc-5887-8090-2f09c31e4d9c",
+      "slug": "2026-12-08-attortek-a-tuzfalat-elso-alkalommal-adott-tartomanyi-miniszterelnokot",
+      "url": "/vilag/2026-12-08-attortek-a-tuzfalat-elso-alkalommal-adott-tartomanyi-miniszterelnokot/",
+      "title": "Áttörték a tűzfalat: első alkalommal adott tartományi miniszterelnököt a német szélsőjobb",
+      "lead": "A második világháború óta először állhat szélsőjobboldali párt politikusa német szövetségi tartomány élén, miután a keddi szavazáson Ulrich Siegmundot Szász-Anhalt miniszterelnökévé választották. A mérföldkőnek számító eredmény végképp áttörte a német középpártok által emelt politikai tűzfalat.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T14:05:30+01:00",
+      "published_at": "2026-12-08T14:05:30+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "Németország",
+        "Szász-Anhalt",
+        "AfD",
+        "Ulrich Siegmund",
+        "tartományi választás"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1693,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "AfD lead candidate Ulrich Siegmund holding election rally and meeting voters in Magdeburg city center on his campaign trail for the 2026 parliamentary election of the state legislature of Saxony Anhal"
+      }
+    },
+    {
       "id": "491c380f-20cf-5a2b-8ef5-cf8d323765db",
       "slug": "2026-12-08-fegyelmi-pecset-a-fougyeszseg-elen-hivatalvesztessel-menesztettek-fur",
       "url": "/kozelet/2026-12-08-fegyelmi-pecset-a-fougyeszseg-elen-hivatalvesztessel-menesztettek-fur/",
@@ -4430,37 +4460,7 @@
         "pos": "top",
         "alt": "Employment, Social Policy, Health and Consumer Affairs Council (Health) Doorstep Zsolt HEGEDŰS, Minister of Health of Hungary"
       }
-    },
-    {
-      "id": "02b0f7f8-1e7c-5636-b87b-025723cb4129",
-      "slug": "2026-11-20-370-folott-az-euro-megint-megkoszorulte-a-nyakat-a-magyar-fizetoeszko",
-      "url": "/penzvilag/2026-11-20-370-folott-az-euro-megint-megkoszorulte-a-nyakat-a-magyar-fizetoeszko/",
-      "title": "370 fölött az euró: megint megköszörülte a nyakát a magyar fizetőeszköz",
-      "lead": "Jelentős esést könyvelhetett el a hazai fizetőeszköz, miután az euró árfolyama átlépte a 370 forintos szintet. A gyengülés mögött amerikai kamatemelési várakozások és hazai jegybanki jelzések húzódnak meg.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T06:15:19+01:00",
-      "published_at": "2026-11-20T06:15:19+01:00",
-      "reading_time_min": 2,
-      "hot_score": 10.3,
-      "tags": [
-        "forint",
-        "euró",
-        "árfolyam",
-        "MNB",
-        "infláció"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Budapest_Stock_Exchange_Palace.jpg/1280px-Budapest_Stock_Exchange_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 798,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Budapest's Stock Exchange Palace in Szabadság tér."
-      }
     }
   ],
-  "updated_at": "2026-12-08T13:52:26+01:00"
+  "updated_at": "2026-12-08T14:05:32+01:00"
 }
