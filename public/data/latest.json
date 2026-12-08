@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "98f81d28-a5a6-58bd-946b-72681d14bc0c",
+      "slug": "2026-12-08-meghalt-csotonyi-sandor-a-magyar-okolvivas-legbefolyasosabb-vezetoje",
+      "url": "/kozelet/2026-12-08-meghalt-csotonyi-sandor-a-magyar-okolvivas-legbefolyasosabb-vezetoje/",
+      "title": "Meghalt Csötönyi Sándor, a magyar ökölvívás legbefolyásosabb vezetője volt",
+      "lead": "Hetvenhét éves korában elhunyt Csötönyi Sándor, a Magyar Ökölvívók Szövetségének korábbi elnöke. A sportvezető haláláról a szervezet a közösségi oldalán számolt be.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T10:25:07+01:00",
+      "published_at": "2026-12-08T10:25:07+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "Csötönyi Sándor",
+        "ökölvívás",
+        "gyász",
+        "Magyar Ökölvívók Szövetsége"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Bundesarchiv_Bild_183-34311-0001%2C_Laslo_Papp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1727,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Laslo Papp\nZentralbild Bez.Red.Erf. 13"
+      }
+    },
+    {
       "id": "90bf4703-4f21-5e21-9b61-200d6c1b0495",
       "slug": "2026-12-08-magyar-peter-adventi-naptar-helyett-botranyok-szakadtak-a-magyar-koze",
       "url": "/kozelet/2026-12-08-magyar-peter-adventi-naptar-helyett-botranyok-szakadtak-a-magyar-koze/",
@@ -4428,36 +4457,7 @@
         "kind": "photo",
         "alt": "shopping, receipt, business, retail trade, shopping venture, transport, supermarket, food, purchasing, load, receipt, receipt, receipt, receipt, receipt, supermarket"
       }
-    },
-    {
-      "id": "2168fec4-3070-5ccc-93e9-14598e0c1da4",
-      "slug": "2026-11-19-a-szaudi-olajpenzek-a-gamer-vilagban-landolnak",
-      "url": "/penzvilag/2026-11-19-a-szaudi-olajpenzek-a-gamer-vilagban-landolnak/",
-      "title": "A szaúdi olajpénzek a gamer-világban landolnak",
-      "lead": "A videójáték-ipar gazdasági súlya mára lehagyta a hagyományos szórakoztatóiparét, miközben az e-sport és a mobiljátékok a globális hatalmi játszmák részévé váltak. A látványos növekedés árnyoldalán embertelen munkafeltételek és stratégiai állami befektetések húzódnak meg.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_label": "november 19.",
-      "created_at": "2026-11-19T19:00:07+01:00",
-      "published_at": "2026-11-19T19:00:07+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "játékipar",
-        "gazdaság",
-        "GTA VI",
-        "technológia"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/League-of-Legends-Wild-Rift_Final_Four_opening_at_eSports_Stage_20210130b.jpg/1280px-League-of-Legends-Wild-Rift_Final_Four_opening_at_eSports_Stage_20210130b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "​2021台北國際電玩展，TGS電競星光大道，《英雄聯盟：激鬥峽谷》四強賽開場主持人。"
-      }
     }
   ],
-  "updated_at": "2026-12-08T02:39:19+01:00"
+  "updated_at": "2026-12-08T10:25:09+01:00"
 }
