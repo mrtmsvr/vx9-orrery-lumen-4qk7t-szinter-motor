@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "60cf3c61-03e4-556f-b844-830c8243ec23",
+      "slug": "2026-12-08-balog-zoltan-kotelekeben-igy-ivelt-fel-majd-bukott-meg-novak-katalin",
+      "url": "/kozelet/2026-12-08-balog-zoltan-kotelekeben-igy-ivelt-fel-majd-bukott-meg-novak-katalin/",
+      "title": "Balog Zoltán kötelékében: így ívelt fel, majd bukott meg Novák Katalin",
+      "lead": "Novák Katalin korábbi köztársasági elnök politikai pályafutását és annak állomásait vette sorra a Telex.hu videójában Fábián Tamás és Sarkadi Zsolt. A Telex.hu videójában elhangzottak alapján a volt államfő karrierje szorosan összefonódott Balog Zoltán korábbi miniszterével.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T23:30:23+01:00",
+      "published_at": "2026-12-08T23:30:23+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Novák Katalin",
+        "Balog Zoltán",
+        "Telex",
+        "Fidesz",
+        "parlament"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Jeffrey_Tucker%2C_Steve_Fuller%2C_Nov%C3%A1k_Katalin_%282%29.jpg/1280px-Jeffrey_Tucker%2C_Steve_Fuller%2C_Nov%C3%A1k_Katalin_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Jeffrey Tucker, Steve Fuller, Novák Katalin.  Taken on the 30th of May, 2019. Brain Bar 2019, the first day - Big Hall. Corvinus University, Budapest!."
+      }
+    },
+    {
       "id": "07c06f31-122c-5e7b-ab90-d7e9f9a4790e",
       "slug": "2026-12-08-puzser-robert-a-baloldal-mar-nem-a-munkasosztalyt-hanem-a-szuk-elitet",
       "url": "/kozelet/2026-12-08-puzser-robert-a-baloldal-mar-nem-a-munkasosztalyt-hanem-a-szuk-elitet/",
@@ -4429,37 +4459,7 @@
         "pos": "center",
         "alt": "The Dunaferr forge's gate"
       }
-    },
-    {
-      "id": "923add46-beb2-54b5-b5ad-23fe551cbb49",
-      "slug": "2026-11-20-teljes-sotetbe-borult-kijev-halalos-legicsapasok-benitottak-meg-az-uk",
-      "url": "/vilag/2026-11-20-teljes-sotetbe-borult-kijev-halalos-legicsapasok-benitottak-meg-az-uk/",
-      "title": "Teljes sötétbe borult Kijev: halálos légicsapások bénították meg az ukrán fővárost",
-      "lead": "Péntekre virradó éjszaka nagyszabású orosz légicsapások érték Kijevet és több ukrajnai régiót, amelyek következtében hárman meghaltak a fővárosban, hidak rongálódtak meg, és kiterjedt áramszünetek bénították meg a mindennapokat. A támadássorozat súlyosan érintette az ország energetikai infrastruktúráját és a lakosság ellátását.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T12:58:53+01:00",
-      "published_at": "2026-11-20T12:58:53+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.75,
-      "tags": [
-        "Kijev",
-        "légicsapás",
-        "orosz-ukrán háború",
-        "energetika",
-        "Lengyelország"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Vitali_Klitschko_in_2024.jpg/1280px-Vitali_Klitschko_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Мер Києва Віталій Кличко відкрив рух новим шляхопроводом на Оболоні – проїзд вулицею Полярною естакадою через Богатирську. Повністю завершити роботи на об’єкті і відкрити рух з'їздами зі шляхопроводу"
-      }
     }
   ],
-  "updated_at": "2026-12-08T23:28:37+01:00"
+  "updated_at": "2026-12-08T23:30:24+01:00"
 }
