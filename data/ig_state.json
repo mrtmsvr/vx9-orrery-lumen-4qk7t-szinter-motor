@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "18be2fbdb2",
-      "art_id": "1760665c-291f-5d14-8394-8f2964bf7dce",
-      "title": "Százmilliós nagytakarítás: Kovács Zoltán feleségének cége nyert a Mavirnál",
-      "url": "/kozelet/2026-10-20-szikora-linda-cege-nyerte-a-mavir-millios-takaritasi-tenderet/",
-      "card": "public/img/ig/2026-10-20-szikora-linda-cege-nyerte-a-mavir-millios-takaritasi-tender.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-20-szikora-linda-cege-nyerte-a-mavir-millios-takaritasi-tender.jpg",
-      "caption": "Százmilliós nagytakarítás: Kovács Zoltán feleségének cége nyert a Mavirnál\n\nÚj vezető testület vizsgálja a Mavir öt régiós takarítási közbeszerzését, amelyet nettó 712,9 millió forintért nyert el a Profi-Komfort Kft. A három évre szóló megbízást a korábbi nemzetközi kommunikációért felelős államtitkár, Kovács Zoltán feleségének közvetett tulajdonában lévő cég kapta.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#kovácszoltán #mavir #közbeszerzés #hírek #kollektíva",
-      "created": "2026-10-20T15:08:57+02:00",
-      "due": "2026-10-20T15:53:57+02:00",
-      "status": "failed",
-      "tg": [
-        8400,
-        8401
-      ],
-      "container": "18131522320718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "767ed0b911",
       "art_id": "246b9dff-c0cf-565f-a1f2-e10b93a25f76",
       "title": "Elfogatási és DNS-kezelési jogot kapott a vagyonvisszaszerzési hivatal",
@@ -3621,6 +3602,21 @@
       "container": "18143549980718522",
       "media_id": "18117741989613901",
       "posted": "2026-12-08T11:36:01+01:00"
+    },
+    {
+      "id": "2da80a2795",
+      "art_id": "1d849d5d-43eb-5608-b2c1-7bca9abd4eb5",
+      "title": "Tíz hete rács mögött: Varga-Bajusz Veronika mellett tüntettek a Markó utcában",
+      "url": "/kozelet/2026-12-08-tiz-hete-racs-mogott-varga-bajusz-veronika-mellett-tuntettek-a-marko/",
+      "card": "public/img/ig/2026-12-08-tiz-hete-racs-mogott-varga-bajusz-veronika-mellett-tuntette.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-08-tiz-hete-racs-mogott-varga-bajusz-veronika-mellett-tuntette.jpg",
+      "caption": "Tíz hete rács mögött: Varga-Bajusz Veronika mellett tüntettek a Markó utcában\n\nTöbb százan gyűltek össze a Legfőbb Ügyészség épülete előtt, hogy tüntessenek a tíz hete letartóztatásban lévő volt államtitkár mellett. Varga-Bajusz Veronika ügyvédje szerint védencének ereje már fogyóban van.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#vargabajuszveronika #legfőbbügyészség #belföld #hírek #magyarország",
+      "created": "2026-12-08T13:31:53+01:00",
+      "due": "2026-12-08T14:16:53+01:00",
+      "status": "queued",
+      "tg": [
+        10965
+      ]
     }
   ],
   "token": {
