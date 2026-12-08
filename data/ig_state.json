@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "767ed0b911",
-      "art_id": "246b9dff-c0cf-565f-a1f2-e10b93a25f76",
-      "title": "Elfogatási és DNS-kezelési jogot kapott a vagyonvisszaszerzési hivatal",
-      "url": "/kozelet/2026-10-20-elfogatasi-es-dns-kezelesi-jogot-kapott-a-vagyonvisszaszerzesi-hivata/",
-      "card": "public/img/ig/2026-10-20-elfogatasi-es-dns-kezelesi-jogot-kapott-a-vagyonvisszaszerz.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-20-elfogatasi-es-dns-kezelesi-jogot-kapott-a-vagyonvisszaszerz.jpg",
-      "caption": "Elfogatási és DNS-kezelési jogot kapott a vagyonvisszaszerzési hivatal\n\nA legfrissebb Magyar Közlönyben megjelent belügyminiszteri rendelet értelmében a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal önállóan is jogosult körözést elrendelni és elfogatóparancsot kiadni. A bővülő jogosítványok révén a szervezet a biometrikus adatkezelésbe és a DNS-mintavételi eljárásokba is bekapcsolódott.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#nvvh #magyarközlöny #körözés #hírek #kollektíva",
-      "created": "2026-10-20T16:01:23+02:00",
-      "due": "2026-10-20T16:46:23+02:00",
-      "status": "failed",
-      "tg": [
-        8445,
-        8446
-      ],
-      "container": "18131540890718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "c8d13a9640",
       "art_id": "136e445b-e6c9-5edf-b21e-91054d424e0f",
       "title": "Nem kérnek a morzsákból: így reagáltak a rendvédelmisek a bejelentésre",
@@ -3620,6 +3601,21 @@
       "container": "18143576065718522",
       "media_id": "18103926434462992",
       "posted": "2026-12-08T14:17:37+01:00"
+    },
+    {
+      "id": "c9bd466c36",
+      "art_id": "939e84ac-dbbc-5887-8090-2f09c31e4d9c",
+      "title": "Áttörték a tűzfalat: első alkalommal adott tartományi miniszterelnököt a német szélsőjobb",
+      "url": "/vilag/2026-12-08-attortek-a-tuzfalat-elso-alkalommal-adott-tartomanyi-miniszterelnokot/",
+      "card": "public/img/ig/2026-12-08-attortek-a-tuzfalat-elso-alkalommal-adott-tartomanyi-minisz.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-08-attortek-a-tuzfalat-elso-alkalommal-adott-tartomanyi-minisz.jpg",
+      "caption": "Áttörték a tűzfalat: első alkalommal adott tartományi miniszterelnököt a német szélsőjobb\n\nA második világháború óta először állhat szélsőjobboldali párt politikusa német szövetségi tartomány élén, miután a keddi szavazáson Ulrich Siegmundot Szász-Anhalt miniszterelnökévé választották. A mérföldkőnek számító eredmény végképp áttörte a német középpártok által emelt politikai tűzfalat.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#németország #szászanhalt #külföld #hírek #magyarország",
+      "created": "2026-12-08T16:15:01+01:00",
+      "due": "2026-12-08T17:00:01+01:00",
+      "status": "queued",
+      "tg": [
+        10977
+      ]
     }
   ],
   "token": {
