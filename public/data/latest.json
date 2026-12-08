@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "07c06f31-122c-5e7b-ab90-d7e9f9a4790e",
+      "slug": "2026-12-08-puzser-robert-a-baloldal-mar-nem-a-munkasosztalyt-hanem-a-szuk-elitet",
+      "url": "/kozelet/2026-12-08-puzser-robert-a-baloldal-mar-nem-a-munkasosztalyt-hanem-a-szuk-elitet/",
+      "title": "Puzsér Róbert: A baloldal már nem a munkásosztályt, hanem a szűk elitet képviseli",
+      "lead": "A baloldali politika válságáról és az amerikai elnökválasztás tanulságairól vitatkoztak a Szélsőközép Konfrontzóna című műsorában. A résztvevők szerint a baloldal elveszítette a tömegek bizalmát, mivel a szociális kérdések helyett az identitáspolitikára fókuszál.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_label": "december 8.",
+      "created_at": "2026-12-08T23:04:40+01:00",
+      "published_at": "2026-12-08T23:04:40+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Puzsér Róbert",
+        "Jámbor András",
+        "baloldal",
+        "konfrontzóna",
+        "amerikai elnökválasztás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Enough_with_the_intimidation%21_%28002%29_-_R%C3%B3bert_Puzs%C3%A9r_interview.jpg/1280px-Enough_with_the_intimidation%21_%28002%29_-_R%C3%B3bert_Puzs%C3%A9r_interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Róbert Puzsér being interviewed at the Enough with the intimidation! protest"
+      }
+    },
+    {
       "id": "78a68111-2580-5446-a6b4-5765566a7dd9",
       "slug": "2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a-menesztet",
       "url": "/kozelet/2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a-menesztet/",
@@ -4429,37 +4459,7 @@
         "pos": "center",
         "alt": "Мер Києва Віталій Кличко відкрив рух новим шляхопроводом на Оболоні – проїзд вулицею Полярною естакадою через Богатирську. Повністю завершити роботи на об’єкті і відкрити рух з'їздами зі шляхопроводу"
       }
-    },
-    {
-      "id": "79632e2b-40d5-553c-a91d-9f2d02b277fa",
-      "slug": "2026-11-20-unger-anna-nem-fogadunk-el-politikai-megrendeleseket-a-vagyonmentesne",
-      "url": "/kozelet/2026-11-20-unger-anna-nem-fogadunk-el-politikai-megrendeleseket-a-vagyonmentesne/",
-      "title": "Unger Anna: Nem fogadunk el politikai megrendeléseket a vagyonmentésnél",
-      "lead": "Unger Anna, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal elnöke a Magyar Hangnak adott interjúban kijelentette, hogy nem fogad el politikai megrendeléseket az eljárásokhoz. Hozzátette, hogy a szervezet jelenleg a nulláról építkezik, miközben a Seszták-ügyben előkerült milliárdok hátterét is vizsgálják.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T12:57:49+01:00",
-      "published_at": "2026-11-20T12:57:49+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.45,
-      "tags": [
-        "NVVH",
-        "Unger Anna",
-        "Seszták Miklós",
-        "korrupció",
-        "Magyar Hang"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Anna_Unger_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1797,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Political scientist Anna Unger, the President of the National Asset Recovery and Protection Office"
-      }
     }
   ],
-  "updated_at": "2026-12-08T19:01:24+01:00"
+  "updated_at": "2026-12-08T23:04:42+01:00"
 }
