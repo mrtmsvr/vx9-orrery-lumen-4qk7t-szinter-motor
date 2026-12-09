@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ab0d081d-86c1-524c-8597-8108a198273a",
+      "slug": "2026-12-09-a-fidesztol-kellett-felteni-az-ovodakat-durva-vadak-hangzottak-el-a-t",
+      "url": "/kozelet/2026-12-09-a-fidesztol-kellett-felteni-az-ovodakat-durva-vadak-hangzottak-el-a-t/",
+      "title": "A Fidesztől kellett félteni az óvodákat? Durva vádak hangzottak el a Telex műsorában",
+      "lead": "Az Alkotmányvédelmi Hivatal információs gyűjtéseiről és a kulturális pályázatok visszavonásáról vitatkoztak a Telex szerkesztői. A beszélgetés során az is elhangzott, hogy a Fidesz pártpolitikai alapon támogatta az óvodákat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-09",
+      "date_label": "december 9.",
+      "created_at": "2026-12-09T23:23:41+01:00",
+      "published_at": "2026-12-09T23:23:41+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Alkotmányvédelmi Hivatal",
+        "Magyar Péter",
+        "Nagy Ervin",
+        "Hankó Balázs",
+        "Telex"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-58f515ef07.jpg",
+        "kind": "photo",
+        "alt": "Nem az LMBTQ-lobbitól kellett megvédeni az óvodásokat, hanem a Fidesztől",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "7e0fcf0a-fa5b-5e35-92ae-9516a6625ba8",
       "slug": "2026-12-09-rubljovkarol-moszkva-racsai-moge-bilincsben-az-mnb-ugy-korozott-gyanu",
       "url": "/kozelet/2026-12-09-rubljovkarol-moszkva-racsai-moge-bilincsben-az-mnb-ugy-korozott-gyanu/",
@@ -4431,37 +4461,7 @@
         "pos": "center",
         "alt": "Paternoster Square near London Stock Exchange."
       }
-    },
-    {
-      "id": "1fa1e8aa-726d-5042-b2e9-46bd2cba57ae",
-      "slug": "2026-11-21-magyar-peter-siofokrol-karacsonyig-bedaralja-a-torvenyeket-a-tisza",
-      "url": "/kozelet/2026-11-21-magyar-peter-siofokrol-karacsonyig-bedaralja-a-torvenyeket-a-tisza/",
-      "title": "Magyar Péter Siófokról: Karácsonyig bedarálja a törvényeket a Tisza",
-      "lead": "Kétnapos kihelyezett frakcióülést tart Siófokon a Tisza Párt; Magyar Péter videóüzenetben számolt be a karácsonyig tartó intenzív törvényhozási munkáról és a Balaton védelmét szolgáló új intézkedésekről.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-21",
-      "date_label": "november 21.",
-      "created_at": "2026-11-21T07:50:02+01:00",
-      "published_at": "2026-11-21T07:50:02+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.79,
-      "tags": [
-        "Magyar Péter",
-        "Siófok",
-        "Balaton",
-        "Országgyűlés",
-        "Tisza Párt"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Balatonlelle%2C_Balaton%2C_49.jpg/1280px-Balatonlelle%2C_Balaton%2C_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 797,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Balatonlelle, Balaton"
-      }
     }
   ],
-  "updated_at": "2026-12-09T15:16:27+01:00"
+  "updated_at": "2026-12-09T23:23:43+01:00"
 }
