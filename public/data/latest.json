@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "245eab24-fc27-57aa-af69-b2a58f95e54c",
+      "slug": "2026-12-09-ujabb-gyanusitott-a-sesztak-ugyben-vesztegetessel-keresik-a-volt-kepv",
+      "url": "/kozelet/2026-12-09-ujabb-gyanusitott-a-sesztak-ugyben-vesztegetessel-keresik-a-volt-kepv/",
+      "title": "Újabb gyanúsított a Seszták-ügyben: vesztegetéssel keresik a volt képviselőt",
+      "lead": "A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal gyanúsítottként hallgatott ki egy volt országgyűlési képviselőt a Seszták-ügyhöz kapcsolódóan. Az érintett tagadja a bűncselekmény elkövetését.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-09",
+      "date_label": "december 9.",
+      "created_at": "2026-12-09T13:27:52+01:00",
+      "published_at": "2026-12-09T13:27:52+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "NVVH",
+        "Seszták-ügy",
+        "vesztegetés",
+        "korrupció",
+        "belföld"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/b006c871df47169c.jpg",
+        "width": 3600,
+        "height": 2700,
+        "kind": "photo",
+        "alt": "dollars, envelope, money, corruption, bribe, 100 dollars, 100 dollar bill, envelope, corruption, corruption, corruption, corruption, corruption, bribe, bribe, 100 dollars"
+      }
+    },
+    {
       "id": "ae8490ea-352c-53d0-bd61-319488374020",
       "slug": "2026-12-09-hetszazmillio-forint-kozetkeztetesi-tamogatast-tuntetett-el-egy-szaml",
       "url": "/kozelet/2026-12-09-hetszazmillio-forint-kozetkeztetesi-tamogatast-tuntetett-el-egy-szaml/",
@@ -4432,36 +4461,7 @@
         "pos": "top",
         "alt": "Constitution of Hungary, 1949, as it appeared in the official gazette."
       }
-    },
-    {
-      "id": "a6086e4f-6d43-544c-914d-df9c4aa6adaf",
-      "slug": "2026-11-21-januarra-akarja-lezarni-a-haborut-donald-trump-komoly-engedmenyek-joh",
-      "url": "/vilag/2026-11-21-januarra-akarja-lezarni-a-haborut-donald-trump-komoly-engedmenyek-joh/",
-      "title": "Januárra akarja lezárni a háborút Donald Trump, komoly engedmények jöhetnek",
-      "lead": "Donald Trump kormánya azt szeretné, ha Ukrajna január elejéig békemegállapodást kötne Oroszországgal. A sietség oka, hogy januártól a demokraták veszik át a kongresszus irányítását.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-21",
-      "date_label": "november 21.",
-      "created_at": "2026-11-21T06:29:16+01:00",
-      "published_at": "2026-11-21T06:29:16+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.23,
-      "tags": [
-        "Donald Trump",
-        "Oroszország",
-        "Ukrajna",
-        "békemegállapodás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1520,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "President Donald Trump poses for his official portrait at The White House, in Washington, D.C., on Friday, October 6, 2017.  (Official White House Photo by Shealah Craighead)"
-      }
     }
   ],
-  "updated_at": "2026-12-09T13:03:37+01:00"
+  "updated_at": "2026-12-09T13:27:59+01:00"
 }
