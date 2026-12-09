@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "e5bf257f-366b-5952-9d20-0c69a0edab1a",
+      "slug": "2026-12-09-a-leghosszabb-ejszakak-titkai-a-teli-egbolton",
+      "url": "/tech/2026-12-09-a-leghosszabb-ejszakak-titkai-a-teli-egbolton/",
+      "title": "A leghosszabb éjszakák titkai a téli égbolton",
+      "lead": "December végén az év legsötétebb órái köszöntenek be Magyarországon, amikor a Nap alig nyolc és fél órán át tartózkodik a horizont felett. Ez a sötétség azonban a csillagászat szerelmeseinek nem akadály, hanem a legtisztább megfigyelések szezonja.",
+      "category": "tech",
+      "status": "published",
+      "date": "2026-12-09",
+      "date_label": "december 9.",
+      "created_at": "2026-12-09T11:22:48+01:00",
+      "published_at": "2026-12-09T11:22:48+01:00",
+      "reading_time_min": 5,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "Karácsony",
+        "csillagászat",
+        "téli napforduló",
+        "égbolt",
+        "tudománytörténet"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Night_sky_from_Hyatt_Lake_-_50040557921.jpg/1280px-Night_sky_from_Hyatt_Lake_-_50040557921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "So many stars, and a galaxy, viewable on a clear night just after the summer solstice at a Hyatt Lake campground, June 21, 2020. BLM photo: Kyle Sullivan\nSituated at just a smidgen over 5,000 feet ele"
+      }
+    },
+    {
       "id": "ff97e409-f3cb-56fc-8e5d-2f4fe401dcc2",
       "slug": "2026-12-09-veszelyes-lehet-a-nepszeru-alvastamogato",
       "url": "/eletmod/2026-12-09-veszelyes-lehet-a-nepszeru-alvastamogato/",
@@ -4429,37 +4460,7 @@
         "alt": "84,2 millió Ft – A Fidesz-közeli megbízások teljes összege",
         "card": "num"
       }
-    },
-    {
-      "id": "54f5b8af-8bd5-580a-bce1-56dbafd541df",
-      "slug": "2026-11-20-ket-evtized-utan-felall-a-kdnp-elerol-semjen-zsolt",
-      "url": "/kozelet/2026-11-20-ket-evtized-utan-felall-a-kdnp-elerol-semjen-zsolt/",
-      "title": "Két évtized után feláll a KDNP éléről Semjén Zsolt",
-      "lead": "Semjén Zsolt, a Kereszténydemokrata Néppárt elnöke Facebook-oldalán jelezte, hogy eljött az ideje a pártvezetés átadásának. A politikus már a tavaszi választási vereséget követően is kezdeményezte távozását, a tisztújításra pedig a párt decemberi választmányi döntése alapján kerül sor.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T17:04:14+01:00",
-      "published_at": "2026-11-20T17:04:14+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.82,
-      "tags": [
-        "KDNP",
-        "Semjén Zsolt",
-        "Rétvári Bence",
-        "belpolitika",
-        "tisztújítás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Semjen_Zsolt_portre.jpg/1280px-Semjen_Zsolt_portre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1803,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Semjén Zsolt miniszterelnök-helyettes, nemzetpolitikáért, nemzetiségpolitikáért, egyházpolitikáért és egyházdiplomáciáért felelős tárca nélküli miniszter"
-      }
     }
   ],
-  "updated_at": "2026-12-09T10:57:19+01:00"
+  "updated_at": "2026-12-09T11:22:49+01:00"
 }
