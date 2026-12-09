@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "c8d13a9640",
-      "art_id": "136e445b-e6c9-5edf-b21e-91054d424e0f",
-      "title": "Nem kérnek a morzsákból: így reagáltak a rendvédelmisek a bejelentésre",
-      "url": "/kozelet/2026-10-20-nem-kernek-a-morzsakbol-igy-reagaltak-a-rendvedelmisek-a-bejelentesre/",
-      "card": "public/img/ig/2026-10-20-nem-kernek-a-morzsakbol-igy-reagaltak-a-rendvedelmisek-a-be.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-20-nem-kernek-a-morzsakbol-igy-reagaltak-a-rendvedelmisek-a-be.jpg",
-      "caption": "Nem kérnek a morzsákból: így reagáltak a rendvédelmisek a bejelentésre\n\nCsalódást keltett a rendvédelmi dolgozók körében a Magyar Péter által bejelentett, átlagosan tizenöt százalékos jövő évi béremelés. A szakszervezetek legalább ötven százalékos emelést tartanának szükségesnek a pályaelhagyási hullám megállításához.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#rendőrség #tűzoltók #béremelés #hírek #kollektíva",
-      "created": "2026-10-20T16:58:37+02:00",
-      "due": "2026-10-20T17:43:37+02:00",
-      "status": "failed",
-      "tg": [
-        8448,
-        8449
-      ],
-      "container": "18131561350718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "8fe7806e80",
       "art_id": "5ca7593f-4c8a-5127-a120-20adcb9af71f",
       "title": "Költségvetési csalás gyanúja miatt vizsgálja a NAV a magyar filmtörténet legdrágább alkotását",
@@ -3619,6 +3600,21 @@
       "container": "18143611462718522",
       "media_id": "18649212997045803",
       "posted": "2026-12-08T17:00:59+01:00"
+    },
+    {
+      "id": "a280061ec9",
+      "art_id": "78a68111-2580-5446-a6b4-5765566a7dd9",
+      "title": "Ismerős arc a Külügyi Intézet élén: Romsics Gergely váltja a menesztett Feledy Botondot",
+      "url": "/kozelet/2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a-menesztet/",
+      "card": "public/img/ig/2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a.jpg",
+      "caption": "Ismerős arc a Külügyi Intézet élén: Romsics Gergely váltja a menesztett Feledy Botondot\n\nRomsics Gergely veszi át a Magyar Külügyi Intézet irányítását a november elején bizalomvesztés miatt azonnal menesztett Feledy Botond helyett. A kinevezést Orbán Anita külügyminiszter jelentette be kedden.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#romsicsgergely #magyarkülügyiintézet #belföld #hírek #magyarország",
+      "created": "2026-12-09T08:01:02+01:00",
+      "due": "2026-12-09T08:46:02+01:00",
+      "status": "queued",
+      "tg": [
+        10984
+      ]
     }
   ],
   "token": {
