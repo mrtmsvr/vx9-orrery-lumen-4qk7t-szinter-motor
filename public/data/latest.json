@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "89debf75-8aeb-5953-b6e7-6349f93f7511",
+      "slug": "2026-12-09-lannert-judit-szerint-485-milliardot-egetett-el-a-fidesz-elitkepzoje",
+      "url": "/kozelet/2026-12-09-lannert-judit-szerint-485-milliardot-egetett-el-a-fidesz-elitkepzoje/",
+      "title": "Lannert Judit szerint 485 milliárdot égetett el a Fidesz elitképzője",
+      "lead": "A kormány folytatja a Mathias Corvinus Collegium tehetséggondozó képzését, de a közpénzcsapokat elzárja a politikai kifizetőhelyek elől. Lannert Judit oktatási és gyermekügyi miniszter bejelentése szerint az alapítvány 485 milliárd forintnyi vagyont herdált el baráti cégcsoportoknál.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-09",
+      "date_label": "december 9.",
+      "created_at": "2026-12-09T12:06:26+01:00",
+      "published_at": "2026-12-09T12:06:26+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "MCC",
+        "Lannert Judit",
+        "oktatás",
+        "közvagyon",
+        "kifizetőhelyek"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Judit_Lannert_%28P-070816-00-05%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1650,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Roxana Mînzatu, third left, Judit Lannert, second left, Minister of Children and Education, participating in a discussion with students."
+      }
+    },
+    {
       "id": "e5bf257f-366b-5952-9d20-0c69a0edab1a",
       "slug": "2026-12-09-a-leghosszabb-ejszakak-titkai-a-teli-egbolton",
       "url": "/tech/2026-12-09-a-leghosszabb-ejszakak-titkai-a-teli-egbolton/",
@@ -4433,34 +4463,7 @@
         "pos": "center",
         "alt": "Créer sur Inkscape par Futurhit12"
       }
-    },
-    {
-      "id": "9ecdc67b-7f55-5186-afde-c729a58ab4a9",
-      "slug": "2026-11-20-fideszes-megbizasok-utan-a-tiszaeknak-is-dolgozott-feledy",
-      "url": "/kozelet/2026-11-20-fideszes-megbizasok-utan-a-tiszaeknak-is-dolgozott-feledy/",
-      "title": "Fideszes megbízások után a Tiszáéknak is dolgozott Feledy",
-      "lead": "Újabb fordulatot vett a novemberben menesztett külügyi vezető ügye, miután kiderült: a kormányzati megbízások mellett a Tisza Párt európai parlamenti frakciójától is jelentős összeget kapott. A szerződés ténye azért is érdekes, mert Feledy Botond korábban a Partizán elemzőjeként is tevékenykedett, miközben politikai szereplőknek végzett munkát.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T18:52:07+01:00",
-      "published_at": "2026-11-20T18:52:07+01:00",
-      "reading_time_min": 2,
-      "hot_score": 10.4,
-      "tags": [
-        "Feledy Botond",
-        "Tisza Párt",
-        "külpolitika",
-        "Magyar Külügyi Intézet"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-7178900e0d.jpg",
-        "kind": "photo",
-        "alt": "84,2 millió Ft – A Fidesz-közeli megbízások teljes összege",
-        "card": "num"
-      }
     }
   ],
-  "updated_at": "2026-12-09T11:37:53+01:00"
+  "updated_at": "2026-12-09T12:06:29+01:00"
 }
