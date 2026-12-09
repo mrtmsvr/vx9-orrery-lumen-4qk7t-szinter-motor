@@ -4440,7 +4440,7 @@
     {
       "id": "ff97e409-f3cb-56fc-8e5d-2f4fe401dcc2",
       "slug": "2026-12-09-veszelyes-lehet-a-nepszeru-alvastamogato",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -4693,9 +4693,9 @@
       "dedupe_hash": "8d4b915425101c2a09588ea51c90633d21b9fad56a481883a1ec4fad976a6dba",
       "pipeline_run_id": "48252586259",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-09T08:58:35+01:00",
-      "updated_at": "2026-12-09T08:58:35+01:00",
-      "published_at": null,
+      "created_at": "2026-12-09T10:57:18+01:00",
+      "updated_at": "2026-12-09T10:57:18+01:00",
+      "published_at": "2026-12-09T10:57:18+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-09T10:57:14+01:00",
@@ -4717,8 +4717,10 @@
         "lead": "Sokan nyúlnak melatonintartalmú készítményekhez az éjszakai pihenés reményében, ám egy friss kutatás szerint érdemes óvatosan bánni ezzel a szerrel. Az előzetes eredmények ugyanis összefüggést mutattak ki a hosszú távú szedés és a szívelégtelenség esetleges kockázata között.",
         "ctl_photo": true,
         "control_id": 10989,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "e5bf257f-366b-5952-9d20-0c69a0edab1a",

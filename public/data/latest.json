@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "ff97e409-f3cb-56fc-8e5d-2f4fe401dcc2",
+      "slug": "2026-12-09-veszelyes-lehet-a-nepszeru-alvastamogato",
+      "url": "/eletmod/2026-12-09-veszelyes-lehet-a-nepszeru-alvastamogato/",
+      "title": "Veszélyes lehet a népszerű alvástámogató?",
+      "lead": "Sokan nyúlnak melatonintartalmú készítményekhez az éjszakai pihenés reményében, ám egy friss kutatás szerint érdemes óvatosan bánni ezzel a szerrel. Az előzetes eredmények ugyanis összefüggést mutattak ki a hosszú távú szedés és a szívelégtelenség esetleges kockázata között.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-09",
+      "date_label": "december 9.",
+      "created_at": "2026-12-09T10:57:18+01:00",
+      "published_at": "2026-12-09T10:57:18+01:00",
+      "reading_time_min": 5,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "melatonin",
+        "alvászavar",
+        "szívelégtelenség",
+        "egészség",
+        "cirkadián ritmus"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Pineal_gland.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1200,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Pineal gland. \nImages are from Anatomography maintained by Life Science Databases(LSDB)."
+      }
+    },
+    {
       "id": "00c84ea9-a9d2-5830-88c0-3a969651649a",
       "slug": "2026-12-09-tomegkarambol-benitotta-meg-szerda-reggel-az-ujbudai-eger-utat",
       "url": "/kozelet/2026-12-09-tomegkarambol-benitotta-meg-szerda-reggel-az-ujbudai-eger-utat/",
@@ -4428,36 +4459,7 @@
         "pos": "top",
         "alt": "Semjén Zsolt miniszterelnök-helyettes, nemzetpolitikáért, nemzetiségpolitikáért, egyházpolitikáért és egyházdiplomáciáért felelős tárca nélküli miniszter"
       }
-    },
-    {
-      "id": "cb8b64f4-55c1-599a-83dc-80a115b4575a",
-      "slug": "2026-11-20-megallt-a-brfk-letszamcsokkenese-de-a-hiany-marad",
-      "url": "/kozelet/2026-11-20-megallt-a-brfk-letszamcsokkenese-de-a-hiany-marad/",
-      "title": "Megállt a BRFK létszámcsökkenése, de a hiány marad",
-      "lead": "Bár a Budapesti Rendőr-főkapitányság állományának csökkenése az elmúlt fél évben megállt, továbbra is kétezer rendőr hiányzik a fővárosból – közölte Baricska Norbert Tamás budapesti rendőrfőkapitány a főváros közbiztonsági helyzetéről tartott sajtótájékoztatóján.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T15:40:15+01:00",
-      "published_at": "2026-11-20T15:40:15+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.7,
-      "tags": [
-        "BRFK",
-        "rendőrség",
-        "közbiztonság",
-        "Budapest"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Blahalujzatercivertanlegi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 829,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Blaha Lujza square, Erzsébetváros, Budapest, Hungary, aerial photography"
-      }
     }
   ],
-  "updated_at": "2026-12-09T10:16:55+01:00"
+  "updated_at": "2026-12-09T10:57:19+01:00"
 }
