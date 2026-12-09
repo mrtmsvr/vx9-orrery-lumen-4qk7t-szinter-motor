@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "49e320c603",
-      "art_id": "559071d6-b70f-540a-86d0-7fa6ad42a471",
-      "title": "Kivárásra játszik a jegybank: nem mozdult az alapkamat",
-      "url": "/penzvilag/2026-10-20-kivarasra-jatszik-a-jegybank-nem-mozdult-az-alapkamat/",
-      "card": "public/img/ig/2026-10-20-kivarasra-jatszik-a-jegybank-nem-mozdult-az-alapkamat.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-20-kivarasra-jatszik-a-jegybank-nem-mozdult-az-alapkamat.jpg",
-      "caption": "Kivárásra játszik a jegybank: nem mozdult az alapkamat\n\nKeddi ülésén változatlanul, 5,50 százalékon hagyta az alapkamatot a Magyar Nemzeti Bank Monetáris Tanácsa. A döntéssel a nyári csökkentési ciklus utáni kiváró hangulat maradt érvényben, miközben a forint gyengüléssel reagált a nemzetközi folyamatokra.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#mnb #alapkamat #forint #hírek #kollektíva",
-      "created": "2026-10-20T19:01:50+02:00",
-      "due": "2026-10-20T19:46:50+02:00",
-      "status": "failed",
-      "tg": [
-        8467,
-        8468
-      ],
-      "container": "18131601148718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "63a23e8e67",
       "art_id": "107c3f91-5d59-5f7f-b23b-46d9795792cd",
       "title": "Háromnegyedes többséggel mondtak nemet a tartományi függetlenségre Kanadában",
@@ -3616,6 +3597,21 @@
       "container": "18143808352718522",
       "media_id": "18098022695699698",
       "posted": "2026-12-09T14:12:50+01:00"
+    },
+    {
+      "id": "01024138b4",
+      "art_id": "7e0fcf0a-fa5b-5e35-92ae-9516a6625ba8",
+      "title": "Rubljovkáról Moszkva rácsai mögé: bilincsben az MNB-ügy körözött gyanúsítottja",
+      "url": "/kozelet/2026-12-09-rubljovkarol-moszkva-racsai-moge-bilincsben-az-mnb-ugy-korozott-gyanu/",
+      "card": "public/img/ig/2026-12-09-rubljovkarol-moszkva-racsai-moge-bilincsben-az-mnb-ugy-koro.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-09-rubljovkarol-moszkva-racsai-moge-bilincsben-az-mnb-ugy-koro.jpg",
+      "caption": "Rubljovkáról Moszkva rácsai mögé: bilincsben az MNB-ügy körözött gyanúsítottja\n\nDecember 9-én Moszkvában elfogták és őrizetbe vették a Magyar Nemzeti Bank vagyonkezelési botrányával összefüggésben, gazdasági csalás miatt körözött Stofa Györgyöt. A magyar hatóságok folyamatosan dolgoznak a kiadatásán, miközben a szintén szökésben lévő Matolcsy Ádám felkutatása tovább tart.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#stofagyörgy #matolcsyádám #belföld #hírek #magyarország",
+      "created": "2026-12-09T16:09:41+01:00",
+      "due": "2026-12-09T16:54:41+01:00",
+      "status": "queued",
+      "tg": [
+        11007
+      ]
     }
   ],
   "token": {
