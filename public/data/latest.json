@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "029bce3b-f6a7-5bdc-8347-2b5b9f360657",
+      "slug": "2026-12-09-zelenszkij-az-amerikaiak-felnek-az-ukran-gyozelemtol",
+      "url": "/vilag/2026-12-09-zelenszkij-az-amerikaiak-felnek-az-ukran-gyozelemtol/",
+      "title": "Zelenszkij: Az amerikaiak félnek az ukrán győzelemtől",
+      "lead": "Volodimir Zelenszkij ukrán elnök a Politicónak adott interjújában arról beszélt, hogy a Trump-kormányzat nem akarja Ukrajna győzelmét az Oroszország elleni háborúban. Szerinte Washingtonnak meglenne a hatalma a békéhez, de a Fehér Ház az eszkalációtól tartva nem engedi megnyerni a háborút.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-09",
+      "date_label": "december 9.",
+      "created_at": "2026-12-09T13:01:25+01:00",
+      "published_at": "2026-12-09T13:01:25+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12.35,
+      "tags": [
+        "Volodimir Zelenszkij",
+        "Donald Trump",
+        "Ukrajna",
+        "Egyesült Államok",
+        "Orosz-ukrán háború"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_%2831-12-2025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1636,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Новорічне звернення президента України Володимира Зеленського."
+      }
+    },
+    {
       "id": "89debf75-8aeb-5953-b6e7-6349f93f7511",
       "slug": "2026-12-09-lannert-judit-szerint-485-milliardot-egetett-el-a-fidesz-elitkepzoje",
       "url": "/kozelet/2026-12-09-lannert-judit-szerint-485-milliardot-egetett-el-a-fidesz-elitkepzoje/",
@@ -4433,37 +4463,7 @@
         "pos": "top",
         "alt": "In the annual State of the European Union debate, MEPs quizzed President von der Leyen on the Commission’s work since the beginning of its new mandate and its upcoming plans.\nOpening the debate, EP Pr"
       }
-    },
-    {
-      "id": "c885156f-0584-5127-990b-4f9984a639a8",
-      "slug": "2026-11-20-kulon-kezelik-a-volt-tek-vezer-ugyet-az-aranykonvoj-botranyban",
-      "url": "/kozelet/2026-11-20-kulon-kezelik-a-volt-tek-vezer-ugyet-az-aranykonvoj-botranyban/",
-      "title": "Külön kezelik a volt TEK-vezér ügyét az aranykonvoj-botrányban",
-      "lead": "A Központi Nyomozó Főügyészség elkülönítette a Hajdu János volt TEK-főigazgató és társai ellen indult eljárást az aranykonvojügy további szálaitól. A döntést azzal indokolták, hogy a különböző bűncselekmények együttes vizsgálata jelentősen megnehezítené az eljárást.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-20",
-      "date_label": "november 20.",
-      "created_at": "2026-11-20T18:56:38+01:00",
-      "published_at": "2026-11-20T18:56:38+01:00",
-      "reading_time_min": 2,
-      "hot_score": 10.04,
-      "tags": [
-        "KNYF",
-        "aranykonvojügy",
-        "Hajdu János",
-        "Terrorelhárítási Központ",
-        "nyomozás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg/1280px-Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1200,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Créer sur Inkscape par Futurhit12"
-      }
     }
   ],
-  "updated_at": "2026-12-09T12:06:29+01:00"
+  "updated_at": "2026-12-09T13:01:27+01:00"
 }
