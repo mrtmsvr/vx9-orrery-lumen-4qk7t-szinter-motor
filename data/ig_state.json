@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "63a23e8e67",
-      "art_id": "107c3f91-5d59-5f7f-b23b-46d9795792cd",
-      "title": "Háromnegyedes többséggel mondtak nemet a tartományi függetlenségre Kanadában",
-      "url": "/vilag/2026-10-20-haromnegyedes-tobbseggel-mondtak-nemet-a-tartomanyi-fuggetlensegre-ka/",
-      "card": "public/img/ig/2026-10-20-haromnegyedes-tobbseggel-mondtak-nemet-a-tartomanyi-fuggetl.jpg",
-      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-10-20-haromnegyedes-tobbseggel-mondtak-nemet-a-tartomanyi-fuggetl.jpg",
-      "caption": "Háromnegyedes többséggel mondtak nemet a tartományi függetlenségre Kanadában\n\nA szavazók több mint háromnegyede a maradás mellett voksolt az Alberta tartomány jövőjéről szóló népszavazáson. A kezdeményezés elbukásával lekerült napirendről a Kanadából való kiszakadás ügye.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#kanada #alberta #népszavazás #hírek #kollektíva",
-      "created": "2026-10-20T19:37:35+02:00",
-      "due": "2026-10-20T20:22:35+02:00",
-      "status": "failed",
-      "tg": [
-        8469,
-        8470
-      ],
-      "container": "18131612338718522",
-      "tries": 1,
-      "error": "Instagram API 403: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":4,\"error_subcode\":2207051,\"error_user_title\":\"action is blocked\",\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mist"
-    },
-    {
       "id": "758d2ae9e5",
       "art_id": "b52dd344-bc63-57b7-9360-2734854fbe17",
       "title": "Budapesten tárgyalt az izraeli államfő és Magyar Péter",
@@ -3615,6 +3596,21 @@
       "container": "18143835964718522",
       "media_id": "17959585839319079",
       "posted": "2026-12-09T16:55:09+01:00"
+    },
+    {
+      "id": "ab2a090840",
+      "art_id": "81320ca0-5eb4-50b0-bb6e-b08411d62056",
+      "title": "Sipos Imre lemondott, megvan az utódja az oktatási tárcánál",
+      "url": "/kozelet/2026-12-10-sipos-imre-lemondott-megvan-az-utodja-az-oktatasi-tarcanal/",
+      "card": "public/img/ig/2026-12-10-sipos-imre-lemondott-megvan-az-utodja-az-oktatasi-tarcanal.jpg",
+      "card_url": "https://xn--kollektva-m5a.hu/public/img/ig/2026-12-10-sipos-imre-lemondott-megvan-az-utodja-az-oktatasi-tarcanal.jpg",
+      "caption": "Sipos Imre lemondott, megvan az utódja az oktatási tárcánál\n\nCsütörtöki hatállyal megszűnik Sipos Imrének, az Oktatási és Gyermekügyi Minisztérium helyettes államtitkárának megbízatása. A távozó vezető helyét Szikora Ágnes veszi át az Oktatási Hivataltól.\n\n👉 A teljes cikk a kollektíva.hu-n – link a bióban.\n\n#helyettesállamtitkár #magyarközlöny #belföld #hírek #magyarország",
+      "created": "2026-12-10T08:19:08+01:00",
+      "due": "2026-12-10T09:04:08+01:00",
+      "status": "queued",
+      "tg": [
+        11017
+      ]
     }
   ],
   "token": {
