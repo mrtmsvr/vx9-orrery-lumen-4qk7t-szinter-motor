@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "17543d43-3abb-59e3-9c71-71348d02faf0",
+      "slug": "2026-12-10-tobb-mint-ezerotszazan-kopogtatnak-ujra-a-rendvedelmi-szerveknel",
+      "url": "/kozelet/2026-12-10-tobb-mint-ezerotszazan-kopogtatnak-ujra-a-rendvedelmi-szerveknel/",
+      "title": "Több mint ezerötszázan kopogtatnak újra a rendvédelmi szerveknél",
+      "lead": "Május és december között több mint 1500-an jelezték visszatérési szándékukat a rendvédelmi szervekhez, a Belügyminisztérium pedig már közel ötszáz ember kinevezését jóváhagyta. A drasztikus létszámhiánnyal küzdő ágazatban vonzó életpályával csábítanák vissza a korábban leszerelteket.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T14:13:55+01:00",
+      "published_at": "2026-12-10T14:13:55+01:00",
+      "reading_time_min": 2,
+      "hot_score": 14.9,
+      "tags": [
+        "Pósfai Gábor",
+        "Belügyminisztérium",
+        "rendőrhiány",
+        "rendvédelem",
+        "belföld"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Rend%C5%91rs%C3%A9g_rendfokozatai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1847,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Hungarian Royal Police insignia"
+      }
+    },
+    {
       "id": "132ed411-8a5c-5356-bc57-a9160d784076",
       "slug": "2026-12-10-karman-andrasek-csusztak-a-tervvel-de-2030-ra-igerik-a-haromszazaleko",
       "url": "/kozelet/2026-12-10-karman-andrasek-csusztak-a-tervvel-de-2030-ra-igerik-a-haromszazaleko/",
@@ -4431,37 +4461,7 @@
         "pos": "center",
         "alt": "Kerch. Crimean Bridge"
       }
-    },
-    {
-      "id": "55a7a9cb-d9f3-50e5-8672-2e1759037237",
-      "slug": "2026-11-21-orosz-legicsapas-krivij-rihben-egy-heteves-gyerek-is-meghalt",
-      "url": "/vilag/2026-11-21-orosz-legicsapas-krivij-rihben-egy-heteves-gyerek-is-meghalt/",
-      "title": "Orosz légicsapás Krivij Rihben: egy hétéves gyerek is meghalt",
-      "lead": "Súlyos orosz légicsapás érte Volodimir Zelenszkij szülővárosát, Krivij Rihet szombatra virradóra; a támadásban egy hétéves kisfiú is életét vesztette. Az esemény egybeesik az ukrán elnök Krími híd elleni kemény üzeneteivel, tovább élezve a két ország közötti konfliktust.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-21",
-      "date_label": "november 21.",
-      "created_at": "2026-11-21T15:12:42+01:00",
-      "published_at": "2026-11-21T15:12:42+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Ukrajna",
-        "Oroszország",
-        "háború",
-        "Volodimir Zelenszkij",
-        "Vlagyimir Putyin"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kryvyi_Rih_Old_Town.jpg/1280px-Kryvyi_Rih_Old_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Житловий будинок (будинок тресту \"Дзержинськруда\"), Кривий Ріг, проспект Карла Маркса, 16"
-      }
     }
   ],
-  "updated_at": "2026-12-10T13:08:34+01:00"
+  "updated_at": "2026-12-10T14:13:57+01:00"
 }
