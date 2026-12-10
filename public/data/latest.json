@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "9f62378c-42c6-56d8-8982-c4feb07b7d21",
+      "slug": "2026-12-10-windisch-laszlo-lesoporte-polt-peter-felesegenek-mnb-s-megbizatasat-a",
+      "url": "/kozelet/2026-12-10-windisch-laszlo-lesoporte-polt-peter-felesegenek-mnb-s-megbizatasat-a/",
+      "title": "Windisch László lesöpörte Polt Péter feleségének MNB-s megbízatását a parlamenti bizottságban",
+      "lead": "A parlamenti vizsgálóbizottság ülésén Windisch László, az Állami Számvevőszék elnöke irrelevánsnak nevezte, hogy Polt Péter felesége is tagja volt egy MNB-alapítvány felügyelőbizottságának. A felek a pénzek elköltése és a 2020 utáni ellenőrzések módszertana miatt is összecsaptak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T22:50:18+01:00",
+      "published_at": "2026-12-10T22:50:18+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Windisch László",
+        "Állami Számvevőszék",
+        "Polt Péter",
+        "MNB-alapítványok",
+        "Parlamenti vizsgálóbizottság"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Windisch_L%C3%A1szl%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1655,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "László WINDISCH. Digitálisan módosított fénykép: jobb váll felett egy újj töröltve."
+      }
+    },
+    {
       "id": "495a790b-985f-5374-b6fb-978ed0660561",
       "slug": "2026-12-10-tolgyessy-peter-a-rendszervaltas-ota-nem-latott-68-szazalekos-tamogat",
       "url": "/kozelet/2026-12-10-tolgyessy-peter-a-rendszervaltas-ota-nem-latott-68-szazalekos-tamogat/",
@@ -4432,38 +4462,7 @@
         "pos": "center",
         "alt": "Charité University Hospital Berlin after renovation in 2016"
       }
-    },
-    {
-      "id": "66d727bc-f387-5972-849d-41c2147c48c9",
-      "slug": "2026-11-23-olvasas-a-33-os-pajzs-az-alzheimer-ellen",
-      "url": "/eletmod/2026-11-23-olvasas-a-33-os-pajzs-az-alzheimer-ellen/",
-      "title": "Olvasás: a kognitív tartalékok növelése az Alzheimer ellen",
-      "lead": "A rendszeres könyvolvasás nem csupán kulturális időtöltés, hanem az egyik vizsgált módszer az agyunk védelmére. Egy friss kutatás szerint ez az egyszerű mindennapi szokás összefüggésbe hozható az Alzheimer-kór kialakulási kockázatának mérséklődésével.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-11-23",
-      "date_label": "november 23.",
-      "created_at": "2026-11-23T09:00:33+01:00",
-      "published_at": "2026-11-23T09:00:33+01:00",
-      "reading_time_min": 4,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "olvasás",
-        "Alzheimer-kór",
-        "agyfejlesztés",
-        "egészség",
-        "kutatás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Senior_person_reading_a_book_indoors_closeup.jpg/1280px-Senior_person_reading_a_book_indoors_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Senior person reading a book indoors closeup"
-      }
     }
   ],
-  "updated_at": "2026-12-10T22:23:51+01:00"
+  "updated_at": "2026-12-10T22:50:20+01:00"
 }
