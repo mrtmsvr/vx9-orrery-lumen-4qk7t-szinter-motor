@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ba2e7342-ef07-5c90-83a0-1f739218c164",
+      "slug": "2026-12-10-nem-vettem-eszre-a-penzek-kiszervezeset-valaszolta-az-asz-elnoke-a-bi",
+      "url": "/kozelet/2026-12-10-nem-vettem-eszre-a-penzek-kiszervezeset-valaszolta-az-asz-elnoke-a-bi/",
+      "title": "Nem vettem észre a pénzek kiszervezését – válaszolta az ÁSZ elnöke a bizottságban",
+      "lead": "Csütörtökön a parlamenti vizsgálóbizottság elé állt Windisch László, az Állami Számvevőszék elnöke, hogy tisztázza a Matolcsy György elnöksége alatti MNB-ügyeket és az alapítványi pénzek kiszervezését. Az ÁSZ vezetője határozottan visszautasította a büntetőjogi felelősségre és a személyére vonatkozó bírálatokat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T14:43:36+01:00",
+      "published_at": "2026-12-10T14:43:36+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Windisch László",
+        "Állami Számvevőszék",
+        "Magyar Nemzeti Bank",
+        "Parlamenti bizottság",
+        "közélet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-23fd4f7e4a.jpg",
+        "kind": "photo",
+        "alt": "Windisch László: Hogy érti, hogy nem vettem észre az alapítványi pénzek kiszervezését?",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "17543d43-3abb-59e3-9c71-71348d02faf0",
       "slug": "2026-12-10-tobb-mint-ezerotszazan-kopogtatnak-ujra-a-rendvedelmi-szerveknel",
       "url": "/kozelet/2026-12-10-tobb-mint-ezerotszazan-kopogtatnak-ujra-a-rendvedelmi-szerveknel/",
@@ -4432,36 +4462,7 @@
         "pos": "center",
         "alt": "Visible colour satellite image of Gulf of Finland."
       }
-    },
-    {
-      "id": "26c2c783-ee47-5e29-a36a-29f3fcce1699",
-      "slug": "2026-11-21-zelenszkij-meguzente-putyinnak-romhalmaz-lesz-a-krimi-hid",
-      "url": "/vilag/2026-11-21-zelenszkij-meguzente-putyinnak-romhalmaz-lesz-a-krimi-hid/",
-      "title": "Zelenszkij megüzente Putyinnak: romhalmaz lesz a Krími híd",
-      "lead": "Volodimir Zelenszkij ukrán elnök pénteki interjújában világossá tette, hogy az orosz fegyveres utánpótlást szolgáló Krími hidat előbb-utóbb teljesen megsemmisítik. A 19 kilométer hosszú átkelőt a héten már három alkalommal is támadta az ukrán hadsereg, súlyos károkat okozva az infrastruktúrában.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-21",
-      "date_label": "november 21.",
-      "created_at": "2026-11-21T16:15:54+01:00",
-      "published_at": "2026-11-21T16:15:54+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.64,
-      "tags": [
-        "Volodimir Zelenszkij",
-        "Krími híd",
-        "Orosz-ukrán háború",
-        "Vlagyimir Putyin"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kerch._Crimean_Bridge_P5030811_2350.jpg/1280px-Kerch._Crimean_Bridge_P5030811_2350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Kerch. Crimean Bridge"
-      }
     }
   ],
-  "updated_at": "2026-12-10T14:14:03+01:00"
+  "updated_at": "2026-12-10T14:43:39+01:00"
 }
