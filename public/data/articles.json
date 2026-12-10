@@ -1,7 +1,119 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T14:43:36+01:00",
+  "updated_at": "2026-12-10T16:39:45+01:00",
   "articles": [
+    {
+      "id": "14b40e0b-5c45-5b4d-84a0-73cf71fb9d85",
+      "slug": "2026-12-10-hova-tunt-tiz-nap-az-eletunkbol",
+      "status": "published",
+      "category": "kultura",
+      "subcategory": "olvasnivalo",
+      "tags": [
+        "Szilveszter",
+        "szilveszter",
+        "naptár",
+        "történelem",
+        "csillagászat",
+        "időszámítás"
+      ],
+      "title": "Hová tűnt tíz nap az életünkből?",
+      "subtitle": null,
+      "lead": "Amikor október elején lefeküdtünk aludni, másnap mégis tíz nappal később ébredtünk fel: ez nem egy sci-fi forgatókönyve, hanem a valóság, amellyel Európa népessége szembesült a Gergely-naptár bevezetésekor. Évszázadok küzdelme kellett ahhoz, hogy egységesítsük az időt, miközben a naptári rendszereink gyökerei egészen a csillagászati pontatlanságokig nyúlnak vissza.",
+      "key_points": [
+        "A Julius Caesar által bevezett julián naptár évente közel tizenegy perccel hosszabb volt a szoláris évnél.",
+        "A felgyülemlett csúszás miatt XIII. Gergely pápa rendeletére 1582 októberében tíz nap egyszerűen kimaradt.",
+        "Az új naptár elfogadása világszerte évszázadokig tartott vallási és politikai viták miatt.",
+        "A szökőévek bonyolult rendszere biztosítja, hogy a naptár 400 évente pontosan korrigálja a felesleges napokat."
+      ],
+      "content": "## Az idő múlásának régi zavarai\n\nA mindennapjainkat meghatározó naptár nem csupán egy falon lógó papírlap, hanem évszázadok csillagászati megfigyeléseinek és matematikai számításainak eredménye. A Wikipédia kifejtése szerint a Julius Caesar által Kr. e. 45-ben bevezetett julián naptár egy nagyon egyszerű elven alapult: egy év 365 napból állt, és minden negyedik évben – ókori egyiptomi mintára – beiktattak egy szökőnapot. Ez a rendszer átlagosan 365,25 napos évet eredményezett, ami papíron logikusnak tűnt, a valóságban azonban hiba csúszott a gépezetbe.\n\nA Föld tényleges keringési ideje a Nap körül, vagyis a szoláris év 365 napból, 5 órából, 48 percből és 46 másodpercből áll, ami pontosan 365,242199 napnak felel meg. Ez a pici, mindössze tizenegy perces eltérés évről évre észrevétlenül nőtt, ezer év alatt pedig már nagyjából nyolc napos csúszást jelentett. A középkorra ez a különbség komoly gondokat okozott a mezőgazdasági munkák ütemezésében és a kereszténység legfontosabb ünnepe, a húsvét időpontjának kiszámításában.\n\n## Amikor átugrottunk tíz napot\n\nA naptárreform szükségességét már a 14. századtól hangoztatták, de a végleges megoldásig hosszú út vezetett. Végül XIII. Gergely pápa 1576-ban felállított egy nemzetközi bizottságot, amelynek tervezetét Aloysius Lilius olasz orvos és csillagász dolgozta ki, a végleges formát pedig Christophorus Clavius német jezsuita matematikus adta meg. Az új rendszert a pápa az 1582. február 24-én kiadott Inter gravissimas bullával rendelte el.\n\nA bevezetés drasztikus lépésekkel járt: 1582. október 4-én, csütörtökön az új naptár szerint a következő nap már október 15. volt. A kettő közötti tíz nap egyszerűen kimaradt az évből, bár a hét rendszerét ez nem törte meg, így október 15-e péntekre esett. A katolikus Spanyolországban, Portugáliában és Lengyelországban azonnal alkalmazni kezdték a változást, ám a többi országban ez komoly ellenállásba ütközött.\n\n## Vallásháborúk és naptárviták\n\nAz új naptár elterjedése nem ment zökkenőmentesen, hiszen az Oszmán Birodalom terjeszkedése és a dúló vallásháborúk közepette az elfogadás vagy elutasítás politikai és ideológiai kérdéssé vált. A protestáns országok és a görögkeleti egyházak mereven elzárkóztak a pápai rendelettől. Magyarországon az ellenkezést leginkább az váltotta ki, hogy az országgyűlési határozat nélküli bevezetést sokan jogtalannak tartották, a protestánsok pedig vallási okokból idegenkedtek tőle.\n\nA folyamat évszázadokig tartott a különböző régiókban:\n- A Német-római Birodalom katolikus tartományaiban 1583 és 1585 között álltak át.\n- A lutheránus Poroszországban csak 1610-ben vezették be a rendszert.\n- Nagy-Britannia és tengerentúli gyarmatai 1752-ben fogadták el a Gergely-naptárt.\n- Oroszországban az utolsó nagyobb nemzetek egyikeként csak 1918-ban került sor a váltásra, ami miatt az 1917-es októberi forradalom évfordulóját később november 7-én ünnepelték.\n\n## Hogyan igazítja ki a jövőt a rendszer?\n\nAnnak ellenére, hogy a julián naptár hibáját korrigálták, a Gergely-naptár sem tökéletes a végtelenségig. Mivel a négyévenkénti szökőnap beiktatása önmagában egy picit túl sok korrekciót jelent, a naptár négyszáz év alatt körülbelül három nappal előzi meg a tropikus évet. Ennek ellensúlyozására a rendszer egy rendkívül szellemes szabályt alkalmaz a kerek évszázadokra vonatkozóan.\n\nA szabály lényege a következő:\n- A 400-zal nem osztható kerek évszázadok nem szökőévek, hanem sima 365 napos évek maradnak.\n- Így az 1700-as, az 1800-as és az 1900-as év sem volt szökőév.\n- A 2000. év viszont osztható 400-zal, ezért abban az évben volt szökőnap.\n- A még ezek után is fennmaradó minimális eltérés miatt a számítások szerint legközelebb 4782-ben kell majd egyetlen napot kihagyni.\n\nA cikk nem helyettesíti az orvosi vagy más szakértői véleményt.",
+      "content_format": "markdown",
+      "body": [
+        "## Az idő múlásának régi zavarai",
+        "A mindennapjainkat meghatározó naptár nem csupán egy falon lógó papírlap, hanem évszázadok csillagászati megfigyeléseinek és matematikai számításainak eredménye. A Wikipédia kifejtése szerint a Julius Caesar által Kr. e. 45-ben bevezetett julián naptár egy nagyon egyszerű elven alapult: egy év 365 napból állt, és minden negyedik évben – ókori egyiptomi mintára – beiktattak egy szökőnapot. Ez a rendszer átlagosan 365,25 napos évet eredményezett, ami papíron logikusnak tűnt, a valóságban azonban hiba csúszott a gépezetbe.",
+        "A Föld tényleges keringési ideje a Nap körül, vagyis a szoláris év 365 napból, 5 órából, 48 percből és 46 másodpercből áll, ami pontosan 365,242199 napnak felel meg. Ez a pici, mindössze tizenegy perces eltérés évről évre észrevétlenül nőtt, ezer év alatt pedig már nagyjából nyolc napos csúszást jelentett. A középkorra ez a különbség komoly gondokat okozott a mezőgazdasági munkák ütemezésében és a kereszténység legfontosabb ünnepe, a húsvét időpontjának kiszámításában.",
+        "## Amikor átugrottunk tíz napot",
+        "A naptárreform szükségességét már a 14. századtól hangoztatták, de a végleges megoldásig hosszú út vezetett. Végül XIII. Gergely pápa 1576-ban felállított egy nemzetközi bizottságot, amelynek tervezetét Aloysius Lilius olasz orvos és csillagász dolgozta ki, a végleges formát pedig Christophorus Clavius német jezsuita matematikus adta meg. Az új rendszert a pápa az 1582. február 24-én kiadott Inter gravissimas bullával rendelte el.",
+        "A bevezetés drasztikus lépésekkel járt: 1582. október 4-én, csütörtökön az új naptár szerint a következő nap már október 15. volt. A kettő közötti tíz nap egyszerűen kimaradt az évből, bár a hét rendszerét ez nem törte meg, így október 15-e péntekre esett. A katolikus Spanyolországban, Portugáliában és Lengyelországban azonnal alkalmazni kezdték a változást, ám a többi országban ez komoly ellenállásba ütközött.",
+        "## Vallásháborúk és naptárviták",
+        "Az új naptár elterjedése nem ment zökkenőmentesen, hiszen az Oszmán Birodalom terjeszkedése és a dúló vallásháborúk közepette az elfogadás vagy elutasítás politikai és ideológiai kérdéssé vált. A protestáns országok és a görögkeleti egyházak mereven elzárkóztak a pápai rendelettől. Magyarországon az ellenkezést leginkább az váltotta ki, hogy az országgyűlési határozat nélküli bevezetést sokan jogtalannak tartották, a protestánsok pedig vallási okokból idegenkedtek tőle.",
+        "A folyamat évszázadokig tartott a különböző régiókban:\n- A Német-római Birodalom katolikus tartományaiban 1583 és 1585 között álltak át.\n- A lutheránus Poroszországban csak 1610-ben vezették be a rendszert.\n- Nagy-Britannia és tengerentúli gyarmatai 1752-ben fogadták el a Gergely-naptárt.\n- Oroszországban az utolsó nagyobb nemzetek egyikeként csak 1918-ban került sor a váltásra, ami miatt az 1917-es októberi forradalom évfordulóját később november 7-én ünnepelték.",
+        "## Hogyan igazítja ki a jövőt a rendszer?",
+        "Annak ellenére, hogy a julián naptár hibáját korrigálták, a Gergely-naptár sem tökéletes a végtelenségig. Mivel a négyévenkénti szökőnap beiktatása önmagában egy picit túl sok korrekciót jelent, a naptár négyszáz év alatt körülbelül három nappal előzi meg a tropikus évet. Ennek ellensúlyozására a rendszer egy rendkívül szellemes szabályt alkalmaz a kerek évszázadokra vonatkozóan.",
+        "A szabály lényege a következő:\n- A 400-zal nem osztható kerek évszázadok nem szökőévek, hanem sima 365 napos évek maradnak.\n- Így az 1700-as, az 1800-as és az 1900-as év sem volt szökőév.\n- A 2000. év viszont osztható 400-zal, ezért abban az évben volt szökőnap.\n- A még ezek után is fennmaradó minimális eltérés miatt a számítások szerint legközelebb 4782-ben kell majd egyetlen napot kihagyni.",
+        "A cikk nem helyettesíti az orvosi vagy más szakértői véleményt."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 3,
+      "word_count": 591,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ewiger_Kalender_gregorianisch.png/1280px-Ewiger_Kalender_gregorianisch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 799,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Kalender ab 15.Oktober 1582",
+        "credit": "Karl Nimtsch / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ewiger_Kalender_gregorianisch.png",
+        "exact": true,
+        "entity": "Gregorian calendar",
+        "unverified": true
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://hu.wikipedia.org/wiki/Gergely-napt%C3%A1r",
+          "title": "Gergely-naptár",
+          "publisher": "Wikipédia (hu)",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-12-10T14:40:26+01:00"
+        }
+      ],
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "offtopic-v2-science",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-10T16:39:45+01:00"
+      },
+      "hot_score": 0,
+      "offtopic": true,
+      "science_based": false,
+      "category_meta": {
+        "source_links": [
+          "https://hu.wikipedia.org/wiki/Gergely-napt%C3%A1r"
+        ],
+        "offtopic_id": "szilveszter-szilveszter-eredete-2026"
+      },
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "url": "/kultura/2026-12-10-hova-tunt-tiz-nap-az-eletunkbol/",
+      "seo": {
+        "meta_title": "Hová tűnt tíz nap az életünkből?",
+        "meta_description": "Amikor október elején lefeküdtünk aludni, másnap mégis tíz nappal később ébredtünk fel: ez nem egy sci-fi forgatókönyve, hanem a valóság, amellyel Európa népess",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kultura/2026-12-10-hova-tunt-tiz-nap-az-eletunkbol/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ewiger_Kalender_gregorianisch.png/1280px-Ewiger_Kalender_gregorianisch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "Article"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "dedupe_hash": "4847a72167f1142d3cb11a478db2e112f84253200363bcd502d8526987b9a497",
+      "pipeline_run_id": "48554231315",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-10T16:39:45+01:00",
+      "updated_at": "2026-12-10T16:39:45+01:00",
+      "published_at": "2026-12-10T16:39:45+01:00",
+      "expires_at": null
+    },
     {
       "id": "ba2e7342-ef07-5c90-83a0-1f739218c164",
       "slug": "2026-12-10-nem-vettem-eszre-a-penzek-kiszervezeset-valaszolta-az-asz-elnoke-a-bi",
@@ -77893,162 +78005,6 @@
       "created_at": "2026-10-25T12:58:31+01:00",
       "updated_at": "2026-10-25T13:00:57+01:00",
       "published_at": "2026-10-25T12:58:31+01:00",
-      "expires_at": null
-    },
-    {
-      "id": "5bb84a3b-1678-511e-9361-ca883b0a158f",
-      "slug": "2026-10-25-trump-szavazott-floridaban-aztan-letamadta-a-demokratakat-es-irant",
-      "status": "published",
-      "category": "vilag",
-      "subcategory": null,
-      "tags": [
-        "Donald Trump",
-        "egyesült államok",
-        "félidős választások",
-        "florida",
-        "külpolitika"
-      ],
-      "title": "Trump szavazott Floridában, aztán letámadta a demokratákat és Iránt",
-      "subtitle": null,
-      "lead": "Donald Trump amerikai elnök és felesége szombaton személyesen adta le szavazatát egy floridai szavazókörben, alig tíz nappal a szövetségi félidős választások előtt. A szavazást követő rögtönzött sajtótájékoztatón az elnök korrupciós vádakkal illette a demokratákat, miközben az Iránnal kapcsolatos kérdésekre is válaszolt.",
-      "key_points": [
-        "Donald Trump és Melania Trump szombaton adta le voksát a floridai Palm Beach közelében lévő szavazókörben.",
-        "Az elnök újságírói kérdésre kijelentette, hogy a republikánusok állják a sarat a korrupcióval szemben, és bírálta a demokratákat.",
-        "Iránról szólva Trump úgy fogalmazott, hogy akár megállapodást is köthet, de mindenképpen győzni fognak.",
-        "A legfrissebb közvélemény-kutatások szerint a republikánusok elveszíthetik többségüket a képviselőházban és akár a szenátusban is a félidős választásokon."
-      ],
-      "content": "Donald Trump szombaton a reggeli golfpályán töltött idő után feleségével együtt érkezett meg a mar-a-lagói rezidenciájához közeli Palm Beach-i szavazókörbe, hogy leadja voksát a közelgő félidős választások előtt – írta a Telex és az Infostart. A személyes voksolás hátterében az áll, hogy az elnök korábban gyakran bírálta a levélszavazást, miközben szövetségi szinten már tíz nappal a hivatalos időpont előtt megnyílt az előzetes szavazási lehetőség, így Floridában ő is élt a helyszíni szavazás jogával, mielőtt egy georgiai gyűlésre utazott volna.\n\nA szavazást követő rögtönzött sajtótájékoztatón a korrupciót firtató újságírói kérdésekre válaszolva az elnök azt hangoztatta, hogy a republikánusok határozottan küzdelmet folytatnak a jelenség ellen, és szerinte a gyanú szerint a visszaélések a demokraták oldalán találhatók. A Wall Street Journal munkatársának kérdésére reagálva felhozta a demokraták vitatott ügyeit. Emellett a választások tisztaságát is érintve azt állította, hogy a gyanú szerint a demokratapárti többségű Los Angelesben érvénytelen szavazólapok fordulnak elő, felidézve a 2020-as választási vereségét övező vitákat is. Ezt követően az Iránnal kapcsolatos geopolitikai kérdésekre is kitért, hangsúlyozva, hogy a helyzettől függően akár lezárhatja az ügyet vagy üzletet köthet, de céljuk mindenképpen az, hogy Irán soha ne tudjon atomfegyvert kifejleszteni.\n\nA helyszínen Melania Trumpot is kérdezték az újságírók egy lehetséges ukrajnai utazásról. Az elnök felesége a héten közreműködött egy olyan humanitárius kezdeményezésben, amely a háború sújtotta, orosz megszállás alatt álló dél-ukrajnai Oleski városában tűzszünetet célzott meg a civilek kimenekítése és a segélyek eljuttatása érdekében; a tervezett ukrajnai útra vonatkozóan annyit felelt a riportereknek, hogy meglátják.\n\nA floridai események idején a tengerentúli kampányhajrá is kiéleződött, hiszen az elnök helyben támogatja Byron Donalds republikánus képviselőt és Ashley Moody republikánus szenátort, aki Marco Rubio jelenlegi külügyminiszter korábbi helyét tölti be. A november eleji félidős választások közeledtével a közvélemény-kutatási adatok és az elemzői modellek azt mutatják, hogy a republikánusok nehéz helyzetbe kerültek, és elveszíthetik a kongresszusi képviselőházban, sőt akár a szenátusban fennálló többségüket is. A tét rendkívül magas a washingtoni törvényhozás szempontjából, hiszen a többség elvesztése jelentősen megnehezítené a kormányzat politikai terveinek megvalósítását, miközben a hátországban a kampányt pénzügyi adományok is fűtik: Elon Musk július óta 276 millió dollárt adományozott különböző republikánus csoportoknak, ezzel a félidős időszak legbőkezebb ismert adományozójává válva.",
-      "content_format": "markdown",
-      "body": [
-        "Donald Trump szombaton a reggeli golfpályán töltött idő után feleségével együtt érkezett meg a mar-a-lagói rezidenciájához közeli Palm Beach-i szavazókörbe, hogy leadja voksát a közelgő félidős választások előtt – írta a Telex és az Infostart. A személyes voksolás hátterében az áll, hogy az elnök korábban gyakran bírálta a levélszavazást, miközben szövetségi szinten már tíz nappal a hivatalos időpont előtt megnyílt az előzetes szavazási lehetőség, így Floridában ő is élt a helyszíni szavazás jogával, mielőtt egy georgiai gyűlésre utazott volna.",
-        "A szavazást követő rögtönzött sajtótájékoztatón a korrupciót firtató újságírói kérdésekre válaszolva az elnök azt hangoztatta, hogy a republikánusok határozottan küzdelmet folytatnak a jelenség ellen, és szerinte a gyanú szerint a visszaélések a demokraták oldalán találhatók. A Wall Street Journal munkatársának kérdésére reagálva felhozta a demokraták vitatott ügyeit. Emellett a választások tisztaságát is érintve azt állította, hogy a gyanú szerint a demokratapárti többségű Los Angelesben érvénytelen szavazólapok fordulnak elő, felidézve a 2020-as választási vereségét övező vitákat is. Ezt követően az Iránnal kapcsolatos geopolitikai kérdésekre is kitért, hangsúlyozva, hogy a helyzettől függően akár lezárhatja az ügyet vagy üzletet köthet, de céljuk mindenképpen az, hogy Irán soha ne tudjon atomfegyvert kifejleszteni.",
-        "A helyszínen Melania Trumpot is kérdezték az újságírók egy lehetséges ukrajnai utazásról. Az elnök felesége a héten közreműködött egy olyan humanitárius kezdeményezésben, amely a háború sújtotta, orosz megszállás alatt álló dél-ukrajnai Oleski városában tűzszünetet célzott meg a civilek kimenekítése és a segélyek eljuttatása érdekében; a tervezett ukrajnai útra vonatkozóan annyit felelt a riportereknek, hogy meglátják.",
-        "A floridai események idején a tengerentúli kampányhajrá is kiéleződött, hiszen az elnök helyben támogatja Byron Donalds republikánus képviselőt és Ashley Moody republikánus szenátort, aki Marco Rubio jelenlegi külügyminiszter korábbi helyét tölti be. A november eleji félidős választások közeledtével a közvélemény-kutatási adatok és az elemzői modellek azt mutatják, hogy a republikánusok nehéz helyzetbe kerültek, és elveszíthetik a kongresszusi képviselőházban, sőt akár a szenátusban fennálló többségüket is. A tét rendkívül magas a washingtoni törvényhozás szempontjából, hiszen a többség elvesztése jelentősen megnehezítené a kormányzat politikai terveinek megvalósítását, miközben a hátországban a kampányt pénzügyi adományok is fűtik: Elon Musk július óta 276 millió dollárt adományozott különböző republikánus csoportoknak, ezzel a félidős időszak legbőkezebb ismert adományozójává válva."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 394,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1520,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "President Donald Trump poses for his official portrait at The White House, in Washington, D.C., on Friday, October 6, 2017.  (Official White House Photo by Shealah Craighead)",
-        "credit": "Shealeah Craighead / Wikimedia Commons",
-        "license": "Public domain",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
-        "vision_score": 10.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://infostart.hu/kulfold/2026/10/25/donald-trump-golfozott-majd-felesegevel-kozos-programra-ment",
-          "title": "Donald Trump golfozott, majd kézen fogta feleségét",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T12:54:39+01:00"
-        },
-        {
-          "url": "https://telex.hu/kulfold/2026/10/25/egyesult-allamok-felidos-valasztas-donald-trump-melania-trump-szavazat-florida",
-          "title": "Donald Trump leadta a szavazatát a félidős választáson",
-          "publisher": "telex.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T12:54:39+01:00"
-        },
-        {
-          "url": "https://hvg.hu/vilag/20261025_donald-trump-szavazat-florida-felidos-valasztas-egyesult-allamok",
-          "title": "Donald Trump előzetesen leadta a szavazatát Floridában",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T12:54:39+01:00"
-        },
-        {
-          "url": "https://index.hu/kulfold/2026/10/25/donald-trump-melania-trump-usa-valasztasok-florida-ukrajna/",
-          "title": "Donald Trump leadta a szavazatát, majd korrupcióval vádolta a demokratákat",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T12:54:39+01:00"
-        },
-        {
-          "url": "https://index.hu/kulfold/2026/10/25/brazilia-lula-bolsonaro-valasztasok/",
-          "title": "Jair Bolsonaro fia újabb győzelmet hozhat Donald Trump latin-amerikai szövetségeseinek",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T12:54:39+01:00"
-        }
-      ],
-      "quote": {
-        "text": "Lehet, hogy be tudom fejezni. Az is lehet, hogy üzletet kötök, de nem vagyok bizonyos. Mindenképpen győzünk.",
-        "who": "Donald Trump amerikai elnök",
-        "after": 1
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-10-25T12:57:00+01:00"
-      },
-      "hot_score": 11.93,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://infostart.hu/kulfold/2026/10/25/donald-trump-golfozott-majd-felesegevel-kozos-programra-ment",
-          "https://telex.hu/kulfold/2026/10/25/egyesult-allamok-felidos-valasztas-donald-trump-melania-trump-szavazat-florida",
-          "https://hvg.hu/vilag/20261025_donald-trump-szavazat-florida-felidos-valasztas-egyesult-allamok",
-          "https://index.hu/kulfold/2026/10/25/donald-trump-melania-trump-usa-valasztasok-florida-ukrajna/"
-        ]
-      },
-      "date": "2026-10-25",
-      "date_label": "október 25.",
-      "url": "/vilag/2026-10-25-trump-szavazott-floridaban-aztan-letamadta-a-demokratakat-es-irant/",
-      "seo": {
-        "meta_title": "Trump szavazott Floridában, aztán letámadta a demokratákat é",
-        "meta_description": "Donald Trump amerikai elnök és felesége szombaton személyesen adta le szavazatát egy floridai szavazókörben, alig tíz nappal a szövetségi félidős választások el",
-        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-10-25-trump-szavazott-floridaban-aztan-letamadta-a-demokratakat-es-irant/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "f2b7ca79-ba49-52a9-bca6-45f93884d270",
-        "5c8c12cd-434f-5492-95c9-136ed0820f03",
-        "62e4cbc1-fdbe-546e-959d-b1516c731fb3"
-      ],
-      "see_also": [
-        {
-          "title": "Putyin és Trump háromoldalú csúcson tárgyalna Ukrajnáról Sencsenben",
-          "url": "/vilag/2026-10-20-putyin-es-trump-haromoldalu-csucson-targyalna-ukrajnarol-sencsenben/",
-          "date": "2026-10-20"
-        },
-        {
-          "title": "Személyes árulásról beszélt az ukrán elnök Donald Trump lépése után",
-          "url": "/vilag/2026-10-18-szemelyes-arulasrol-beszelt-az-ukran-elnok-donald-trump-lepese-utan/",
-          "date": "2026-10-18"
-        },
-        {
-          "title": "Zelenszkij árulásnak nevezte Donald Trump Starlink-döntését",
-          "url": "/vilag/2026-10-15-zelenszkij-arulasnak-nevezte-donald-trump-starlink-donteset/",
-          "date": "2026-10-15"
-        }
-      ],
-      "thread_id": "7a44a206-e931-5605-8043-f5f490beaf0e",
-      "dedupe_hash": "dc2b9f3d1bf5f46577b1b09c1b1304a749df6e0032008f47412d22088e744550",
-      "pipeline_run_id": "40189751682",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-25T12:57:00+01:00",
-      "updated_at": "2026-10-25T12:57:00+01:00",
-      "published_at": "2026-10-25T12:57:00+01:00",
       "expires_at": null
     }
   ]

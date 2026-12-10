@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "14b40e0b-5c45-5b4d-84a0-73cf71fb9d85",
+      "slug": "2026-12-10-hova-tunt-tiz-nap-az-eletunkbol",
+      "url": "/kultura/2026-12-10-hova-tunt-tiz-nap-az-eletunkbol/",
+      "title": "Hová tűnt tíz nap az életünkből?",
+      "lead": "Amikor október elején lefeküdtünk aludni, másnap mégis tíz nappal később ébredtünk fel: ez nem egy sci-fi forgatókönyve, hanem a valóság, amellyel Európa népessége szembesült a Gergely-naptár bevezetésekor. Évszázadok küzdelme kellett ahhoz, hogy egységesítsük az időt, miközben a naptári rendszereink gyökerei egészen a csillagászati pontatlanságokig nyúlnak vissza.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T16:39:45+01:00",
+      "published_at": "2026-12-10T16:39:45+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "Szilveszter",
+        "szilveszter",
+        "naptár",
+        "történelem",
+        "csillagászat",
+        "időszámítás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ewiger_Kalender_gregorianisch.png/1280px-Ewiger_Kalender_gregorianisch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 799,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Kalender ab 15.Oktober 1582"
+      }
+    },
+    {
       "id": "ba2e7342-ef07-5c90-83a0-1f739218c164",
       "slug": "2026-12-10-nem-vettem-eszre-a-penzek-kiszervezeset-valaszolta-az-asz-elnoke-a-bi",
       "url": "/kozelet/2026-12-10-nem-vettem-eszre-a-penzek-kiszervezeset-valaszolta-az-asz-elnoke-a-bi/",
@@ -4432,37 +4464,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "b78f7dfa-9e90-5c4d-aa54-39979d10829d",
-      "slug": "2026-11-22-megtamadtak-a-kalinyingrad-fele-tarto-orosz-hajot-a-balti-tengeren",
-      "url": "/vilag/2026-11-22-megtamadtak-a-kalinyingrad-fele-tarto-orosz-hajot-a-balti-tengeren/",
-      "title": "Megtámadták a Kalinyingrád felé tartó orosz hajót a Balti-tengeren",
-      "lead": "Dróntámadás ért egy Kalinyingrád felé tartó orosz teherhajót szombaton a Finn-öböl keleti részén, mire a finn miniszterelnök úgy reagált, hogy a háború átterjed a közvetlen környezetükbe. A Sparta II nevű hajó kigyulladt, legénységét evakuálták, a mentési munkálatokat pedig finn irányítással végzik.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-22",
-      "date_label": "november 22.",
-      "created_at": "2026-11-22T10:33:33+01:00",
-      "published_at": "2026-11-22T10:33:33+01:00",
-      "reading_time_min": 2,
-      "hot_score": 10.4,
-      "tags": [
-        "dróntámadás",
-        "Finn-öböl",
-        "Kalinyingrád",
-        "Oroszország",
-        "Finnország"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gulf_of_Finland_NLT_Landsat7.png/1280px-Gulf_of_Finland_NLT_Landsat7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 556,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Visible colour satellite image of Gulf of Finland."
-      }
     }
   ],
-  "updated_at": "2026-12-10T14:43:39+01:00"
+  "updated_at": "2026-12-10T16:39:46+01:00"
 }
