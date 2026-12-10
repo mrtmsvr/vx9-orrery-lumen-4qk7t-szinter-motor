@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "132ed411-8a5c-5356-bc57-a9160d784076",
+      "slug": "2026-12-10-karman-andrasek-csusztak-a-tervvel-de-2030-ra-igerik-a-haromszazaleko",
+      "url": "/kozelet/2026-12-10-karman-andrasek-csusztak-a-tervvel-de-2030-ra-igerik-a-haromszazaleko/",
+      "title": "Kármán Andrásék csúsztak a tervvel, de 2030-ra ígérik a háromszázalékos hiányt",
+      "lead": "A kormány csütörtökön benyújtotta a négyéves költségvetési tervét az Európai Bizottságnak. A határidőn túl érkező dokumentummal Magyarország elkerülheti a túlzottdeficit-eljárásból fakadó szigorú uniós szankciókat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T13:08:33+01:00",
+      "published_at": "2026-12-10T13:08:33+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "költségvetés",
+        "Európai Bizottság",
+        "túlzottdeficit-eljárás",
+        "Kármán András"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/European_Commission_headquarters%2C_The_Berlaymont_Building%2C_Brussels%2C_Belgium_%28_Ank_Kumar%2C_Infosys_Limited_%29.jpg/1280px-European_Commission_headquarters%2C_The_Berlaymont_Building%2C_Brussels%2C_Belgium_%28_Ank_Kumar%2C_Infosys_Limited_%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "European Commission headquarters located in the Berlaymont building in the European quarters in Brussels, Belgium.\nEuropean Commission is the executive branch of the European Union (EU)."
+      }
+    },
+    {
       "id": "81320ca0-5eb4-50b0-bb6e-b08411d62056",
       "slug": "2026-12-10-sipos-imre-lemondott-megvan-az-utodja-az-oktatasi-tarcanal",
       "url": "/kozelet/2026-12-10-sipos-imre-lemondott-megvan-az-utodja-az-oktatasi-tarcanal/",
@@ -4432,37 +4461,7 @@
         "pos": "center",
         "alt": "Житловий будинок (будинок тресту \"Дзержинськруда\"), Кривий Ріг, проспект Карла Маркса, 16"
       }
-    },
-    {
-      "id": "95437e0c-b7f4-517a-b14a-09b8c09255e5",
-      "slug": "2026-11-21-vagyonzar-sesztak-miklos-kisvardai-birodalman",
-      "url": "/kozelet/2026-11-21-vagyonzar-sesztak-miklos-kisvardai-birodalman/",
-      "title": "Vagyonzár Seszták Miklós kisvárdai birodalmán",
-      "lead": "A hatóságok több mint kilencmilliárd forint erejéig vagyonzárat rendeltek el Seszták Miklós volt nemzeti fejlesztési miniszter ellen, ami érinti kisvárdai otthonát és autószalonját is. A Volánbusz-beszerzésekhez kapcsolódó vesztegetési ügyben letartóztatásban lévő politikusnál korábban már több milliárd forintnyi készpénzt is lefoglaltak.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-21",
-      "date_label": "november 21.",
-      "created_at": "2026-11-21T12:27:55+01:00",
-      "published_at": "2026-11-21T12:27:55+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Seszták Miklós",
-        "vagyonzár",
-        "korrupció",
-        "Volánbusz",
-        "Kisvárda"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Seszt%C3%A1k_Mikl%C3%B3s_miniszter.jpg/1280px-Seszt%C3%A1k_Mikl%C3%B3s_miniszter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1803,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Seszták Miklós nemzeti fejlesztési miniszter"
-      }
     }
   ],
-  "updated_at": "2026-12-10T06:55:14+01:00"
+  "updated_at": "2026-12-10T13:08:34+01:00"
 }
