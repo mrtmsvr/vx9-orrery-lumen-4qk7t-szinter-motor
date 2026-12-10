@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "495a790b-985f-5374-b6fb-978ed0660561",
+      "slug": "2026-12-10-tolgyessy-peter-a-rendszervaltas-ota-nem-latott-68-szazalekos-tamogat",
+      "url": "/kozelet/2026-12-10-tolgyessy-peter-a-rendszervaltas-ota-nem-latott-68-szazalekos-tamogat/",
+      "title": "Tölgyessy Péter: A rendszerváltás óta nem látott, körülbelül 68 százalékos (közvélemény‑kutatás) támogatottsággal bír a választási győztes",
+      "lead": "Tölgyessy Péter alkotmányjogász és politikai elemző a Partizán évzáró rendezvényén értékelte a magyar politikai és gazdasági folyamatokat. Kifejtette: a jelenlegi kormányzati támogatottság olyan mértéket öltött, amelyet a rendszerváltás óta egyetlen kabinet sem tudott elérni.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T22:23:49+01:00",
+      "published_at": "2026-12-10T22:23:49+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Tölgyessy Péter",
+        "Partizán",
+        "politikai elemzés",
+        "gazdaság",
+        "választások"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-8cdc7a439d.jpg",
+        "kind": "photo",
+        "alt": "Tölgyessy évet értékel a Partizánon",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "0762df6f-6a33-5471-8888-c86ed9a7f19d",
       "slug": "2026-12-10-magyar-peter-szerint-influenszereket-es-birakat-is-megfigyeltek",
       "url": "/kozelet/2026-12-10-magyar-peter-szerint-influenszereket-es-birakat-is-megfigyeltek/",
@@ -4433,37 +4463,7 @@
         "pos": "center",
         "alt": "Senior person reading a book indoors closeup"
       }
-    },
-    {
-      "id": "5c28782d-5cfb-5e5a-baa3-201b4a9708ca",
-      "slug": "2026-11-22-milliardok-helyett-par-ezer-forintos-okostelefon-igy-oldotta-meg-a-be",
-      "url": "/kozelet/2026-11-22-milliardok-helyett-par-ezer-forintos-okostelefon-igy-oldotta-meg-a-be/",
-      "title": "Milliárdok helyett pár ezer forintos okostelefon: így oldotta meg a Belváros a parkolást",
-      "lead": "Saját fejlesztésű, kamerás rendszámfelismerő rendszert vezetett be az V. kerület, amely drága hardverek nélkül, mobilos segítséggel gyorsítja fel a parkolás-ellenőrzést. Az új technológiával akár ötszörösére-hatszorosára is nőhet a hatékonyság a korábbi módszerekhez képest.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-22",
-      "date_label": "november 22.",
-      "created_at": "2026-11-22T20:20:41+01:00",
-      "published_at": "2026-11-22T20:20:41+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "parkolás",
-        "V. kerület",
-        "Belváros",
-        "rendszámfelismerés",
-        "technológia"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-650f1ee3a9.jpg",
-        "kind": "photo",
-        "alt": "Nem vártak, önerőből fejlesztették ki a rendszámfelismerő parkolásellenőrzést a Belvárosban",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-10T22:03:48+01:00"
+  "updated_at": "2026-12-10T22:23:51+01:00"
 }
