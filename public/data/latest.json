@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "3fee4d31-ba29-58e7-b1ae-0fc9e946913c",
+      "slug": "2026-12-10-birosagok-es-adohivatal-inditott-eljarast-a-fidesz-listaja-miatt",
+      "url": "/kozelet/2026-12-10-birosagok-es-adohivatal-inditott-eljarast-a-fidesz-listaja-miatt/",
+      "title": "Bíróságok és adóhivatal indított eljárást a Fidesz listája miatt",
+      "lead": "A Nemzeti Adó- és Vámhivatal hatósági eljárást kezdeményezett a Fidesz által közzétett, hatósági dolgozókat listázó adatbázis miatt. A Fidesz eközben politikai irányításnak nevezte az ügyben indult ügyészségi nyomozást.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T21:55:04+01:00",
+      "published_at": "2026-12-10T21:55:04+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12.35,
+      "tags": [
+        "NAV",
+        "Fidesz",
+        "listázás",
+        "adatvédelem",
+        "ügyészség"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Viktor_Orb%C3%A1n_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1690,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Viktor Orbán in 2018."
+      }
+    },
+    {
       "id": "0cbfb2e3-b43d-56b5-884f-74c81e3036ce",
       "slug": "2026-12-10-semjen-megbocsatott-a-bocsanatkero-bangonak",
       "url": "/kozelet/2026-12-10-semjen-megbocsatott-a-bocsanatkero-bangonak/",
@@ -4433,37 +4463,7 @@
         "pos": "center",
         "alt": "Корвет Сообразительный проекта 20380 (Soobrazitelniy project 20380 Steregushchy class corvette)"
       }
-    },
-    {
-      "id": "2d409e51-9c55-5a30-926b-7264e5a6e480",
-      "slug": "2026-11-22-mit-er-a-minimalber-ha-emelkedik",
-      "url": "/penzvilag/2026-11-22-mit-er-a-minimalber-ha-emelkedik/",
-      "title": "Mit ér a minimálbér, ha emelkedik?",
-      "lead": "A minimálbér nem csupán egy szigorú állami előírás, hanem a makrogazdaság egyik legérzékenyebb mozgatórugója, amely közvetlenül befolyásolja a vállalkozások életét és az árak alakulását. A tudományos kutatások rávilágítanak arra, hogy a bérszínvonal-növekedés mögött rejlő összefüggések sokkal összetettebbek, mint azt a mindennapokban gondolnánk.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-11-22",
-      "date_label": "november 22.",
-      "created_at": "2026-11-22T12:33:35+01:00",
-      "published_at": "2026-11-22T12:33:35+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "minimálbér",
-        "gazdaság",
-        "infláció",
-        "bérek",
-        "szegénység"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/88805b80f47da9d8.jpg",
-        "width": 3846,
-        "height": 2599,
-        "kind": "photo",
-        "alt": "money, coin, investment, business, finance, bank, currency, loan, cash, mortgage, banking, wealth, value, buy, savings, success, growth, invest, economy, credit, market, payment, deposit, debt, money,"
-      }
     }
   ],
-  "updated_at": "2026-12-10T18:59:07+01:00"
+  "updated_at": "2026-12-10T21:55:06+01:00"
 }
