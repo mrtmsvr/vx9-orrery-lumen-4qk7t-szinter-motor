@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "0762df6f-6a33-5471-8888-c86ed9a7f19d",
+      "slug": "2026-12-10-magyar-peter-szerint-influenszereket-es-birakat-is-megfigyeltek",
+      "url": "/kozelet/2026-12-10-magyar-peter-szerint-influenszereket-es-birakat-is-megfigyeltek/",
+      "title": "Magyar Péter szerint influenszereket és bírákat is megfigyeltek",
+      "lead": "Nyilvánosságra hozták az Alkotmányvédelmi Hivatal 2022 és 2026 közötti időszakot átvilágító jelentését, amely rendszerszintű és politikai utasításra végrehajtott megfigyeléseket tár fel. A dokumentum szerint nemcsak politikusokat, hanem civil szereplőket, művészeket és influenszereket is megfigyeltek az Orbán-kormány utolsó éveiben.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-10",
+      "date_label": "december 10.",
+      "created_at": "2026-12-10T21:57:04+01:00",
+      "published_at": "2026-12-10T21:57:04+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Magyar Péter",
+        "Alkotmányvédelmi Hivatal",
+        "titkosszolgálat",
+        "Nemzetbiztonsági Bizottság",
+        "megfigyelés"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-7c218d89be.jpg",
+        "kind": "photo",
+        "alt": "Magyar Péter: Influenszereket, bírákat és művészeket is megfigyeltek",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "3fee4d31-ba29-58e7-b1ae-0fc9e946913c",
       "slug": "2026-12-10-birosagok-es-adohivatal-inditott-eljarast-a-fidesz-listaja-miatt",
       "url": "/kozelet/2026-12-10-birosagok-es-adohivatal-inditott-eljarast-a-fidesz-listaja-miatt/",
@@ -4433,37 +4463,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "c16cabe3-d2ef-5ed2-988e-68553f41a8ae",
-      "slug": "2026-11-22-libiaban-ert-drontamadas-egy-oroszorszagba-tarto-hadihajot",
-      "url": "/vilag/2026-11-22-libiaban-ert-drontamadas-egy-oroszorszagba-tarto-hadihajot/",
-      "title": "Líbiában ért dróntámadás egy Oroszországba tartó hadihajót",
-      "lead": "Dróntámadás rongált meg egy Oroszországba tartó orosz korvettet a líbiai Bengázi kikötőjében, ami jelzi az ukrán csapások földrajzi kiterjedését. Az eset során többen megsérültek, de a kelet-líbiai hatóságok ellenőrzésük alatt tartják a létesítményeket.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-22",
-      "date_label": "november 22.",
-      "created_at": "2026-11-22T19:32:01+01:00",
-      "published_at": "2026-11-22T19:32:01+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Líbia",
-        "Oroszország",
-        "Ukrajna",
-        "dróntámadás",
-        "Bengázi"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/International_Maritime_Defence_Show_2011_%28375-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 759,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Корвет Сообразительный проекта 20380 (Soobrazitelniy project 20380 Steregushchy class corvette)"
-      }
     }
   ],
-  "updated_at": "2026-12-10T21:55:06+01:00"
+  "updated_at": "2026-12-10T21:57:06+01:00"
 }
