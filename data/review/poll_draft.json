@@ -1,35 +1,35 @@
 {
-  "id": "3ae6e2e9f2",
-  "date": "2026-12-08",
+  "id": "ccfb8f6a41",
+  "date": "2026-12-10",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-07-szazmilliardos-osztalek-es-parlamenti-vitak-kezdemenyezi-a-tavaszi-ko/",
-  "article_title": "Százmilliárdos osztalék és parlamenti viták: kezdeményezi a tavaszi költségvetést a Ház",
+  "article_url": "/kozelet/2026-12-09-lannert-judit-szerint-485-milliardot-egetett-el-a-fidesz-elitkepzoje/",
+  "article_title": "Lannert Judit szerint 485 milliárdot égetett el a Fidesz elitképzője",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint indokolt a tavaszi költségvetés soron kívüli tárgyalása a Parlamentben?",
+      "question": "Ön szerint indokolt állami támogatásban részesíteni a tehetséggondozó képzéseket?",
       "options": [
-        "Igen, a gazdasági helyzet miatt szükséges",
-        "Nem, jobb lett volna halasztani",
+        "Igen, fontos a támogatásuk",
+        "Nem, önfinanszírozónak kellene lenniük",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Helyesli-e, hogy a képviselők szavaznak a mentelmi ügyekről a költségvetéssel egyszerre?",
+      "question": "Hogyan ítéli meg a közpénzek szerepét a szakképzésben és tehetséggondozásban?",
       "options": [
-        "Igen, ez a normális parlamenti ügymenet része",
-        "Nem, külön kellene kezelni ezeket az ügyeket",
+        "Elengedhetetlen a közpénz",
+        "Átirányítaná más területre",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Mit tart most fontosabbnak a parlamenti vitákban?",
+      "question": "Megfelelőnek tartja-e a jelenlegi kormányzati forráselosztást az oktatásban?",
       "options": [
-        "A jövő évi költségvetés részleteinek tisztázását",
-        "A politikai felelősségválasztási ügyeket",
+        "Igen, megfelelő",
+        "Nem, igazságtalan",
         "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 10970
+  "msg_id": 11025
 }
