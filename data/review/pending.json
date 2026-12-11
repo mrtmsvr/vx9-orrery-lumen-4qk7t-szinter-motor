@@ -4176,7 +4176,7 @@
     {
       "id": "a8f8bb62-474a-5868-bb32-9b91e5b9375b",
       "slug": "2026-12-11-az-ultra-feldolgozott-elelmiszerek-es-a-gyerekek-viselkedese",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -4360,9 +4360,9 @@
       "dedupe_hash": "15393f510f81293f94f50e2c0903374da51f88b7bf3489bedeba37744630928b",
       "pipeline_run_id": "48750738932",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-11T10:35:15+01:00",
-      "updated_at": "2026-12-11T10:35:15+01:00",
-      "published_at": null,
+      "created_at": "2026-12-11T13:16:55+01:00",
+      "updated_at": "2026-12-11T13:16:55+01:00",
+      "published_at": "2026-12-11T13:16:55+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-11T12:33:36+01:00",
@@ -4380,8 +4380,10 @@
         "lead": "A hároméves kor kulcsfontosságú a későbbi érzelmi és viselkedési fejlődésben. Egy új kutatás rávilágít, hogy az ultra-feldolgozott ételek túlzott fogyasztása már kiskorban felgyorsíthatja a szorongás, az agresszió és a hiperaktivitás megjelenését.",
         "ctl_photo": false,
         "control_id": 11043,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "accf4fe6-048c-55dd-a0b0-871358171b79",
