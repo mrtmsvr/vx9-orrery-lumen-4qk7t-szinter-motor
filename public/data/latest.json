@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "9a935355-5e34-5ff4-a285-3a90873848ea",
+      "slug": "2026-12-11-vegleg-tavozik-az-elrol-2029-ben-feladja-brusszelt-ursula-von-der-ley",
+      "url": "/vilag/2026-12-11-vegleg-tavozik-az-elrol-2029-ben-feladja-brusszelt-ursula-von-der-ley/",
+      "title": "Végleg távozik az élről: 2029-ben feladja Brüsszelt Ursula von der Leyen",
+      "lead": "Nem vállal harmadik elnöki mandátumot Ursula von der Leyen, az Európai Bizottság vezetője. A német politikus csütörtök este Brüsszelben jelentette be, hogy 2029-es lejárta után végleg távozik a posztjáról.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_label": "december 11.",
+      "created_at": "2026-12-11T10:33:31+01:00",
+      "published_at": "2026-12-11T10:33:31+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12.03,
+      "tags": [
+        "Ursula von der Leyen",
+        "Európai Bizottság",
+        "Brüsszel",
+        "Európai Unió"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ursula_von_der_Leyen_2024.jpg/1280px-Ursula_von_der_Leyen_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1599,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "The following images are available for download and use free of rights"
+      }
+    },
+    {
       "id": "9f62378c-42c6-56d8-8982-c4feb07b7d21",
       "slug": "2026-12-10-windisch-laszlo-lesoporte-polt-peter-felesegenek-mnb-s-megbizatasat-a",
       "url": "/kozelet/2026-12-10-windisch-laszlo-lesoporte-polt-peter-felesegenek-mnb-s-megbizatasat-a/",
@@ -4433,36 +4462,7 @@
         "pos": "center",
         "alt": "Interior of the Hungarian Parliament Building"
       }
-    },
-    {
-      "id": "d556342b-ef66-50f1-9164-6b14770b8252",
-      "slug": "2026-11-23-tizenot-serult-maradt-a-berlini-korhazi-tuz-utan",
-      "url": "/vilag/2026-11-23-tizenot-serult-maradt-a-berlini-korhazi-tuz-utan/",
-      "title": "Tizenöt sérült maradt a berlini kórházi tűz után",
-      "lead": "Vasárnap este tűz ütött ki egy berlini kórházban, miután a hatóságok szerint az egyik beteg felgyújtotta a saját ágyát. Az eset során tizenöten sérültek meg, az intézmény egy részét pedig ki kellett üríteni.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-23",
-      "date_label": "november 23.",
-      "created_at": "2026-11-23T09:23:54+01:00",
-      "published_at": "2026-11-23T09:23:54+01:00",
-      "reading_time_min": 1,
-      "hot_score": 11.31,
-      "tags": [
-        "Berlin",
-        "kórház",
-        "tűzoltás",
-        "gyújtogatás"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/2016_Charite_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 686,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Charité University Hospital Berlin after renovation in 2016"
-      }
     }
   ],
-  "updated_at": "2026-12-11T00:09:18+01:00"
+  "updated_at": "2026-12-11T10:33:32+01:00"
 }
