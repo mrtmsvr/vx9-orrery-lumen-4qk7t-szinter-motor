@@ -1,7 +1,106 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:33:31+01:00",
+  "updated_at": "2026-12-11T10:42:55+01:00",
   "articles": [
+    {
+      "id": "accf4fe6-048c-55dd-a0b0-871358171b79",
+      "slug": "2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "M3-as autópálya",
+        "buszbaleset",
+        "bűnügyi felügyelet",
+        "Miskolci Járásbíróság",
+        "rendőrség"
+      ],
+      "title": "Újabb négy hónapot kapott a letartóztatás helyett a halálos buszbaleset gyanúsítottja",
+      "subtitle": null,
+      "lead": "A Miskolci Járásbíróság négy hónappal, 2027. április 18-ig meghosszabbította az M3-as autópályán történt halálos tömegbaleset lengyel sofőrének bűnügyi felügyeletét. A döntést a szökés és elrejtőzés veszélye, valamint a kényszerintézkedés feltételeinek fennmaradása indokolta.",
+      "key_points": [
+        "A Miskolci Járásbíróság 2027. április 18-ig hosszabbította meg a sofőr bűnügyi felügyeletét.",
+        "A lengyel állampolgárságú férfi augusztusban a zarándokokat szállító buszt vezette, amely az M3-as autópályán oldalára borult.",
+        "A sofőr ellen a délkelet-lengyelországi Krosno bírósága december 3-án európai elfogatóparancsot adott ki."
+      ],
+      "content": "A Miskolci Járásbíróság négy hónappal, 2027. április 18-ig meghosszabbította a lengyel buszsofőr bűnügyi felügyeletét az M3-as autópályán történt, több halálos áldozatot követő augusztusi baleset ügyében – közölte a Miskolci Törvényszék sajtóosztálya az MTI-vel pénteken.\n\nA hatóságok augusztusban a gyanúsított letartóztatását rendelték el, amit a Miskolci Törvényszék másodfokú tanácsa helybenhagyott. A letartóztatás lejárta előtt a Miskolci Járásbíróság három hónappal meghosszabbította a kényszerintézkedést, de a védő fellebbezése után a másodfokú tanács december 18-ig bűnügyi felügyeletet rendelt el. A bíróság azzal indokolta a hosszabbítást, hogy bár a terhelt magyarországi lakhatása és megélhetése már biztosított, a szökés és elrejtőzés veszélye továbbra is fennáll, így a kényszerintézkedés feltételei teljesülnek, és a felügyelet biztosítja a jelenlétét az eljárási cselekményeken.\n\nA megalapozott gyanú szerint a sofőr fáradtsága miatt elaludt a volánnál, a jármű letért az úttestről, majd az oldalára borult.",
+      "content_format": "markdown",
+      "body": [
+        "A Miskolci Járásbíróság négy hónappal, 2027. április 18-ig meghosszabbította a lengyel buszsofőr bűnügyi felügyeletét az M3-as autópályán történt, több halálos áldozatot követő augusztusi baleset ügyében – közölte a Miskolci Törvényszék sajtóosztálya az MTI-vel pénteken.",
+        "A hatóságok augusztusban a gyanúsított letartóztatását rendelték el, amit a Miskolci Törvényszék másodfokú tanácsa helybenhagyott. A letartóztatás lejárta előtt a Miskolci Járásbíróság három hónappal meghosszabbította a kényszerintézkedést, de a védő fellebbezése után a másodfokú tanács december 18-ig bűnügyi felügyeletet rendelt el. A bíróság azzal indokolta a hosszabbítást, hogy bár a terhelt magyarországi lakhatása és megélhetése már biztosított, a szökés és elrejtőzés veszélye továbbra is fennáll, így a kényszerintézkedés feltételei teljesülnek, és a felügyelet biztosítja a jelenlétét az eljárási cselekményeken.",
+        "A megalapozott gyanú szerint a sofőr fáradtsága miatt elaludt a volánnál, a jármű letért az úttestről, majd az oldalára borult."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 1,
+      "word_count": 170,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/M3_highway_in_Hungary_02.jpg/1280px-M3_highway_in_Hungary_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "M3 highway in Hungary, from the overpass between Baktalórántháza and Kántorjánosi, towards Vásárosnamény",
+        "credit": "Szilas / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M3_highway_in_Hungary_02.jpg",
+        "vision_score": 6.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://index.hu/belfold/2026/12/11/buszbaleset-m3-autopalya-lengyel-buszsofor-bunugyi-felugyelet-meghosszabbitas/",
+          "title": "Meghosszabbították az M3-as autópályán történt halálos buszbaleset sofőrjének bűnügyi felügyeletét",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-11T10:40:38+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-11T10:42:55+01:00"
+      },
+      "hot_score": 12,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://index.hu/belfold/2026/12/11/buszbaleset-m3-autopalya-lengyel-buszsofor-bunugyi-felugyelet-meghosszabbitas/"
+        ]
+      },
+      "date": "2026-12-11",
+      "date_label": "december 11.",
+      "url": "/kozelet/2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales/",
+      "seo": {
+        "meta_title": "Újabb négy hónapot kapott a letartóztatás helyett a halálos ",
+        "meta_description": "A Miskolci Járásbíróság négy hónappal, 2027. április 18-ig meghosszabbította az M3-as autópályán történt halálos tömegbaleset lengyel sofőrének bűnügyi felügyel",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/M3_highway_in_Hungary_02.jpg/1280px-M3_highway_in_Hungary_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "997077788e093ed6801447d84f04f646c59937550108c9fb51321d0bd5ee938f",
+      "pipeline_run_id": "48750738932",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-11T10:42:55+01:00",
+      "updated_at": "2026-12-11T10:42:55+01:00",
+      "published_at": "2026-12-11T10:42:55+01:00",
+      "expires_at": null
+    },
     {
       "id": "9a935355-5e34-5ff4-a285-3a90873848ea",
       "slug": "2026-12-11-vegleg-tavozik-az-elrol-2029-ben-feladja-brusszelt-ursula-von-der-ley",
@@ -77879,137 +77978,6 @@
       "updated_at": "2026-10-25T21:50:15+00:00",
       "published_at": "2026-10-25T22:41:58+01:00",
       "expires_at": null
-    },
-    {
-      "id": "ec4397b4-a9ea-56d7-bd6a-f154e596c7b6",
-      "slug": "2026-10-25-okologusok-kongatjak-a-veszharangot-letelt-a-moratorium-szabad-a-pred",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "erdőgazdálkodás",
-        "környezetvédelem",
-        "klímaváltozás",
-        "fakitermelés",
-        "WWF Magyarország"
-      ],
-      "title": "Ökológusok kongatják a vészharangot: letelt a moratórium, szabad a préda az erdőkben",
-      "subtitle": null,
-      "lead": "Szeptember végén lejárt a védett és Natura 2000-es területekre vonatkozó fakitermelési moratórium, ami komoly vitákat váltott ki a környezetvédők és a szakemberek körében. A kialakult helyzetről a Telex.hu interjújában beszélt Dr. Aszalós Réka ökológus és Dr. Gálhidy László, a WWF Magyarország erdőprogramjának vezetője.",
-      "key_points": [
-        "Szeptember végén lejárt a kormány által bevezetett három hónapos fakitermelési moratórium a védett erdőkben.",
-        "A szakemberek szerint a hagyományos erdőgazdálkodási modellek tarthatatlanok a klímaváltozás és az aszály miatt.",
-        "A túlzott vadállomány és az inváziós fajok terjedése szintén komoly veszélyt jelent a természetes újulatra."
-      ],
-      "content": "A korlátozás június végén lépett életbe három hónapra, és a természetvédelmi szempontból legértékesebb, őshonos fafajokból álló területeket érintette, megtiltva ott a tarvágást, a véghasználatot és az erdőfelújítást eredményező munkálatokat, miközben az egészségügyi fakitermelést, a veszélyes fák eltávolítását és a különböző előhasználatokat továbbra is engedélyezték, az ültetvényekre pedig nem vonatkozott a tilalom.\n\nDr. Gálhidy László, a WWF Magyarország erdőprogramjának vezetője a Telex.hu interjújában rámutatott, hogy a moratórium annak a májusban Gajdos László részéről elhangzott felvetésnek volt a felütése, hogy az állami erdők kezelését a jelenlegi profitorientált működés helyett ökológiai alapokra helyeznék át. A szakember ugyanakkor aggasztónak tartja, hogy a korlátozások megszűnésével a fakitermelés mintegy kétharmada visszatérhet, mert a szerző megállapítása szerint a kormányzati egyeztetések ellenére az erdőgazdálkodók ismét a profit szempontjait helyezhetik előtérbe, ráadásul visszatért a korábbi egyeztetési felelősség is.\n\nDr. Aszalós Réka ökológus hangsúlyozta, hogy ökológiai szempontból a minimális favágás lenne az ideális, miközben az inváziós fajok, például az akác vagy a bálványfa eltávolítása kulcsfontosságú lenne a védett területeken is, mivel ezek komoly veszélyt jelentenek az őshonos flórára és faunára. A szakértők kitértek a vadgazdálkodás hatásaira is: a túlzott vadállomány – különösen a nagyvadak – ugyanis jelentősen rágja és károsítja a fiatal hajtásokat és a természetes újulatot, ami megnehezíti az erdők megújulását, a megkérdezett szakértő véleménye szerint pedig a vadászati lobbi sok esetben akadályozza az erdők természetes regenerációját.\n\nA beszélgetés résztvevői egyetértettek abban, hogy a klímaváltozás és az aszály miatt a hagyományos gazdálkodási modellek tarthatatlanok, így elkerülhetetlen az erdők kezelésének alapvető reformja, amely nagyobb hangsúlyt fektet a biodiverzitás megőrzésére és a klímatűrő fajok támogatására, szemben a kiszáradási folyamatokkal.",
-      "content_format": "markdown",
-      "body": [
-        "A korlátozás június végén lépett életbe három hónapra, és a természetvédelmi szempontból legértékesebb, őshonos fafajokból álló területeket érintette, megtiltva ott a tarvágást, a véghasználatot és az erdőfelújítást eredményező munkálatokat, miközben az egészségügyi fakitermelést, a veszélyes fák eltávolítását és a különböző előhasználatokat továbbra is engedélyezték, az ültetvényekre pedig nem vonatkozott a tilalom.",
-        "Dr. Gálhidy László, a WWF Magyarország erdőprogramjának vezetője a Telex.hu interjújában rámutatott, hogy a moratórium annak a májusban Gajdos László részéről elhangzott felvetésnek volt a felütése, hogy az állami erdők kezelését a jelenlegi profitorientált működés helyett ökológiai alapokra helyeznék át. A szakember ugyanakkor aggasztónak tartja, hogy a korlátozások megszűnésével a fakitermelés mintegy kétharmada visszatérhet, mert a szerző megállapítása szerint a kormányzati egyeztetések ellenére az erdőgazdálkodók ismét a profit szempontjait helyezhetik előtérbe, ráadásul visszatért a korábbi egyeztetési felelősség is.",
-        "Dr. Aszalós Réka ökológus hangsúlyozta, hogy ökológiai szempontból a minimális favágás lenne az ideális, miközben az inváziós fajok, például az akác vagy a bálványfa eltávolítása kulcsfontosságú lenne a védett területeken is, mivel ezek komoly veszélyt jelentenek az őshonos flórára és faunára. A szakértők kitértek a vadgazdálkodás hatásaira is: a túlzott vadállomány – különösen a nagyvadak – ugyanis jelentősen rágja és károsítja a fiatal hajtásokat és a természetes újulatot, ami megnehezíti az erdők megújulását, a megkérdezett szakértő véleménye szerint pedig a vadászati lobbi sok esetben akadályozza az erdők természetes regenerációját.",
-        "A beszélgetés résztvevői egyetértettek abban, hogy a klímaváltozás és az aszály miatt a hagyományos gazdálkodási modellek tarthatatlanok, így elkerülhetetlen az erdők kezelésének alapvető reformja, amely nagyobb hangsúlyt fektet a biodiverzitás megőrzésére és a klímatűrő fajok támogatására, szemben a kiszáradási folyamatokkal."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 293,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tarnica_na_wiosn%C4%99.JPG/1280px-Tarnica_na_wiosn%C4%99.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 795,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "This is a photograph of a Natura 2000 protected area with ID",
-        "credit": "Jakub Kwaśniewicz / Wikimedia Commons",
-        "license": "CC BY-SA 3.0 pl",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Tarnica_na_wiosn%C4%99.JPG",
-        "exact": true,
-        "entity": "Natura 2000 protected area",
-        "vision_score": 9.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=oBQUZibdAe0",
-          "title": "Ha ez így megy tovább, sztyeppéink lesznek erdők helyett",
-          "publisher": "Telex․hu",
-          "license": null,
-          "accessed_at": "2026-10-25T21:23:29+01:00"
-        }
-      ],
-      "quote": {
-        "text": "nagyon komoly felzúdulást okozott most környezetvédő körökben a fakitermelési moratórium vége",
-        "who": "Csuhaj Dániel műsorvezető",
-        "after": 0
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-10-25T22:19:19+01:00"
-      },
-      "hot_score": 5,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.youtube.com/watch?v=oBQUZibdAe0"
-        ]
-      },
-      "date": "2026-10-25",
-      "date_label": "október 25.",
-      "url": "/kozelet/2026-10-25-okologusok-kongatjak-a-veszharangot-letelt-a-moratorium-szabad-a-pred/",
-      "seo": {
-        "meta_title": "Ökológusok kongatják a vészharangot: letelt a moratórium, sz",
-        "meta_description": "Szeptember végén lejárt a védett és Natura 2000-es területekre vonatkozó fakitermelési moratórium, ami komoly vitákat váltott ki a környezetvédők és a szakember",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-10-25-okologusok-kongatjak-a-veszharangot-letelt-a-moratorium-szabad-a-pred/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tarnica_na_wiosn%C4%99.JPG/1280px-Tarnica_na_wiosn%C4%99.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "a48da4b398299513f09314817d060259b345303199196e4911ee9380ccedc431",
-      "pipeline_run_id": "40229839104",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-25T22:19:19+01:00",
-      "updated_at": "2026-10-25T22:19:19+01:00",
-      "published_at": "2026-10-25T22:19:19+01:00",
-      "expires_at": null,
-      "hold": true,
-      "video": {
-        "id": "oBQUZibdAe0",
-        "title": "Ha ez így megy tovább, sztyeppéink lesznek erdők helyett",
-        "channel": "Telex․hu",
-        "minutes": 59
-      },
-      "image_queries": [
-        "Dr. Réka Aszalós",
-        "Dr. László Gálhidy",
-        "WWF Hungary",
-        "Natura 2000 protected area",
-        "Hungarian Ministry of Agriculture",
-        "Telex.hu interview",
-        "chainsaw halted by warning sign",
-        "dense forest with dead trees",
-        "hand holding a young sapling",
-        "wild boar trampling seedlings"
-      ],
-      "images_seen": [
-        "https://xn--kollektva-m5a.hu/public/img/gen/kozelet-1792959882-0.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%27So_k%C3%B6nnen_Sie_Holz_schneiden%27_Pilisi_Parkerd%C5%91_und_WWF_Programm%2C_2022_Budakeszierd%C5%91.jpg/1280px-%27So_k%C3%B6nnen_Sie_Holz_schneiden%27_Pilisi_Parkerd%C5%91_und_WWF_Programm%2C_2022_Budakeszierd%C5%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Budapest%2C_Hungarian_National_Gallery%2C_L%C3%A1szl%C3%B3_Pa%C3%A1l%2C_forest_road.jpg/1280px-Budapest%2C_Hungarian_National_Gallery%2C_L%C3%A1szl%C3%B3_Pa%C3%A1l%2C_forest_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Beech_forest_M%C3%A1tra_in_winter.jpg/1280px-Beech_forest_M%C3%A1tra_in_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-      ]
     }
   ]
 }

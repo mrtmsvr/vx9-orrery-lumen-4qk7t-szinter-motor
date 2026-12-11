@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "accf4fe6-048c-55dd-a0b0-871358171b79",
+      "slug": "2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales",
+      "url": "/kozelet/2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales/",
+      "title": "Újabb négy hónapot kapott a letartóztatás helyett a halálos buszbaleset gyanúsítottja",
+      "lead": "A Miskolci Járásbíróság négy hónappal, 2027. április 18-ig meghosszabbította az M3-as autópályán történt halálos tömegbaleset lengyel sofőrének bűnügyi felügyeletét. A döntést a szökés és elrejtőzés veszélye, valamint a kényszerintézkedés feltételeinek fennmaradása indokolta.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_label": "december 11.",
+      "created_at": "2026-12-11T10:42:55+01:00",
+      "published_at": "2026-12-11T10:42:55+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "M3-as autópálya",
+        "buszbaleset",
+        "bűnügyi felügyelet",
+        "Miskolci Járásbíróság",
+        "rendőrség"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/M3_highway_in_Hungary_02.jpg/1280px-M3_highway_in_Hungary_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "M3 highway in Hungary, from the overpass between Baktalórántháza and Kántorjánosi, towards Vásárosnamény"
+      }
+    },
+    {
       "id": "9a935355-5e34-5ff4-a285-3a90873848ea",
       "slug": "2026-12-11-vegleg-tavozik-az-elrol-2029-ben-feladja-brusszelt-ursula-von-der-ley",
       "url": "/vilag/2026-12-11-vegleg-tavozik-az-elrol-2029-ben-feladja-brusszelt-ursula-von-der-ley/",
@@ -4432,37 +4462,7 @@
         "pos": "center",
         "alt": "View of Brussels Airport while landing on runway 25R"
       }
-    },
-    {
-      "id": "bf3463b6-f6b5-51dd-964f-8b7f0526dcff",
-      "slug": "2026-11-23-katyuk-dronok-es-adok-ezzel-a-csomaggal-indult-el-a-maratoni-parlamen",
-      "url": "/kozelet/2026-11-23-katyuk-dronok-es-adok-ezzel-a-csomaggal-indult-el-a-maratoni-parlamen/",
-      "title": "Katyúk, drónok és adók: ezzel a csomaggal indult el a maratoni parlamenti hét",
-      "lead": "Hatnapos, huszonhét előterjesztést tárgyaló maratoni üléssorozat kezdődött az Országgyűlésben, amelyet Magyar Péter felszólalása nyitott meg hétfőn. A képviselők a következő napokban többek között új adószabályokról, a vagyonadóról és a kisadózók tételes adójáról is döntenek.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-23",
-      "date_label": "november 23.",
-      "created_at": "2026-11-23T11:14:24+01:00",
-      "published_at": "2026-11-23T11:14:24+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12,
-      "tags": [
-        "Országgyűlés",
-        "Magyar Péter",
-        "parlamenti ülés",
-        "gazdaság",
-        "adózás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Interior_of_the_Hungarian_Parliament_Building_20180824-2.jpg/1280px-Interior_of_the_Hungarian_Parliament_Building_20180824-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Interior of the Hungarian Parliament Building"
-      }
     }
   ],
-  "updated_at": "2026-12-11T10:35:21+01:00"
+  "updated_at": "2026-12-11T10:42:56+01:00"
 }
