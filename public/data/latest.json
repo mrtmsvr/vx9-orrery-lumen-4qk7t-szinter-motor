@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "7d06f118-4b74-578e-bb28-697e2eac7501",
+      "slug": "2026-12-11-karteritest-kovetel-a-miniszteriumtol-a-harom-evig-korhazban-felejtet",
+      "url": "/kozelet/2026-12-11-karteritest-kovetel-a-miniszteriumtol-a-harom-evig-korhazban-felejtet/",
+      "title": "Kártérítést követel a minisztériumtól a három évig kórházban felejtett kisfiú családja",
+      "lead": "Három és fél év kórházi rácsos ágyban töltött idő után a minisztériumhoz nyújtott be kártérítési kérelmet a tavaly örökbe fogadott Tábori Viktor családja. A gyermekvédelmi rendszer mulasztásai miatt indított eljárás részleteit a Partizán dokumentumriportja mutatta be.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_label": "december 11.",
+      "created_at": "2026-12-11T18:14:28+01:00",
+      "published_at": "2026-12-11T18:14:28+01:00",
+      "reading_time_min": 3,
+      "hot_score": 5,
+      "tags": [
+        "Viktor",
+        "örökbefogadás",
+        "gyermekvédelem",
+        "Partizán",
+        "Kórház"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Waldm%C3%BCller_The_Adoption.jpg/1280px-Waldm%C3%BCller_The_Adoption.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 968,
+        "kind": "photo",
+        "pos": "center",
+        "alt": ""
+      }
+    },
+    {
       "id": "5aea9b3c-2252-540f-a2f6-e32f0f599a11",
       "slug": "2026-12-11-kilencmilliard-forint-ment-levesbe-a-csadi-kalandert",
       "url": "/kozelet/2026-12-11-kilencmilliard-forint-ment-levesbe-a-csadi-kalandert/",
@@ -4435,37 +4465,7 @@
         "pos": "center",
         "alt": "Holy Cross Greek Catholic Cathedral, Uzhhorod, Ukraine."
       }
-    },
-    {
-      "id": "61836531-37e6-5a84-a875-34644a4ab8a5",
-      "slug": "2026-11-24-nem-fer-ossze-a-politika-a-fradival-letarolta-a-parlament-a-sporttorv",
-      "url": "/kozelet/2026-11-24-nem-fer-ossze-a-politika-a-fradival-letarolta-a-parlament-a-sporttorv/",
-      "title": "Nem fér össze a politika a Fradival: letarolta a parlament a sporttörvényt",
-      "lead": "Megszavazta az Országgyűlés kedden azt a sportot érintő összeférhetetlenségi törvényjavaslatot, amely kizárja a politikusokat és az állami vezetőket a nagyobb sportszervezetek vezetéséből. A jogszabály azonnal érinti többek között a Ferencváros elnökét, Kubatov Gábort is.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-24",
-      "date_label": "november 24.",
-      "created_at": "2026-11-24T14:23:14+01:00",
-      "published_at": "2026-11-24T14:23:14+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.5,
-      "tags": [
-        "Kollektíva",
-        "sport",
-        "parlament",
-        "törvény",
-        "összeférhetetlenség"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kubatov.gabor1.JPG/1280px-Kubatov.gabor1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1807,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Kubatov Gábor magyar politikus, a Fidesz – Magyar Polgári Szövetség országos pártigazgatója, országgyűlési képviselő. A Ferencvárosi Torna Club elnöke."
-      }
     }
   ],
-  "updated_at": "2026-12-11T18:10:31+01:00"
+  "updated_at": "2026-12-11T18:14:29+01:00"
 }
