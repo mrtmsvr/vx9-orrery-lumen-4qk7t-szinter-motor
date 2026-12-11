@@ -4570,7 +4570,7 @@
     {
       "id": "03add2ce-7847-5b4d-a92b-0073851fd90a",
       "slug": "2026-12-11-5-titok-a-szilveszteri-babonak-mogott",
-      "status": "pending",
+      "status": "published",
       "category": "kultura",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -4725,9 +4725,9 @@
       "dedupe_hash": "96e66c2bdc2dfddf89ab5b368d952b732383f22b3903973b198f0b3a65695d5f",
       "pipeline_run_id": "48762924775",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-11T11:25:05+01:00",
-      "updated_at": "2026-12-11T11:25:05+01:00",
-      "published_at": null,
+      "created_at": "2026-12-11T13:24:21+01:00",
+      "updated_at": "2026-12-11T13:24:21+01:00",
+      "published_at": "2026-12-11T13:24:21+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-11T13:24:16+01:00",
@@ -4747,8 +4747,10 @@
         "lead": "Mindenki ismeri a tűzijátékot és a pezsgőzést, de a szilveszteri asztalhoz kapcsolódó babonák sokak számára rejtélyek maradnak. Fedezd fel, miért a lencse a jó szerencse szimbóluma, és miért hagyják ki a baromfit a menüből.",
         "ctl_photo": false,
         "control_id": 11047,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "4684589e-7bb7-5a91-9a2e-3b4942193686",
