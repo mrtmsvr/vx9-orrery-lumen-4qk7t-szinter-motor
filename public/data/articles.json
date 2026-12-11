@@ -1,7 +1,110 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:42:55+01:00",
+  "updated_at": "2026-12-11T11:46:53+01:00",
   "articles": [
+    {
+      "id": "4684589e-7bb7-5a91-9a2e-3b4942193686",
+      "slug": "2026-12-11-gyaszol-az-internet-elpusztult-punch-az-ikeas-majom",
+      "status": "published",
+      "category": "vilag",
+      "subcategory": null,
+      "tags": [
+        "állatvilág",
+        "Japán",
+        "makákó",
+        "állatkert",
+        "internet"
+      ],
+      "title": "Gyászol az internet: elpusztult Punch, az ikeás majom",
+      "subtitle": null,
+      "lead": "Elpusztult Punch, a japán Icsikava Városi Állatkert híres makákója, akinek életét milliók követték az interneten. A kis majom nemcsak világhírnévre tett szert, hanem ugrásszerűen meg is növelte az intézmény látogatószámát.",
+      "key_points": [
+        "Punch 2025 júliusában, egy hőhullám idején született, de anyja hamar elhagyta.",
+        "Az állatgondozók által felnevelt makákó egy IKEA-s plüssmajmba kapaszkodva enyhítette szorongását.",
+        "A balantidiás fertőzés következtében elpusztult kis majom sorsát milliók követték naponta a neten."
+      ],
+      "content": "A japán Icsikava Városi Állatkert pénteken megerősítette a hírt, hogy elpusztult Punch, a világhírűvé vált makákó. Az állatkert nem közölte közvetlenül a halál okát, de korábbi tájékoztatásuk szerint a kis majomnak az utóbbi időben nem volt étvágya, hasmenéssel küzdött, emiatt orvosi kezelés alatt állt, gyógyszereket kapott, sőt meg is röntgenezték.\n\nA csütörtöki vizsgálatok során balantidiás fertőzést állapítottak meg nála, a parazitafertőzés pedig súlyos gyulladást okozott a belében. Punch 2025 júliusában, egy hőhullám idején született az állatkertben, ám az anyja a születése után nem sokkal elhagyta.\n\nMivel nem volt mellette az édesanyja, az állatgondozók vették át a nevelését: cumisüvegből itatták tejjel, és kapott egy IKEA-s plüssmajmot is, amelybe szorosan kapaszkodva enyhíthette szorongását és elszigeteltségét.\n\nA plüssállatot szorosan ölelő kismajomról készült fotók és videók rendkívül népszerűek lettek az interneten, így milliók követték naponta a fejleményeket. Januárban aztán bemutatták az állatkert hatvanfős makákócsapatának is.\n\nA beilleszkedése kezdetben nehezen ment, a felvételeken jól látszott, ahogy az idősebb egyedek eltaszítják maguktól. Később azonban teljesen befogadták a csoportba, és a látogatók azt is láthatták, ahogy az idősebb majmok hátára mászik, miközben ápolják és ölelgetik őt. A makákó hírneve végül komoly vonzerőnek bizonyult, és ugrásszerűen megnövelte az állatkert látogatóinak számát.",
+      "content_format": "markdown",
+      "body": [
+        "A japán Icsikava Városi Állatkert pénteken megerősítette a hírt, hogy elpusztult Punch, a világhírűvé vált makákó. Az állatkert nem közölte közvetlenül a halál okát, de korábbi tájékoztatásuk szerint a kis majomnak az utóbbi időben nem volt étvágya, hasmenéssel küzdött, emiatt orvosi kezelés alatt állt, gyógyszereket kapott, sőt meg is röntgenezték.",
+        "A csütörtöki vizsgálatok során balantidiás fertőzést állapítottak meg nála, a parazitafertőzés pedig súlyos gyulladást okozott a belében. Punch 2025 júliusában, egy hőhullám idején született az állatkertben, ám az anyja a születése után nem sokkal elhagyta.",
+        "Mivel nem volt mellette az édesanyja, az állatgondozók vették át a nevelését: cumisüvegből itatták tejjel, és kapott egy IKEA-s plüssmajmot is, amelybe szorosan kapaszkodva enyhíthette szorongását és elszigeteltségét.",
+        "A plüssállatot szorosan ölelő kismajomról készült fotók és videók rendkívül népszerűek lettek az interneten, így milliók követték naponta a fejleményeket. Januárban aztán bemutatták az állatkert hatvanfős makákócsapatának is.",
+        "A beilleszkedése kezdetben nehezen ment, a felvételeken jól látszott, ahogy az idősebb egyedek eltaszítják maguktól. Később azonban teljesen befogadták a csoportba, és a látogatók azt is láthatták, ahogy az idősebb majmok hátára mászik, miközben ápolják és ölelgetik őt. A makákó hírneve végül komoly vonzerőnek bizonyult, és ugrásszerűen megnövelte az állatkert látogatóinak számát."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 224,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Macaca_fuscata_fuscata1.jpg/1280px-Macaca_fuscata_fuscata1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "ニホンザル",
+        "credit": "KENPEI / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Macaca_fuscata_fuscata1.jpg",
+        "exact": true,
+        "entity": "Japanese macaque",
+        "unverified": true
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://telex.hu/kulfold/2026/12/11/meghalt-a-hires-makako-akinek-egy-plussmajom-jutott-mamamajom-helyett",
+          "title": "Meghalt Punch, a híres makákónak egy plüssmajom jutott mamamajom helyett",
+          "publisher": "telex.hu",
+          "license": null,
+          "accessed_at": "2026-12-11T11:45:59+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-11T11:46:53+01:00"
+      },
+      "hot_score": 12,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://telex.hu/kulfold/2026/12/11/meghalt-a-hires-makako-akinek-egy-plussmajom-jutott-mamamajom-helyett"
+        ]
+      },
+      "date": "2026-12-11",
+      "date_label": "december 11.",
+      "url": "/vilag/2026-12-11-gyaszol-az-internet-elpusztult-punch-az-ikeas-majom/",
+      "seo": {
+        "meta_title": "Gyászol az internet: elpusztult Punch, az ikeás majom",
+        "meta_description": "Elpusztult Punch, a japán Icsikava Városi Állatkert híres makákója, akinek életét milliók követték az interneten. A kis majom nemcsak világhírnévre tett szert, ",
+        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-12-11-gyaszol-az-internet-elpusztult-punch-az-ikeas-majom/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Macaca_fuscata_fuscata1.jpg/1280px-Macaca_fuscata_fuscata1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "a29e27ec94ed0dd9a4e81c0375ec5826ba59fdb61227ccc739ffee63a22888dd",
+      "pipeline_run_id": "48762924775",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-11T11:46:53+01:00",
+      "updated_at": "2026-12-11T11:46:53+01:00",
+      "published_at": "2026-12-11T11:46:53+01:00",
+      "expires_at": null
+    },
     {
       "id": "accf4fe6-048c-55dd-a0b0-871358171b79",
       "slug": "2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales",
@@ -77833,150 +77936,6 @@
       "created_at": "2026-10-26T06:16:40+01:00",
       "updated_at": "2026-10-26T06:16:40+01:00",
       "published_at": "2026-10-26T06:16:40+01:00",
-      "expires_at": null
-    },
-    {
-      "id": "96a3228f-7ede-5027-87de-e7c1e74f5965",
-      "slug": "2026-10-25-tiz-ev-utan-elsoportek-a-szerb-egyetemistak-aleksandar-vu-i-ot",
-      "status": "published",
-      "category": "vilag",
-      "subcategory": null,
-      "tags": [
-        "Szerbia",
-        "választás",
-        "Aleksandar Vučić",
-        "Balkán",
-        "külpolitika"
-      ],
-      "title": "Tíz év után elsöpörték a szerb egyetemisták Aleksandar Vučićot",
-      "subtitle": null,
-      "lead": "Vereségét beismerve távozik a hatalomból a Szerbiát 2014 óta irányító Aleksandar Vučić, miután az előrehozott parlamenti választáson elsöprő győzelmet aratott az Egyetemista Lista. A történelmi fordulat alapjaiban rajzolhatja át a balkáni ország politikai térképét.",
-      "key_points": [
-        "Az Egyetemista Lista a becslések szerint 135-140 mandátumot szerezhet a 250 fős szerb parlamentben.",
-        "A volt elnök által vezetett Egyesült Szerbia mintegy 105 képviselői helyre számíthat.",
-        "A szavazáson a részvétel jelentősen meghaladta a 2023-as adatok mértékét."
-      ],
-      "content": "Vasárnap este Belgrádban Aleksandar Vučić volt szerb köztársasági elnök hivatalosan is elismerte pártja vereségét a szerbiai előrehozott parlamenti választáson. A Magyar Távirati Iroda beszámolója szerint a rétegzett mintavételen alapuló adatok azt mutatják, hogy az ellenzéki Egyetemista Lista – Az egyetemisták győznek elnevezésű tömörülés magabiztos többséget szerzett a törvényhozásban. Az Egyesült Szerbia listavezetőjeként nyilatkozó politikus közlése alapján a győztes formáció mintegy 2,2 millió voksot kapott, míg az általa irányított tömörülés körülbelül 1,72 millió szavazatot gyűjtött be.\n\nA helyi közvélemény-kutatók és választásmegfigyelő szervezetek, köztük az Ipsos és a CeSID előrejelzései egyaránt arról tanúskodnak, hogy a diákok mozgalma a szavazatok mintegy 52 százalékát szerezte meg, ami 138 mandátumot jelent a 250 tagú parlamentben. Ez jócskán meghaladja a kormányzáshoz elégséges 126 fős többséghatárt, míg a volt államfő politikai formációja csupán 39,3 százalékot, vagyis nagyjából 104-105 mandátumot tudhat magáénak. A Crta számításai valamivel eltérő, 51,47 százalékos eredményt mutattak ki a diákoknak, míg a volt elnök listája ott 40,42 százalékot ért el. Az előzetes számítások értelmében más országos lista nem jutott be a törvényhozásba, a nemzeti kisebbségek közül azonban a Vajdasági Magyar Szövetség három, az albán kisebbség ugyancsak három, a bosnyák Demokratikus Akciópárt pedig egy mandátumot szerezhetett.\n\nAz urnákhoz járulók aránya kimagasló volt: a Köztársasági Választási Bizottság adatai szerint 18 óráig a választók 64,89 százaléka szavazott. A választási napot mindenesetre feszültség és rendőrségi készültség árnyékolta be.\n\nAz est folyamán a belvárosban fokozott biztonsági intézkedéseket vezettek be, a Köztársasági Választási Bizottság épületének környékére a csendőrség több járművét is riasztották, és lezárták a környező utcákat, miközben fekete ruhás és kapucnis férfiak csoportjai vonultak a Terazije téren. Az eredmények ismeretében Aleksandar Vučić külföldi ügynökökként és piszkos munkák kivitelezőjeként utalt legyőzőire, gratulálva Nataša Kandićnak, és arra figyelmeztetett, hogy a győztesek márciusra vagy áprilisra szankciókat fognak bevezetni az Orosz Föderáció ellen. Ezzel szemben az Egyetemista Lista képviselőjelöltje, Radomir Saicic békés és méltóságteljes ünneplésre szólította fel a híveket, hangsúlyozva, hogy az állampolgárok akaratukkal legyőzték a félelmet.",
-      "content_format": "markdown",
-      "body": [
-        "Vasárnap este Belgrádban Aleksandar Vučić volt szerb köztársasági elnök hivatalosan is elismerte pártja vereségét a szerbiai előrehozott parlamenti választáson. A Magyar Távirati Iroda beszámolója szerint a rétegzett mintavételen alapuló adatok azt mutatják, hogy az ellenzéki Egyetemista Lista – Az egyetemisták győznek elnevezésű tömörülés magabiztos többséget szerzett a törvényhozásban. Az Egyesült Szerbia listavezetőjeként nyilatkozó politikus közlése alapján a győztes formáció mintegy 2,2 millió voksot kapott, míg az általa irányított tömörülés körülbelül 1,72 millió szavazatot gyűjtött be.",
-        "A helyi közvélemény-kutatók és választásmegfigyelő szervezetek, köztük az Ipsos és a CeSID előrejelzései egyaránt arról tanúskodnak, hogy a diákok mozgalma a szavazatok mintegy 52 százalékát szerezte meg, ami 138 mandátumot jelent a 250 tagú parlamentben. Ez jócskán meghaladja a kormányzáshoz elégséges 126 fős többséghatárt, míg a volt államfő politikai formációja csupán 39,3 százalékot, vagyis nagyjából 104-105 mandátumot tudhat magáénak. A Crta számításai valamivel eltérő, 51,47 százalékos eredményt mutattak ki a diákoknak, míg a volt elnök listája ott 40,42 százalékot ért el. Az előzetes számítások értelmében más országos lista nem jutott be a törvényhozásba, a nemzeti kisebbségek közül azonban a Vajdasági Magyar Szövetség három, az albán kisebbség ugyancsak három, a bosnyák Demokratikus Akciópárt pedig egy mandátumot szerezhetett.",
-        "Az urnákhoz járulók aránya kimagasló volt: a Köztársasági Választási Bizottság adatai szerint 18 óráig a választók 64,89 százaléka szavazott. A választási napot mindenesetre feszültség és rendőrségi készültség árnyékolta be.",
-        "Az est folyamán a belvárosban fokozott biztonsági intézkedéseket vezettek be, a Köztársasági Választási Bizottság épületének környékére a csendőrség több járművét is riasztották, és lezárták a környező utcákat, miközben fekete ruhás és kapucnis férfiak csoportjai vonultak a Terazije téren. Az eredmények ismeretében Aleksandar Vučić külföldi ügynökökként és piszkos munkák kivitelezőjeként utalt legyőzőire, gratulálva Nataša Kandićnak, és arra figyelmeztetett, hogy a győztesek márciusra vagy áprilisra szankciókat fognak bevezetni az Orosz Föderáció ellen. Ezzel szemben az Egyetemista Lista képviselőjelöltje, Radomir Saicic békés és méltóságteljes ünneplésre szólította fel a híveket, hangsúlyozva, hogy az állampolgárok akaratukkal legyőzték a félelmet."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 355,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Aleksandar_Vu%C4%8Di%C4%87_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1598,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Serbian Prime Minister Miloš Vučević, German Chancellor Olaf Scholz, Serbian President Aleksandar Vučić and Maroš Šefčovič, Executive Vice-President of the European Commission for the European Green D",
-        "credit": "Oliver Bunic - European Commission / Wikimedia Commons",
-        "license": "CC BY 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Aleksandar_Vu%C4%8Di%C4%87_(2024).jpg",
-        "exact": true,
-        "entity": "Aleksandar Vučić"
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://444.hu/2026/10/25/aleksandar-vucic-elismerte-a-valasztasi-vereseget-gyozott-az-egyetemista-lista?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "title": "Aleksandar Vučić elismerte a választási vereséget, győzött az Egyetemista Lista",
-          "publisher": "444.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T22:41:13+01:00"
-        },
-        {
-          "url": "https://hvg.hu/vilag/20261025_szerbia-valasztott-vucsics-elismerte-a-vereseget-oromunnep-a-belgradi-utcakon",
-          "title": "Szerbia választott, Vucsics elismerte a vereséget, örömünnep a belgrádi utcákon",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T22:41:13+01:00"
-        },
-        {
-          "url": "https://24.hu/kulfold/2026/10/25/vucic-vereseg-diaklista-szerbia-valasztas/",
-          "title": "Vucic elismerte a vereséget, az Egyetemista Lista alakíthat kormányt Szerbiában",
-          "publisher": "24.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T22:41:13+01:00"
-        },
-        {
-          "url": "https://infostart.hu/kulfold/2026/10/25/12-ev-utan-megbukott-aleksandar-vucic-es-rendszere-szerbiaban-elismerte-a-vereseget",
-          "title": "12 év után megbukott Aleksandar Vucic és rendszere Szerbiában, Vucic elismerte a vereségét",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T22:41:13+01:00"
-        },
-        {
-          "url": "https://hvg.hu/vilag/20261025_szerbia-valaszt-mi-pedig-eloben-jelentkezunk-belgradbol",
-          "title": "Megbukik Orbán szövetségese Szerbiában? Elszabadulhat az erőszak? - Belgrádból jelentkezünk",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-10-25T22:41:13+01:00"
-        }
-      ],
-      "quote": {
-        "text": "Én gratulálok nekik, bár ők csak kivitelezők, olyan piszkos munkák kivitelezői, amelyeket valaki más eszelt ki azért, hogy leromboljon egy szuverén országot.",
-        "who": "Aleksandar Vučić volt szerb köztársasági elnök",
-        "after": 1
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-10-25T22:41:58+01:00"
-      },
-      "hot_score": 12.35,
-      "clickbait_from": 2,
-      "category_meta": {
-        "source_links": [
-          "https://444.hu/2026/10/25/aleksandar-vucic-elismerte-a-valasztasi-vereseget-gyozott-az-egyetemista-lista?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "https://hvg.hu/vilag/20261025_szerbia-valasztott-vucsics-elismerte-a-vereseget-oromunnep-a-belgradi-utcakon",
-          "https://24.hu/kulfold/2026/10/25/vucic-vereseg-diaklista-szerbia-valasztas/",
-          "https://infostart.hu/kulfold/2026/10/25/12-ev-utan-megbukott-aleksandar-vucic-es-rendszere-szerbiaban-elismerte-a-vereseget"
-        ]
-      },
-      "date": "2026-10-25",
-      "date_label": "október 25.",
-      "url": "/vilag/2026-10-25-tiz-ev-utan-elsoportek-a-szerb-egyetemistak-aleksandar-vu-i-ot/",
-      "seo": {
-        "meta_title": "Tíz év után elsöpörték a szerb egyetemisták Aleksandar Vučić",
-        "meta_description": "Vereségét beismerve távozik a hatalomból a Szerbiát 2014 óta irányító Aleksandar Vučić, miután az előrehozott parlamenti választáson elsöprő győzelmet aratott a",
-        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-10-25-tiz-ev-utan-elsoportek-a-szerb-egyetemistak-aleksandar-vu-i-ot/",
-        "og_image": "https://xn--kollektva-m5a.hu/public/img/px/0306620dd0f15ce3.jpg",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "44442b06-5503-59c9-906e-180a74dd256c"
-      ],
-      "see_also": [
-        {
-          "title": "Vucsics eddigi legnehezebb választása jön vasárnap Szerbiában",
-          "url": "/vilag/2026-10-25-vucsics-eddigi-legnehezebb-valasztasa-jon-vasarnap-szerbiaban/",
-          "date": "2026-10-25"
-        }
-      ],
-      "thread_id": "588e068d-77fb-5ed9-897e-29dc08b31a44",
-      "dedupe_hash": "ced5ac6a871cdab5f4efb4444a14a7a54167acef795027428e3d0484a791334e",
-      "pipeline_run_id": "40236369609",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-25T22:41:58+01:00",
-      "updated_at": "2026-10-25T21:50:15+00:00",
-      "published_at": "2026-10-25T22:41:58+01:00",
       "expires_at": null
     }
   ]
