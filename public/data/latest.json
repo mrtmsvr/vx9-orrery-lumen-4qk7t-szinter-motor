@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "30d553ca-0c67-5a1f-89fd-f97f61ba43d1",
+      "slug": "2026-12-11-nem-orban-hanem-a-fidesz-ellen-vizsgalodik-a-naih",
+      "url": "/kozelet/2026-12-11-nem-orban-hanem-a-fidesz-ellen-vizsgalodik-a-naih/",
+      "title": "Nem Orbán, hanem a Fidesz ellen vizsgálódik a NAIH",
+      "lead": "Hivatalból indított adatvédelmi hatósági eljárást a Nemzeti Adatvédelmi és Információszabadság Hatóság a fidesz.hu oldalon működő ÁVH-figyelő miatt. Péterfalvi Attila elnök szerint a közzétett lista megbélyegző és sérti az adatvédelmi alapelveket.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_label": "december 11.",
+      "created_at": "2026-12-11T15:58:53+01:00",
+      "published_at": "2026-12-11T15:58:53+01:00",
+      "reading_time_min": 2,
+      "hot_score": 14.59,
+      "tags": [
+        "NAIH",
+        "Péterfalvi Attila",
+        "Fidesz",
+        "adatvédelem",
+        "ÁVH-figyelő"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/P%C3%A9terfalvi_Attila_in_2024.jpg/1280px-P%C3%A9terfalvi_Attila_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1565,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Attila PÉTERFALVI"
+      }
+    },
+    {
       "id": "03add2ce-7847-5b4d-a92b-0073851fd90a",
       "slug": "2026-12-11-5-titok-a-szilveszteri-babonak-mogott",
       "url": "/kultura/2026-12-11-5-titok-a-szilveszteri-babonak-mogott/",
@@ -4434,37 +4464,7 @@
         "pos": "center",
         "alt": ""
       }
-    },
-    {
-      "id": "8de7e85f-5183-5fa9-b622-dda445d1c49f",
-      "slug": "2026-11-24-donald-trump-felporgetne-a-halalbunteteseket-mielott-barki-meggondoln",
-      "url": "/kozelet/2026-11-24-donald-trump-felporgetne-a-halalbunteteseket-mielott-barki-meggondoln/",
-      "title": "Donald Trump felpörgetné a halálbüntetéseket, mielőtt bárki meggondolná magát",
-      "lead": "A szövetségi kivégzések azonnali felgyorsítására utasította az igazságügyi minisztériumot Donald Trump amerikai elnök. A politikus szerint a hosszadalmas jogi eljárások miatt az áldozatok hozzátartozói nem tudják lezárni a történteket.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-24",
-      "date_label": "november 24.",
-      "created_at": "2026-11-24T07:23:58+01:00",
-      "published_at": "2026-11-24T07:23:58+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12,
-      "tags": [
-        "Donald Trump",
-        "halálbüntetés",
-        "Egyesült Államok",
-        "igazságügy",
-        "Gavin Newsom"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gavin_Newsom_official_photo.jpg/1280px-Gavin_Newsom_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1800,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Lieutenant Governor of California Gavin Newsom"
-      }
     }
   ],
-  "updated_at": "2026-12-11T15:27:02+01:00"
+  "updated_at": "2026-12-11T15:58:56+01:00"
 }
