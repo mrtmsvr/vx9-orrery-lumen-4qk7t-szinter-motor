@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "1f9b97f7-de69-5ba3-94f2-3a0c05493fb8",
+      "slug": "2026-12-11-leszakado-nyugdijak-miert-erzik-az-idosek-a-szegenyseget",
+      "url": "/kozelet/2026-12-11-leszakado-nyugdijak-miert-erzik-az-idosek-a-szegenyseget/",
+      "title": "Leszakadó nyugdíjak: miért érzik az idősek a szegénységet",
+      "lead": "A magyar nyugdíjrendszer fenntarthatósága és a társadalom elöregedése miatt egyre égetőbbé válik a reform. Az Egyensúly Intézet szakértői szerint a rendszerszintű szegénység megállítása érdekében elkerülhetetlen a nyugdíjak alapvető újragondolása.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_label": "december 11.",
+      "created_at": "2026-12-11T16:02:17+01:00",
+      "published_at": "2026-12-11T16:02:17+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "nyugdíj",
+        "gazdaság",
+        "demográfia",
+        "szociálpolitika",
+        "Egyensúly Intézet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-3c2881b55a.jpg",
+        "kind": "photo",
+        "alt": "Mindenkinek járjon 180 ezres nyugdíj, hogy megállítsuk a hihetetlen elszegényedést Magyarországon",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "30d553ca-0c67-5a1f-89fd-f97f61ba43d1",
       "slug": "2026-12-11-nem-orban-hanem-a-fidesz-ellen-vizsgalodik-a-naih",
       "url": "/kozelet/2026-12-11-nem-orban-hanem-a-fidesz-ellen-vizsgalodik-a-naih/",
@@ -4435,36 +4465,7 @@
         "pos": "center",
         "alt": "Kragujevac."
       }
-    },
-    {
-      "id": "0e86c095-a0bd-54eb-8579-c7436f4aeb4b",
-      "slug": "2026-11-23-ujabb-honapra-racs-mogott-maradhat-matolcsy-gyorgy-a-birosag-dontese",
-      "url": "/kozelet/2026-11-23-ujabb-honapra-racs-mogott-maradhat-matolcsy-gyorgy-a-birosag-dontese/",
-      "title": "Újabb hónapra rács mögött maradhat a bíróság nem jogerős döntése szerint a volt MNB-elnök",
-      "lead": "A Budai Központi Kerületi Bíróság február közepéig meghosszabbította a volt jegybankelnök letartóztatását a gyanú szerint. Az ügy újabb feszültséget szít a pénzügyi szektor és a politikai elit között.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-23",
-      "date_label": "november 23.",
-      "created_at": "2026-11-24T09:22:00+01:00",
-      "published_at": "2026-11-24T09:22:00+01:00",
-      "reading_time_min": 1,
-      "hot_score": 5,
-      "tags": [
-        "Matolcsy",
-        "letartóztatás",
-        "bíróság",
-        "MNB"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Budapest_central_circuit_court.JPG/1280px-Budapest_central_circuit_court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": ""
-      }
     }
   ],
-  "updated_at": "2026-12-11T15:58:56+01:00"
+  "updated_at": "2026-12-11T16:02:19+01:00"
 }
