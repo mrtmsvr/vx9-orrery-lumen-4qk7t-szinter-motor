@@ -1,7 +1,116 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:51:10+01:00",
+  "updated_at": "2026-12-12T19:52:08+01:00",
   "articles": [
+    {
+      "id": "7b2e1f03-56f3-5829-a513-4fafed0a65f8",
+      "slug": "2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "alkoholizmus",
+        "függőség",
+        "addiktológia",
+        "interjú"
+      ],
+      "title": "A reggeli vodka és a mentő: egy addiktológiai konzultáns története",
+      "subtitle": null,
+      "lead": "Szalóki Levente addiktológiai konzultáns a 444.hu műsorában vallott egykori súlyos alkoholizmusáról, a halálközeli állapotokról és a felépülés rögös útjáról. A beszélgetésből kiderül, hogyan veszítette el mindent a függőség miatt, és miért tartja ma is magát ugyanolyan alkoholistának, mint a hozzá fordulókat.",
+      "key_points": [
+        "Szalóki Levente a legsúlyosabb időszakában 38 kilós volt.",
+        "Hat hónapot töltött egy pszichiátriai osztályon, ahol a főorvos könyörgött a maradásáért.",
+        "Jelenleg 7111 napja józan, és konzultánsként segít a hozzá forduló szenvedélybetegeknek."
+      ],
+      "content": "A legsúlyosabb időszakában harmincnyolc kilóra fogyott Szalóki Levente, aki a 444.hu videójában mesélt egykori mindennapjairól, a halálközeli állapotokról és a felépülés rögös útjáról. A felépülő szenvedélybeteg-segítő felidézte, hogy három évet úgy ivott végig, hogy alig emlékezett a lakóhelyére vagy a mindennapjaira, miközben a munkáját is a mértéktelen alkoholfogyasztás határozta meg. Elmondása szerint a legvégén már pontosan tudta, hogy ha még két hetet így iszik, akkor vége.\n\nFölmérőként dolgozva a kollégáival együtt rendszeresen a terepen vásárolták és fogyasztották a bort, mivel a munkahelyeken korábban lehetett piálni, és a fiúk ugyanezt csinálták. A magánélete is darabokra hullott, miután a párja másfél évnyi közös ivászat után szakított vele, ami után még mélyebbre süllyedt a függőségben, és onnantól kezdve mondhatni állandósult az alkoholizmusa.\n\nA mindennapjai a túlélésről szóltak: az ágya mellé készített piás üvegből kortyolt éjszaka, mert a pár órás alvás után jelentkező megvonásos tünetek miatt nem tudott pihenni.\n\nJelenlegi munkájáról szólva elmondta, hogy konzultánsként sokkal könnyebben kapcsolódik a hozzá érkező alkoholistákhoz, mint bárki más, aki nem felépülő, mert pontosan tudja, hogy honnan jöttek és miket éreznek. Bár addiktológiai konzultánsként dolgozik, saját magát a mai napig társának és ugyanolyan alkoholistának tekinti, mint azt az embert, aki bejön hozzá és segítséget kér.",
+      "content_format": "markdown",
+      "body": [
+        "A legsúlyosabb időszakában harmincnyolc kilóra fogyott Szalóki Levente, aki a 444.hu videójában mesélt egykori mindennapjairól, a halálközeli állapotokról és a felépülés rögös útjáról. A felépülő szenvedélybeteg-segítő felidézte, hogy három évet úgy ivott végig, hogy alig emlékezett a lakóhelyére vagy a mindennapjaira, miközben a munkáját is a mértéktelen alkoholfogyasztás határozta meg. Elmondása szerint a legvégén már pontosan tudta, hogy ha még két hetet így iszik, akkor vége.",
+        "Fölmérőként dolgozva a kollégáival együtt rendszeresen a terepen vásárolták és fogyasztották a bort, mivel a munkahelyeken korábban lehetett piálni, és a fiúk ugyanezt csinálták. A magánélete is darabokra hullott, miután a párja másfél évnyi közös ivászat után szakított vele, ami után még mélyebbre süllyedt a függőségben, és onnantól kezdve mondhatni állandósult az alkoholizmusa.",
+        "A mindennapjai a túlélésről szóltak: az ágya mellé készített piás üvegből kortyolt éjszaka, mert a pár órás alvás után jelentkező megvonásos tünetek miatt nem tudott pihenni.",
+        "Jelenlegi munkájáról szólva elmondta, hogy konzultánsként sokkal könnyebben kapcsolódik a hozzá érkező alkoholistákhoz, mint bárki más, aki nem felépülő, mert pontosan tudja, hogy honnan jöttek és miket éreznek. Bár addiktológiai konzultánsként dolgozik, saját magát a mai napig társának és ugyanolyan alkoholistának tekinti, mint azt az embert, aki bejön hozzá és segítséget kér."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 241,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-b8548926f7.jpg",
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/vid-b8548926f7.jpg",
+        "kind": "photo",
+        "alt": "38 kilós voltam, reszketve ittam józanra magam minden reggel",
+        "credit": "A videó előnézeti képe – 444.hu (YouTube)",
+        "license": "a csatorna tulajdona, a beágyazott videó előnézete",
+        "source_url": "https://www.youtube.com/watch?v=4xy0gtMkOXA",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=4xy0gtMkOXA",
+          "title": "38 kilós voltam, reszketve ittam józanra magam minden reggel",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-12T19:51:17+01:00"
+        }
+      ],
+      "quote": {
+        "text": "Már az egy decivel nem tudtam volna megérni, és így reszkető kézzel, két kézzel a fal felé fordulva ittam meg azt a egy deci vodkát.",
+        "who": "Szalóki Levente addiktológiai konzultáns",
+        "after": 2
+      },
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-12T19:52:08+01:00"
+      },
+      "hot_score": 5,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://www.youtube.com/watch?v=4xy0gtMkOXA"
+        ]
+      },
+      "date": "2026-12-12",
+      "date_label": "december 12.",
+      "url": "/kozelet/2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete/",
+      "seo": {
+        "meta_title": "A reggeli vodka és a mentő: egy addiktológiai konzultáns tör",
+        "meta_description": "Szalóki Levente addiktológiai konzultáns a 444.hu műsorában vallott egykori súlyos alkoholizmusáról, a halálközeli állapotokról és a felépülés rögös útjáról. A ",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete/",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/vid-b8548926f7.jpg",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "52b4f36ab1248d4e6c3ab190d6d23afa13df1262aafed25f04e8ac1bd6b23d2e",
+      "pipeline_run_id": "49009805279",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-12T19:52:08+01:00",
+      "updated_at": "2026-12-12T19:52:08+01:00",
+      "published_at": "2026-12-12T19:52:08+01:00",
+      "expires_at": null,
+      "video": {
+        "id": "4xy0gtMkOXA",
+        "title": "38 kilós voltam, reszketve ittam józanra magam minden reggel",
+        "channel": "444.hu",
+        "minutes": 8
+      }
+    },
     {
       "id": "fcf598b5-e84a-52a1-8cb0-f44174c17ba3",
       "slug": "2026-12-12-koltsegvetesi-csetepate-megbukott-bart-de-wever-belga-kormanya",
@@ -77848,121 +77957,6 @@
       "updated_at": "2026-10-26T23:55:56+00:00",
       "published_at": "2026-10-26T19:33:31+01:00",
       "expires_at": null
-    },
-    {
-      "id": "ee4fa767-ae56-5a1d-9ea1-f4cc981f8d3c",
-      "slug": "2026-10-26-szerb-diakok-inditottak-rohamot-aleksandar-vu-i-rendszere-ellen",
-      "status": "published",
-      "category": "vilag",
-      "subcategory": null,
-      "tags": [
-        "Szerbia",
-        "Aleksandar Vučić",
-        "Vajdaság",
-        "Partizán",
-        "tüntetés"
-      ],
-      "title": "Szerb diákok indítottak rohamot Aleksandar Vučić rendszere ellen",
-      "subtitle": null,
-      "lead": "Újvidéken és más vajdasági településeken alulról szerveződő, vezér nélküli diákmozgalom próbálja megdönteni Aleksandar Vučić elnök uralmát. A tüntetéssorozat rámutat a másfél évtizedes autoriter kormányzás válságára és a helyi magyar közösség kihívásaira.",
-      "key_points": [
-        "Vezér nélküli diákmozgalom indított kampányt Aleksandar Vučić szerb elnök rendszere ellen.",
-        "A vajdasági magyar kisebbség helyzetét és a VMSZ szerepét is vizsgálták a tiltakozások árnyékában.",
-        "A kormánypárti tisztségviselők szerint a gazdasági eredmények igazolják a kabinet stabilitását.",
-        "A politológusok értékelése szerint a fiatalok teljesen más szemlélettel lépnek fel a hatalommal szemben."
-      ],
-      "content": "Alulról jövő, vezér nélküli diákmozgalom formálódik Szerbiában, amely az ország 15 éve tartó autoriter kormányzását és Aleksandar Vučić elnök rendszerét kérdőjelezi meg. A folyamatokat a Partizán videójában mutatták be: Tóth Szilárd János újságíró járta körbe az újvidéki egyetem hallgatóit, a tiltakozókat, valamint a Vajdasági Magyar Szövetség és a kormánypárti körök képviselőit.\n\nA szerbiai politikai berendezkedés az elmúlt időszakban jelentős gazdasági növekedést, majd a koronavírus-járvány hatására lelassuló fejlődést, a gyanú szerint korrupciós botrányokat és a vidéki térségek elnéptelenedését élte meg. Velimir Lukić, a Szerb Haladó Párt helyi irodájának vezetője a Partizán interjújában határozottan elutasította a kabinet felelősségét az újvidéki vasútállomás tragédiájáért és a korrupciós vádakért, hangsúlyozva a vasútépítések és a nemzetközi kapcsolatok jelentőségét.\n\nA mozgalom dinamikáját Lakner Zoltán politológus úgy elemezte a Partizán műsorában, hogy egy rendkívül hatékony, alulról szerveződő közösségről van szó, amely nem fél a bizonytalanságtól, és mentes az idősebb generációk nyugati világgal szembeni kisebbségi komplexusaitól. Ugyanakkor a politológus rámutatott arra is, hogy amikor a tiltakozóknak listát kellett állítaniuk, komoly nehézséget jelentett az egységes, kompromisszumos jelöltek megtalálása a meglévő politikai megosztottság miatt.\n\nA helyi magyarság megítélése és a Vajdasági Magyar Szövetség szerepe szintén központi eleme volt a riportnak, amely kitért a vajdasági magyar közösség elmúlt évtizedben tapasztalt jelentős számbeli fogyására is. Dr. Pásztor Bálint, a Vajdasági Magyar Szövetség elnöke a Partizán interjújában arról beszélt, hogy a mindenkori helyi érdekképviselet mellett a magyar kormány az egyetlen olyan erő, amely támogatja a vajdasági magyarokat, biztosítva, hogy a közösségnek a jövőben is legyenek képviselői.\n\nA magyar olvasónak ez a folyamat nem lehet teljesen ismeretlen, hiszen a gazdasági nehézségek, a vidéki elvándorlás és a politikai polarizáció a magyarországi viszonyokban is visszaköszön. A szomszéd országban zajló diákvezérelte elégedetlenség azt mutatja, hogyan csapódhat le a hosszú távú hatalomgyakorlás okozta feszültség a mindennapokban.",
-      "content_format": "markdown",
-      "body": [
-        "Alulról jövő, vezér nélküli diákmozgalom formálódik Szerbiában, amely az ország 15 éve tartó autoriter kormányzását és Aleksandar Vučić elnök rendszerét kérdőjelezi meg. A folyamatokat a Partizán videójában mutatták be: Tóth Szilárd János újságíró járta körbe az újvidéki egyetem hallgatóit, a tiltakozókat, valamint a Vajdasági Magyar Szövetség és a kormánypárti körök képviselőit.",
-        "A szerbiai politikai berendezkedés az elmúlt időszakban jelentős gazdasági növekedést, majd a koronavírus-járvány hatására lelassuló fejlődést, a gyanú szerint korrupciós botrányokat és a vidéki térségek elnéptelenedését élte meg. Velimir Lukić, a Szerb Haladó Párt helyi irodájának vezetője a Partizán interjújában határozottan elutasította a kabinet felelősségét az újvidéki vasútállomás tragédiájáért és a korrupciós vádakért, hangsúlyozva a vasútépítések és a nemzetközi kapcsolatok jelentőségét.",
-        "A mozgalom dinamikáját Lakner Zoltán politológus úgy elemezte a Partizán műsorában, hogy egy rendkívül hatékony, alulról szerveződő közösségről van szó, amely nem fél a bizonytalanságtól, és mentes az idősebb generációk nyugati világgal szembeni kisebbségi komplexusaitól. Ugyanakkor a politológus rámutatott arra is, hogy amikor a tiltakozóknak listát kellett állítaniuk, komoly nehézséget jelentett az egységes, kompromisszumos jelöltek megtalálása a meglévő politikai megosztottság miatt.",
-        "A helyi magyarság megítélése és a Vajdasági Magyar Szövetség szerepe szintén központi eleme volt a riportnak, amely kitért a vajdasági magyar közösség elmúlt évtizedben tapasztalt jelentős számbeli fogyására is. Dr. Pásztor Bálint, a Vajdasági Magyar Szövetség elnöke a Partizán interjújában arról beszélt, hogy a mindenkori helyi érdekképviselet mellett a magyar kormány az egyetlen olyan erő, amely támogatja a vajdasági magyarokat, biztosítva, hogy a közösségnek a jövőben is legyenek képviselői.",
-        "A magyar olvasónak ez a folyamat nem lehet teljesen ismeretlen, hiszen a gazdasági nehézségek, a vidéki elvándorlás és a politikai polarizáció a magyarországi viszonyokban is visszaköszön. A szomszéd országban zajló diákvezérelte elégedetlenség azt mutatja, hogyan csapódhat le a hosszú távú hatalomgyakorlás okozta feszültség a mindennapokban."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 316,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Gradska_kuca_u_Novom_Sadu_5.jpg/1280px-Gradska_kuca_u_Novom_Sadu_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 844,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "This is a photo of Cultural Heritage site of Serbia number СК 1521",
-        "credit": "Vanja Kovac / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Gradska_kuca_u_Novom_Sadu_5.jpg",
-        "exact": true,
-        "entity": "Novi Sad",
-        "vision_score": 11.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=bhuNrxirTag",
-          "title": "Végigkövettük Vučić végnapjait a rendszerváltó diákmenetből | Szignál",
-          "publisher": "Partizán",
-          "license": null,
-          "accessed_at": "2026-10-26T17:31:54+01:00"
-        }
-      ],
-      "quote": {
-        "text": "A magyar kormány az egyetlen magyar erő, amely támogatja a vajdasági magyarokat... nem azért, mert kizárólagosak vagyunk, nem azért, mert gettóba zárkózunk, hanem azért, hogy a magyar ügyeknek felelőse legyen a következő időszakban is.",
-        "who": "dr. Pásztor Bálint, a Vajdasági Magyar Szövetség elnöke",
-        "after": 3
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-10-26T19:31:45+01:00"
-      },
-      "hot_score": 5,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.youtube.com/watch?v=bhuNrxirTag"
-        ]
-      },
-      "date": "2026-10-26",
-      "date_label": "október 26.",
-      "url": "/vilag/2026-10-26-szerb-diakok-inditottak-rohamot-aleksandar-vu-i-rendszere-ellen/",
-      "seo": {
-        "meta_title": "Szerb diákok indítottak rohamot Aleksandar Vučić rendszere e",
-        "meta_description": "Újvidéken és más vajdasági településeken alulról szerveződő, vezér nélküli diákmozgalom próbálja megdönteni Aleksandar Vučić elnök uralmát. A tüntetéssorozat rá",
-        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-10-26-szerb-diakok-inditottak-rohamot-aleksandar-vu-i-rendszere-ellen/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Gradska_kuca_u_Novom_Sadu_5.jpg/1280px-Gradska_kuca_u_Novom_Sadu_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "53732fdbd2751689fcc1644ab8597371514b0dd03a201687639e2e2db91579dd",
-      "pipeline_run_id": "40357149589",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-26T19:31:45+01:00",
-      "updated_at": "2026-10-26T19:31:45+01:00",
-      "published_at": "2026-10-26T19:31:45+01:00",
-      "expires_at": null,
-      "hold": true,
-      "video": {
-        "id": "bhuNrxirTag",
-        "title": "Végigkövettük Vučić végnapjait a rendszerváltó diákmenetből | Szignál",
-        "channel": "Partizán",
-        "minutes": 35
-      }
     }
   ]
 }

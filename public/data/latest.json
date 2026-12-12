@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "7b2e1f03-56f3-5829-a513-4fafed0a65f8",
+      "slug": "2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete",
+      "url": "/kozelet/2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete/",
+      "title": "A reggeli vodka és a mentő: egy addiktológiai konzultáns története",
+      "lead": "Szalóki Levente addiktológiai konzultáns a 444.hu műsorában vallott egykori súlyos alkoholizmusáról, a halálközeli állapotokról és a felépülés rögös útjáról. A beszélgetésből kiderül, hogyan veszítette el mindent a függőség miatt, és miért tartja ma is magát ugyanolyan alkoholistának, mint a hozzá fordulókat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-12",
+      "date_label": "december 12.",
+      "created_at": "2026-12-12T19:52:08+01:00",
+      "published_at": "2026-12-12T19:52:08+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "alkoholizmus",
+        "függőség",
+        "addiktológia",
+        "interjú"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-b8548926f7.jpg",
+        "kind": "photo",
+        "alt": "38 kilós voltam, reszketve ittam józanra magam minden reggel",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "fcf598b5-e84a-52a1-8cb0-f44174c17ba3",
       "slug": "2026-12-12-koltsegvetesi-csetepate-megbukott-bart-de-wever-belga-kormanya",
       "url": "/vilag/2026-12-12-koltsegvetesi-csetepate-megbukott-bart-de-wever-belga-kormanya/",
@@ -4437,37 +4466,7 @@
         "pos": "top",
         "alt": "Bus, BHÉV departures, underpass, snow melting, Siemens Combino tram on Petőfi Bridge bridgehead. - Boráros Square, Ferencváros district, Budapest, Hungary."
       }
-    },
-    {
-      "id": "4d2c25c0-bb1b-5411-bbb2-89d9812850b0",
-      "slug": "2026-11-26-negy-borond-hetvenket-kilo-zold-holland-drogfutarok-buktak-le-feriheg",
-      "url": "/kozelet/2026-11-26-negy-borond-hetvenket-kilo-zold-holland-drogfutarok-buktak-le-feriheg/",
-      "title": "Négy bőrönd, hetvenkét kiló zöld: holland drogfutárok buktak le Ferihegyen",
-      "lead": "Több mint hetvenkét kilogramm marihuánát találtak két holland férfi poggyászában a Liszt Ferenc Nemzetközi Repülőtéren. Az utasokat a Nemzeti Adó- és Vámhivatal pénzügyőrei és a rendőrség fogta el, miután Bangkokból, Dohán keresztül Budapestre utaztak.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T08:48:16+01:00",
-      "published_at": "2026-11-26T08:48:16+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "bűnügy",
-        "Ferihegy",
-        "kábítószer-kereskedelem",
-        "NAV",
-        "rendőrség"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Aeropark_l%C3%A9gi_felv%C3%A9telen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 800,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Aeropark légi felvételen"
-      }
     }
   ],
-  "updated_at": "2026-12-12T19:51:13+01:00"
+  "updated_at": "2026-12-12T19:52:10+01:00"
 }
