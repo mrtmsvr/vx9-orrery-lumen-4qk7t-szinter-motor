@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "fcf598b5-e84a-52a1-8cb0-f44174c17ba3",
+      "slug": "2026-12-12-koltsegvetesi-csetepate-megbukott-bart-de-wever-belga-kormanya",
+      "url": "/vilag/2026-12-12-koltsegvetesi-csetepate-megbukott-bart-de-wever-belga-kormanya/",
+      "title": "Költségvetési csetepaté: Megbukott Bart De Wever belga kormánya",
+      "lead": "Megbukott a belga szövetségi kormány, miután a koalíciós pártok öt hónap egyeztetés után sem tudtak megállapodni a következő évekre szóló költségvetésről. Fülöp király szombaton elfogadta a kormányfő lemondását, a kabinet jelenleg ügyvivőként működik.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-12",
+      "date_label": "december 12.",
+      "created_at": "2026-12-12T19:51:10+01:00",
+      "published_at": "2026-12-12T19:51:10+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.13,
+      "tags": [
+        "Belgium",
+        "kormányválság",
+        "költségvetés",
+        "Bart De Wever",
+        "Európa"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Belgian_Prime_Minister_Bart_De_Wever_%28head_%2B_shoulders%29.jpg/1280px-Belgian_Prime_Minister_Bart_De_Wever_%28head_%2B_shoulders%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1670,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Belgian prime minister Bart De Wever in 2025."
+      }
+    },
+    {
       "id": "1098a9fe-ba86-56a3-897b-876cf3627a32",
       "slug": "2026-12-12-karacsonyi-fegyvernyugvas-trump-egyeztetese-utan-putyin-es-zelenszkij",
       "url": "/vilag/2026-12-12-karacsonyi-fegyvernyugvas-trump-egyeztetese-utan-putyin-es-zelenszkij/",
@@ -4437,35 +4467,7 @@
         "pos": "center",
         "alt": "Aeropark légi felvételen"
       }
-    },
-    {
-      "id": "e69bec24-d8b7-5dd7-ad2b-705327189d70",
-      "slug": "2026-11-26-kamionrobbanas-razta-meg-kairot-harmincegy-aldozat",
-      "url": "/vilag/2026-11-26-kamionrobbanas-razta-meg-kairot-harmincegy-aldozat/",
-      "title": "Kamionrobbanás rázta meg Kairót: harmincegy áldozat",
-      "lead": "Harmincegy ember vesztette életét Kairóban, amikor egy üzemanyagszállító kamion felborult és kigyulladt a városon átvezető autópályán. A tragédia huszonegy sérültet is követelt, miközben a helyi hatóságok vizsgálják a baleset pontos körülményeit.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T07:01:36+01:00",
-      "published_at": "2026-11-26T07:01:36+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Egyiptom",
-        "Kairó",
-        "baleset",
-        "tragédia",
-        "közlekedés"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/map-47ae88e727.jpg",
-        "kind": "photo",
-        "alt": "Térkép: Kairó",
-        "card": "map"
-      }
     }
   ],
-  "updated_at": "2026-12-12T13:06:42+01:00"
+  "updated_at": "2026-12-12T19:51:13+01:00"
 }
