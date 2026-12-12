@@ -1,7 +1,125 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T07:53:20+01:00",
+  "updated_at": "2026-12-12T10:14:20+01:00",
   "articles": [
+    {
+      "id": "6a75fad5-71ac-5041-86db-12d9acc169b8",
+      "slug": "2026-12-12-felrobbant-a-szerb-hadiuzem-bari-ban-hetszaz-folott-a-serultek-szama",
+      "status": "published",
+      "category": "vilag",
+      "subcategory": null,
+      "tags": [
+        "Szerbia",
+        "Belgrád",
+        "robbanás",
+        "hadiipar",
+        "katasztrófa"
+      ],
+      "title": "Felrobbant a szerb hadiüzem Baričban, hétszáz fölött a sérültek száma",
+      "subtitle": null,
+      "lead": "Szombatra virradóra szinte teljesen megsemmisült Szerbia egyik legfontosabb hadi- és vegyipari üzeme a Belgrád melletti Baričban. A detonációk miatt több mint hétszáz ember megsérült, halálos áldozatok is vannak, egy teljes település lakosságát pedig evakuálni kellett.",
+      "key_points": [
+        "Szombatra virradóra súlyos robbanássorozat tarolta le a Prva Iskra vegyipari és lőszergyárat Baričban.",
+        "A szerb hatóságok eddig mintegy 700 sérültről és halálos áldozatokról számoltak be, a helyi tűzoltóság egyik tagja is életét vesztette.",
+        "A robbanások erejét a szeizmológiai intézet 2,8-as magnitúdójú földmozgásként regisztrálta.",
+        "Barič teljes lakosságát kitelepítik, a településen nincs áram, és a vezetékes ivóvíz is fogyaszthatatlanná vált."
+      ],
+      "content": "Hatalmas erejű robbanássorozat rázta meg szombatra virradóra a Belgrádtól mintegy 24 kilométerre délnyugatra fekvő Barič települést. A detonációk a többségi állami tulajdonban lévő Prva Iskra hadi- és vegyipari üzemben történtek. Luka Čaušić, a szerb belügyminisztérium rendkívüli helyzetekért felelős igazgatóságának vezetője közölte, hogy az eddigi adatok alapján mintegy hétszáz ember sérült meg, és a katasztrófának halálos áldozatai is vannak. A halottak pontos számát a hatóságok egyelőre nem közölték, azt azonban megerősítették, hogy az obrenovaci tűzoltó- és mentőegység egyik tagja életét vesztette a bevetés során.\n\nA gyárterületen bekövetkezett pusztítás mértéke rendkívüli: Čaušić tájékoztatása szerint a létesítmény szinte teljesen megsemmisült, a környező lakóházak több kilométeres körzetben megrongálódtak, több épület pedig romba dőlt. A lángok továbbterjedését a többi üzemrészre a helyszínre vezényelt egységeknek sikerült megakadályozniuk, A detonáció erejét jól szemlélteti, hogy a szerbiai szeizmológiai intézet 2,8-as erősségű földmozgást regisztrált a térségben,\n\nA belgrádi egészségügyi hálózatot rendkívüli terhelés alá helyezte a katasztrófa. A belügyminisztérium azonnal elrendelte Barič teljes lakosságának evakuálását; A fővárosi sürgősségi központba több mint háromszáz sérültet vittek be, a zimonyi klinikai központban 121, a bezanijai klinikai központban 80 embert vizsgáltak meg. Az egyetemi gyermekklinikán 60 kiskorút láttak el, közülük huszonnégyet bent kellett tartani.\n\nA tragédia közvetlen okát a szakhatóságok még vizsgálják.",
+      "content_format": "markdown",
+      "body": [
+        "Hatalmas erejű robbanássorozat rázta meg szombatra virradóra a Belgrádtól mintegy 24 kilométerre délnyugatra fekvő Barič települést. A detonációk a többségi állami tulajdonban lévő Prva Iskra hadi- és vegyipari üzemben történtek. Luka Čaušić, a szerb belügyminisztérium rendkívüli helyzetekért felelős igazgatóságának vezetője közölte, hogy az eddigi adatok alapján mintegy hétszáz ember sérült meg, és a katasztrófának halálos áldozatai is vannak. A halottak pontos számát a hatóságok egyelőre nem közölték, azt azonban megerősítették, hogy az obrenovaci tűzoltó- és mentőegység egyik tagja életét vesztette a bevetés során.",
+        "A gyárterületen bekövetkezett pusztítás mértéke rendkívüli: Čaušić tájékoztatása szerint a létesítmény szinte teljesen megsemmisült, a környező lakóházak több kilométeres körzetben megrongálódtak, több épület pedig romba dőlt. A lángok továbbterjedését a többi üzemrészre a helyszínre vezényelt egységeknek sikerült megakadályozniuk, A detonáció erejét jól szemlélteti, hogy a szerbiai szeizmológiai intézet 2,8-as erősségű földmozgást regisztrált a térségben,",
+        "A belgrádi egészségügyi hálózatot rendkívüli terhelés alá helyezte a katasztrófa. A belügyminisztérium azonnal elrendelte Barič teljes lakosságának evakuálását; A fővárosi sürgősségi központba több mint háromszáz sérültet vittek be, a zimonyi klinikai központban 121, a bezanijai klinikai központban 80 embert vizsgáltak meg. Az egyetemi gyermekklinikán 60 kiskorút láttak el, közülük huszonnégyet bent kellett tartani.",
+        "A tragédia közvetlen okát a szakhatóságok még vizsgálják."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 235,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Medical_emergency.jpg/1280px-Medical_emergency.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1200,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Medical emergency in the street of Belgrade",
+        "credit": "Gmihail at Serbian Wikipedia / Wikimedia Commons",
+        "license": "CC BY-SA 3.0 rs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Medical_emergency.jpg",
+        "vision_score": 7.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://index.hu/kulfold/2026/12/12/robbanas-belgrad-szerbia-aldozatok-serultek/",
+          "title": "Már halálos áldozatokról és több mint 700 sérültről számoltak be a Belgrád melletti robbanások után",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-12T10:11:26+01:00"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXhMRnVRakl1NU8yRnI3ejRFd1BQVTcwWGVnbmo2U18wQ0kzZXZsTG9kdWNUelhuU2V2amg5MVVfM0hzS0lyVjRUTHdySUpXbUxYN0lRX2dqcjJ6ZWFseGo0b2Q1WHltWUctdS1RSFU5NzBQSUx0VmtDU2NYVm93MkJhU25pc0J5Uzlib2NBZk1fQQ?oc=5",
+          "title": "Megremegett Belgrád is: hadiüzemben történt robbanás, sok a sérült, folyik a kitelepítés - Economx.hu",
+          "publisher": "news.google.com",
+          "license": null,
+          "accessed_at": "2026-12-12T10:11:26+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-12T10:14:20+01:00"
+      },
+      "hot_score": 5,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://index.hu/kulfold/2026/12/12/robbanas-belgrad-szerbia-aldozatok-serultek/",
+          "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXhMRnVRakl1NU8yRnI3ejRFd1BQVTcwWGVnbmo2U18wQ0kzZXZsTG9kdWNUelhuU2V2amg5MVVfM0hzS0lyVjRUTHdySUpXbUxYN0lRX2dqcjJ6ZWFseGo0b2Q1WHltWUctdS1RSFU5NzBQSUx0VmtDU2NYVm93MkJhU25pc0J5Uzlib2NBZk1fQQ?oc=5"
+        ]
+      },
+      "date": "2026-12-12",
+      "date_label": "december 12.",
+      "url": "/vilag/2026-12-12-felrobbant-a-szerb-hadiuzem-bari-ban-hetszaz-folott-a-serultek-szama/",
+      "seo": {
+        "meta_title": "Felrobbant a szerb hadiüzem Baričban, hétszáz fölött a sérül",
+        "meta_description": "Szombatra virradóra szinte teljesen megsemmisült Szerbia egyik legfontosabb hadi- és vegyipari üzeme a Belgrád melletti Baričban. A detonációk miatt több mint h",
+        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-12-12-felrobbant-a-szerb-hadiuzem-bari-ban-hetszaz-folott-a-serultek-szama/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Medical_emergency.jpg/1280px-Medical_emergency.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [
+        "53b4caa8-30c6-5c65-acd3-e134f70e828b"
+      ],
+      "see_also": [
+        {
+          "title": "Kultúrharc, vonat és szélsőjobb: ezt rágta át a Konfrontzóna",
+          "url": "/kozelet/2026-12-01-kulturharc-vonat-es-szelsojobb-ezt-ragta-at-a-konfrontzona/",
+          "date": "2026-12-01"
+        }
+      ],
+      "thread_id": null,
+      "dedupe_hash": "288994a53310803abcb032189487e932750717f7284fe68fa3b727e617a8e1f7",
+      "pipeline_run_id": "48952599291",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-12T10:14:20+01:00",
+      "updated_at": "2026-12-12T10:14:20+01:00",
+      "published_at": "2026-12-12T10:14:20+01:00",
+      "expires_at": null,
+      "requested": true
+    },
     {
       "id": "b2c37404-7641-5fb1-a696-ea8af346f111",
       "slug": "2026-12-12-hadiipari-gyar-robbant-fel-a-szerb-fovaros-kozeleben",
@@ -77708,112 +77826,6 @@
         "channel": "Telex․hu",
         "minutes": 7
       }
-    },
-    {
-      "id": "05b39445-aec1-57e5-98b7-718b2cec064d",
-      "slug": "2026-10-26-letaroltak-stohl-andras-autojat-szentendrenel",
-      "status": "published",
-      "category": "bulvar",
-      "subcategory": null,
-      "tags": [
-        "Stohl András",
-        "baleset",
-        "Szentendre",
-        "bulvár"
-      ],
-      "title": "Megint megtörtént: autóbalesetet szenvedett Stohl András",
-      "subtitle": null,
-      "lead": "Vasárnap délután autóbalesetet szenvedett Stohl András a 11-es úton Szentendre felé menet, amikor egy másik jármű hátulról nekiment a kocsijának. A szerencsétlenségben senki sem sérült meg, a rendőrség pedig helyszíni bírságot szabott ki a sofőrre.",
-      "key_points": [
-        "Stohl András autójába hátulról ment bele egy másik jármű a 11-es úton.",
-        "A helyszíni intézkedés során mindkét sofőr alkoholtesztje negatív lett, személyi sérülés nem történt.",
-        "A balesetet okozó sofőr elismerte a felelősségét, így helyszíni bírságot kapott.",
-        "A színész számára az incidens óhatatlanul felelevenítette a korábbi, súlyosabb karamboljait."
-      ],
-      "content": "Vasárnap a Szentendre felé vezető 11-es úton tartott Stohl András, amikor a kanyarodósávban várakozó autójába hátulról belecsapódott egy másik jármű. A színész a Blikknek megerősítette a történteket, és elmondta, hogy éppen a sávban állt, amikor a becsapódás történt. Személyi sérülés végül nem történt, és bár az olvasói fotókon úgy tűnt, mintha utast is szállított volna, Stohl nem kívánt nyilatkozni arról, hogy egyedül utazott-e.\n\nA helyszínre érkező Pest Megyei Rendőr-főkapitányság Kommunikációs Osztályának tájékoztatása szerint a rendőrök ellenőrizték a gépjárműveket, amelyek semmilyen körözésben vagy tiltásban nem szerepeltek. Az alkalmazott alkoholteszter mindkét járművezető esetében negatív értéket mutatott. A balesetet okozó sofőr a helyszínen elismerte felelősségét, aminek következtében helyszíni bírságot szabtak ki rá.\n\nBár a mostani karambol szerencsére anyagi kárral és ijedtséggel zárult, a színész számára a helyszín vagy maga a szituáció felidézhette a korábbi, sokkal súlyosabb baleseteit. 2002-ben Gödöllő közelében borult fel a kocsijával, akkor mellkasi és fejsérülésekkel, valamint törött bordák és tüdősérülés miatti légmell miatt lélegeztetőgépre, mesterséges kómába helyezve került kórházba. A 19 évvel később, az Összezárva Hajdú Péterrel című műsorban felidézett emlékek szerint a baleset alatt recsegő-ropogó hangokat hallott, majd négy hét múlva ébredt fel a lélegeztetőgépen. Később, 2021-ben úgy nyilatkozott, hogy a mai napig újra átéli a történteket, és életének végéig tart majd benne a bűntudat.\n\nA művész másik nagy horderejű balesete 2010-ben történt Fót környékén, amikor alkohol befolyása alatt áttért a szemközti sávba, és ott nekiütközött a szemből érkező járműveknek. Az ütközés következtében egy idős férfi súlyosan megsérült, a bíróság pedig tíz hónap fogházbüntetésre ítélte a színészt, akit végül öt hónap elteltével helyeztek szabadlábra. 2022-es visszaemlékezése szerint az eset óta egyáltalán nem használ drogot, színpadra vagy kamera elé pedig soha nem megy ittas állapotban, amit a kollégáitól is megkövetel, míg az alkoholos italt azóta kizárólag otthon vagy előadás után fogyasztja. Hozzátette, hogy hálás a letöltendő büntetésért, mert sokat tanult belőle, és a családját is rettenetesen megviselték a történtek, amelyeket már szeretne, ha befedne a homály.",
-      "content_format": "markdown",
-      "body": [
-        "Vasárnap a Szentendre felé vezető 11-es úton tartott Stohl András, amikor a kanyarodósávban várakozó autójába hátulról belecsapódott egy másik jármű. A színész a Blikknek megerősítette a történteket, és elmondta, hogy éppen a sávban állt, amikor a becsapódás történt. Személyi sérülés végül nem történt, és bár az olvasói fotókon úgy tűnt, mintha utast is szállított volna, Stohl nem kívánt nyilatkozni arról, hogy egyedül utazott-e.",
-        "A helyszínre érkező Pest Megyei Rendőr-főkapitányság Kommunikációs Osztályának tájékoztatása szerint a rendőrök ellenőrizték a gépjárműveket, amelyek semmilyen körözésben vagy tiltásban nem szerepeltek. Az alkalmazott alkoholteszter mindkét járművezető esetében negatív értéket mutatott. A balesetet okozó sofőr a helyszínen elismerte felelősségét, aminek következtében helyszíni bírságot szabtak ki rá.",
-        "Bár a mostani karambol szerencsére anyagi kárral és ijedtséggel zárult, a színész számára a helyszín vagy maga a szituáció felidézhette a korábbi, sokkal súlyosabb baleseteit. 2002-ben Gödöllő közelében borult fel a kocsijával, akkor mellkasi és fejsérülésekkel, valamint törött bordák és tüdősérülés miatti légmell miatt lélegeztetőgépre, mesterséges kómába helyezve került kórházba. A 19 évvel később, az Összezárva Hajdú Péterrel című műsorban felidézett emlékek szerint a baleset alatt recsegő-ropogó hangokat hallott, majd négy hét múlva ébredt fel a lélegeztetőgépen. Később, 2021-ben úgy nyilatkozott, hogy a mai napig újra átéli a történteket, és életének végéig tart majd benne a bűntudat.",
-        "A művész másik nagy horderejű balesete 2010-ben történt Fót környékén, amikor alkohol befolyása alatt áttért a szemközti sávba, és ott nekiütközött a szemből érkező járműveknek. Az ütközés következtében egy idős férfi súlyosan megsérült, a bíróság pedig tíz hónap fogházbüntetésre ítélte a színészt, akit végül öt hónap elteltével helyeztek szabadlábra. 2022-es visszaemlékezése szerint az eset óta egyáltalán nem használ drogot, színpadra vagy kamera elé pedig soha nem megy ittas állapotban, amit a kollégáitól is megkövetel, míg az alkoholos italt azóta kizárólag otthon vagy előadás után fogyasztja. Hozzátette, hogy hálás a letöltendő büntetésért, mert sokat tanult belőle, és a családját is rettenetesen megviselték a történtek, amelyeket már szeretne, ha befedne a homály."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 360,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Stohl_Andr%C3%A1s_2007-02-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1800,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "András Stohl at the play \"King Lear\" of the Hungarian National Theatre.",
-        "credit": "Original uploader was Bálint F Gyula at hu.wikipedia / Wikimedia Commons",
-        "license": "CC BY 2.5",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Stohl_Andr%C3%A1s_2007-02-07.jpg",
-        "exact": true,
-        "entity": "Stohl András",
-        "vision_score": 10.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.blikk.hu/sztarvilag/hazai-sztarok/stohl-andras-autoja-baleset-osszetortek-olvasoi-foto/dbwp9fq",
-          "title": "Összetörték Stohl András autóját, lefotózták a baleset után",
-          "publisher": "blikk.hu",
-          "license": null,
-          "accessed_at": "2026-10-26T12:54:08+01:00"
-        }
-      ],
-      "quote": {
-        "text": "Álltam a kanyarodósávban, és hátulról belém jött egy autó",
-        "who": "Stohl András színművész",
-        "after": 0
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-10-26T12:55:49+01:00"
-      },
-      "hot_score": 6.49,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.blikk.hu/sztarvilag/hazai-sztarok/stohl-andras-autoja-baleset-osszetortek-olvasoi-foto/dbwp9fq"
-        ]
-      },
-      "date": "2026-10-26",
-      "date_label": "október 26.",
-      "url": "/bulvar/2026-10-26-letaroltak-stohl-andras-autojat-szentendrenel/",
-      "seo": {
-        "meta_title": "Megint megtörtént: autóbalesetet szenvedett Stohl András",
-        "meta_description": "Vasárnap délután autóbalesetet szenvedett Stohl András a 11-es úton Szentendre felé menet, amikor egy másik jármű hátulról nekiment a kocsijának. A szerencsétle",
-        "canonical_url": "https://xn--kollektva-m5a.hu/bulvar/2026-10-26-letaroltak-stohl-andras-autojat-szentendrenel/",
-        "og_image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Stohl_Andr%C3%A1s_2007-02-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "d3237078b374c10bba2e595be6d4cbb6e252f8f46be7ef7b62967877596096f9",
-      "pipeline_run_id": "40317852893",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-26T12:55:49+01:00",
-      "updated_at": "2026-10-26T13:08:10+01:00",
-      "published_at": "2026-10-26T12:55:49+01:00",
-      "expires_at": null
     }
   ]
 }
