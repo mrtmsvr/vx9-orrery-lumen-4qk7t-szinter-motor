@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "87568d52-940d-58bd-a226-c626c9c8f8d7",
+      "slug": "2026-12-12-meghalt-ethel-caterham-az-1900-as-evek-utolso-tanuja",
+      "url": "/vilag/2026-12-12-meghalt-ethel-caterham-az-1900-as-evek-utolso-tanuja/",
+      "title": "Meghalt Ethel Caterham, az 1900-as évek utolsó tanúja",
+      "lead": "117 éves korában békésen elhunyt Ethel Caterham, a világ legidősebb brit állampolgára. Távozásával egy történelmi korszak utolsó szemtanúja hunyt el, hiszen ő volt az utolsó élő ember, aki még az 1900-as évtizedben született.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-12",
+      "date_label": "december 12.",
+      "created_at": "2026-12-12T10:25:14+01:00",
+      "published_at": "2026-12-12T10:25:14+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12,
+      "tags": [
+        "Ethel Caterham",
+        "rekord",
+        "Egyesült Királyság",
+        "történelem"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/1280px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "The Palace of Westminster (Houses of Parliament) from the dome on Methodist Central Hall, which is only open to the public once a year on Open House London weekend.\nPhotographer's notes: Each of the 1"
+      }
+    },
+    {
       "id": "6a75fad5-71ac-5041-86db-12d9acc169b8",
       "slug": "2026-12-12-felrobbant-a-szerb-hadiuzem-bari-ban-hetszaz-folott-a-serultek-szama",
       "url": "/vilag/2026-12-12-felrobbant-a-szerb-hadiuzem-bari-ban-hetszaz-folott-a-serultek-szama/",
@@ -4436,37 +4465,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "da6b08c0-13ca-58ca-9434-2209a4fc5c1e",
-      "slug": "2026-11-25-nem-kegyelmeztek-a-svajci-kepviselok-a-legnagyobb-banknak",
-      "url": "/vilag/2026-11-25-nem-kegyelmeztek-a-svajci-kepviselok-a-legnagyobb-banknak/",
-      "title": "Nem kegyelmeztek a svájci képviselők a legnagyobb banknak",
-      "lead": "Szigorúbb tőkefedezeti előírásokat hagyott jóvá a svájci parlament alsóházának illetékes bizottsága a UBS számára, ami miatt a pénzintézetnek jelentős összegű pótlólagos tőkét kellene bevonnia. A döntés mellett ugyanakkor módszertani felülvizsgálat is napirendre került, a pénzügyi felügyelet pedig kedvezően értékelte a bank válságkezelését.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-25",
-      "date_label": "november 25.",
-      "created_at": "2026-11-25T12:41:25+01:00",
-      "published_at": "2026-11-25T12:41:25+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "UBS",
-        "Svájc",
-        "bank",
-        "tőkekövetelmény",
-        "gazdaság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/UBS_Headquarters%2C_Zurich_%28Ank_Kumar%2C_Infosys_Limited%29_09.jpg/1280px-UBS_Headquarters%2C_Zurich_%28Ank_Kumar%2C_Infosys_Limited%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "UBS Headquarters, Zurich (Ank Kumar, Infosys Limited)"
-      }
     }
   ],
-  "updated_at": "2026-12-12T10:14:23+01:00"
+  "updated_at": "2026-12-12T10:25:17+01:00"
 }
