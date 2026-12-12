@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "0410f6d4-50a4-5b7c-aeaf-08d265655594",
+      "slug": "2026-12-12-nem-a-szimpatia-hanem-a-hatalom-atadasa-teszi-elhetove-a-demokraciat",
+      "url": "/kozelet/2026-12-12-nem-a-szimpatia-hanem-a-hatalom-atadasa-teszi-elhetove-a-demokraciat/",
+      "title": "Nem a szimpátia, hanem a hatalom átadása teszi élhetővé a demokráciát",
+      "lead": "Az újraosztás és a döntéshozatali részvétel kettőse jelenti egy működő demokrácia igazi alapját – hangzott el a Partizán legfrissebb műsorában. A helyi közösségek bevonása ráadásul nemcsak a legitimációt növeli, de elengedhetetlen a jobb döntésekhez is.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-12",
+      "date_label": "december 12.",
+      "created_at": "2026-12-12T20:47:01+01:00",
+      "published_at": "2026-12-12T20:47:01+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "részvételi demokrácia",
+        "Partizán",
+        "Udvarhelyi Tessza",
+        "Józsefváros",
+        "helyi önkormányzatok"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Udvarhelyi_Skoll_2024.jpg/1280px-Udvarhelyi_Skoll_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Udvarhelyi Éva Tessza, Skoll World Forum, 2024. április."
+      }
+    },
+    {
       "id": "7b2e1f03-56f3-5829-a513-4fafed0a65f8",
       "slug": "2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete",
       "url": "/kozelet/2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete/",
@@ -4436,37 +4466,7 @@
         "alt": "0 Ft – Hiányzó milliárdok az államháztartási egyensúlyban",
         "card": "num"
       }
-    },
-    {
-      "id": "850f8967-a4e8-5cc6-b930-3d718acf9e0b",
-      "slug": "2026-11-26-torlodasok-es-terelesek-igy-benitotta-meg-a-havazas-a-budapesti-buszk",
-      "url": "/kozelet/2026-11-26-torlodasok-es-terelesek-igy-benitotta-meg-a-havazas-a-budapesti-buszk/",
-      "title": "Torlódások és terelések: így bénította meg a havazás a budapesti buszközlekedést",
-      "lead": "A kedvezőtlen időjárás és a havazás miatt több autóbusz nem jár, illetve módosított útvonalon közlekedik Budapesten és a fővárosi agglomerációban. A Budapesti Közlekedési Központ szerda este a Facebook-oldalán tájékoztatta az utasokat a járatokat érintő változásokról.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T08:54:48+01:00",
-      "published_at": "2026-11-26T08:54:48+01:00",
-      "reading_time_min": 3,
-      "hot_score": 10.12,
-      "tags": [
-        "BKK",
-        "időjárás",
-        "havazás",
-        "közlekedés",
-        "Budapest"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bor%C3%A1rosplatz%2C_Fahrgastinformation%2C_Unterf%C3%BChrung%2C_2026_Ferencv%C3%A1ros.jpg/1280px-Bor%C3%A1rosplatz%2C_Fahrgastinformation%2C_Unterf%C3%BChrung%2C_2026_Ferencv%C3%A1ros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Bus, BHÉV departures, underpass, snow melting, Siemens Combino tram on Petőfi Bridge bridgehead. - Boráros Square, Ferencváros district, Budapest, Hungary."
-      }
     }
   ],
-  "updated_at": "2026-12-12T19:52:10+01:00"
+  "updated_at": "2026-12-12T20:47:03+01:00"
 }
