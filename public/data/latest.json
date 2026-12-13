@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "609f0e15-c9b1-5af9-ad2e-56c7b731f2ba",
+      "slug": "2026-12-13-letartoztattak-a-polgarmestert-miutan-szamon-kerte-a-megbilincselt-al",
+      "url": "/kozelet/2026-12-13-letartoztattak-a-polgarmestert-miutan-szamon-kerte-a-megbilincselt-al/",
+      "title": "Letartóztatták a polgármestert, miután számon kérte a megbilincselt alpolgármestert",
+      "lead": "Harminc napra előzetes letartóztatásba helyezték a gyanú szerint Tóth Sándort, Nyárádszereda polgármesterét, miután konfliktus alakult ki a városvezetés és a rendőrség között. Az eljárást a marosvásárhelyi városi ügyészség indította az elöljáró ellen.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_label": "december 13.",
+      "created_at": "2026-12-13T11:40:27+01:00",
+      "published_at": "2026-12-13T11:40:27+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "Nyárádszereda",
+        "rendőrség",
+        "ügyészség",
+        "letartóztatás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ady_negyed1.jpg/1280px-Ady_negyed1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 940,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "The Ady district in Târgu Mureș"
+      }
+    },
+    {
       "id": "2ced1925-ea81-578b-9ec2-ef4099ec8e3b",
       "slug": "2026-12-13-halalos-lovoldozes-berlin-sziveben-embervadaszat-charlottenburgban",
       "url": "/vilag/2026-12-13-halalos-lovoldozes-berlin-sziveben-embervadaszat-charlottenburgban/",
@@ -4443,37 +4472,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "3e0f71f5-0a3d-5e1c-a9fc-8c6fec8e6f7f",
-      "slug": "2026-11-26-teljesen-leall-a-futes-pentek-este-bekasmegyeren",
-      "url": "/kozelet/2026-11-26-teljesen-leall-a-futes-pentek-este-bekasmegyeren/",
-      "title": "Teljesen leáll a fűtés péntek este Békásmegyeren",
-      "lead": "Halaszthatatlan távvezetéki hiba miatt péntek este teljes egészében leállítják a fűtés- és melegvíz-szolgáltatást Békásmegyeren. Az önkormányzat a hétvégi munkálatok idejére melegedőállomásokat is biztosít az érintetteknek.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T19:40:32+01:00",
-      "published_at": "2026-11-26T19:40:32+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.12,
-      "tags": [
-        "Békásmegyer",
-        "távfűtés",
-        "FŐTÁV",
-        "Budapest",
-        "Óbuda-Békásmegyer"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/F%C5%91t%C3%A1v_Budapest_Kalotaszeg_utca_20161228-01.jpg/1280px-F%C5%91t%C3%A1v_Budapest_Kalotaszeg_utca_20161228-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Főtáv, Budapest, XI. ker. Kalotaszeg utca"
-      }
     }
   ],
-  "updated_at": "2026-12-13T11:13:07+01:00"
+  "updated_at": "2026-12-13T11:40:28+01:00"
 }
