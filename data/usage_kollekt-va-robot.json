@@ -1,10 +1,4 @@
 {
-  "2026-11-30": {
-    "gemini": 96,
-    "groq": 15,
-    "gemini_hiba": 7,
-    "cf_image": 6
-  },
   "2026-12-01": {
     "gemini": 104,
     "groq": 15,
@@ -82,5 +76,8 @@
     "groq": 20,
     "gemini_hiba": 8,
     "cf_image": 4
+  },
+  "2026-12-14": {
+    "gemini": 1
   }
 }
