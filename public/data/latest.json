@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "1304fc18-aba6-56ab-a16d-fa244fb1bf79",
+      "slug": "2026-12-13-csendre-vagyunk-de-felunk-tole",
+      "url": "/eletmod/2026-12-13-csendre-vagyunk-de-felunk-tole/",
+      "title": "Csendre vágyunk, de félünk tőle",
+      "lead": "Az ünnepi készülődés időszaka gyakran nem a békességről, hanem a folyamatos feszültségről és a kapkodásról szól, miközben a szervezetünk minden rezdülésével a nyugalomra vágyik. A tartós stressz nemcsak a kedvünket rontja, de a biológiai egyensúlyunkat is felborítja, ha nem tanulunk meg időben megállni.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_label": "december 13.",
+      "created_at": "2026-12-13T11:06:08+01:00",
+      "published_at": "2026-12-13T11:06:08+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "Advent",
+        "stresszcsökkentés",
+        "lelki egészség",
+        "ünnepek",
+        "idegrendszer",
+        "életmód"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/2a85cbecdc636e6a.jpg",
+        "width": 6000,
+        "height": 3375,
+        "kind": "photo",
+        "alt": "nature, tree, fog, waters, snow, lake, water, reflection, panorama, haze, cold, frosty, landscape, winter, wintry, snow, winter, winter, winter, winter, winter"
+      }
+    },
+    {
       "id": "7c32289a-4310-5731-87e6-ca31dfbac882",
       "slug": "2026-12-13-vasarnapi-ebed-porcsalman-szakadek-tatong-az-orvosok-es-az-apolok-ber",
       "url": "/kozelet/2026-12-13-vasarnapi-ebed-porcsalman-szakadek-tatong-az-orvosok-es-az-apolok-ber/",
@@ -4442,37 +4473,7 @@
         "pos": "center",
         "alt": ".mw-parser-output .monument-istoric{width:400px;max-width:100%;margin:1px;padding:2px;background-color:#800000;color:#fff;text-align:initial;font-size:0.75em;line-height:1.1em}.mw-parser-output .monum"
       }
-    },
-    {
-      "id": "645706bd-dda3-5b17-8473-49078cf758b7",
-      "slug": "2026-11-26-vitezy-davidot-es-a-mav-vezert-citalja-a-fidesz-a-peronon-vonszolt-eg",
-      "url": "/kozelet/2026-11-26-vitezy-davidot-es-a-mav-vezert-citalja-a-fidesz-a-peronon-vonszolt-eg/",
-      "title": "Vitézy Dávidot és a MÁV-vezért citálja a Fidesz a peronon vonszolt egyetemista ügyében",
-      "lead": "Soron kívüli parlamenti meghallgatást kezdeményezett a Fidesz a mezőkövesdi vonatbaleset ügyében, amelyben egy húszéves egyetemista életveszélyes sérüléseket szenvedett. A lányra rácsukódott a vonat ajtaja az állomáson, a jármű pedig elindult, több száz méteren keresztül húzta magával.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T13:45:53+01:00",
-      "published_at": "2026-11-26T13:45:53+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Vitézy Dávid",
-        "MÁV",
-        "vonatbaleset",
-        "Mezőkövesd",
-        "Fidesz"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vit%C3%A9zy_D%C3%A1vid_-.jpg/1280px-Vit%C3%A9zy_D%C3%A1vid_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Vitézy Dávid (Budapest, 1985. december 1. –) magyar közgazdász, közlekedési és város-mobilitási szakértő a SMART 2017 Konferencián"
-      }
     }
   ],
-  "updated_at": "2026-12-13T09:49:09+01:00"
+  "updated_at": "2026-12-13T11:06:09+01:00"
 }

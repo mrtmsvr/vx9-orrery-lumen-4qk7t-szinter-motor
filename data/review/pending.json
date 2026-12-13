@@ -4692,7 +4692,7 @@
     {
       "id": "1304fc18-aba6-56ab-a16d-fa244fb1bf79",
       "slug": "2026-12-13-csendre-vagyunk-de-felunk-tole",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -4735,7 +4735,7 @@
       "word_count": 549,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://pixabay.com/get/g9722383772230c2f6301079931fae0ae6103694a7372eb6dd67c3edd33bcd4aa47fb6eb05d12b607bb304f601a2ecdb89db936333ef520f2d11491fdc6942ee0_1280.jpg",
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/2a85cbecdc636e6a.jpg",
         "width": 6000,
         "height": 3375,
         "kind": "photo",
@@ -4743,7 +4743,9 @@
         "credit": "jplenio / Pixabay",
         "license": "Pixabay License",
         "source_url": "https://pixabay.com/photos/nature-tree-fog-waters-snow-lake-3091991/",
-        "vision_score": 8.0
+        "vision_score": 8.0,
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/2a85cbecdc636e6a.jpg",
+        "orig_url": "https://pixabay.com/get/g9722383772230c2f6301079931fae0ae6103694a7372eb6dd67c3edd33bcd4aa47fb6eb05d12b607bb304f601a2ecdb89db936333ef520f2d11491fdc6942ee0_1280.jpg"
       },
       "inline_images": [],
       "sources": [
@@ -4890,7 +4892,7 @@
         "meta_title": "Csendre vágyunk, de félünk tőle",
         "meta_description": "Az ünnepi készülődés időszaka gyakran nem a békességről, hanem a folyamatos feszültségről és a kapkodásról szól, miközben a szervezetünk minden rezdülésével a n",
         "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2026-12-13-csendre-vagyunk-de-felunk-tole/",
-        "og_image": "https://pixabay.com/get/g9722383772230c2f6301079931fae0ae6103694a7372eb6dd67c3edd33bcd4aa47fb6eb05d12b607bb304f601a2ecdb89db936333ef520f2d11491fdc6942ee0_1280.jpg",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/px/2a85cbecdc636e6a.jpg",
         "noindex": false,
         "schema_type": "Article"
       },
@@ -4905,9 +4907,9 @@
       "dedupe_hash": "fa5ac4cda71605edaec13cdc5ffbcffcd95e520c2448faf7589027c3864f9357",
       "pipeline_run_id": "49074850754",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-13T07:34:03+01:00",
-      "updated_at": "2026-12-13T07:34:03+01:00",
-      "published_at": null,
+      "created_at": "2026-12-13T11:06:08+01:00",
+      "updated_at": "2026-12-13T11:06:08+01:00",
+      "published_at": "2026-12-13T11:06:08+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-13T09:32:57+01:00",
@@ -4925,8 +4927,10 @@
         "lead": "Az ünnepi készülődés időszaka gyakran nem a békességről, hanem a folyamatos feszültségről és a kapkodásról szól, miközben a szervezetünk minden rezdülésével a nyugalomra vágyik. A tartós stressz nemcsak a kedvünket rontja, de a biológiai egyensúlyunkat is felborítja, ha nem tanulunk meg időben megállni.",
         "ctl_photo": false,
         "control_id": 11090,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "ac73ceea-680c-56d0-add5-2c74ffa33e60",
