@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "2ced1925-ea81-578b-9ec2-ef4099ec8e3b",
+      "slug": "2026-12-13-halalos-lovoldozes-berlin-sziveben-embervadaszat-charlottenburgban",
+      "url": "/vilag/2026-12-13-halalos-lovoldozes-berlin-sziveben-embervadaszat-charlottenburgban/",
+      "title": "Halálos lövöldözés Berlin szívében: embervadászat Charlottenburgban",
+      "lead": "Vasárnap hajnalban ismeretlen támadó tüzet nyitott a berlini Charlottenburg kerület egyik főútján, a gyanú szerint megölve egy férfit. A hatóságok nagy erőkkel keresik a feltételezett elkövetőt a szórakozóhelyekkel teli környéken.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_label": "december 13.",
+      "created_at": "2026-12-13T11:13:05+01:00",
+      "published_at": "2026-12-13T11:13:05+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Berlin",
+        "Németország",
+        "bűnügy",
+        "rendőrség",
+        "Európa"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/City_Light_House%2C_Berlin-Charlottenburg.jpg/1280px-City_Light_House%2C_Berlin-Charlottenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 751,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Berlin, Charlottenburg, Kant-/ Joachimsthaler Straße, Bürogebäude City Light House, Oliver Collignon und Florian Fischötter, 2002-03"
+      }
+    },
+    {
       "id": "1304fc18-aba6-56ab-a16d-fa244fb1bf79",
       "slug": "2026-12-13-csendre-vagyunk-de-felunk-tole",
       "url": "/eletmod/2026-12-13-csendre-vagyunk-de-felunk-tole/",
@@ -4443,37 +4473,7 @@
         "pos": "center",
         "alt": "Főtáv, Budapest, XI. ker. Kalotaszeg utca"
       }
-    },
-    {
-      "id": "4a4d4c7d-d37a-5ce2-b239-b677f71fd581",
-      "slug": "2026-11-26-kokainnal-sokkoloval-es-kessel-tortek-nagybanya-polgarmesterere",
-      "url": "/vilag/2026-11-26-kokainnal-sokkoloval-es-kessel-tortek-nagybanya-polgarmesterere/",
-      "title": "Kokainnal, sokkolóval és késsel törtek Nagybánya polgármesterére",
-      "lead": "Elrabolták, kábítószer-fogyasztásra kényszerítették és megpróbálták szexuálisan bántalmazni Doru Dăncușt, Nagybánya polgármesterét. A hatóságok három gyanúsítottat harmincnapos előzetes letartóztatásba helyeztek az ügyben.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T16:35:27+01:00",
-      "published_at": "2026-11-26T16:35:27+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.33,
-      "tags": [
-        "Nagybánya",
-        "Románia",
-        "zsarolás",
-        "bűnügy",
-        "kábítószer"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rivulus_Dominarum.jpg/1280px-Rivulus_Dominarum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 803,
-        "kind": "photo",
-        "pos": "center",
-        "alt": ".mw-parser-output .monument-istoric{width:400px;max-width:100%;margin:1px;padding:2px;background-color:#800000;color:#fff;text-align:initial;font-size:0.75em;line-height:1.1em}.mw-parser-output .monum"
-      }
     }
   ],
-  "updated_at": "2026-12-13T11:06:09+01:00"
+  "updated_at": "2026-12-13T11:13:07+01:00"
 }
