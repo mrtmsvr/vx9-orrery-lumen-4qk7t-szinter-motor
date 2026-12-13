@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "23297956-eb25-5485-937b-062b5682de1f",
+      "slug": "2026-12-13-szelsojobbos-kormanyfo-130-ezren-vonultak-utcara-nemetorszagban",
+      "url": "/vilag/2026-12-13-szelsojobbos-kormanyfo-130-ezren-vonultak-utcara-nemetorszagban/",
+      "title": "Szélsőjobbos kormányfő: 130 ezren vonultak utcára Németországban",
+      "lead": "Németország-szerte több mint 130 ezren vonultak utcára szombaton, miután az Alternatíva Németországért (AfD) politikusa, Ulrich Siegmund lett Szász-Anhalt tartomány miniszterelnöke. A demonstrálók a szélsőjobboldali párt betiltását és a demokratikus pártok határozott fellépését követelték.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_label": "december 13.",
+      "created_at": "2026-12-13T07:07:14+01:00",
+      "published_at": "2026-12-13T07:07:14+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12.35,
+      "tags": [
+        "Németország",
+        "AfD",
+        "Szász-Anhalt",
+        "tüntetés",
+        "szélsőjobboldal"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%282026%29_AfD_Ulrich_Siegmund_160831044.jpg/1280px-%282026%29_AfD_Ulrich_Siegmund_160831044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "AfD lead candidate Ulrich Siegmund holding election rally and meeting voters in Magdeburg city center on his campaign trail for the 2026 parliamentary election of the state legislature of Saxony Anhal"
+      }
+    },
+    {
       "id": "0410f6d4-50a4-5b7c-aeaf-08d265655594",
       "slug": "2026-12-12-nem-a-szimpatia-hanem-a-hatalom-atadasa-teszi-elhetove-a-demokraciat",
       "url": "/kozelet/2026-12-12-nem-a-szimpatia-hanem-a-hatalom-atadasa-teszi-elhetove-a-demokraciat/",
@@ -4437,36 +4467,7 @@
         "alt": "Hogyan ellenőrzi a parkolást az V. kerület okostelefonnal?",
         "cover": true
       }
-    },
-    {
-      "id": "eb38b81f-dc10-554a-af8c-71deeb34c56e",
-      "slug": "2026-11-26-hogyan-csuszhat-meg-az-allam-penztarcaja",
-      "url": "/penzvilag/2026-11-26-hogyan-csuszhat-meg-az-allam-penztarcaja/",
-      "title": "Hogyan csúszhat meg az állam pénztárcája?",
-      "lead": "Amikor az állam többet költ, mint amennyi adóbevétele származik, az nemcsak a makrogazdaság szintjén okoz fejfájást, hanem a mindennapi pénztárcánkat is közvetlenül érinti. Megvizsgáltuk, hogyan épül fel a közös kassza, és mi történik, amikor kibillen az egyensúly.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T10:55:12+01:00",
-      "published_at": "2026-11-26T10:55:12+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "államháztartás",
-        "költségvetés",
-        "infláció",
-        "gazdaság",
-        "államadósság"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-af8eefe5d6.jpg",
-        "kind": "photo",
-        "alt": "0 Ft – Hiányzó milliárdok az államháztartási egyensúlyban",
-        "card": "num"
-      }
     }
   ],
-  "updated_at": "2026-12-13T00:21:37+01:00"
+  "updated_at": "2026-12-13T07:07:16+01:00"
 }
