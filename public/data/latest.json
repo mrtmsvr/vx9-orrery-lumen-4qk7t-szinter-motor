@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ac73ceea-680c-56d0-add5-2c74ffa33e60",
+      "slug": "2026-12-13-tobb-mint-130-ezer-ember-tiltakozott-az-afd-miniszterelnoke-ellen",
+      "url": "/vilag/2026-12-13-tobb-mint-130-ezer-ember-tiltakozott-az-afd-miniszterelnoke-ellen/",
+      "title": "Több mint 130 ezer ember tiltakozott az AfD miniszterelnöke ellen",
+      "lead": "Több mint 130 ezer tüntető vonult utcára negyven németországi városban szombaton, tiltakozásul az ellen, hogy Szász-Anhaltban kormányra került az Alternatíva Németországnak (AfD). A demonstrációk szervezői és résztvevői a párt betiltását, valamint a szélsőjobboldallal való mindennemű politikai együttműködés azonnali megszakítását követelik.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_label": "december 13.",
+      "created_at": "2026-12-13T09:30:00+01:00",
+      "published_at": "2026-12-13T09:30:00+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.97,
+      "tags": [
+        "Németország",
+        "AfD",
+        "tüntetés",
+        "Ulrich Siegmund",
+        "Szász-Anhalt"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93070.jpg/1280px-2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1943,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Federal election 2025 – CDU election night at the Konrad-Adenauer-Haus in Berlin: Friedrich Merz (CDU)"
+      }
+    },
+    {
       "id": "1d849e7c-99fa-5813-9b3e-cca35bb0cc77",
       "slug": "2026-12-13-mennyit-art-a-gyereknek-a-kepernyoido",
       "url": "/eletmod/2026-12-13-mennyit-art-a-gyereknek-a-kepernyoido/",
@@ -4442,35 +4472,7 @@
         "pos": "center",
         "alt": ": Traffic control? biuilding, Railway station in Mezőkövesd, Borsod-Abaúj-Zemplén County, Hungary."
       }
-    },
-    {
-      "id": "2153c86a-41aa-506b-b9e0-ae4202a35c21",
-      "slug": "2026-11-26-igy-csereli-le-a-tv2-az-azsia-expresszt-innen-folytatodik-a-het",
-      "url": "/bulvar/2026-11-26-igy-csereli-le-a-tv2-az-azsia-expresszt-innen-folytatodik-a-het/",
-      "title": "Így cseréli le a TV2 az Ázsia Expresszt: innen folytatódik a hét",
-      "lead": "Az Ördög Nóra vezette Ázsia Expressz a héten búcsúzik a képernyőtől, november 27-én, pénteken ugyanis lefut a kalandreality fináléja a TV2-n. A nézők azonban nem maradnak főműsoridős izgalmak nélkül, hiszen november 30-tól már érkezik is az új műsor.",
-      "category": "bulvar",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T11:36:39+01:00",
-      "published_at": "2026-11-26T11:36:39+01:00",
-      "reading_time_min": 1,
-      "hot_score": 12,
-      "tags": [
-        "Ázsia Expressz",
-        "TV2",
-        "Ördög Nóra",
-        "Kincsvadászok",
-        "műsorváltozás"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-941d27d4f9.jpg",
-        "kind": "photo",
-        "alt": "3 – legjobb páros",
-        "card": "num"
-      }
     }
   ],
-  "updated_at": "2026-12-13T09:07:14+01:00"
+  "updated_at": "2026-12-13T09:30:02+01:00"
 }
