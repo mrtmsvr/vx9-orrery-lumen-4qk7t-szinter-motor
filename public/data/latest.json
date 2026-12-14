@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "d1927781-41bb-58ec-a2bb-ec421e982965",
+      "slug": "2026-12-14-korhazi-csotoresek-es-mikromenedzsment-igy-reagal-a-tisza-part",
+      "url": "/kozelet/2026-12-14-korhazi-csotoresek-es-mikromenedzsment-igy-reagal-a-tisza-part/",
+      "title": "Kórhzi csőtörések és mikromenedzsment: így reagál a Tisza Párt",
+      "lead": "Magyar Péter hétvégi budapesti kórház- és mentőszolgálati látogatásai mögött válságkezelő lépéssorozatot lát a Political Capital választási szakértője a Telex.hu beszámolója alapján. A műsorban elemzett helyzet azt mutatja, hogy a Tisza Párt elnöke tudatosan mikromenedseli az egészségügyi botrányokat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T19:40:41+01:00",
+      "published_at": "2026-12-14T19:40:41+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Magyar Péter",
+        "egészségügy",
+        "Political Capital",
+        "János kórház",
+        "Telex"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-a12050f09c.jpg",
+        "kind": "photo",
+        "alt": "László Róbert: Az elszámoltatás a Tisza szavazótáborának kötőanyaga",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "edd26fa7-1f5c-5ffa-8e3a-919d68433d4c",
       "slug": "2026-12-14-karacsonyi-fegyverszunetet-hirdetett-moszkva-az-amerikai-elnok-hivasa",
       "url": "/vilag/2026-12-14-karacsonyi-fegyverszunetet-hirdetett-moszkva-az-amerikai-elnok-hivasa/",
@@ -4439,37 +4469,7 @@
         "pos": "center",
         "alt": "Our City of Joburg libraries with limited number of tablets available, regularly invite children to come and learn through play using these tablets, to play as groups, reading digital stories or learn"
       }
-    },
-    {
-      "id": "3330ae22-5451-5397-8859-bcbab3c5258d",
-      "slug": "2026-11-27-palyazat-nelkul-osztottak-szet-harommilliardot-felelossegre-vonast-ko",
-      "url": "/kozelet/2026-11-27-palyazat-nelkul-osztottak-szet-harommilliardot-felelossegre-vonast-ko/",
-      "title": "Pályázat nélkül osztottak szét hárommilliárdot: felelősségre vonást követel a Fidesz",
-      "lead": "Szentkirályi Alexandra fideszes politikus kezdeményezi Nagy Ervin kultúráért felelős államtitkár meghallgatását az Országgyűlés művelődési bizottságában, miután a tárca közel hárommilliárd forint támogatást osztott szét pályáztatás nélkül. Az ügyben a gyanú szerint hivatali visszaélés és hűtlen kezelés miatti feljelentés is kilátásba került.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T13:32:47+01:00",
-      "published_at": "2026-11-27T13:32:47+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Szentkirályi Alexandra",
-        "Nagy Ervin",
-        "kulturális támogatás",
-        "Fidesz",
-        "művelődési bizottság"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Szentkir%C3%A1lyi_Alexandra_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1385,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Government Spokesperson Alexandra Szentkirályi gave a presentation in Szekszárd"
-      }
     }
   ],
-  "updated_at": "2026-12-14T19:38:43+01:00"
+  "updated_at": "2026-12-14T19:40:43+01:00"
 }
