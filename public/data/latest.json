@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "edd26fa7-1f5c-5ffa-8e3a-919d68433d4c",
+      "slug": "2026-12-14-karacsonyi-fegyverszunetet-hirdetett-moszkva-az-amerikai-elnok-hivasa",
+      "url": "/vilag/2026-12-14-karacsonyi-fegyverszunetet-hirdetett-moszkva-az-amerikai-elnok-hivasa/",
+      "title": "Karácsonyi fegyverszünetet hirdetett Moszkva az amerikai elnök hívására",
+      "lead": "Három, egyenként 48 órás tűzszünetet hirdetett az orosz védelmi minisztérium a nyugati karácsony, az újév és az ortodox karácsony idejére. A Donald Trump amerikai és Vlagyimir Putyin orosz elnök telefonos egyeztetése nyomán született javaslatot Kijev már korábban elfogadta.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T19:38:41+01:00",
+      "published_at": "2026-12-14T19:38:41+01:00",
+      "reading_time_min": 2,
+      "hot_score": 10.04,
+      "tags": [
+        "orosz-ukrán háború",
+        "tűzszünet",
+        "karácsony",
+        "Vlagyimir Putyin",
+        "Volodimir Zelenszkij"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Putin_V_2026_08_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1678,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Vladimir Putin at a meeting of the State Council Presidium on the development of public transport in the Russian Federation"
+      }
+    },
+    {
       "id": "b49efb08-0148-55a1-9b35-7b71e5b67556",
       "slug": "2026-12-14-elhunyt-bergendy-peter-a-legendas-egyuttes-alapitoja",
       "url": "/bulvar/2026-12-14-elhunyt-bergendy-peter-a-legendas-egyuttes-alapitoja/",
@@ -4439,37 +4469,7 @@
         "pos": "center",
         "alt": "Government Spokesperson Alexandra Szentkirályi gave a presentation in Szekszárd"
       }
-    },
-    {
-      "id": "9c19bfb5-47ca-50ac-9104-74a008887793",
-      "slug": "2026-11-27-hitlerhez-merte-trump-es-putyin-baratsagat-volodimir-zelenszkij",
-      "url": "/vilag/2026-11-27-hitlerhez-merte-trump-es-putyin-baratsagat-volodimir-zelenszkij/",
-      "title": "Hitlerhez mérte Trump és Putyin viszonyát Volodimir Zelenszkij",
-      "lead": "Volodimir Zelenszkij ukrán elnök a második világháborús Hitler-párhuzamhoz mérte Donald Trump amerikai elnök és Vlagyimir Putyin orosz államfő viszonyát a BBC-nek adott interjújában. Az ukrán vezető szerint elfogadhatatlan, hogy az Egyesült Államok nem gyakorol elég erős nyomást Moszkvára, miközben a fontos légvédelmi eszközök szállítása is késik.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T13:05:55+01:00",
-      "published_at": "2026-11-27T13:05:55+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12.35,
-      "tags": [
-        "Volodimir Zelenszkij",
-        "Donald Trump",
-        "Vlagyimir Putyin",
-        "ukrajnai háború",
-        "Egyesült Államok"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vladimir_Putin_taking_the_Presidential_Oath%2C_7_May_2000.jpg/1280px-Vladimir_Putin_taking_the_Presidential_Oath%2C_7_May_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1800,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "The inauguration was held in the St Andrew Hall of the Grand Kremlin Palace."
-      }
     }
   ],
-  "updated_at": "2026-12-14T14:55:03+01:00"
+  "updated_at": "2026-12-14T19:38:43+01:00"
 }
