@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "147546ed-db7e-50dc-ac7e-f2597c5fd2ee",
+      "slug": "2026-12-14-moszkvai-bortonben-kotott-ki-az-mnb-ugy-szokevenye",
+      "url": "/kozelet/2026-12-14-moszkvai-bortonben-kotott-ki-az-mnb-ugy-szokevenye/",
+      "title": "Moszkvai börtönben kötött ki az MNB-ügy szökevénye",
+      "lead": "Negyven napra elrendelte Stofa György letartóztatását a moszkvai Izmajlovói Kerületi Bíróság. Az MNB-ügyben körözött üzletember sorsa az orosz hatóságok kezébe került, miután december 9-én őrizetbe vették.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T11:14:09+01:00",
+      "published_at": "2026-12-14T11:14:09+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "MNB-ügy",
+        "Stofa György",
+        "Oroszország",
+        "bűnügy",
+        "kiadatás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/ISS-38_Nighttime_image_of_Moscow%2C_Russia.jpg/1280px-ISS-38_Nighttime_image_of_Moscow%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 798,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "The spiderlike shape of Moscow, Russia occupies most of this nighttime image photographed by the Expedition 38 crew members aboard the International Space Station. The orbital outpost was at an altitu"
+      }
+    },
+    {
       "id": "edcdcf20-d03a-5640-845d-c0d11988f7ce",
       "slug": "2026-12-14-foldrengesszeru-hadiipari-robbanas-razta-meg-szerbiat-tizennegyen-meg",
       "url": "/vilag/2026-12-14-foldrengesszeru-hadiipari-robbanas-razta-meg-szerbiat-tizennegyen-meg/",
@@ -4440,37 +4470,7 @@
         "pos": "top",
         "alt": ": District Prosecutor's Office. - 42 Hunyadi János utca, Kalocsa, Bács-Kiskun County."
       }
-    },
-    {
-      "id": "043b6d76-8e0b-5f51-90fb-83023971f890",
-      "slug": "2026-11-26-ruff-balint-turelem-kell-a-gazdasagi-rendszervaltashoz",
-      "url": "/kozelet/2026-11-26-ruff-balint-turelem-kell-a-gazdasagi-rendszervaltashoz/",
-      "title": "Ruff Bálint: Türelem kell a gazdasági rendszerváltáshoz",
-      "lead": "Ruff Bálint a 444.hu interjújában nyilatkozott a rendszerváltás kihívásairól és a kabinet belső struktúráiról. A politikus szerint a politikai rendszerváltás jó ütemben halad, de a gazdasági átrendezéshez még türelemre van szükség.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T23:17:35+01:00",
-      "published_at": "2026-11-26T23:17:35+01:00",
-      "reading_time_min": 1,
-      "hot_score": 5,
-      "tags": [
-        "Ruff Bálint",
-        "Tisza-kormány",
-        "rendszerváltás",
-        "interjú",
-        "kormányzat"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Budapest-Parliament-0001.jpg/1280px-Budapest-Parliament-0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 888,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Hungarian Parliament Building, Budapest, Hungary, 2015."
-      }
     }
   ],
-  "updated_at": "2026-12-14T09:33:11+01:00"
+  "updated_at": "2026-12-14T11:14:11+01:00"
 }
