@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "edcdcf20-d03a-5640-845d-c0d11988f7ce",
+      "slug": "2026-12-14-foldrengesszeru-hadiipari-robbanas-razta-meg-szerbiat-tizennegyen-meg",
+      "url": "/vilag/2026-12-14-foldrengesszeru-hadiipari-robbanas-razta-meg-szerbiat-tizennegyen-meg/",
+      "title": "Földrengésszerű hadiipari robbanás rázta meg Szerbiát, tizennégyen meghaltak",
+      "lead": "Tizennégyre emelkedett a Belgrádhoz közeli Barič vegyi- és lőszergyárában történt szombati robbanássorozat halálos áldozatainak száma, miközben a sérülteké már meghaladja az ezernyolcszázat. A hatóságok a technológiai hiba mellett a szabotázs lehetőségét is vizsgálják, a detonációk pedig a határokon túl is éreztetik politikai és humanitárius hatásukat.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T09:28:03+01:00",
+      "published_at": "2026-12-14T09:28:03+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.73,
+      "tags": [
+        "Szerbia",
+        "katasztrófa",
+        "hadiipar",
+        "robbanás",
+        "Belgrád"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/bc0f203ada298f49.jpg",
+        "width": 11811,
+        "height": 7874,
+        "kind": "photo",
+        "alt": "firefighters, firefighting, fire, dark, night, fire, fire, fire, fire, fire"
+      }
+    },
+    {
       "id": "5a100ec9-16ac-5a2c-bbc3-904f9d96960d",
       "slug": "2026-12-14-fagyos-romok-kozott-legalabb-hatvanegy-halott-a-kinai-foldrenges-utan",
       "url": "/vilag/2026-12-14-fagyos-romok-kozott-legalabb-hatvanegy-halott-a-kinai-foldrenges-utan/",
@@ -4441,37 +4470,7 @@
         "pos": "center",
         "alt": "Hungarian Parliament Building, Budapest, Hungary, 2015."
       }
-    },
-    {
-      "id": "580aae7f-f9f7-500f-8b02-4000b3c6f1e8",
-      "slug": "2026-11-26-lakner-zoltan-magyar-peter-ukrajnai-utja-szembemegy-a-2010-utani-kulp",
-      "url": "/kozelet/2026-11-26-lakner-zoltan-magyar-peter-ukrajnai-utja-szembemegy-a-2010-utani-kulp/",
-      "title": "Lakner Zoltán: Magyar Péter ukrajnai útja szembemegy a 2010 utáni külpolitikai konszenzussal",
-      "lead": "Magyar Péter ukrajnai, kárpátaljai látogatása és a magyar belpolitika aktuális helyzete volt a témája a Partizán miskolci kihelyezett adásának. Endrey Mátyás szerkesztő és Lakner Zoltán politológus elemezte a Tisza Párt elnökének lépéseit és a kormánypárti narratívákat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T20:35:15+01:00",
-      "published_at": "2026-11-26T20:35:15+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Magyar Péter",
-        "Lakner Zoltán",
-        "Partizán",
-        "Kárpátalja",
-        "Tisza Párt"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-53491db853.jpg",
-        "kind": "photo",
-        "alt": "Magyar és Zelenszkij találkozott, Orbán süllyed | Elemzés Lakner Zoltánnal Miskolcról",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-14T06:41:59+01:00"
+  "updated_at": "2026-12-14T09:28:04+01:00"
 }
