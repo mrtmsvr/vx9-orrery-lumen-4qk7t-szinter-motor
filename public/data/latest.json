@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "1ccee98f-7e03-5243-bd35-47538e74bf88",
+      "slug": "2026-12-14-avh-s-parhuzamok-es-89-millios-bulik-durva-vitak-a-parlamentben",
+      "url": "/kozelet/2026-12-14-avh-s-parhuzamok-es-89-millios-bulik-durva-vitak-a-parlamentben/",
+      "title": "ÁVH-s párhuzamok és 89 milliós bulik: durva viták a parlamentben",
+      "lead": "Az Országgyűlés hétfői ülésén az egészségügy helyzete, az ÁVH-figyelő néven említett listázási botrány és Bangó Sándor ügye miatt feszült egymásnak a Tisza Párt és a Fidesz-KDNP. A napirend előtti felszólalások során a felek egymás múltját és közéleti lépéseit bírálták.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T20:33:28+01:00",
+      "published_at": "2026-12-14T20:33:28+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Országgyűlés",
+        "Tisza Párt",
+        "Fidesz-KDNP",
+        "egészségügy",
+        "belpolitika"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-65cde11ccb.jpg",
+        "kind": "photo",
+        "alt": "Az ÁVH-figyelő miatt feszült egymásnak a Tisza és a Fidesz-KDNP a Parlamentben",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "0a4642bc-4512-5fcd-abe5-a04ab58fedc2",
       "slug": "2026-12-14-csajozos-reverendak-es-buntetoeljarasok-ezt-hozta-a-borizu-hang",
       "url": "/kultura/2026-12-14-csajozos-reverendak-es-buntetoeljarasok-ezt-hozta-a-borizu-hang/",
@@ -4437,37 +4467,7 @@
         "kind": "photo",
         "alt": "woman, alone, crowd, sad, depressed, depression, loneliness, unhappy, emotional, anxiety, grief, alone, alone, crowd, crowd, crowd, sad, sad, sad, sad, sad, depression, depression, depression, anxiety"
       }
-    },
-    {
-      "id": "039e0bc0-4fb8-519f-9570-595dcfea7524",
-      "slug": "2026-11-27-koltsegvetesi-csalas-buntetesi-tetelei-mennyi-borton-jar-erte",
-      "url": "/penzvilag/2026-11-27-koltsegvetesi-csalas-buntetesi-tetelei-mennyi-borton-jar-erte/",
-      "title": "Költségvetési csalás büntetési tételei: mennyi börtön jár érte?",
-      "lead": "A költségvetési csalás büntetési tétele az okozott vagyoni hátrány mértékétől és az elkövetés körülményeitől függően a vétségi kategóriától egészen tíz évig terjedő szabadságvesztésig terjedhet. Az adócsalást, a csempészetet és az áfa-csalásokat magában foglaló bűncselekményt a Btk. szigorúan bünteti, különösen bűnszövetségben vagy üzletszerű elkövetés esetén.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T15:03:14+01:00",
-      "published_at": "2026-11-27T15:03:14+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "költségvetési csalás",
-        "büntetési tétel",
-        "gazdasági bűnözés",
-        "NAV",
-        "börtönbüntetés"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/eb353c1057e42359.jpg",
-        "width": 3264,
-        "height": 2448,
-        "kind": "photo",
-        "alt": "hammer, books, law, dish, lawyer, paragraphs, regulation, court of justice, a book, §, code, law books, judge, order, rule, disposal, auction, law, law, law, law, law, lawyer, lawyer, lawyer"
-      }
     }
   ],
-  "updated_at": "2026-12-14T20:31:09+01:00"
+  "updated_at": "2026-12-14T20:33:30+01:00"
 }
