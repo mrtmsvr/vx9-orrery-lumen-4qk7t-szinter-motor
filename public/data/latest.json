@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "b49efb08-0148-55a1-9b35-7b71e5b67556",
+      "slug": "2026-12-14-elhunyt-bergendy-peter-a-legendas-egyuttes-alapitoja",
+      "url": "/bulvar/2026-12-14-elhunyt-bergendy-peter-a-legendas-egyuttes-alapitoja/",
+      "title": "Elhunyt Bergendy Péter, a legendás együttes alapítója",
+      "lead": "Nyolcvanöt éves korában elhunyt Bergendy Péter, a magyar könnyűzenei élet meghatározó alakja, a Bergendy együttes alapító tagja. Egykori zenésztársa, Demjén Ferenc a közösségi oldalán búcsúzott a fúvós hangszerek mesterétől.",
+      "category": "bulvar",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T13:41:06+01:00",
+      "published_at": "2026-12-14T13:41:06+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "Demjén Ferenc",
+        "Bergendy Péter",
+        "Bergendy együttes",
+        "gyász",
+        "könnyűzene"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Demjen_Ferenc-1_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1304,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Ferenc Demjén, hungarian singer - concert in Békés, September 9., 2007"
+      }
+    },
+    {
       "id": "116a199e-79c4-51ec-be88-af6c2c47cd27",
       "slug": "2026-12-14-mi-tortent-punch-csal-az-ikeas-plussmajommal",
       "url": "/eletmod/2026-12-14-mi-tortent-punch-csal-az-ikeas-plussmajommal/",
@@ -4439,37 +4469,7 @@
         "pos": "top",
         "alt": "The inauguration was held in the St Andrew Hall of the Grand Kremlin Palace."
       }
-    },
-    {
-      "id": "660f6283-b847-5b57-93aa-6bb8102b44fb",
-      "slug": "2026-11-27-elhunyt-melocco-miklos-kossuth-nagydijas-szobraszmuvesz",
-      "url": "/kultura/2026-11-27-elhunyt-melocco-miklos-kossuth-nagydijas-szobraszmuvesz/",
-      "title": "Elhunyt Melocco Miklós Kossuth-nagydíjas szobrászművész",
-      "lead": "Életének 92. évében, pénteken elhunyt Melocco Miklós Kossuth-nagydíjas szobrászművész, a nemzet művésze. A gyászhírt a Magyar Művészeti Akadémia erősítette meg az MTI-nek.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T12:49:15+01:00",
-      "published_at": "2026-11-27T12:49:15+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Melocco Miklós",
-        "szobrászat",
-        "gyász",
-        "Kossuth-díj",
-        "Magyar Művészeti Akadémia"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Melocco_Mikl%C3%B3s_2010_Solym%C3%A1r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1466,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Melocco Miklós 2010-ben Solymáron"
-      }
     }
   ],
-  "updated_at": "2026-12-14T13:18:49+01:00"
+  "updated_at": "2026-12-14T13:41:07+01:00"
 }
