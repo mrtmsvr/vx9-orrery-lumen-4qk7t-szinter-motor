@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "5a100ec9-16ac-5a2c-bbc3-904f9d96960d",
+      "slug": "2026-12-14-fagyos-romok-kozott-legalabb-hatvanegy-halott-a-kinai-foldrenges-utan",
+      "url": "/vilag/2026-12-14-fagyos-romok-kozott-legalabb-hatvanegy-halott-a-kinai-foldrenges-utan/",
+      "title": "Fagyos romok között: legalább hatvanegy halott a kínai földrengés után",
+      "lead": "Legalább 61 ember életét vesztette, amikor egy 5,8-as erősségű földrengés rázta meg hétfő hajnalban az északnyugat-kínai Kanszu tartományt. A helyszínen a romok alá rekedt túlélők mentése havazásban és fagypont alatti hőmérsékletben zajlik.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T06:41:56+01:00",
+      "published_at": "2026-12-14T06:41:56+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Kína",
+        "földrengés",
+        "Kanszu",
+        "természeti katasztrófa"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Building_Safer_Structures_-_Damage_to_a_village_house_in_Sichuan%2C_China_after_the_Mw6.6_Lushan_China_Earthquake_on_April_20_2013.jpg/1280px-Building_Safer_Structures_-_Damage_to_a_village_house_in_Sichuan%2C_China_after_the_Mw6.6_Lushan_China_Earthquake_on_April_20_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "In this century, major earthquakes in the United States have damaged or destroyed numerous buildings, bridges, and other structures. By monitoring how structures respond to earthquakes and applying th"
+      }
+    },
+    {
       "id": "4fab0806-1527-5a5b-a0f0-8c7a6cab9c24",
       "slug": "2026-12-13-itt-a-belugy-penze-szazmillio-jut-a-polgaroroknek-es-szazmillio-a-tuz",
       "url": "/kozelet/2026-12-13-itt-a-belugy-penze-szazmillio-jut-a-polgaroroknek-es-szazmillio-a-tuz/",
@@ -4442,37 +4471,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "2ab25dc0-3b95-5d06-9b8d-10488bb05c6e",
-      "slug": "2026-11-26-nem-vagyunk-onalloak-a-belrendszerunk-iranyitja-a-gondolatainkat-is",
-      "url": "/kultura/2026-11-26-nem-vagyunk-onalloak-a-belrendszerunk-iranyitja-a-gondolatainkat-is/",
-      "title": "Nem vagyunk önállóak: a bélrendszerünk irányítja a gondolatainkat is",
-      "lead": "Az elme működése elválaszthatatlan a testi funkcióktól és a mikrobiomunktól egy friss beszélgetés tanúsága szerint. A tudomány mai állása alapján a tiszta racionalitás csupán egy mítosz.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-26",
-      "date_label": "november 26.",
-      "created_at": "2026-11-26T20:08:50+01:00",
-      "published_at": "2026-11-26T20:08:50+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "tudomány",
-        "biológia",
-        "puzsér róbert",
-        "pszichológia",
-        "szélsőközép"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Puzs%C3%A9r_R%C3%B3bert.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1395,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Puzsér Róbert (Budapest, 1974. október 24. –) végzettsége szerint magyar–történelem szakos tanár; műsorvezető, szerkesztő, kritikus."
-      }
     }
   ],
-  "updated_at": "2026-12-14T00:13:43+01:00"
+  "updated_at": "2026-12-14T06:41:59+01:00"
 }
