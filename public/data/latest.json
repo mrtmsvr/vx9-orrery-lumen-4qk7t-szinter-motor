@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "0a4642bc-4512-5fcd-abe5-a04ab58fedc2",
+      "slug": "2026-12-14-csajozos-reverendak-es-buntetoeljarasok-ezt-hozta-a-borizu-hang",
+      "url": "/kultura/2026-12-14-csajozos-reverendak-es-buntetoeljarasok-ezt-hozta-a-borizu-hang/",
+      "title": "Csajozós reverendák és büntetőeljárások: ezt hozta a Borízű hang",
+      "lead": "A 444.hu műsorában Uj Péter, Stofa György és Winkler Róbert vette sorra a heti legabszurdabb közéleti eseményeket, a gazdasági helyzettől egészen a legfrissebb politikai nyilatkozatokig. A beszélgetés során szóba került Fodor Gábor kiállása, a hazai média világa, valamint az is, hogy miért éppen Orbán Gáspár lehet a legnagyobb show.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T20:06:12+01:00",
+      "published_at": "2026-12-14T20:06:12+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Borízű hang",
+        "444.hu",
+        "Orbán Gáspár",
+        "média",
+        "közélet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/2fa7bfa2e917f8dc.jpg",
+        "width": 4928,
+        "height": 3264,
+        "kind": "photo",
+        "alt": "audio, microphone, condenser microphone, music, sound recording, audio equipment, mic, close up, microphone, microphone, microphone, microphone, microphone, mic"
+      }
+    },
+    {
       "id": "d1927781-41bb-58ec-a2bb-ec421e982965",
       "slug": "2026-12-14-korhazi-csotoresek-es-mikromenedzsment-igy-reagal-a-tisza-part",
       "url": "/kozelet/2026-12-14-korhazi-csotoresek-es-mikromenedzsment-igy-reagal-a-tisza-part/",
@@ -4438,38 +4467,7 @@
         "kind": "photo",
         "alt": "hammer, books, law, dish, lawyer, paragraphs, regulation, court of justice, a book, §, code, law books, judge, order, rule, disposal, auction, law, law, law, law, law, lawyer, lawyer, lawyer"
       }
-    },
-    {
-      "id": "4b1e0e12-7eaf-586e-a569-045afccfde54",
-      "slug": "2026-11-27-mikor-veszelyesebb-a-kepernyoido-a-gyerekeknek",
-      "url": "/eletmod/2026-11-27-mikor-veszelyesebb-a-kepernyoido-a-gyerekeknek/",
-      "title": "Mikor veszélyesebb a képernyőidő a gyerekeknek?",
-      "lead": "A tudományos kutatások szerint a gyermekfejlődés során létezik két olyan rendkívül érzékeny időablak, amikor a túlzott képernyőidő maradandóan befolyásolhatja a memóriát és a tanulási teljesítményt. Megnéztük, mikor a legsebezhetőbb az idegrendszer, és mit tehetnek a szülők a káros hatások elkerülése érdekében.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T15:03:13+01:00",
-      "published_at": "2026-11-27T15:03:13+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "képernyőidő",
-        "gyermekfejlődés",
-        "idegrendszer",
-        "tanulás",
-        "egészség"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Children_using_tablets_at_City_of_Joburg_libraries_to_draw_art_with_parents.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Our City of Joburg libraries with limited number of tablets available, regularly invite children to come and learn through play using these tablets, to play as groups, reading digital stories or learn"
-      }
     }
   ],
-  "updated_at": "2026-12-14T19:40:43+01:00"
+  "updated_at": "2026-12-14T20:06:14+01:00"
 }
