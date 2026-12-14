@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "f44cc0f3-c1ee-54ad-91bd-9fa7e61fd801",
+      "slug": "2026-12-14-hadhazy-akos-szerint-tiborczot-es-meszarost-is-reg-el-kellett-volna-s",
+      "url": "/kozelet/2026-12-14-hadhazy-akos-szerint-tiborczot-es-meszarost-is-reg-el-kellett-volna-s/",
+      "title": "Hadházy Ákos szerint Tiborczot és Mészárost is rég el kellett volna számoltatni",
+      "lead": "Hadházy Ákos korábbi országgyűlési képviselő a 444.hu Helyzet: van! című műsorában arról beszélt, hogy a NER korrupciós rendszere továbbra is aktív, a hatóságok pedig elhanyagolták a feladataikat. A politikus szerint több súlyos ügyben is eljárás indulhatott volna már régen.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-14",
+      "date_label": "december 14.",
+      "created_at": "2026-12-14T21:01:53+01:00",
+      "published_at": "2026-12-14T21:01:53+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Hadházy Ákos",
+        "korrupció",
+        "444.hu",
+        "Tisza Párt"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-1d9659dc53.jpg",
+        "kind": "photo",
+        "alt": "Hadházy: Tiborczot már be lehetett volna vinni",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "ca8c3586-2638-5168-b78f-d6739e84c50d",
       "slug": "2026-12-14-szazezreket-erinto-adocsomaggal-es-137-igennel-ment-at-a-2027-es-kolt",
       "url": "/kozelet/2026-12-14-szazezreket-erinto-adocsomaggal-es-137-igennel-ment-at-a-2027-es-kolt/",
@@ -4434,37 +4463,7 @@
         "alt": "Decembertől Jagusztin Tamás tölti be a legfőbb ügyészhelyettesi tisztséget",
         "cover": true
       }
-    },
-    {
-      "id": "67eaf010-3f47-53dd-a324-975808cd40eb",
-      "slug": "2026-11-27-felszeleteltek-a-vizparti-racsokat-siofokon",
-      "url": "/kozelet/2026-11-27-felszeleteltek-a-vizparti-racsokat-siofokon/",
-      "title": "Felszeletelték a vízparti rácsokat Siófokon",
-      "lead": "Péntek reggel sarokcsiszolóval kezdték meg a siófoki parti sétányt elzáró szállodakerítések elbontását, az akció végül rendőri intézkedéssel zárult. A helyiek és a látogatók évtizedek óta nem használhatták a lezárt partszakaszt.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T15:46:28+01:00",
-      "published_at": "2026-11-27T15:46:28+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.02,
-      "tags": [
-        "Siófok",
-        "Balaton",
-        "kerítésbontás",
-        "önkormányzat",
-        "közterület"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Si%C3%B3fok_F%C5%91_t%C3%A9r_%28Main_Square%29.JPG/1280px-Si%C3%B3fok_F%C5%91_t%C3%A9r_%28Main_Square%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 902,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Fő tér (Main Square), Siófok"
-      }
     }
   ],
-  "updated_at": "2026-12-14T21:00:17+01:00"
+  "updated_at": "2026-12-14T21:01:55+01:00"
 }
