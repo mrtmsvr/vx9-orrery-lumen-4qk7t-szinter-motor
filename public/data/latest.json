@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "49feb795-5b50-572f-9966-730ac7251283",
+      "slug": "2026-12-16-minden-iras-egy-kicsit-krimi-lackfi-janos-az-elhallgatasokrol",
+      "url": "/kultura/2026-12-16-minden-iras-egy-kicsit-krimi-lackfi-janos-az-elhallgatasokrol/",
+      "title": "Minden írás egy kicsit krimi – Lackfi János az elhallgatásokról",
+      "lead": "Az írói hazugságok mögöttes igazságáról és a családi elhallgatások súlyáról beszélgetett Lackfi János költő a Telex Buksó című műsorában. A Virágháború című új kötet kapcsán terítékre került az is, hogyan váltanak ki apró nyomozásokat a hétköznapi drámákat feldolgozó versek és novellák.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-16",
+      "date_label": "december 16.",
+      "created_at": "2026-12-16T00:32:35+01:00",
+      "published_at": "2026-12-16T00:32:35+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Lackfi János",
+        "Virágháború",
+        "kortárs irodalom",
+        "Telex Buksó"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-97e7799321.jpg",
+        "kind": "photo",
+        "alt": "Lackfi János: Az írónak kutyakötelessége hazudni, de igazat kell hazudnia",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "d318ceda-aad2-5c57-aeb7-9b6a39c995e9",
       "slug": "2026-12-15-parlamenti-meghallgatasok-nagy-adam-szellemi-kepessegei-is-teritekre",
       "url": "/kozelet/2026-12-15-parlamenti-meghallgatasok-nagy-adam-szellemi-kepessegei-is-teritekre/",
@@ -4435,36 +4464,7 @@
         "pos": "center",
         "alt": "A nice view of numerous fine buildings with exterior balconies in Madrid, Spain."
       }
-    },
-    {
-      "id": "5f2a130f-eba1-5947-ab07-0393d6ea0a05",
-      "slug": "2026-11-29-elhunyt-mike-love-a-beach-boys-tarsalapitoja",
-      "url": "/kultura/2026-11-29-elhunyt-mike-love-a-beach-boys-tarsalapitoja/",
-      "title": "Elhunyt Mike Love, a Beach Boys társalapítója",
-      "lead": "Nyolcvanöt éves korában, kaliforniai otthonában elhunyt Mike Love, a rocktörténet egyik legbefolyásosabb formációjának számító Beach Boys énekese és dalszerzője. A zenész évtizedeken át határozta meg a zenekar egyedi hangzásvilágát, amely a huszadik század második felében a popkultúra meghatározó részévé vált.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-11-29",
-      "date_label": "november 29.",
-      "created_at": "2026-11-29T13:47:10+01:00",
-      "published_at": "2026-11-29T13:47:10+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12,
-      "tags": [
-        "zene",
-        "The Beach Boys",
-        "gyászhír",
-        "Mike Love"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/The_Beach_Boys%2C_May_29%2C_2012.jpg/1280px-The_Beach_Boys%2C_May_29%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 875,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Brian Wilson, David Marks, Mike Love, Bruce Johnston and Al Jardine performing at a Beach Boys concert in May 2012."
-      }
     }
   ],
-  "updated_at": "2026-12-16T00:04:33+01:00"
+  "updated_at": "2026-12-16T00:32:37+01:00"
 }
