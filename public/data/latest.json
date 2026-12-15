@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "f36620a0-62bb-55f5-890e-f02e0bc3ce85",
+      "slug": "2026-12-15-kitalalt-bantalmazasok-megszuntettek-pager-pal-attila-elleni-nyomozas",
+      "url": "/kozelet/2026-12-15-kitalalt-bantalmazasok-megszuntettek-pager-pal-attila-elleni-nyomozas/",
+      "title": "Kitalált bántalmazások: megszüntették Páger Pál Attila elleni nyomozást",
+      "lead": "Szeptember végén bűncselekmény hiányában szüntette meg a rendőrség a nyomozást Páger Pál Attila, a fóti gyermekotthon korábbi igazgatója ellen. A hatósági határozat szerint a korábbi bántalmazási vádak megalapozatlannak bizonyultak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-15",
+      "date_label": "december 15.",
+      "created_at": "2026-12-15T08:12:23+01:00",
+      "published_at": "2026-12-15T08:12:23+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.7,
+      "tags": [
+        "fóti gyermekotthon",
+        "Páger Pál Attila",
+        "rendőrségi nyomozás",
+        "gyermekvédelem",
+        "bűnügy"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-2b86a692b2.jpg",
+        "kind": "photo",
+        "alt": "1 év – Eltiltás időtartama",
+        "card": "num"
+      }
+    },
+    {
       "id": "462d7be5-361f-5a9a-b509-b428864e5e88",
       "slug": "2026-12-15-igy-zarja-az-evet-a-haz-egeszsegugyi-berrendezes-kozmedia-koltsegvete",
       "url": "/kozelet/2026-12-15-igy-zarja-az-evet-a-haz-egeszsegugyi-berrendezes-kozmedia-koltsegvete/",
@@ -4436,36 +4464,7 @@
         "pos": "top",
         "alt": "A composed satellite photograph of Africa."
       }
-    },
-    {
-      "id": "c16667de-82c9-59e8-8d34-84226204601e",
-      "slug": "2026-11-27-husdarabnak-nezik-a-serult-focistakat-berlinben",
-      "url": "/kozelet/2026-11-27-husdarabnak-nezik-a-serult-focistakat-berlinben/",
-      "title": "Húsdarabnak nézik a sérült focistákat Berlinben",
-      "lead": "A profi futball kíméletlen valóságáról és a klubok üzleti logikájáról beszélt a Partizán műsorában Schäfer András válogatott labdarúgó. Az Union Berlin játékosa szerint a sérült sportolókat sokszor csupán árucikknek tekintik.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T23:22:22+01:00",
-      "published_at": "2026-11-27T23:22:22+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Schäfer András",
-        "Union Berlin",
-        "Partizán",
-        "labdarúgás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2022-04-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFB-Pokal%2C_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8288_by_Stepro.jpg/1280px-2022-04-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFB-Pokal%2C_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8288_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Fußball, Männer, DFB-Pokal, RB Leipzig - 1. FC Union Berlin: von links: Konrad Laimer (RB Leipzig, 27), Andras Schäfer (Union Berlin, 13); Zweikampf, Duell, Aktion, action"
-      }
     }
   ],
-  "updated_at": "2026-12-15T07:54:13+01:00"
+  "updated_at": "2026-12-15T08:12:25+01:00"
 }
