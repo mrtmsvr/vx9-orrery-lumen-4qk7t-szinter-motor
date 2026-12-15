@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "3475ccae-0445-5393-b9da-7393493680ed",
+      "slug": "2026-12-16-magyar-peter-es-a-fidesz-az-avh-val-es-lehallgatasokkal-utkozott-meg",
+      "url": "/kozelet/2026-12-16-magyar-peter-es-a-fidesz-az-avh-val-es-lehallgatasokkal-utkozott-meg/",
+      "title": "Magyar Péter és a Fidesz az ÁVH-val és lehallgatásokkal ütközött meg a parlamentben",
+      "lead": "Az Országgyűlés 137 igen és 48 nem szavazattal elfogadta a 2027-es költségvetést, miközben a Tisza Párt és a Fidesz képviselői éles vitát folytattak a titkosszolgálati lehallgatásokról és az ÁVH-hasonlatokról. A felek a napirend előtti felszólalásokban estek egymásnak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-16",
+      "date_label": "december 16.",
+      "created_at": "2026-12-16T00:59:47+01:00",
+      "published_at": "2026-12-16T00:59:47+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Magyar Péter",
+        "Országgyűlés",
+        "költségvetés",
+        "lehallgatás",
+        "Tisza Párt"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-850e82b034.jpg",
+        "kind": "photo",
+        "alt": "„A Fidesz garantálom, hogy nem hallgatott le senkit” – ÁVH-figyelő és lehallgatások a parlamentben",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "49feb795-5b50-572f-9966-730ac7251283",
       "slug": "2026-12-16-minden-iras-egy-kicsit-krimi-lackfi-janos-az-elhallgatasokrol",
       "url": "/kultura/2026-12-16-minden-iras-egy-kicsit-krimi-lackfi-janos-az-elhallgatasokrol/",
@@ -4435,36 +4465,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "e4e40256-47ff-58f1-9eda-34191967e4c2",
-      "slug": "2026-11-29-tortenelmi-tomeg-spanyolorszagban-soha-nem-szavaztak-meg-ennyien-delu",
-      "url": "/vilag/2026-11-29-tortenelmi-tomeg-spanyolorszagban-soha-nem-szavaztak-meg-ennyien-delu/",
-      "title": "Történelmi tömeg Spanyolországban: soha nem szavaztak még ennyien délután",
-      "lead": "Történelmi csúcsot döntött a választási kedv Spanyolországban, ahol az előrehozott parlamenti választásokon soha nem látott tömeg járult az urnákhoz. A délutáni adatok szerint a szavazók jelentős része már órákkal a kapuk zárása előtt leadta voksát.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-29",
-      "date_label": "november 29.",
-      "created_at": "2026-11-29T20:02:08+01:00",
-      "published_at": "2026-11-29T20:02:08+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "Spanyolország",
-        "választás",
-        "rekord",
-        "belügyminisztérium"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Madrid_%2838624991251%29.jpg/1280px-Madrid_%2838624991251%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "A nice view of numerous fine buildings with exterior balconies in Madrid, Spain."
-      }
     }
   ],
-  "updated_at": "2026-12-16T00:32:37+01:00"
+  "updated_at": "2026-12-16T00:59:49+01:00"
 }
