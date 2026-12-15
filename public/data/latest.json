@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "462d7be5-361f-5a9a-b509-b428864e5e88",
+      "slug": "2026-12-15-igy-zarja-az-evet-a-haz-egeszsegugyi-berrendezes-kozmedia-koltsegvete",
+      "url": "/kozelet/2026-12-15-igy-zarja-az-evet-a-haz-egeszsegugyi-berrendezes-kozmedia-koltsegvete/",
+      "title": "Így zárja az évet a Ház: egészségügyi bérrendezés, közmédia-költségvetés és új kutatóhálózati szabályok",
+      "lead": "Az Országgyűlés keddi ülésén az új egészségügyi bértábláról, a közmédia jövő évi költségvetéséről, valamint az Európai Ügyészséghez való csatlakozáshoz szükséges törvénymódosításokról is tárgyal. Ezzel a nappal zárul az Országgyűlés őszi ülésszaka.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-15",
+      "date_label": "december 15.",
+      "created_at": "2026-12-15T07:44:58+01:00",
+      "published_at": "2026-12-15T07:44:58+01:00",
+      "reading_time_min": 2,
+      "hot_score": 9.81,
+      "tags": [
+        "Országgyűlés",
+        "egészségügy",
+        "Európai Ügyészség",
+        "MTA KH",
+        "költségvetés"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/33b084eb9bde3a90.jpg",
+        "width": 4000,
+        "height": 3000,
+        "kind": "photo",
+        "alt": "parliament, parliament house, plenary room, finland, government seats, the podium of the president, parliament, parliament, parliament, parliament, parliament, parliament house"
+      }
+    },
+    {
       "id": "f44cc0f3-c1ee-54ad-91bd-9fa7e61fd801",
       "slug": "2026-12-14-hadhazy-akos-szerint-tiborczot-es-meszarost-is-reg-el-kellett-volna-s",
       "url": "/kozelet/2026-12-14-hadhazy-akos-szerint-tiborczot-es-meszarost-is-reg-el-kellett-volna-s/",
@@ -4435,35 +4464,7 @@
         "pos": "center",
         "alt": "Fußball, Männer, DFB-Pokal, RB Leipzig - 1. FC Union Berlin: von links: Konrad Laimer (RB Leipzig, 27), Andras Schäfer (Union Berlin, 13); Zweikampf, Duell, Aktion, action"
       }
-    },
-    {
-      "id": "a6e814e5-cfb9-5b5f-b52d-4a7e576aa881",
-      "slug": "2026-11-27-decembertol-jagusztin-tamas-tolti-be-a-legfobb-ugyeszhelyettesi-tiszt",
-      "url": "/kozelet/2026-11-27-decembertol-jagusztin-tamas-tolti-be-a-legfobb-ugyeszhelyettesi-tiszt/",
-      "title": "Decembertől Jagusztin Tamás tölti be a legfőbb ügyészhelyettesi tisztséget",
-      "lead": "Baka András köztársasági elnök határozatlan időre kinevezte dr. Jagusztin Tamást a legfőbb ügyészhelyettessé. A tisztség betöltéséről szóló határozat a péntek este megjelent Magyar Közlönyből derül ki.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-27",
-      "date_label": "november 27.",
-      "created_at": "2026-11-27T20:34:54+01:00",
-      "published_at": "2026-11-27T20:34:54+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "legfőbb ügyész",
-        "Baka András",
-        "Jagusztin Tamás",
-        "Magyar Közlöny",
-        "ügyészség"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-9086f3f09a.jpg",
-        "kind": "photo",
-        "alt": "Decembertől Jagusztin Tamás tölti be a legfőbb ügyészhelyettesi tisztséget",
-        "cover": true
-      }
     }
   ],
-  "updated_at": "2026-12-15T00:07:17+01:00"
+  "updated_at": "2026-12-15T07:45:00+01:00"
 }
