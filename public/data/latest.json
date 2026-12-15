@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "d318ceda-aad2-5c57-aeb7-9b6a39c995e9",
+      "slug": "2026-12-15-parlamenti-meghallgatasok-nagy-adam-szellemi-kepessegei-is-teritekre",
+      "url": "/kozelet/2026-12-15-parlamenti-meghallgatasok-nagy-adam-szellemi-kepessegei-is-teritekre/",
+      "title": "Parlamenti meghallgatások: Nagy Ádám szellemi képességei is terítékre kerültek",
+      "lead": "A gyermekvédelmi és a végrehajtási visszásságokat vizsgáló parlamenti bizottságok ülései éles politikai vitákat váltottak ki. A képviselők egymást vádolják komolytalan viselkedéssel, miközben a meghívottak szellemi képességei és az ülések hatékonysága is központi témává vált.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-15",
+      "date_label": "december 15.",
+      "created_at": "2026-12-15T23:38:23+01:00",
+      "published_at": "2026-12-15T23:38:23+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "parlament",
+        "vizsgálóbizottság",
+        "politika",
+        "Novák Katalin",
+        "Nagy Ádám"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Parliament_of_Hungary_November_2017.jpg/1280px-Parliament_of_Hungary_November_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 675,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "The Parliament of Hungary in Budapest seen in November 2017"
+      }
+    },
+    {
       "id": "16081ccc-0727-5af0-8d7a-14b6bb4e4667",
       "slug": "2026-12-15-penz-vagy-autonomia-polgarmesterek-csaptak-ossze-a-magyar-onkormanyza",
       "url": "/kozelet/2026-12-15-penz-vagy-autonomia-polgarmesterek-csaptak-ossze-a-magyar-onkormanyza/",
@@ -4434,38 +4464,7 @@
         "pos": "center",
         "alt": "Brian Wilson, David Marks, Mike Love, Bruce Johnston and Al Jardine performing at a Beach Boys concert in May 2012."
       }
-    },
-    {
-      "id": "c0503aaa-706c-5155-81fe-d04c28c8f96e",
-      "slug": "2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az",
-      "url": "/eletmod/2026-11-29-mukodik-a-placebo-akkor-is-ha-tudod-hogy-az/",
-      "title": "Működik a placebo akkor is, ha tudod, hogy az?",
-      "lead": "Évtizedekig hittük, hogy a placebo csak akkor hat, ha hiszünk benne, és becsapnak minket. A legújabb kutatások azonban azt mutatják, hogy a nyíltan vállalt hatóanyagmentes szerek is mérhetően csökkenthetik a fájdalmat.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-11-29",
-      "date_label": "november 29.",
-      "created_at": "2026-11-29T10:52:47+01:00",
-      "published_at": "2026-11-29T10:52:47+01:00",
-      "reading_time_min": 4,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "placebo",
-        "idegtudomány",
-        "egészség",
-        "kutatás",
-        "fájdalomcsillapítás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg/1280px-Dr_Williams%27_%27Pink_Pills%27%2C_London%2C_England%2C_1850-1920_Wellcome_A627306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1798,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Dr Williams' 'Pink Pills' were advertised as an iron rich tonic for the blood and nerves to treat anaemia, clinical depression, poor appetite and lack of energy. The tablets were originally advertise"
-      }
     }
   ],
-  "updated_at": "2026-12-15T23:11:55+01:00"
+  "updated_at": "2026-12-15T23:38:24+01:00"
 }
