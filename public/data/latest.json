@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "20ae2e4c-7c0a-5819-bae7-f562e259cec7",
+      "slug": "2026-12-15-langok-csaptak-fel-egy-ujpesti-tarsashaz-elso-emeleten-kedd-delelott",
+      "url": "/kozelet/2026-12-15-langok-csaptak-fel-egy-ujpesti-tarsashaz-elso-emeleten-kedd-delelott/",
+      "title": "Lángok csaptak fel egy újpesti társasház első emeletén kedd délelőtt",
+      "lead": "Robbanás rázta meg egy újpesti társasház első emeleti lakását kedd délelőtt; a helyszínre érkező tűzoltók azonnal megkezdték a lángok oltását. Az eset miatt a hatóságok lezárták a környéket, és megkezdték az épület teljes kiürítését.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-15",
+      "date_label": "december 15.",
+      "created_at": "2026-12-15T10:10:46+01:00",
+      "published_at": "2026-12-15T10:10:46+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "Újpest",
+        "robbanás",
+        "katasztrófavédelem",
+        "tűzoltók"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%C3%9Ajpest_FC_log%C3%B3_2017_-_.jpg/1280px-%C3%9Ajpest_FC_log%C3%B3_2017_-_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 699,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "A klub 2017-es megújulása új logót is hozott."
+      }
+    },
+    {
       "id": "f36620a0-62bb-55f5-890e-f02e0bc3ce85",
       "slug": "2026-12-15-kitalalt-bantalmazasok-megszuntettek-pager-pal-attila-elleni-nyomozas",
       "url": "/kozelet/2026-12-15-kitalalt-bantalmazasok-megszuntettek-pager-pal-attila-elleni-nyomozas/",
@@ -4434,37 +4463,7 @@
         "pos": "center",
         "alt": "19 October 2011: Ieng Thirit's international Co-Lawyer Ms. Diana Ellis during the Trial Chamber's hearing on initial specification of civil parties' reparations claims and Ieng Thirith's fitness to st"
       }
-    },
-    {
-      "id": "774e077d-8522-5243-babb-4d77c48da43f",
-      "slug": "2026-11-28-asvanykincsek-fegyverek-es-neokolonializmus-ekozben-ez-a-nagyhatalmi",
-      "url": "/vilag/2026-11-28-asvanykincsek-fegyverek-es-neokolonializmus-ekozben-ez-a-nagyhatalmi/",
-      "title": "Ásványkincsek, fegyverek és neokolonializmus: eközben ez a nagyhatalmi csata dúl Afrikában",
-      "lead": "A globális nagyhatalmak éles versenyt futnak Afrika nyersanyagaiért és geopolitikai pozícióiért, miközben a kontinens lakossága mára meghaladta a másfél milliárd főt. A Partizán Szignál című műsorának adásában feltárt részletek szerint a gyarmati idők öröksége és a mai neokolonialista törekvések súlyos belső feszültségeket szülnek.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-28",
-      "date_label": "november 28.",
-      "created_at": "2026-11-28T09:14:25+01:00",
-      "published_at": "2026-11-28T09:14:25+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Afrika",
-        "geopolitika",
-        "Kína",
-        "migráció",
-        "Partizán"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Africa_%28satellite_image%29.jpg/1280px-Africa_%28satellite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1166,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "A composed satellite photograph of Africa."
-      }
     }
   ],
-  "updated_at": "2026-12-15T08:13:27+01:00"
+  "updated_at": "2026-12-15T10:10:48+01:00"
 }
