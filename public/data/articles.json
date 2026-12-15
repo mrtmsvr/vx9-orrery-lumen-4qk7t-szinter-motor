@@ -1,7 +1,138 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T10:10:46+01:00",
+  "updated_at": "2026-12-15T10:55:12+01:00",
   "articles": [
+    {
+      "id": "8edb44f3-90d7-53b0-a7d4-2b49786d2047",
+      "slug": "2026-12-15-fegyveres-fenyegetes-miatt-szalltak-ki-a-kommandosok-aszodra",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "Aszód",
+        "TEK",
+        "rendőrség",
+        "fenyegetés",
+        "oktatás"
+      ],
+      "title": "Fegyveres fenyegetés miatt szálltak ki a kommandósok Aszódra",
+      "subtitle": null,
+      "lead": "Több mint tíz rendőrségi jármű és a Terrorelhárítási Központ egységei vonultak ki kedd délelőtt Aszódra, miután több oktatási intézmény is fenyegetést kapott. A helyszínen a polgárőrség és a mentőszolgálat is jelen van a diákok biztonsága érdekében.",
+      "key_points": [
+        "Több mint tíz rendőrségi jármű és a TEK vonult ki kedden délelőtt Aszódra.",
+        "A Telex információi szerint hat vagy hét oktatási intézmény kapott angol nyelvű fenyegetést.",
+        "A szomszédos Kartal polgárőrsége fegyveres fenyegetésről és három érintett iskoláról számolt be.",
+        "A helyszínen tartózkodik az aszódi polgármester is, hogy a terjedő rémhíreket csillapítsa."
+      ],
+      "content": "Több mint tíz járművel vonult ki a rendőrség kedden délelőtt egy aszódi iskolához, miután a hatóságokhoz bejelentés érkezett – írta a Telex saját értesüléseire hivatkozva. A Pest Megyei Rendőr-főkapitányság megerősítette az intézkedés tényét, de részleteket későbbre ígért, miközben a Terrorelhárítási Központ emberei is a helyszínre vonultak.\n\nA lap információi szerint hat vagy hét oktatási intézmény kapott angol nyelvű fenyegetést. A helyszínre kiment az aszódi polgármester is, hogy csillapítsa a kedélyeket és elejét vegye a városban terjedő rémhíreknek. Az Aszód ma! nevű Facebook-csoportban a helyiek arról számoltak be, hogy kiengedik a gyerekeket az intézményekből, és a szülők elvihetik őket; azok számára pedig, akiket nem tudnak a szüleik hazavinni, csuklósbuszokat küldtek melegedőként.\n\nAz Aszóddal szomszédos Kartal polgárőrsége a közösségi oldalán arról tájékoztatott, hogy fegyveres fenyegetés miatt érkezett bejelentés, amely három konkrét helyi intézményt – a Csengey Gusztáv Általános Iskolát, az Evangélikus Gimnáziumot (EGA), valamint a PSG-t – érintett. A biztonsági intézkedések részeként a mentőszolgálat is jelen van a városban, mentőhelikopter is érkezett, és több oktatási intézményt lezártak.\n\nA lakosság megnyugtatására kiemelték: a jelenlegi információk szerint személyi sérülés nem történt, a hatóságok pedig folyamatosan dolgoznak a helyszínen.",
+      "content_format": "markdown",
+      "body": [
+        "Több mint tíz járművel vonult ki a rendőrség kedden délelőtt egy aszódi iskolához, miután a hatóságokhoz bejelentés érkezett – írta a Telex saját értesüléseire hivatkozva. A Pest Megyei Rendőr-főkapitányság megerősítette az intézkedés tényét, de részleteket későbbre ígért, miközben a Terrorelhárítási Központ emberei is a helyszínre vonultak.",
+        "A lap információi szerint hat vagy hét oktatási intézmény kapott angol nyelvű fenyegetést. A helyszínre kiment az aszódi polgármester is, hogy csillapítsa a kedélyeket és elejét vegye a városban terjedő rémhíreknek. Az Aszód ma! nevű Facebook-csoportban a helyiek arról számoltak be, hogy kiengedik a gyerekeket az intézményekből, és a szülők elvihetik őket; azok számára pedig, akiket nem tudnak a szüleik hazavinni, csuklósbuszokat küldtek melegedőként.",
+        "Az Aszóddal szomszédos Kartal polgárőrsége a közösségi oldalán arról tájékoztatott, hogy fegyveres fenyegetés miatt érkezett bejelentés, amely három konkrét helyi intézményt – a Csengey Gusztáv Általános Iskolát, az Evangélikus Gimnáziumot (EGA), valamint a PSG-t – érintett. A biztonsági intézkedések részeként a mentőszolgálat is jelen van a városban, mentőhelikopter is érkezett, és több oktatási intézményt lezártak.",
+        "A lakosság megnyugtatására kiemelték: a jelenlegi információk szerint személyi sérülés nem történt, a hatóságok pedig folyamatosan dolgoznak a helyszínen."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 220,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg/1280px-Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1200,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Créer sur Inkscape par Futurhit12",
+        "credit": "Magyar Köztársaság Rendőrsége / Vector graphic : Futurhit12 / Wikimedia Commons",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_(TEK).svg",
+        "exact": true,
+        "entity": "Terrorelhárítási Központ",
+        "vision_score": 8.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://telex.hu/belfold/2026/12/15/aszod-tek-iskola-rendorseg-mentok",
+          "title": "Kivonult a rendőrség és a TEK Aszódra",
+          "publisher": "telex.hu",
+          "license": null,
+          "accessed_at": "2026-12-15T10:51:56+01:00"
+        },
+        {
+          "url": "https://index.hu/belfold/2026/12/15/aszod-rendorseg-tek-iskola-fenyegetes/",
+          "title": "Kivonult egy aszódi iskolához a rendőrség és a Terrorelhárítási Központ",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-15T10:51:56+01:00"
+        },
+        {
+          "url": "https://444.hu/2026/12/15/a-rendorseg-es-a-tek-is-kivonult-aszodra?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "title": "A rendőrség és a TEK is kivonult Aszódra",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-15T10:51:56+01:00"
+        },
+        {
+          "url": "https://hvg.hu/itthon/20261215_aszod-iskola-rendorseg-akcio",
+          "title": "Aszódi iskolákhoz vonult ki a TEK és a rendőrség",
+          "publisher": "hvg.hu",
+          "license": null,
+          "accessed_at": "2026-12-15T10:51:56+01:00"
+        }
+      ],
+      "quote": {
+        "text": "Kartalon a polgárőrség a rendőrséggel és a mentőszolgálattal együttműködve biztosítja az iskola környezetét, és közreműködik a szükséges intézkedésekben. Szeretnénk megnyugtatni a lakosságot: jelenlegi információink szerint személyi sérülés nem történt",
+        "who": "Kartali Polgárőrség",
+        "after": 2
+      },
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-15T10:55:12+01:00"
+      },
+      "hot_score": 12,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://telex.hu/belfold/2026/12/15/aszod-tek-iskola-rendorseg-mentok",
+          "https://index.hu/belfold/2026/12/15/aszod-rendorseg-tek-iskola-fenyegetes/",
+          "https://444.hu/2026/12/15/a-rendorseg-es-a-tek-is-kivonult-aszodra?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "https://hvg.hu/itthon/20261215_aszod-iskola-rendorseg-akcio"
+        ]
+      },
+      "date": "2026-12-15",
+      "date_label": "december 15.",
+      "url": "/kozelet/2026-12-15-fegyveres-fenyegetes-miatt-szalltak-ki-a-kommandosok-aszodra/",
+      "seo": {
+        "meta_title": "Fegyveres fenyegetés miatt szálltak ki a kommandósok Aszódra",
+        "meta_description": "Több mint tíz rendőrségi jármű és a Terrorelhárítási Központ egységei vonultak ki kedd délelőtt Aszódra, miután több oktatási intézmény is fenyegetést kapott. A",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-15-fegyveres-fenyegetes-miatt-szalltak-ki-a-kommandosok-aszodra/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg/1280px-Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "675adf85b847b39f8d7ace263022e2ec5ddf8388932ab51a353e154b670696e1",
+      "pipeline_run_id": "49507450345",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-15T10:55:12+01:00",
+      "updated_at": "2026-12-15T10:55:12+01:00",
+      "published_at": "2026-12-15T10:55:12+01:00",
+      "expires_at": null
+    },
     {
       "id": "20ae2e4c-7c0a-5819-bae7-f562e259cec7",
       "slug": "2026-12-15-langok-csaptak-fel-egy-ujpesti-tarsashaz-elso-emeleten-kedd-delelott",
@@ -77617,166 +77748,6 @@
       "created_at": "2026-10-29T19:48:41+01:00",
       "updated_at": "2026-10-29T20:56:55+00:00",
       "published_at": "2026-10-29T19:48:41+01:00",
-      "expires_at": null
-    },
-    {
-      "id": "b3cc8f1c-8ac6-582c-9cdc-28ca84e4b751",
-      "slug": "2026-10-29-lezuhant-az-eu-bekefenntartoinak-helikoptere-boszniaban-harman-meghal",
-      "status": "published",
-      "category": "vilag",
-      "subcategory": null,
-      "tags": [
-        "EUFOR",
-        "Boszniad-Hercegovina",
-        "helikopterbaleset",
-        "olasz hadsereg",
-        "Brcko"
-      ],
-      "title": "Lezuhant az EU békefenntartóinak helikoptere Boszniában, hárman meghaltak",
-      "subtitle": null,
-      "lead": "Csütörtök délután lezuhant az Európai Unió bosznia-hercegovinai békefenntartó erejének egyik helikoptere az ország északkeleti részén, Brcko közelében. A tragédiában hárman életüket vesztették, tizenketten pedig megsérültek.",
-      "key_points": [
-        "Három ember meghalt és tizenketten megsérültek az EUFOR helikopterbalesetében Boszniában.",
-        "A lezuhant gép az olasz hadsereg ICH-47F Chinook típusú nehéz teherhelikoptere volt.",
-        "A sérülteket a brckói kórházba szállították, egyikük állapota életveszélyes.",
-        "A hatóságok átfogó vizsgálatot indítottak a rutinművelet közben történt szerencsétlenség okainak feltárására."
-      ],
-      "content": "Három ember életét vesztette, tizenketten pedig megsérültek abban a balesetben, amelyben az Európai Unió bosznia-hercegovinai békefenntartó erejének egyik helikoptere zuhant le csütörtök délután az ország északkeleti részén, Brcko közelében. A katonai légi jármű a helyi sajtó beszámolói szerint teljesen megsemmisült a becsapódás következtében; a szemtanúk által készített, az Il Messaggero portálon is közzétett felvételeken az látszott, amint a gép pörögve süllyed a levegőben. A három halálos áldozatról szóló első értesüléseket később Sinisa Milic, a brckói körzet polgármestere is megerősítette az Avaz című napilapnak.\n\nAz olasz védelmi minisztérium tájékoztatása szerint az olasz hadsereg ICH-47F Chinook típusú nehéz teherhelikopteréről van szó, amely a fedélzetén tartózkodó tizenöt személlyel rutinműveletet hajtott végre a térségben. Ezt a helikoptertípust személyzet, felszerelés és különböző készletek szállítására használják, tandemrotoros konfigurációja révén pedig alkalmas jelentős terhek mozgatására és a katonai műveletek széles körű támogatására. Az EUFOR szarajevói parancsnoksága közleményben erősítette meg a baleset tényét, hangsúlyozva, hogy a szerencsétlenségben civilek nem sérültek meg, valamint a polgári infrastruktúrában, az ingatlanokban és a járművekben sem keletkezett semmilyen kár.\n\nA tizenkét sérültet azonnal a brckói JZU Brčko kórházba szállították, ahol az intézmény valamennyi orvosát és egészségügyi dolgozóját készenlétbe helyezték az ellátásukra. A kezelés alatt álló sérültek közül egy ember állapota kritikus, életveszélyes, ezért a súlyosabb eseteket további ellátás céljából átvihetik más egészségügyi intézményekbe is. Zukan Helez bosznia-hercegovinai védelmi miniszter a Szabad Európa Rádiónak megerősítette, hogy a gép nem a bosznia-hercegovinai hadsereghez tartozott, így az ország fegyveres erőinek tagjai nem voltak érintettek a szerencsétlenségben. Az Avaz lap meg nem erősített értesülései szerint a szerencsétlenül járt egység az EUFOR olasz kontingenséhez tartozott.\n\nA boszniai békefenntartó művelet nemzetközi keretek között zajlik: az EUFOR Althea egy 2004-ben az ENSZ mandátuma alatt indult európai uniós művelet, amely egy korábbi NATO-missziót váltott fel. A békefenntartó erők közlése szerint átfogó vizsgálat indult a baleset pontos körülményeinek tisztázására, és amint a tényeket megállapítják, további tájékoztatást adnak a nyilvánosságnak. A misszióban Magyarország is aktívan részt vesz, és a magyar kormány szeptemberben bejelentette, hogy 150-ről 300 főre emeli a magyar katonai részvétel létszámkeretét a térségben, így a boszniai biztonsági események közvetlen figyelmet kapnak a hazai védelempolitikában is.",
-      "content_format": "markdown",
-      "body": [
-        "Három ember életét vesztette, tizenketten pedig megsérültek abban a balesetben, amelyben az Európai Unió bosznia-hercegovinai békefenntartó erejének egyik helikoptere zuhant le csütörtök délután az ország északkeleti részén, Brcko közelében. A katonai légi jármű a helyi sajtó beszámolói szerint teljesen megsemmisült a becsapódás következtében; a szemtanúk által készített, az Il Messaggero portálon is közzétett felvételeken az látszott, amint a gép pörögve süllyed a levegőben. A három halálos áldozatról szóló első értesüléseket később Sinisa Milic, a brckói körzet polgármestere is megerősítette az Avaz című napilapnak.",
-        "Az olasz védelmi minisztérium tájékoztatása szerint az olasz hadsereg ICH-47F Chinook típusú nehéz teherhelikopteréről van szó, amely a fedélzetén tartózkodó tizenöt személlyel rutinműveletet hajtott végre a térségben. Ezt a helikoptertípust személyzet, felszerelés és különböző készletek szállítására használják, tandemrotoros konfigurációja révén pedig alkalmas jelentős terhek mozgatására és a katonai műveletek széles körű támogatására. Az EUFOR szarajevói parancsnoksága közleményben erősítette meg a baleset tényét, hangsúlyozva, hogy a szerencsétlenségben civilek nem sérültek meg, valamint a polgári infrastruktúrában, az ingatlanokban és a járművekben sem keletkezett semmilyen kár.",
-        "A tizenkét sérültet azonnal a brckói JZU Brčko kórházba szállították, ahol az intézmény valamennyi orvosát és egészségügyi dolgozóját készenlétbe helyezték az ellátásukra. A kezelés alatt álló sérültek közül egy ember állapota kritikus, életveszélyes, ezért a súlyosabb eseteket további ellátás céljából átvihetik más egészségügyi intézményekbe is. Zukan Helez bosznia-hercegovinai védelmi miniszter a Szabad Európa Rádiónak megerősítette, hogy a gép nem a bosznia-hercegovinai hadsereghez tartozott, így az ország fegyveres erőinek tagjai nem voltak érintettek a szerencsétlenségben. Az Avaz lap meg nem erősített értesülései szerint a szerencsétlenül járt egység az EUFOR olasz kontingenséhez tartozott.",
-        "A boszniai békefenntartó művelet nemzetközi keretek között zajlik: az EUFOR Althea egy 2004-ben az ENSZ mandátuma alatt indult európai uniós művelet, amely egy korábbi NATO-missziót váltott fel. A békefenntartó erők közlése szerint átfogó vizsgálat indult a baleset pontos körülményeinek tisztázására, és amint a tényeket megállapítják, további tájékoztatást adnak a nyilvánosságnak. A misszióban Magyarország is aktívan részt vesz, és a magyar kormány szeptemberben bejelentette, hogy 150-ről 300 főre emeli a magyar katonai részvétel létszámkeretét a térségben, így a boszniai biztonsági események közvetlen figyelmet kapnak a hazai védelempolitikában is."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 377,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-53b9775b90.jpg",
-        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/num-53b9775b90.jpg",
-        "kind": "photo",
-        "alt": "3 fő – halálos áldozat",
-        "credit": "Kollektíva grafika",
-        "license": "saját grafika",
-        "source_url": "https://xn--kollektva-m5a.hu/info/#impresszum",
-        "generated": true,
-        "card": "num"
-      },
-      "inline_images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_%28210120-A-II094-096M%29.jpg/1280px-An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_%28210120-A-II094-096M%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "width": 1200,
-          "height": 798,
-          "kind": "photo",
-          "pos": "center",
-          "alt": "U.S. Army paratroopers assigned to Attack Company, 1st Battalion, 503rd Infantry Regiment, 173rd Airborne Brigade, conduct sling load operations with a CH-47 Chinook helicopter, from 6-101 GSAB, 101 C",
-          "credit": "Elena Baladelli (according to Exif data) / Wikimedia Commons",
-          "license": "Public domain",
-          "source_url": "https://commons.wikimedia.org/wiki/File:An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_(210120-A-II094-096M).jpg",
-          "vision_score": 10.0,
-          "after": 1,
-          "caption": "Egy Chinook típusú nehéz teherhelikopter illusztrációja"
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://444.hu/2026/10/29/lezuhant-az-eufor-egyik-helikoptere-boszniaban-harman-meghaltak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "title": "Lezuhant az EUFOR egyik helikoptere Boszniában, hárman meghaltak",
-          "publisher": "444.hu",
-          "license": null,
-          "accessed_at": "2026-10-29T19:44:09+01:00"
-        },
-        {
-          "url": "https://hvg.hu/vilag/20261029_lezuhan-bekefenntarto-helikopter-bosznia-hercegovina-harom-halott",
-          "title": "Lezuhant egy olasz békefenntartó helikopter Boszniában – videó",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-10-29T19:44:09+01:00"
-        },
-        {
-          "url": "https://24.hu/kulfold/2026/10/29/bosznia-katonai-helikopter-baleset-harom-halott/",
-          "title": "Lezuhant az EU katonai helikoptere, hárman meghaltak Boszniában",
-          "publisher": "24.hu",
-          "license": null,
-          "accessed_at": "2026-10-29T19:44:09+01:00"
-        },
-        {
-          "url": "https://infostart.hu/kulfold/2026/10/29/lezuhant-az-eufor-egyik-helikoptere-bosznia-hercegovinaban-harman-meghaltak",
-          "title": "Lezuhant az EUFOR egyik helikoptere Bosznia-Hercegovinában, hárman meghaltak",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-10-29T19:44:09+01:00"
-        },
-        {
-          "url": "https://infostart.hu/kulfold/2026/10/29/tovabb-emelkedett-a-spanyolorszagi-vasuti-szerencsetlenseg-halalos-aldozatainak-szama",
-          "title": "Tovább emelkedett a spanyolországi vasúti szerencsétlenség halálos áldozatainak száma",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-10-29T19:44:09+01:00"
-        }
-      ],
-      "quote": null,
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-10-29T19:47:09+01:00"
-      },
-      "hot_score": 12.35,
-      "clickbait_from": 2,
-      "category_meta": {
-        "source_links": [
-          "https://444.hu/2026/10/29/lezuhant-az-eufor-egyik-helikoptere-boszniaban-harman-meghaltak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "https://hvg.hu/vilag/20261029_lezuhan-bekefenntarto-helikopter-bosznia-hercegovina-harom-halott",
-          "https://24.hu/kulfold/2026/10/29/bosznia-katonai-helikopter-baleset-harom-halott/",
-          "https://infostart.hu/kulfold/2026/10/29/lezuhant-az-eufor-egyik-helikoptere-bosznia-hercegovinaban-harman-meghaltak"
-        ]
-      },
-      "date": "2026-10-29",
-      "date_label": "október 29.",
-      "url": "/vilag/2026-10-29-lezuhant-az-eu-bekefenntartoinak-helikoptere-boszniaban-harman-meghal/",
-      "seo": {
-        "meta_title": "Lezuhant az EU békefenntartóinak helikoptere Boszniában, hár",
-        "meta_description": "Csütörtök délután lezuhant az Európai Unió bosznia-hercegovinai békefenntartó erejének egyik helikoptere az ország északkeleti részén, Brcko közelében. A tragéd",
-        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-10-29-lezuhant-az-eu-bekefenntartoinak-helikoptere-boszniaban-harman-meghal/",
-        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/num-53b9775b90.jpg",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "9c78ac85-4e6f-505a-9ac3-56ceb1913727",
-        "9ededc3d-433a-5bfc-8c5d-31b3e7f36497"
-      ],
-      "see_also": [
-        {
-          "title": "Amatőrök viadala: politikusok nélkül keresik a legnagyobb füllentőt Boszniában",
-          "url": "/vilag/2026-10-23-amatorok-viadala-politikusok-nelkul-keresik-a-legnagyobb-fullentot-bo/",
-          "date": "2026-10-23"
-        },
-        {
-          "title": "Nyolcvan katonát küld az EU Libanonba, miközben Montenegró is közelebb került Brüsszelhez",
-          "url": "/vilag/2026-10-14-nyolcvan-katonat-kuld-az-eu-libanonba-mikozben-montenegro-is-kozelebb/",
-          "date": "2026-10-14"
-        }
-      ],
-      "thread_id": null,
-      "dedupe_hash": "13db40c61d5072aa34f579eb78452bf7ad48eb026ad9f28ec1ae0e75dcf05db2",
-      "pipeline_run_id": "40933329310",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-29T19:47:09+01:00",
-      "updated_at": "2026-10-29T19:47:09+01:00",
-      "published_at": "2026-10-29T19:47:09+01:00",
       "expires_at": null
     }
   ]

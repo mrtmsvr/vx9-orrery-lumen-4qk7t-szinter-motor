@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "8edb44f3-90d7-53b0-a7d4-2b49786d2047",
+      "slug": "2026-12-15-fegyveres-fenyegetes-miatt-szalltak-ki-a-kommandosok-aszodra",
+      "url": "/kozelet/2026-12-15-fegyveres-fenyegetes-miatt-szalltak-ki-a-kommandosok-aszodra/",
+      "title": "Fegyveres fenyegetés miatt szálltak ki a kommandósok Aszódra",
+      "lead": "Több mint tíz rendőrségi jármű és a Terrorelhárítási Központ egységei vonultak ki kedd délelőtt Aszódra, miután több oktatási intézmény is fenyegetést kapott. A helyszínen a polgárőrség és a mentőszolgálat is jelen van a diákok biztonsága érdekében.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-15",
+      "date_label": "december 15.",
+      "created_at": "2026-12-15T10:55:12+01:00",
+      "published_at": "2026-12-15T10:55:12+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Aszód",
+        "TEK",
+        "rendőrség",
+        "fenyegetés",
+        "oktatás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg/1280px-Insigne_du_Terrorelh%C3%A1r%C3%ADt%C3%A1si_K%C3%B6zpontot_%28TEK%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1200,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Créer sur Inkscape par Futurhit12"
+      }
+    },
+    {
       "id": "20ae2e4c-7c0a-5819-bae7-f562e259cec7",
       "slug": "2026-12-15-langok-csaptak-fel-egy-ujpesti-tarsashaz-elso-emeleten-kedd-delelott",
       "url": "/kozelet/2026-12-15-langok-csaptak-fel-egy-ujpesti-tarsashaz-elso-emeleten-kedd-delelott/",
@@ -4433,37 +4463,7 @@
         "pos": "center",
         "alt": "Overview of Watapur district, Kunar province, Afghanistan, Jan. 11, 2012. (Photo ID: 512066)"
       }
-    },
-    {
-      "id": "f9b630b6-6b0c-5181-9afe-0d11e13b38ab",
-      "slug": "2026-11-28-meghalt-daniel-peter-ugyved-a-horthy-szobor-megfestekezoje",
-      "url": "/kozelet/2026-11-28-meghalt-daniel-peter-ugyved-a-horthy-szobor-megfestekezoje/",
-      "title": "Meghalt Dániel Péter ügyvéd, a Horthy-szobor lefestékezője",
-      "lead": "Ötvenhét éves korában elhunyt Dániel Péter ügyvéd és politikai aktivista, aki a 2010-es évek elején figyelemfelkeltő akcióival és a korai Demokratikus Koalíció támogatásával vált ismertté. A halálhírről a zsidó kultúrával és Izraellel foglalkozó Kidma Egyesület számolt be a közösségi oldalon.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-28",
-      "date_label": "november 28.",
-      "created_at": "2026-11-28T09:54:31+01:00",
-      "published_at": "2026-11-28T09:54:31+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Dániel Péter",
-        "gyász",
-        "ügyvéd",
-        "aktivista",
-        "Izrael"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Diana_Ellis_-_19_Oct_2011.jpg/1280px-Diana_Ellis_-_19_Oct_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 770,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "19 October 2011: Ieng Thirit's international Co-Lawyer Ms. Diana Ellis during the Trial Chamber's hearing on initial specification of civil parties' reparations claims and Ieng Thirith's fitness to st"
-      }
     }
   ],
-  "updated_at": "2026-12-15T10:24:00+01:00"
+  "updated_at": "2026-12-15T10:55:14+01:00"
 }
