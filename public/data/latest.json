@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "c8b4cdfe-638e-5cef-8505-4312a269b502",
+      "slug": "2026-12-15-mennyi-feherje-kell-valojaban-a-testunknek",
+      "url": "/eletmod/2026-12-15-mennyi-feherje-kell-valojaban-a-testunknek/",
+      "title": "Mennyi fehérje kell valójában a testünknek?",
+      "lead": "A fehérje nemcsak az izmos testépítők kiváltsága, hanem a sejtek és a fizikai működés alapköve is, mégis bizonytalanok vagyunk a megfelelő mennyiségben. Az újabb kutatások áttekintése most tisztázza, mennyi fehérjére van szüksége valójában a szervezetünknek az életkorunk és a céljaink szerint.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-15",
+      "date_label": "december 15.",
+      "created_at": "2026-12-15T12:25:21+01:00",
+      "published_at": "2026-12-15T12:25:21+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "fehérje",
+        "táplálkozás",
+        "izomzat",
+        "kutatás",
+        "egészség"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Protein-rich_Foods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 899,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "A range of protein-rich foods"
+      }
+    },
+    {
       "id": "8edb44f3-90d7-53b0-a7d4-2b49786d2047",
       "slug": "2026-12-15-fegyveres-fenyegetes-miatt-szalltak-ki-a-kommandosok-aszodra",
       "url": "/kozelet/2026-12-15-fegyveres-fenyegetes-miatt-szalltak-ki-a-kommandosok-aszodra/",
@@ -4433,37 +4464,7 @@
         "pos": "center",
         "alt": "Part of the city centre of Miskolc, viewed from South. On the left side: Heroes' Square, bordered by Ferenc Földes High School (the red brick building), the main post office and the synagogue. In the"
       }
-    },
-    {
-      "id": "b177e0b6-9423-5f0d-acd9-c57bd6861528",
-      "slug": "2026-11-28-tiz-diak-halt-meg-egy-iskolakozeli-raktarrobbanasban-kunarban",
-      "url": "/vilag/2026-11-28-tiz-diak-halt-meg-egy-iskolakozeli-raktarrobbanasban-kunarban/",
-      "title": "Tíz diák halt meg egy iskolaközeli raktárrobbanásban Kunárban",
-      "lead": "Legalább tíz diák életét vesztette és több mint százan megsérültek egy bányavállalat robbanószerraktárának robbanásában Afganisztán keleti részén. A tragédia a Pakisztánnal határos Kunár tartomány egyik középiskolája mellett történt szombaton.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-28",
-      "date_label": "november 28.",
-      "created_at": "2026-11-28T16:20:49+01:00",
-      "published_at": "2026-11-28T16:20:49+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.7,
-      "tags": [
-        "Afganisztán",
-        "robbanás",
-        "iskola",
-        "Kunár",
-        "bányászat"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Watapur_district-2012.jpg/1280px-Watapur_district-2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Overview of Watapur district, Kunar province, Afghanistan, Jan. 11, 2012. (Photo ID: 512066)"
-      }
     }
   ],
-  "updated_at": "2026-12-15T10:55:14+01:00"
+  "updated_at": "2026-12-15T12:25:22+01:00"
 }
