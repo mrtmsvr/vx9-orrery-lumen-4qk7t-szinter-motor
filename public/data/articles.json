@@ -36,17 +36,16 @@
       "word_count": 326,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/6cadf4c526def011.jpg",
-        "width": 7008,
-        "height": 4672,
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/f6d14635fa18a922.jpg",
+        "width": 5415,
+        "height": 3615,
         "kind": "photo",
-        "alt": "woman, dark, light, shadow, art",
-        "credit": "x-readingman / Pixabay",
+        "alt": "people, women, sad, sisters, cry, support, grief, friends, friendship, house, home, women, sad, cry, cry, cry, cry, cry, support, grief, grief, grief",
+        "credit": "StockSnap / Pixabay",
         "license": "Pixabay License",
-        "source_url": "https://pixabay.com/photos/woman-dark-light-shadow-art-9443301/",
-        "vision_score": 7.0,
-        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/6cadf4c526def011.jpg",
-        "orig_url": "https://pixabay.com/get/g65d4ce356d156f4c52a9773c64c5d6e852cef2cb86561242f1ced3ec5187ece5fdabcf1efdd7ac6be85965a081f82e0e363c909d8fd7096d0c945024954fb9e2_1280.jpg"
+        "source_url": "https://pixabay.com/photos/people-women-sad-sisters-cry-2592030/",
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/f6d14635fa18a922.jpg",
+        "orig_url": "https://pixabay.com/get/g27543f4104de7711616991f5694684c5cd768d38068ccf2c962011bdb11c571e4585e93fa6bde3d36fbd90023b5a6485ddcaa95ad8e79dfc5a571bf351a5d9a3_1280.jpg"
       },
       "inline_images": [],
       "sources": [
@@ -119,7 +118,7 @@
       "pipeline_run_id": "49754747581",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
       "created_at": "2026-12-16T10:32:31+01:00",
-      "updated_at": "2026-12-16T10:32:31+01:00",
+      "updated_at": "2026-12-16T09:41:55+00:00",
       "published_at": "2026-12-16T10:32:31+01:00",
       "expires_at": null,
       "requested": true
