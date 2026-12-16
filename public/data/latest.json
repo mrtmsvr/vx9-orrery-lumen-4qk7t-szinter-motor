@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "c43d0046-5cce-5d6e-bb02-231d2a593c22",
+      "slug": "2026-12-16-akkumulatorlaz-kornyezetrombolas-es-geopolitikai-csatak-ara",
+      "url": "/tech/2026-12-16-akkumulatorlaz-kornyezetrombolas-es-geopolitikai-csatak-ara/",
+      "title": "Akkumulátorláz: környezetrombolás és geopolitikai csaták ára",
+      "lead": "Az akkumulátorok évszázados fejlődését és geopolitikai jelentőségét mutatja be a Partizán videója. A zöld átállás elengedhetetlen kellékei azonban komoly környezetvédelmi és ellátási kihívásokat rejtenek.",
+      "category": "tech",
+      "status": "published",
+      "date": "2026-12-16",
+      "date_label": "december 16.",
+      "created_at": "2026-12-16T20:07:30+01:00",
+      "published_at": "2026-12-16T20:07:30+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "akkumulátor",
+        "Partizán",
+        "zöld átállás",
+        "geopolitika",
+        "technológia"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-3192fb80a9.jpg",
+        "kind": "photo",
+        "alt": "A telefonodtól az elektromos autóig: az akkumulátorok rejtett világa",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "f5469821-cd64-5b7f-877f-9c5513b27098",
       "slug": "2026-12-16-rogan-antalnak-kell-tisztaznia-a-schadl-volner-botranyban-jatszott-sz",
       "url": "/kozelet/2026-12-16-rogan-antalnak-kell-tisztaznia-a-schadl-volner-botranyban-jatszott-sz/",
@@ -4432,37 +4462,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "7c0ceff9-c0fa-525b-9aa1-f98e30b86017",
-      "slug": "2026-11-30-megbukott-a-szocialista-kormanyfo-a-konzervativok-nyertek-a-spanyol-v",
-      "url": "/vilag/2026-11-30-megbukott-a-szocialista-kormanyfo-a-konzervativok-nyertek-a-spanyol-v/",
-      "title": "Megbukott a szocialista kormányfő, a konzervatívok nyerték a spanyol választást",
-      "lead": "A konzervatív Néppárt győzedelmeskedett a vasárnapi előrehozott parlamenti választásokon Spanyolországban, míg a leköszönő szocialista miniszterelnök elismerte vereségét. Az újonnan alakuló törvényhozásban a jobboldali pártok többségbe kerültek.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-30",
-      "date_label": "november 30.",
-      "created_at": "2026-11-30T08:31:48+01:00",
-      "published_at": "2026-11-30T08:31:48+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.2,
-      "tags": [
-        "Spanyolország",
-        "választások",
-        "Néppárt",
-        "Pedro Sánchez",
-        "Vox"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_%2853658605930%29_%28cropped%29.jpg/1280px-Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_%2853658605930%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1590,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Spain Prime Minister Pedro Sánchez in Slovenia, April 2024"
-      }
     }
   ],
-  "updated_at": "2026-12-16T17:48:09+01:00"
+  "updated_at": "2026-12-16T20:07:33+01:00"
 }
