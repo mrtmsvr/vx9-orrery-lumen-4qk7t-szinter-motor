@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "9aaf6edb-4876-54d1-919b-67ce0b0c1865",
+      "slug": "2026-12-16-melyik-hus-vedi-jobban-a-hangulatunkat",
+      "url": "/eletmod/2026-12-16-melyik-hus-vedi-jobban-a-hangulatunkat/",
+      "title": "Melyik hús védi jobban a hangulatunkat?",
+      "lead": "Az elfogyasztott hús típusa meglepően szoros kapcsolatot mutathat a mentális egészséggel, különösen a hangulatzavarok megjelenésével. Egy friss összefoglaló vizsgálat szerint a halak rendszeres étrendbe illesztése – a Nutrients folyóiratban megjelent metaanalízis alapján – összefüggésbe hozható a depresszió kialakulásának mérséklődésével. A cikk tájékoztató jellegű, nem minősül orvosi tanácsnak.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-16",
+      "date_label": "december 16.",
+      "created_at": "2026-12-16T15:14:32+01:00",
+      "published_at": "2026-12-16T15:14:32+01:00",
+      "reading_time_min": 6,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "táplálkozás",
+        "mentális egészség",
+        "depresszió",
+        "halfogyasztás",
+        "omega-3"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/90d700d7fa4483d7.jpg",
+        "width": 5251,
+        "height": 3250,
+        "kind": "photo",
+        "alt": "grill, restaurant, food, grilled, dinner, barbeque, chef, fresh, meat, fish, cook, kitchen, blue food, blue kitchen, blue cooking, nature, blue fish, blue restaurant, blue meat, blue dinner, blue chef"
+      }
+    },
+    {
       "id": "32d558a5-4901-50fd-90c7-cb9c755718d9",
       "slug": "2026-12-16-karacsonyi-gyorsvonat-a-hazban-ket-nap-alatt-daralja-le-a-torvenyjava",
       "url": "/kozelet/2026-12-16-karacsonyi-gyorsvonat-a-hazban-ket-nap-alatt-daralja-le-a-torvenyjava/",
@@ -4433,37 +4463,7 @@
         "pos": "top",
         "alt": "Pócs János Országgyűlési képviselő Jászság"
       }
-    },
-    {
-      "id": "34019a51-02df-5b03-8640-3892d9588bf9",
-      "slug": "2026-11-29-ketoras-veszekedes-utan-sem-kell-netanjahunak-a-kormanyfoi-forgoszinp",
-      "url": "/vilag/2026-11-29-ketoras-veszekedes-utan-sem-kell-netanjahunak-a-kormanyfoi-forgoszinp/",
-      "title": "Kétórás veszekedés után sem kell Netanjahunak a kormányfői forgószínpad",
-      "lead": "Eredmény nélkül zárult Gadi Ejzenkot és Benjámin Netanjahu kétórás vasárnapi megbeszélése Tel-Avivban az egységkormányról. A patthelyzetet hozó október végi választás után az izraeli politikai elit továbbra sem tud dűlőre jutni a hatalom megosztásáról.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-11-29",
-      "date_label": "november 29.",
-      "created_at": "2026-11-29T21:49:06+01:00",
-      "published_at": "2026-11-29T21:49:06+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "Izrael",
-        "Gadi Ejzenkot",
-        "Benjámin Netanjahu",
-        "kormányalakítás",
-        "Közel-Kelet"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1280px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1747,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Official portrait of Israel's 9th Prime Minister, Benjamin Netanyahu"
-      }
     }
   ],
-  "updated_at": "2026-12-16T14:35:55+01:00"
+  "updated_at": "2026-12-16T15:14:33+01:00"
 }
