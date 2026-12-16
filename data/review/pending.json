@@ -4693,7 +4693,7 @@
     {
       "id": "ab53f89f-5b3f-53a7-88f4-35e116f84d21",
       "slug": "2026-12-16-harom-nap-alatt-tanulta-meg-a-szerepet-most-tavozik-a-loupe-sztarja",
-      "status": "pending",
+      "status": "published",
       "category": "kultura",
       "subcategory": null,
       "tags": [
@@ -4724,7 +4724,7 @@
       "word_count": 326,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://pixabay.com/get/g65d4ce356d156f4c52a9773c64c5d6e852cef2cb86561242f1ced3ec5187ece5fdabcf1efdd7ac6be85965a081f82e0e363c909d8fd7096d0c945024954fb9e2_1280.jpg",
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/6cadf4c526def011.jpg",
         "width": 7008,
         "height": 4672,
         "kind": "photo",
@@ -4732,7 +4732,9 @@
         "credit": "x-readingman / Pixabay",
         "license": "Pixabay License",
         "source_url": "https://pixabay.com/photos/woman-dark-light-shadow-art-9443301/",
-        "vision_score": 7.0
+        "vision_score": 7.0,
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/6cadf4c526def011.jpg",
+        "orig_url": "https://pixabay.com/get/g65d4ce356d156f4c52a9773c64c5d6e852cef2cb86561242f1ced3ec5187ece5fdabcf1efdd7ac6be85965a081f82e0e363c909d8fd7096d0c945024954fb9e2_1280.jpg"
       },
       "inline_images": [],
       "sources": [
@@ -4892,7 +4894,7 @@
         "meta_title": "Három nap alatt tanulta meg a szerepet, most távozik a Loupe",
         "meta_description": "Trill Beatrix színésznő december 14-én utoljára lépett színpadra a Loupe Színházi Társulás Bármi lehetséges, ha elég erősen gondolsz rá című előadásában. Cordel",
         "canonical_url": "https://xn--kollektva-m5a.hu/kultura/2026-12-16-harom-nap-alatt-tanulta-meg-a-szerepet-most-tavozik-a-loupe-sztarja/",
-        "og_image": "https://pixabay.com/get/g65d4ce356d156f4c52a9773c64c5d6e852cef2cb86561242f1ced3ec5187ece5fdabcf1efdd7ac6be85965a081f82e0e363c909d8fd7096d0c945024954fb9e2_1280.jpg",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/px/6cadf4c526def011.jpg",
         "noindex": false,
         "schema_type": "NewsArticle"
       },
@@ -4909,9 +4911,9 @@
       "dedupe_hash": "04859528ed73c1ae11efbdc7dc355c463089abe42bafb18c26a503740410bbc2",
       "pipeline_run_id": "49754747581",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-16T10:27:49+01:00",
-      "updated_at": "2026-12-16T10:27:49+01:00",
-      "published_at": "2026-12-16T10:27:49+01:00",
+      "created_at": "2026-12-16T10:32:31+01:00",
+      "updated_at": "2026-12-16T10:32:31+01:00",
+      "published_at": "2026-12-16T10:32:31+01:00",
       "expires_at": null,
       "requested": true,
       "legal": {
@@ -4925,9 +4927,11 @@
         "head": "🆕 ÚJ · <b>Kultúra &amp; Ajánló</b> · forróság 5 · 3 forrás\n\n1) Három nap alatt tanulta meg a szerepet, most távozik a Loupe sztárja\n2) Trill Beatrix és a Loupe fájdalmas színházi búcsúja\n🔥 3) Mindössze három napja volt a váltásra: elhagyta társulatát a színésznő\n🔥 4) Drámai búcsú a színpadon: így köszönt el Trill Beatrix a népszerű előadástól\n🔥 5) Ekkor tér vissza az eredeti szereposztás a Loupe nagy sikerű darabjában\n\n<b>Források:</b> blikk.hu, news.google.com, news.google.com\n\n⚖️ Jogi ellenőrzés: 🟢 nincs jelzés",
         "lead": "Trill Beatrix színésznő december 14-én utoljára lépett színpadra a Loupe Színházi Társulás Bármi lehetséges, ha elég erősen gondolsz rá című előadásában. Cordelia O'Neill darabja a perinatális gyász érzékeny témáját dolgozza fel, amelyhez a színésznő 2025-től csatlakozott állandó tagként.",
         "ctl_photo": false,
-        "control_id": 11157,
-        "msg_ids": []
-      }
+        "control_id": 11158,
+        "msg_ids": [],
+        "note": "⚡ Kultúra & Ajánló: jóváhagyás nélkül kiraktam."
+      },
+      "live": true
     }
   ]
 }
