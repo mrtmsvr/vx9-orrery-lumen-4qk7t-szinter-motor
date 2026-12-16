@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "d860ab0a-30b8-59fd-ac97-c97d3897abd1",
+      "slug": "2026-12-16-ot-ora-a-parlamenti-bizottsagban-megszokta-az-inyencstilust-schadl-gy",
+      "url": "/kozelet/2026-12-16-ot-ora-a-parlamenti-bizottsagban-megszokta-az-inyencstilust-schadl-gy/",
+      "title": "Öt óra a parlamenti bizottságban: megszokta az ínyencstílust Schadl György",
+      "lead": "Öt órán keresztül hallgatta meg a végrehajtási visszatérítéseket feltáró parlamenti bizottság Schadl Györgyöt, a végrehajtói kamara volt elnökét. A volt tisztségviselő a folyosón utalást tett arra, hogy értékes információi vannak a hatóságok számára.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-16",
+      "date_label": "december 16.",
+      "created_at": "2026-12-16T20:35:01+01:00",
+      "published_at": "2026-12-16T20:35:01+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Schadl György",
+        "parlamenti vizsgálóbizottság",
+        "bírósági végrehajtó",
+        "Rogán Antal"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-5c88b28081.jpg",
+        "kind": "photo",
+        "alt": "Schadl György: Amint eljön az ideje, amit én tudok megosztom a hatóságokkal",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "c43d0046-5cce-5d6e-bb02-231d2a593c22",
       "slug": "2026-12-16-akkumulatorlaz-kornyezetrombolas-es-geopolitikai-csatak-ara",
       "url": "/tech/2026-12-16-akkumulatorlaz-kornyezetrombolas-es-geopolitikai-csatak-ara/",
@@ -4432,37 +4461,7 @@
         "alt": "200 millió Ft – kijelölt pénzbüntetés",
         "card": "num"
       }
-    },
-    {
-      "id": "a30553c5-4f8e-53e0-ab50-336af01a9f3b",
-      "slug": "2026-11-30-partfogo-felugyelettel-es-karteritessel-zarult-a-444-hu-regi-kozmedia",
-      "url": "/kozelet/2026-11-30-partfogo-felugyelettel-es-karteritessel-zarult-a-444-hu-regi-kozmedia/",
-      "title": "Pártfogó felügyelettel és kártérítéssel zárult a 444.hu régi közmédiás videójának ügye",
-      "lead": "Három év szabadságvesztéssel fenyegető, végül pártfogó felügyelettel és milliós kártérítéssel záruló büntetőeljárás indult a 444.hu szerkesztősége ellen egy korábbi, a közmédiáról szóló riport miatt. Az eset rávilágít arra, milyen jogi ütközések alakulhatnak ki a sajtószabadság és az archív felvételek felhasználása körül.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-11-30",
-      "date_label": "november 30.",
-      "created_at": "2026-11-30T08:34:12+01:00",
-      "published_at": "2026-11-30T08:34:12+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "444.hu",
-        "MTVA",
-        "szerzői jog",
-        "bűnügyi nyomozás",
-        "pártfogó felügyelet"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-fbb1fdbf41.jpg",
-        "kind": "photo",
-        "alt": "Bűnügyi nyomozás és pártfogó felügyelet lett a 444 közmédiáról szóló videójából",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-16T20:07:33+01:00"
+  "updated_at": "2026-12-16T20:35:03+01:00"
 }
