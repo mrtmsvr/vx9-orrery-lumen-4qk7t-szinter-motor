@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "cb61c2c5-13d9-54a7-9804-8e9dbcb99d61",
+      "slug": "2026-12-18-fidesz-evzaro-tulcsordult-a-centralizacio-duhosek-voltak-a-polgarok",
+      "url": "/kozelet/2026-12-18-fidesz-evzaro-tulcsordult-a-centralizacio-duhosek-voltak-a-polgarok/",
+      "title": "Fidesz-évzáró: Túlcsordult a centralizáció, dühösek voltak a polgárok",
+      "lead": "A Fidesz-frakció évzáró rendezvényén tizenötszázan hallgatták meg a kormánypárti értékeléseket, és a politikusok önkritikát is gyakoroltak a túlzott centralizáció miatt. V. Németh Zsolt országgyűlési képviselő elismerte, hogy nehéz évet zártak súlyos vereségekkel.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T00:45:20+01:00",
+      "published_at": "2026-12-18T00:45:20+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Fidesz",
+        "V. Németh Zsolt",
+        "Bóka János",
+        "belpolitika"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/President_Donald_Trump_hosts_a_bilateral_lunch_meeting_with_Hungarian_Prime_Minister_Viktor_Orban.2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1601,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "President Donald Trump hosts a bilateral lunch meeting with Hungarian Prime Minister Viktor Orban"
+      }
+    },
+    {
       "id": "46522d4b-bc73-5a73-8d55-cb0d498e53c4",
       "slug": "2026-12-18-farkas-attila-marton-szerint-ez-var-rank-a-halal-utan",
       "url": "/kultura/2026-12-18-farkas-attila-marton-szerint-ez-var-rank-a-halal-utan/",
@@ -4433,37 +4462,7 @@
         "pos": "top",
         "alt": "Former Finance Palace, now Building of County Archives and Labour Court, 2 Fazekas Street, Miskolc, Hungary"
       }
-    },
-    {
-      "id": "5f174cfd-2f0b-54a5-8381-7ce79e3474a5",
-      "slug": "2026-12-01-fenyegeto-uzenet-miatt-uritettek-ki-a-trieri-kozepkori-piacot",
-      "url": "/vilag/2026-12-01-fenyegeto-uzenet-miatt-uritettek-ki-a-trieri-kozepkori-piacot/",
-      "title": "Fenyegető üzenet miatt ürítették ki a trieri középkori piacot",
-      "lead": "Biztonsági kockázatokra hivatkozva ideiglenesen bezárta a trieri karácsonyi vásárt a német rendőrség hétfőn. A hatóságok egy közösségi médiás bejegyzés alapján azonosítottak egy fenyegetést jelentő, a gyanú szerint 22 éves jordániai diákot.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-01",
-      "date_label": "december 1.",
-      "created_at": "2026-12-01T06:03:46+01:00",
-      "published_at": "2026-12-01T06:03:46+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.34,
-      "tags": [
-        "Németország",
-        "Trier",
-        "karácsonyi vásár",
-        "rendőrség",
-        "biztonsági intézkedés"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Weihnachtsmarkt_Trier_BW_1.JPG/1280px-Weihnachtsmarkt_Trier_BW_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 853,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Christmas market in Trier, Germany"
-      }
     }
   ],
-  "updated_at": "2026-12-18T00:44:25+01:00"
+  "updated_at": "2026-12-18T00:45:22+01:00"
 }
