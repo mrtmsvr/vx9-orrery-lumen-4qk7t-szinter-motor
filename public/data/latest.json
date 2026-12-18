@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "5557788f-9c1c-5303-a90f-9cc33ec6ef38",
+      "slug": "2026-12-18-rogan-szerint-semmit-sem-ernek-a-kozvelemeny-kutatasok",
+      "url": "/kozelet/2026-12-18-rogan-szerint-semmit-sem-ernek-a-kozvelemeny-kutatasok/",
+      "title": "Rogán szerint semmit sem érnek a közvélemény-kutatások",
+      "lead": "Háromórás faggatás után zárult le a végrehajtási visszaéléseket vizsgáló parlamenti bizottság ülése, amelyen a gyanú szerint Rogán Antal válaszolt a képviselői kérdésekre. A Telex.hu beszámolója alapján a politikus kitért a friss kutatási adatokra és a titkosszolgálati megfigyelésekről szóló jelentésekre is.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T01:40:51+01:00",
+      "published_at": "2026-12-18T01:40:51+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Rogán Antal",
+        "Parlamenti bizottság",
+        "Schadl–Völner-ügy",
+        "Titkosszolgálat",
+        "Közvélemény-kutatás"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-e074df1527.jpg",
+        "kind": "photo",
+        "alt": "Rogán Antal: Teljesen lényegtelenek a közvélemény-kutatások",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "7e10222c-531d-5553-944e-8090bac5c23a",
       "slug": "2026-12-18-rogan-antal-harom-orat-kapott-a-bizottsagban-a-schadl-volner-ugy-tisz",
       "url": "/kozelet/2026-12-18-rogan-antal-harom-orat-kapott-a-bizottsagban-a-schadl-volner-ugy-tisz/",
@@ -4432,37 +4462,7 @@
         "pos": "top",
         "alt": "Eastern Railway Station, (Zemp)LÉN InterCity Hernád departure. - Kerepesi út, Józsefváros, Budapest."
       }
-    },
-    {
-      "id": "0a75fe84-2fc2-549a-a713-cc4e317f3318",
-      "slug": "2026-12-01-lichy-jozsef-szerint-tisztazatlan-reszletek-kisertek-a-mezokovesdi-tr",
-      "url": "/kozelet/2026-12-01-lichy-jozsef-szerint-tisztazatlan-reszletek-kisertek-a-mezokovesdi-tr/",
-      "title": "Lichy József szerint tisztázatlan részletek kísérték a mezőkövesdi tragédia utolsó perceit",
-      "lead": "Újabb részleteket és tisztázandó kérdéseket fogalmazott meg a mezőkövesdi vonatbalesetben elhunyt lány családjának jogi képviselője. A vizsgálat most azt hivatott kideríteni, hogy a vasúti szerelvény biztonsági rendszerei és a személyzet eljárása megfelelt-e az előírásoknak.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-01",
-      "date_label": "december 1.",
-      "created_at": "2026-12-01T14:37:10+01:00",
-      "published_at": "2026-12-01T14:37:10+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12,
-      "tags": [
-        "vonatbaleset",
-        "Mezőkövesd",
-        "MÁV",
-        "Lichy József",
-        "vasúti biztonság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vasuttorteneti_park_009.jpg/1280px-Vasuttorteneti_park_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Vasúttörténeti Park"
-      }
     }
   ],
-  "updated_at": "2026-12-18T01:27:18+01:00"
+  "updated_at": "2026-12-18T01:40:54+01:00"
 }
