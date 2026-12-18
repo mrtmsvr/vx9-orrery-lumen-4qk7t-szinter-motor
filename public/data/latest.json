@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "90d376e7-4575-5c9c-ba01-01359823c53c",
+      "slug": "2026-12-18-megszolalt-a-kegyelmi-ugyrol-balog-zoltan-sulyos-hiba-tortent",
+      "url": "/kozelet/2026-12-18-megszolalt-a-kegyelmi-ugyrol-balog-zoltan-sulyos-hiba-tortent/",
+      "title": "Megszólalt a kegyelmi ügyről Balog Zoltán: súlyos hiba történt",
+      "lead": "Péntek délelőtt hallgatja meg a kegyelmi botrány felelőseit feltáró parlamenti bizottság Balog Zoltán volt emberierőforrás-minisztert, aki korábban már elismerte, hogy súlyos hibát vétett az ügyben. A testület a 2023-as elnöki kegyelem hátterét és a háttérszereplők szerepét vizsgálja.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T07:19:04+01:00",
+      "published_at": "2026-12-18T07:19:04+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Balog Zoltán",
+        "kegyelmi botrány",
+        "vizsgálóbizottság",
+        "Parlament"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/BalogZoltanFotoThalerTamas_%28crop%29.JPG/1280px-BalogZoltanFotoThalerTamas_%28crop%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1257,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Balog Zoltán (Thaler Tamás fényképe)"
+      }
+    },
+    {
       "id": "236e4a7a-9d99-5b25-b4c8-c0c836512014",
       "slug": "2026-12-18-schadl-gyorgy-soha-senkit-nem-zsaroltam",
       "url": "/kozelet/2026-12-18-schadl-gyorgy-soha-senkit-nem-zsaroltam/",
@@ -4432,37 +4461,7 @@
         "pos": "top",
         "alt": "Rubik's Cube scrambled"
       }
-    },
-    {
-      "id": "2ea1546e-254b-554e-8ac9-ed05db1e7adc",
-      "slug": "2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc",
-      "url": "/vilag/2026-12-01-az-eu-kassza-feletti-harc-le-pen-szamlaja-es-brusszel-legujabb-kudarc/",
-      "title": "Az EU-kassza feletti harc: Le Pen számlája és Brüsszel legújabb kudarca",
-      "lead": "A hétéves uniós költségvetésről szóló múlt heti brüsszeli csúcstalálkozó teljes kudarcba fulladt, miután a tagállami vezetők sem a felzárkóztatási forrásokról, sem az agrártámogatásokról nem tudtak megállapodni. A helyzetet tovább súlyosbítja, hogy a szakértők attól tartanak: egy esetleges franciaországi kormányváltás és Le Pen hatalomra jutása megfelezheti a francia befizetéseket.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-01",
-      "date_label": "december 1.",
-      "created_at": "2026-12-01T14:39:15+01:00",
-      "published_at": "2026-12-01T14:39:15+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Európai Unió",
-        "uniós költségvetés",
-        "Magyari Péter",
-        "Brüsszel",
-        "kohéziós források"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-d05cffcece.jpg",
-        "kind": "photo",
-        "alt": "Attól tartanak, hogy ha jön Le Pen, megfelezné a francia befizetéseket, és minden felbolydul",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-18T03:44:44+01:00"
+  "updated_at": "2026-12-18T07:19:06+01:00"
 }
