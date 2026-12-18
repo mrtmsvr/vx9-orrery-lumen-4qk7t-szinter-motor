@@ -4289,7 +4289,7 @@
     {
       "id": "17458599-9cf2-5a42-bbaa-80e175035e90",
       "slug": "2026-12-18-mikor-erkeznek-meg-a-brusszeli-penzek-itt-a-valasz",
-      "status": "pending",
+      "status": "published",
       "category": "penzvilag",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -4331,7 +4331,7 @@
       "word_count": 534,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://pixabay.com/get/g3df61154d2cabad228973fc2b35e3efc866ccf865cc0341ec63206f6a350f40622374ec6d5daae1d895ad18ac9f36a33a322db469f603d2ac6d0d336c6871a7a_1280.jpg",
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/69db5cfe38db3fd5.jpg",
         "width": 3888,
         "height": 2592,
         "kind": "photo",
@@ -4339,7 +4339,9 @@
         "credit": "angelolucas / Pixabay",
         "license": "Pixabay License",
         "source_url": "https://pixabay.com/photos/money-cash-bills-currency-496229/",
-        "unverified": true
+        "unverified": true,
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/69db5cfe38db3fd5.jpg",
+        "orig_url": "https://pixabay.com/get/g3df61154d2cabad228973fc2b35e3efc866ccf865cc0341ec63206f6a350f40622374ec6d5daae1d895ad18ac9f36a33a322db469f603d2ac6d0d336c6871a7a_1280.jpg"
       },
       "inline_images": [],
       "sources": [
@@ -4459,7 +4461,7 @@
         "meta_title": "Mikor érkeznek meg a brüsszeli pénzek? Itt a válasz",
         "meta_description": "A brüsszeli pénzek december 23-án érkeznek meg Magyarországra, amikor az Európai Unió 10 milliárd eurót, azaz megközelítőleg 3700 milliárd forintot utal át az á",
         "canonical_url": "https://xn--kollektva-m5a.hu/penzvilag/2026-12-18-mikor-erkeznek-meg-a-brusszeli-penzek-itt-a-valasz/",
-        "og_image": "https://pixabay.com/get/g3df61154d2cabad228973fc2b35e3efc866ccf865cc0341ec63206f6a350f40622374ec6d5daae1d895ad18ac9f36a33a322db469f603d2ac6d0d336c6871a7a_1280.jpg",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/px/69db5cfe38db3fd5.jpg",
         "noindex": false,
         "schema_type": "Article"
       },
@@ -4474,9 +4476,9 @@
       "dedupe_hash": "e0a9760a962767698fc078e112b3f02602ad769d15baa4119428acd4093b634e",
       "pipeline_run_id": "50252104609",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-18T09:30:55+01:00",
-      "updated_at": "2026-12-18T09:30:55+01:00",
-      "published_at": null,
+      "created_at": "2026-12-18T12:35:40+01:00",
+      "updated_at": "2026-12-18T12:35:40+01:00",
+      "published_at": "2026-12-18T12:35:40+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-18T11:23:32+01:00",
@@ -4494,8 +4496,10 @@
         "lead": "A brüsszeli pénzek december 23-án érkeznek meg Magyarországra, amikor az Európai Unió 10 milliárd eurót, azaz megközelítőleg 3700 milliárd forintot utal át az államnak. A kifizetés a helyreállítási és ellenállóképességi eszköz keretében történik, miután az Európai Bizottság jóváhagyta a kifizetési kérelmet.",
         "ctl_photo": false,
         "control_id": 11201,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "62fe1552-3522-53dc-a3f5-25b948ec6ac7",
