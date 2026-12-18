@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "7e10222c-531d-5553-944e-8090bac5c23a",
+      "slug": "2026-12-18-rogan-antal-harom-orat-kapott-a-bizottsagban-a-schadl-volner-ugy-tisz",
+      "url": "/kozelet/2026-12-18-rogan-antal-harom-orat-kapott-a-bizottsagban-a-schadl-volner-ugy-tisz/",
+      "title": "Rogán Antal három órát kapott a bizottságban a Schadl–Völner-ügy tisztázására",
+      "lead": "Háromórás bizottsági faggatás után zárult le a végrehajtási visszaéléseket vizsgáló testület ülése. A végrehajtási visszaéléseket vizsgáló testület ülésén a Schadl–Völner-ügy részleteiről kérdezték.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T01:13:09+01:00",
+      "published_at": "2026-12-18T01:13:09+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Rogán Antal",
+        "Schadl-ügy",
+        "vizsgálóbizottság",
+        "parlament",
+        "közélet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-e0e5927fd9.jpg",
+        "kind": "photo",
+        "alt": "Rogán Antal a vizsgálóbizottság előtt – a teljes meghallgatás és elemzés",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "cb61c2c5-13d9-54a7-9804-8e9dbcb99d61",
       "slug": "2026-12-18-fidesz-evzaro-tulcsordult-a-centralizacio-duhosek-voltak-a-polgarok",
       "url": "/kozelet/2026-12-18-fidesz-evzaro-tulcsordult-a-centralizacio-duhosek-voltak-a-polgarok/",
@@ -4432,37 +4462,7 @@
         "pos": "center",
         "alt": "Vasúttörténeti Park"
       }
-    },
-    {
-      "id": "91d0be57-e3f1-5d6f-8c80-f4e0a9d23ccf",
-      "slug": "2026-12-01-feltetelesen-szabadulhat-a-vallalkozo-akinek-harom-munkasa-halt-meg-a",
-      "url": "/kozelet/2026-12-01-feltetelesen-szabadulhat-a-vallalkozo-akinek-harom-munkasa-halt-meg-a/",
-      "title": "Feltételesen szabadulhat a vállalkozó, akinek három munkása halt meg a pinceomlásban",
-      "lead": "Két év fogházbüntetésre enyhítette a Miskolci Törvényszék annak az építési vállalkozónak a büntetését, akinek három munkása vesztette életét egy 2022-es pinceomlásban. A bíróság döntése értelmében a férfi a büntetés felének letöltése után feltételesen szabadulhat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-01",
-      "date_label": "december 1.",
-      "created_at": "2026-12-01T11:55:38+01:00",
-      "published_at": "2026-12-01T11:55:38+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Miskolc",
-        "bíróság",
-        "pinceomlás",
-        "munkahelyi baleset",
-        "jogerős ítélet"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Miskolc_Fazekas2_02.jpg/1280px-Miskolc_Fazekas2_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1687,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Former Finance Palace, now Building of County Archives and Labour Court, 2 Fazekas Street, Miskolc, Hungary"
-      }
     }
   ],
-  "updated_at": "2026-12-18T00:45:22+01:00"
+  "updated_at": "2026-12-18T01:13:12+01:00"
 }
