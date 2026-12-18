@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "2b454de7-c79e-542a-81d7-b3edb09002b2",
+      "slug": "2026-12-19-meglepo-parhuzam-ennyi-belso-ellensuly-jutott-orbannak-es-magyar-pete",
+      "url": "/kozelet/2026-12-19-meglepo-parhuzam-ennyi-belso-ellensuly-jutott-orbannak-es-magyar-pete/",
+      "title": "Meglepő párhuzam: ennyi belső ellensúly jutott Orbánnak és Magyar Péternek",
+      "lead": "A 21 Kutatóközpont igazgatója szerint a Tisza Párt elnöke körül lényegesen kevesebb a belső ellensúly, mint amennyi Orbán Viktor mozgástere mögött állt korábban. A 2026-os választások felé haladva az ellenzékből kormányzóvá vált TISZA belső struktúrái is fókuszba kerültek.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-19",
+      "date_label": "december 19.",
+      "created_at": "2026-12-19T00:22:38+01:00",
+      "published_at": "2026-12-19T00:22:38+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Róna Dániel",
+        "Tisza Párt",
+        "Fidesz",
+        "21 Kutatóközpont",
+        "Telex.hu"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-8f63110fd7.jpg",
+        "kind": "photo",
+        "alt": "Róna Dániel: Még Orbán Viktornak is több belső ellensúlya volt, mint most Magyar Péternek",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "75fb2ffa-066d-5ed9-82f2-45c314e8a932",
       "slug": "2026-12-18-rogan-antal-szerint-torvenytelen-iratokbol-kerdeztek-a-bizottsagban",
       "url": "/kozelet/2026-12-18-rogan-antal-szerint-torvenytelen-iratokbol-kerdeztek-a-bizottsagban/",
@@ -4432,37 +4462,7 @@
         "pos": "center",
         "alt": "Kirche San Pietro Apostolo in Frascati"
       }
-    },
-    {
-      "id": "adeeed0d-47d5-536d-921e-8c54c95dc98e",
-      "slug": "2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt",
-      "url": "/kozelet/2026-12-02-a-puspokok-beszalltak-a-genderharcba-magyar-peter-visszaszolt/",
-      "title": "A püspökök beszálltak a genderharcba, Magyar Péter visszaszólt",
-      "lead": "Határozottan visszautasította Magyar Péter a Magyar Katolikus Püspöki Konferencia legfrissebb állásfoglalását, amelyben a testület bírálta az isztambuli egyezmény ratifikációját és az esemény utáni tabletta vénykötelességének eltörlését. A politikus szerint a püspökök ideológiai kérdések mögé bújva támadják a nők védelmét szolgáló jogszabályokat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-02",
-      "date_label": "december 2.",
-      "created_at": "2026-12-02T15:12:51+01:00",
-      "published_at": "2026-12-02T15:12:51+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Magyar Péter",
-        "Isztambuli Egyezmény",
-        "Magyar Katolikus Püspöki Konferencia",
-        "belpolitika",
-        "egyház és állam"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/1280px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 799,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Facing Saint Peter's basilica, Rome, Italy, Vatican City."
-      }
     }
   ],
-  "updated_at": "2026-12-18T23:55:35+01:00"
+  "updated_at": "2026-12-19T00:22:40+01:00"
 }
