@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "d6c0e4b8-8edb-50f6-8abb-c367c4daaf43",
+      "slug": "2026-12-18-fust-es-langok-a-havanna-lakotelepen-leallt-az-oktatas-a-csontvary-is",
+      "url": "/kozelet/2026-12-18-fust-es-langok-a-havanna-lakotelepen-leallt-az-oktatas-a-csontvary-is/",
+      "title": "Füst és lángok a Havanna lakótelepen: leállt az oktatás a Csontváry iskolában",
+      "lead": "Péntek hajnalban tűz ütött ki a Csontváry Iskola gimnáziumi részén a Havanna-lakótelepen, a főváros XVIII. kerületében. A füst miatt a téli szünet előtti utolsó tanítási napon rendkívüli szünetet rendeltek el.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T08:24:42+01:00",
+      "published_at": "2026-12-18T08:24:42+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "tűzeset",
+        "Havanna-lakótelep",
+        "Csontváry Iskola",
+        "oktatás",
+        "XVIII. kerület"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Havanna_ltcivertanlegi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 805,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "{| cellspacing=\"8\" cellpadding=\"0\" style=\"clear:both; margin:0.5em auto; background-color:#f0f0f0; border:2px solid #e0e0e0; text-align:center;\" class=\"layouttemplate\"\n| This picture is © copyright Ci"
+      }
+    },
+    {
       "id": "90d376e7-4575-5c9c-ba01-01359823c53c",
       "slug": "2026-12-18-megszolalt-a-kegyelmi-ugyrol-balog-zoltan-sulyos-hiba-tortent",
       "url": "/kozelet/2026-12-18-megszolalt-a-kegyelmi-ugyrol-balog-zoltan-sulyos-hiba-tortent/",
@@ -4430,38 +4460,7 @@
         "pos": "top",
         "alt": "Michael Caine, guest at the Vienna International Film Festival 2012, Gartenbaukino."
       }
-    },
-    {
-      "id": "366536bd-4622-5877-a760-0998c988a960",
-      "slug": "2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye",
-      "url": "/kultura/2026-12-01-negyvenharom-trillio-lehetseges-lepes-a-rubik-kocka-rejtelye/",
-      "title": "Negyvenhárom trillió lehetséges lépés: a Rubik-kocka rejtélye",
-      "lead": "Ifjabb Rubik Ernő 1974-es találmánya nemcsak a matematikusokat bűvölte el, hanem a világ egyik legnépszerűbb logikai játékává is vált. A mechanikus csoda mögött azonban sokkal több rejlik, mint egy egyszerű gyermeki fejtörő.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-12-01",
-      "date_label": "december 1.",
-      "created_at": "2026-12-01T16:37:23+01:00",
-      "published_at": "2026-12-01T16:37:23+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "Rubik-kocka",
-        "magyar találmány",
-        "matematika",
-        "logikai játék",
-        "rekordok"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rubiks_cube_by_keqs.jpg/1280px-Rubiks_cube_by_keqs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1200,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Rubik's Cube scrambled"
-      }
     }
   ],
-  "updated_at": "2026-12-18T07:19:06+01:00"
+  "updated_at": "2026-12-18T08:24:44+01:00"
 }
