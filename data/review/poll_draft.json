@@ -1,35 +1,35 @@
 {
-  "id": "99cfc2ece6",
-  "date": "2026-12-16",
+  "id": "f4709b8753",
+  "date": "2026-12-18",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-16-karacsonyi-gyorsvonat-a-hazban-ket-nap-alatt-daralja-le-a-torvenyjava/",
-  "article_title": "Karácsonyi gyorsvonat a Házban: két nap alatt darálja le a törvényjavaslatokat a kormány",
+  "article_url": "/kozelet/2026-12-17-igy-fizet-brusszel-tizmilliard-euro-erkezik-karacsony-elott/",
+  "article_title": "Így fizet Brüsszel: Tízmilliárd euró érkezik karácsony előtt",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint indokolt a rendkívüli év végi parlamenti ülés?",
+      "question": "Ön szerint kedvezően hat-e az uniós források érkezése a gazdaságra?",
       "options": [
-        "Igen, szükséges a gyors jogalkotás.",
-        "Nem, ez rontja a törvények minőségét.",
+        "Igen, mindenképpen",
+        "Nem, nem lesz jelentős hatása",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Hogyan értékeli a sürgősségi törvényhozási eljárások használatát?",
+      "question": "Helyeseli-e az EU-s támogatások lehívását a megjelölt időpontban?",
       "options": [
-        "Hasznos eszköz a válságkezelésben.",
-        "Aggályos a demokratikus kontroll miatt.",
+        "Igen, támogatom",
+        "Nem, nem értek vele egyet",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Mit tart helyesebbnek a fontos döntéseknél?",
+      "question": "Mit tart fontosabbnak a Brüsszelből érkező pénzek felhasználásánál?",
       "options": [
-        "A gyors és hatékony döntéshozatalt.",
-        "A hosszabb egyeztetési időt.",
+        "A gazdaság élénkítését",
+        "A közszolgáltatások fejlesztését",
         "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 11164
+  "msg_id": 11204
 }
