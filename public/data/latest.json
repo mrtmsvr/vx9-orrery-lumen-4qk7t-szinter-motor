@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "62fe1552-3522-53dc-a3f5-25b948ec6ac7",
+      "slug": "2026-12-18-megint-lecsaptak-a-kercsi-hidra-megbenult-az-utolso-vasuti-osszekotte",
+      "url": "/vilag/2026-12-18-megint-lecsaptak-a-kercsi-hidra-megbenult-az-utolso-vasuti-osszekotte/",
+      "title": "Megint lecsaptak a Kercsi-hídra: megbénult az utolsó vasúti összeköttetés",
+      "lead": "Péntek hajnalban újabb légi támadás érte a megszállt Krím félszigetet Oroszországgal összekötő Kercsi hidat, ami miatt teljesen leállították a vasúti közlekedést a szoros felett. Az ukrán erők az átkelő utolsó épen maradt vasúti ívét vették célba, tovább szorongatva a déli orosz csapatok utánpótlási vonalait.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T09:54:39+01:00",
+      "published_at": "2026-12-18T09:54:39+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "Krími híd",
+        "Kercsi-szoros",
+        "orosz-ukrán háború",
+        "Ukrajna",
+        "Oroszország"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 871,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Crimean Bridge"
+      }
+    },
+    {
       "id": "d6c0e4b8-8edb-50f6-8abb-c367c4daaf43",
       "slug": "2026-12-18-fust-es-langok-a-havanna-lakotelepen-leallt-az-oktatas-a-csontvary-is",
       "url": "/kozelet/2026-12-18-fust-es-langok-a-havanna-lakotelepen-leallt-az-oktatas-a-csontvary-is/",
@@ -4431,36 +4461,7 @@
         "pos": "center",
         "alt": "This media shows the nature reserve in Vienna  with the ID 1."
       }
-    },
-    {
-      "id": "4e7232d9-2386-5368-b512-f09e04976641",
-      "slug": "2026-12-01-kilencvenharom-eves-koraban-elhunyt-michael-caine-a-filmvilag-legenda",
-      "url": "/bulvar/2026-12-01-kilencvenharom-eves-koraban-elhunyt-michael-caine-a-filmvilag-legenda/",
-      "title": "Kilencvenhárom éves korában elhunyt Michael Caine, a filmvilág legendája",
-      "lead": "Kilencvenhárom éves korában, otthonában elhunyt Sir Michael Caine brit színész, a filmvilág egyik legtermékesebb alakja. A kétszeres Oscar-díjas művész halálhírét a családja hozta nyilvánosságra.",
-      "category": "bulvar",
-      "status": "published",
-      "date": "2026-12-01",
-      "date_label": "december 1.",
-      "created_at": "2026-12-01T18:39:40+01:00",
-      "published_at": "2026-12-01T18:39:40+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Michael Caine",
-        "gyász",
-        "színész",
-        "Oscar-díj"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Michael_Caine_-_Viennale_2012_a_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1639,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Michael Caine, guest at the Vienna International Film Festival 2012, Gartenbaukino."
-      }
     }
   ],
-  "updated_at": "2026-12-18T09:52:55+01:00"
+  "updated_at": "2026-12-18T09:54:41+01:00"
 }

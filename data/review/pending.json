@@ -4743,7 +4743,7 @@
     {
       "id": "62fe1552-3522-53dc-a3f5-25b948ec6ac7",
       "slug": "2026-12-18-megint-lecsaptak-a-kercsi-hidra-megbenult-az-utolso-vasuti-osszekotte",
-      "status": "pending",
+      "status": "published",
       "category": "vilag",
       "subcategory": null,
       "tags": [
@@ -5007,9 +5007,9 @@
       "dedupe_hash": "1462c612655d755e9b041a419454f0a38529b1e2dd962912e9fa7424830ca682",
       "pipeline_run_id": "50259849826",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-18T09:50:41+01:00",
-      "updated_at": "2026-12-18T09:50:41+01:00",
-      "published_at": "2026-12-18T09:50:41+01:00",
+      "created_at": "2026-12-18T09:54:39+01:00",
+      "updated_at": "2026-12-18T09:54:39+01:00",
+      "published_at": "2026-12-18T09:54:39+01:00",
       "expires_at": null,
       "legal": {
         "level": 0,
@@ -5022,9 +5022,11 @@
         "head": "🆕 ÚJ · <b>Világ</b> · forróság 12.35 · 5 forrás\n\n1) Megint lecsaptak a Kercsi-hídra: megbénult az utolsó vasúti összeköttetés\n2) Hajnali robbanások Kercsnél: zárlat alá került a Krími híd\n🔥 3) Hajnali 3 óra 38 perc: újra megrengett a 19 kilométeres Krími híd\n🔥 4) Elvághatják az utolsó vasúti összeköttetést: újabb támadás érte Moszkva büszkeségét\n🔥 5) Teljes forgalmi zárlat a Kercsi-szorosban: hajnalban ismét lecsaptak az ukránok\n\n<b>Források:</b> 24.hu, telex.hu, hvg.hu, 444.hu, infostart.hu\n\n⚖️ Jogi ellenőrzés: 🟢 nincs jelzés",
         "lead": "Péntek hajnalban újabb légi támadás érte a megszállt Krím félszigetet Oroszországgal összekötő Kercsi hidat, ami miatt teljesen leállították a vasúti közlekedést a szoros felett. Az ukrán erők az átkelő utolsó épen maradt vasúti ívét vették célba, tovább szorongatva a déli orosz csapatok utánpótlási vonalait.",
         "ctl_photo": false,
-        "control_id": 11202,
-        "msg_ids": []
-      }
+        "control_id": 11203,
+        "msg_ids": [],
+        "note": "⚡ Világ: jóváhagyás nélkül kiraktam."
+      },
+      "live": true
     }
   ]
 }
