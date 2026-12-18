@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ef7f766b-404d-52e1-a062-bc3190c5b0f6",
+      "slug": "2026-12-18-kegyelemre-szorulo-puspok-balog-zoltan-a-parlamenti-bizottsag-ele-all",
+      "url": "/kozelet/2026-12-18-kegyelemre-szorulo-puspok-balog-zoltan-a-parlamenti-bizottsag-ele-all/",
+      "title": "Kegyelemre szoruló püspök: Balog Zoltán a parlamenti bizottság elé állt",
+      "lead": "A kegyelmi botrány hátterét feltáró parlamenti vizsgálóbizottság előtt vallott Balog Zoltán református püspök. A volt emberi erőforrások minisztere lelkipásztori felelősségre hivatkozva védte korábbi döntését.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T23:28:57+01:00",
+      "published_at": "2026-12-18T23:28:57+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Balog Zoltán",
+        "parlamenti bizottság",
+        "kegyelmi botrány",
+        "bicskei gyermekotthon",
+        "Tisza Párt"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-6f7c68bb64.jpg",
+        "kind": "photo",
+        "alt": "Balog Zoltán: Minden ember kegyelemre szorul, én is",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "1707ff46-1d67-53a6-8b4d-807085a57122",
       "slug": "2026-12-18-nem-lesz-aki-ellassa-a-videki-idoseket-egy-evtized-mulva",
       "url": "/kozelet/2026-12-18-nem-lesz-aki-ellassa-a-videki-idoseket-egy-evtized-mulva/",
@@ -4431,37 +4461,7 @@
         "alt": "Térkép: Nagykálló",
         "card": "map"
       }
-    },
-    {
-      "id": "96747de4-22ec-57e1-9f82-a0be34bd7086",
-      "slug": "2026-12-02-csak-a-felet-ismerte-el-a-vaci-uti-feluljaron-halalos-balesetet-okozo",
-      "url": "/kozelet/2026-12-02-csak-a-felet-ismerte-el-a-vaci-uti-feluljaron-halalos-balesetet-okozo/",
-      "title": "Csak a felét ismerte el a Váci úti felüljárón halálos balesetet okozó sofőr",
-      "lead": "Előkészítő ülést tartott a Pesti Központi Kerületi Bíróság szerdán az áprilisi Váci úti halálos baleset ügyében, ahol a vádlott csak részben ismerte el bűnösségét. Az ügyészség tíz év börtönt indítványozott a beismerés fejében.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-02",
-      "date_label": "december 2.",
-      "created_at": "2026-12-02T12:46:51+01:00",
-      "published_at": "2026-12-02T12:46:51+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Váci út",
-        "halálos baleset",
-        "bíróság",
-        "közúti veszélyeztetés",
-        "Pesti Központi Kerületi Bíróság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/V%C3%A1ci_%C3%BAt_2018-05-20.jpg/1280px-V%C3%A1ci_%C3%BAt_2018-05-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Váci út at its intersection with Árbóc utca. The street is closed because of the construction of Agora Budapest. The overpass bridge over Róbert Károly körút is on the left."
-      }
     }
   ],
-  "updated_at": "2026-12-18T22:48:07+01:00"
+  "updated_at": "2026-12-18T23:29:00+01:00"
 }
