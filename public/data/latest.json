@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "f7cf99b0-713e-5b1a-836e-a02ae42537cc",
+      "slug": "2026-12-18-otvenket-evesen-elhunyt-varkonyi-ivan-ismert-ujsagiro",
+      "url": "/kozelet/2026-12-18-otvenket-evesen-elhunyt-varkonyi-ivan-ismert-ujsagiro/",
+      "title": "Ötvenkét évesen elhunyt Várkonyi Iván ismert újságíró",
+      "lead": "Életének 52. évében, méltósággal viselt, hosszan tartó, súlyos betegség következtében elhunyt Várkonyi Iván újságíró, kommunikációs tanácsadó. A szakember pályája során több jelentős gazdasági lapnál és kiadónál is megfordult vezető pozíciókban.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T11:04:09+01:00",
+      "published_at": "2026-12-18T11:04:09+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "Várkonyi Iván",
+        "Népszabadság",
+        "gyász",
+        "újságíró"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/N%C3%A9pszabads%C3%A1g_1956-11-02.jpg/1280px-N%C3%A9pszabads%C3%A1g_1956-11-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1765,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "A Népszabadság 1956. november 2-án kiadott első száma.\n(1958. február 1-jétől átvette a Szabad Nép évfolyamszámozását, ekkor az évfolyama 16.-ra változott)."
+      }
+    },
+    {
       "id": "62fe1552-3522-53dc-a3f5-25b948ec6ac7",
       "slug": "2026-12-18-megint-lecsaptak-a-kercsi-hidra-megbenult-az-utolso-vasuti-osszekotte",
       "url": "/vilag/2026-12-18-megint-lecsaptak-a-kercsi-hidra-megbenult-az-utolso-vasuti-osszekotte/",
@@ -4431,37 +4460,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "97df24c3-0c3e-5270-8ae6-9c2c3a9f4e8b",
-      "slug": "2026-12-01-megerkezett-tolnaba-az-afrikai-sertespestis",
-      "url": "/kozelet/2026-12-01-megerkezett-tolnaba-az-afrikai-sertespestis/",
-      "title": "Megérkezett Tolnába az afrikai sertéspestis",
-      "lead": "Először mutatták ki az afrikai sertéspestis vírusát Tolna megyében, miután Paks térségében három vaddisznónál is igazolták a fertőzést. A hatóságok azonnal módosították a járványügyi besorolásokat, és szigorú intézkedéseket vezettek be.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-01",
-      "date_label": "december 1.",
-      "created_at": "2026-12-01T21:48:39+01:00",
-      "published_at": "2026-12-01T21:48:39+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "sertéspestis",
-        "Nébih",
-        "Tolna megye",
-        "Paks",
-        "állategészségügy"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wildschwein%2C_N%C3%A4he_Pulverstampftor.jpg/1280px-Wildschwein%2C_N%C3%A4he_Pulverstampftor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "This media shows the nature reserve in Vienna  with the ID 1."
-      }
     }
   ],
-  "updated_at": "2026-12-18T09:54:41+01:00"
+  "updated_at": "2026-12-18T11:04:11+01:00"
 }

@@ -1,7 +1,117 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:54:39+01:00",
+  "updated_at": "2026-12-18T11:04:09+01:00",
   "articles": [
+    {
+      "id": "f7cf99b0-713e-5b1a-836e-a02ae42537cc",
+      "slug": "2026-12-18-otvenket-evesen-elhunyt-varkonyi-ivan-ismert-ujsagiro",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "Várkonyi Iván",
+        "Népszabadság",
+        "gyász",
+        "újságíró"
+      ],
+      "title": "Ötvenkét évesen elhunyt Várkonyi Iván ismert újságíró",
+      "subtitle": null,
+      "lead": "Életének 52. évében, méltósággal viselt, hosszan tartó, súlyos betegség következtében elhunyt Várkonyi Iván újságíró, kommunikációs tanácsadó. A szakember pályája során több jelentős gazdasági lapnál és kiadónál is megfordult vezető pozíciókban.",
+      "key_points": [
+        "Ötvenkét éves korában elhunyt Várkonyi Iván újságíró, kommunikációs tanácsadó.",
+        "A halál hosszan tartó, súlyos betegség után következett be.",
+        "Pályafutása során dolgozott a Népszabadság főszerkesztő-helyetteseként és gazdasági rovatvezetőjeként is.",
+        "Nevéhez fűződik több könyv, köztük az Álomcsőd című válságinterjú-kötet."
+      ],
+      "content": "Életének 52. évében, méltósággal viselt, hosszan tartó, súlyos betegség következtében elhunyt Várkonyi Iván újságíró és kommunikációs tanácsadó. A magyar sajtóban meghatározó alakként ismert szakember pályája során a Népszabadság gazdasági rovatvezetőjeként és főszerkesztő-helyetteseként is dolgozott.\n\nA sajtóban eltöltött évei alatt több jelentős médiumnál és kiadónál megfordult: dolgozott az egykori Sanoma kiadónál, valamint a Világgazdaságnál is. Szakmai útjának fontos állomása volt az Uniomedia kommunikációs ügynökség megalapítása, amelynek létrejötténél tanácsadóként volt jelen, az utolsó éveiben pedig saját cégét vezette.\n\nAz újságírás és a tanácsadás mellett könyvszerzőként is aktív volt; Martin József Péterrel közösen jegyezte az Álomcsőd – Interjúk a válságról című kötetet, amely a gazdasági válság időszakát dolgozza fel interjúkon keresztül.\n\nA kollégák és a volt szerkesztőség emlékezete szerint egy kivételes tehetségű, a helyét örökké kereső, de a teljesítményben és az értékekben feltétel nélkül hívő alkotóember távozott, akinek a munkássága mély nyomot hagyott a hazai gazdasági újságírásban és a médiavilágban.",
+      "content_format": "markdown",
+      "body": [
+        "Életének 52. évében, méltósággal viselt, hosszan tartó, súlyos betegség következtében elhunyt Várkonyi Iván újságíró és kommunikációs tanácsadó. A magyar sajtóban meghatározó alakként ismert szakember pályája során a Népszabadság gazdasági rovatvezetőjeként és főszerkesztő-helyetteseként is dolgozott.",
+        "A sajtóban eltöltött évei alatt több jelentős médiumnál és kiadónál megfordult: dolgozott az egykori Sanoma kiadónál, valamint a Világgazdaságnál is. Szakmai útjának fontos állomása volt az Uniomedia kommunikációs ügynökség megalapítása, amelynek létrejötténél tanácsadóként volt jelen, az utolsó éveiben pedig saját cégét vezette.",
+        "Az újságírás és a tanácsadás mellett könyvszerzőként is aktív volt; Martin József Péterrel közösen jegyezte az Álomcsőd – Interjúk a válságról című kötetet, amely a gazdasági válság időszakát dolgozza fel interjúkon keresztül.",
+        "A kollégák és a volt szerkesztőség emlékezete szerint egy kivételes tehetségű, a helyét örökké kereső, de a teljesítményben és az értékekben feltétel nélkül hívő alkotóember távozott, akinek a munkássága mély nyomot hagyott a hazai gazdasági újságírásban és a médiavilágban."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 1,
+      "word_count": 177,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/N%C3%A9pszabads%C3%A1g_1956-11-02.jpg/1280px-N%C3%A9pszabads%C3%A1g_1956-11-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1765,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "A Népszabadság 1956. november 2-án kiadott első száma.\n(1958. február 1-jétől átvette a Szabad Nép évfolyamszámozását, ekkor az évfolyama 16.-ra változott).",
+        "credit": "Unknown authorUnknown author / Wikimedia Commons",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%A9pszabads%C3%A1g_1956-11-02.jpg",
+        "exact": true,
+        "entity": "Népszabadság",
+        "vision_score": 5.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://hvg.hu/itthon/20261218_meghalt-varkonyi-ivan-nepszabadsag-foszerkeszto-helyettes",
+          "title": "Meghalt Várkonyi Iván, a Népszabadság egykori főszerkesztő-helyettese",
+          "publisher": "hvg.hu",
+          "license": null,
+          "accessed_at": "2026-12-18T10:59:38+01:00"
+        },
+        {
+          "url": "https://index.hu/belfold/2026/12/18/varkonyi-ivan-meghalt-betegseg-nepszabadsag/",
+          "title": "Meghalt Várkonyi Iván, a Népszabadság egykori főszerkesztő-helyettese",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-18T10:59:38+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-18T11:04:09+01:00"
+      },
+      "hot_score": 12,
+      "clickbait_from": 2,
+      "category_meta": {
+        "source_links": [
+          "https://hvg.hu/itthon/20261218_meghalt-varkonyi-ivan-nepszabadsag-foszerkeszto-helyettes",
+          "https://index.hu/belfold/2026/12/18/varkonyi-ivan-meghalt-betegseg-nepszabadsag/"
+        ]
+      },
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "url": "/kozelet/2026-12-18-otvenket-evesen-elhunyt-varkonyi-ivan-ismert-ujsagiro/",
+      "seo": {
+        "meta_title": "Ötvenkét évesen elhunyt Várkonyi Iván ismert újságíró",
+        "meta_description": "Életének 52. évében, méltósággal viselt, hosszan tartó, súlyos betegség következtében elhunyt Várkonyi Iván újságíró, kommunikációs tanácsadó. A szakember pályá",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-18-otvenket-evesen-elhunyt-varkonyi-ivan-ismert-ujsagiro/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/N%C3%A9pszabads%C3%A1g_1956-11-02.jpg/1280px-N%C3%A9pszabads%C3%A1g_1956-11-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "7f8df04fc767ed41e6abc3c3d990f78d5fffc2007676726f4cda55f63f15886a",
+      "pipeline_run_id": "50265184960",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-18T11:04:09+01:00",
+      "updated_at": "2026-12-18T11:04:09+01:00",
+      "published_at": "2026-12-18T11:04:09+01:00",
+      "expires_at": null
+    },
     {
       "id": "62fe1552-3522-53dc-a3f5-25b948ec6ac7",
       "slug": "2026-12-18-megint-lecsaptak-a-kercsi-hidra-megbenult-az-utolso-vasuti-osszekotte",
@@ -77580,119 +77690,6 @@
       "updated_at": "2026-11-01T11:11:59+00:00",
       "published_at": "2026-11-01T10:09:09+01:00",
       "expires_at": null
-    },
-    {
-      "id": "e5431d2c-aec8-5871-a7a1-3f722aeaa208",
-      "slug": "2026-11-01-paravan-mogott-meltatlanul-igy-halunk-meg-a-magyar-korhazakban",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "hospice",
-        "gyász",
-        "egészségügy",
-        "Partizán",
-        "társadalom"
-      ],
-      "title": "Paraván mögött, méltatlanul: így halunk meg a magyar kórházakban",
-      "subtitle": null,
-      "lead": "A magyarországi halálesetek nagyjából kétharmada kórházban történik, ahol a haldokló köré húzott paraván sokszor a méltó búcsút teszi lehetetlenné. A Partizán interjújából kiderül, hogyan változott a tabusított halálhoz való viszonyunk.",
-      "key_points": [
-        "A magyarországi elhalálozások kétharmada kórházban, egyharmada otthon történik.",
-        "Jelenleg mindössze 26 hospice osztály működik az országban.",
-        "A természetes gyászfolyamat minimum egy évig tart a szakértők szerint."
-      ],
-      "content": "Dr. Hegedűs Katalin tanatológus, a Semmelweis Egyetem oktatója a Partizán műsorában beszélt arról, hogy bár a halál továbbra is erős tabu a társadalomban, az elmúlt harminc-negyven évben érezhető elmozdulás történt a közbeszédben, hiszen egyre több könyv, film és vita foglalkozik az elmúlással. A hazai kórházi halálesetek aránya – amely a teljes elhalálozás nagyjából kétharmadát teszi ki, míg az otthon történő esetek az egyharmadát – számszerűleg megfelel a fejlett nyugati országok adatainak, azonban a háttérben működő infrastruktúra komoly hiányosságokat mutat. Míg Nyugat-Európában, például Hollandiában vagy Norvégiában méltó körülményeket biztosítanak a betegeknek, Magyarországon egy krónikus belgyógyászati osztályon elmenni sokszor méltatlan helyzetet teremt.\n\nA kórházi személyzet a paravánnal a kórterem többi betegét igyekszik védeni az izgalomtól, holott a halál a valóságban legtöbbször békés elalvásként zajlik le, nem a filmekből ismert drámai görcsrohamokkal, így a paraván csupán a tabusítást tartja fenn mesterségesen. Hegedűs arra is figyelmeztetett, hogy a hozzátartozók a félelem miatt ne hívjanak pánikszerűen mentőt az utolsó napokban, mert a mentőautóban, a liftben vagy a folyosón bekövetkező halál szintén méltatlan a beteg számára. A haldokló melletti jelenlét során a kísérőnek kerülnie kell a pátoszos, mesterkélt hangot és a nagy életkérdéseket; ehelyett hétköznapi témákról, például régi emlékekről vagy akár a paprikás krumpli elkészítéséről érdemes beszélgetni, megadva a teret a betegnek ahhoz, hogy ő maga hozza szóba a halált, míg egzisztenciális félelmek esetén a visszakérdezés a legcélravezetőbb módszer.\n\nA hospice mozgalom magyarországi története Polcz Alaine pszichológus, író, a Magyar Hospice Mozgalom alapítójának nevéhez fűződik, akinek munkássága nyomán indult el a terület. A kezdeti időszakban a Soros Alapítvány nyújtott jelentős pénzügyi forrást, mivel a társadalombiztosítás csak 2005-től kezdte finanszírozni az ellátást. Jelenleg mindössze huszonhat hospice osztály működik Magyarországon, ami a nemzetközileg elvárt kapacitás mintegy felét teszi ki, miközben az otthonápolási szolgálatok száma ötven körül mozog.\n\nA gyász feldolgozásáról szólva a szakember hangsúlyozta, hogy a temetésig a szervezési feladatok kötik le a hozzátartozókat, az igazi összeomlás és a hiány teljes tudatosulása pedig csak a szertartás után következik be. A környezet gyakran már néhány hét eltelte után elvárja a talpra állást, holott a természetes gyász minimum egy évig tart, amíg az ember az összes ünnepet, így a karácsonyt, a húsvétot és a születésnapot is az elhunyt nélkül éli át. Komplikált esetekben olyan civil szervezetek nyújtanak szakmai segítséget, mint a Napfogyatkozás Egyesület vagy az Antropos Mentálhigiénés Módszertani Központ, ahol kerülni kell a megkönnyebbülést sugalló közhelyeket.",
-      "content_format": "markdown",
-      "body": [
-        "Dr. Hegedűs Katalin tanatológus, a Semmelweis Egyetem oktatója a Partizán műsorában beszélt arról, hogy bár a halál továbbra is erős tabu a társadalomban, az elmúlt harminc-negyven évben érezhető elmozdulás történt a közbeszédben, hiszen egyre több könyv, film és vita foglalkozik az elmúlással. A hazai kórházi halálesetek aránya – amely a teljes elhalálozás nagyjából kétharmadát teszi ki, míg az otthon történő esetek az egyharmadát – számszerűleg megfelel a fejlett nyugati országok adatainak, azonban a háttérben működő infrastruktúra komoly hiányosságokat mutat. Míg Nyugat-Európában, például Hollandiában vagy Norvégiában méltó körülményeket biztosítanak a betegeknek, Magyarországon egy krónikus belgyógyászati osztályon elmenni sokszor méltatlan helyzetet teremt.",
-        "A kórházi személyzet a paravánnal a kórterem többi betegét igyekszik védeni az izgalomtól, holott a halál a valóságban legtöbbször békés elalvásként zajlik le, nem a filmekből ismert drámai görcsrohamokkal, így a paraván csupán a tabusítást tartja fenn mesterségesen. Hegedűs arra is figyelmeztetett, hogy a hozzátartozók a félelem miatt ne hívjanak pánikszerűen mentőt az utolsó napokban, mert a mentőautóban, a liftben vagy a folyosón bekövetkező halál szintén méltatlan a beteg számára. A haldokló melletti jelenlét során a kísérőnek kerülnie kell a pátoszos, mesterkélt hangot és a nagy életkérdéseket; ehelyett hétköznapi témákról, például régi emlékekről vagy akár a paprikás krumpli elkészítéséről érdemes beszélgetni, megadva a teret a betegnek ahhoz, hogy ő maga hozza szóba a halált, míg egzisztenciális félelmek esetén a visszakérdezés a legcélravezetőbb módszer.",
-        "A hospice mozgalom magyarországi története Polcz Alaine pszichológus, író, a Magyar Hospice Mozgalom alapítójának nevéhez fűződik, akinek munkássága nyomán indult el a terület. A kezdeti időszakban a Soros Alapítvány nyújtott jelentős pénzügyi forrást, mivel a társadalombiztosítás csak 2005-től kezdte finanszírozni az ellátást. Jelenleg mindössze huszonhat hospice osztály működik Magyarországon, ami a nemzetközileg elvárt kapacitás mintegy felét teszi ki, miközben az otthonápolási szolgálatok száma ötven körül mozog.",
-        "A gyász feldolgozásáról szólva a szakember hangsúlyozta, hogy a temetésig a szervezési feladatok kötik le a hozzátartozókat, az igazi összeomlás és a hiány teljes tudatosulása pedig csak a szertartás után következik be. A környezet gyakran már néhány hét eltelte után elvárja a talpra állást, holott a természetes gyász minimum egy évig tart, amíg az ember az összes ünnepet, így a karácsonyt, a húsvétot és a születésnapot is az elhunyt nélkül éli át. Komplikált esetekben olyan civil szervezetek nyújtanak szakmai segítséget, mint a Napfogyatkozás Egyesület vagy az Antropos Mentálhigiénés Módszertani Központ, ahol kerülni kell a megkönnyebbülést sugalló közhelyeket."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 3,
-      "word_count": 417,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Semmelweis_University%2C_main_building.jpg/1280px-Semmelweis_University%2C_main_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Semmelweis University - Main building",
-        "credit": "Attila Kovacs / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Semmelweis_University,_main_building.jpg",
-        "exact": true,
-        "entity": "Semmelweis University",
-        "vision_score": 6.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=8Sr89Lb7hQ8",
-          "title": "Kiüresedett halálrítusok, elfüggönyzött haldoklók - interjú Hegedűs Katalin gyászterapeutával",
-          "publisher": "Partizán",
-          "license": null,
-          "accessed_at": "2026-11-01T09:08:53+01:00"
-        }
-      ],
-      "quote": {
-        "text": "borzalmas dolognak nevezte a haldoklók köré húzott paravánt",
-        "who": "Dr. Hegedűs Katalin tanatológus",
-        "after": 1
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-11-01T09:49:08+01:00"
-      },
-      "hot_score": 5,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.youtube.com/watch?v=8Sr89Lb7hQ8"
-        ]
-      },
-      "date": "2026-11-01",
-      "date_label": "november 1.",
-      "url": "/kozelet/2026-11-01-paravan-mogott-meltatlanul-igy-halunk-meg-a-magyar-korhazakban/",
-      "seo": {
-        "meta_title": "Paraván mögött, méltatlanul: így halunk meg a magyar kórháza",
-        "meta_description": "A magyarországi halálesetek nagyjából kétharmada kórházban történik, ahol a haldokló köré húzott paraván sokszor a méltó búcsút teszi lehetetlenné. A Partizán i",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-11-01-paravan-mogott-meltatlanul-igy-halunk-meg-a-magyar-korhazakban/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Semmelweis_University%2C_main_building.jpg/1280px-Semmelweis_University%2C_main_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "e40e584e7cd18a5284e4f4ddc50d51c46d15e5cd6e8fe3691e26e5e1ed17f2a4",
-      "pipeline_run_id": "41286765465",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-11-01T09:49:08+01:00",
-      "updated_at": "2026-11-01T09:49:08+01:00",
-      "published_at": "2026-11-01T09:49:08+01:00",
-      "expires_at": null,
-      "hold": true,
-      "video": {
-        "id": "8Sr89Lb7hQ8",
-        "title": "Kiüresedett halálrítusok, elfüggönyzött haldoklók - interjú Hegedűs Katalin gyászterapeutával",
-        "channel": "Partizán",
-        "minutes": 47
-      }
     }
   ]
 }
