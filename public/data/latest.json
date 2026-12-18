@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "1707ff46-1d67-53a6-8b4d-807085a57122",
+      "slug": "2026-12-18-nem-lesz-aki-ellassa-a-videki-idoseket-egy-evtized-mulva",
+      "url": "/kozelet/2026-12-18-nem-lesz-aki-ellassa-a-videki-idoseket-egy-evtized-mulva/",
+      "title": "Nem lesz, aki ellássa a vidéki időseket egy évtized múlva",
+      "lead": "A Partizán riportfilmje a vidéki idősellátás súlyos válságát és a kistelepüléseken maradt idősek magányát mutatja be. A szakemberek arra figyelmeztetnek, hogy sürgős bérrendezés nélkül hamarosan nem lesz, aki ápolja a rászorulókat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-18",
+      "date_label": "december 18.",
+      "created_at": "2026-12-18T21:12:54+01:00",
+      "published_at": "2026-12-18T21:12:54+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "szociális ágazat",
+        "idősellátás",
+        "Partizán",
+        "Baranya",
+        "szociális munkások"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Orrfue_panorama.jpg/1280px-Orrfue_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 443,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Orfű - panoráma"
+      }
+    },
+    {
       "id": "033e2acf-4148-52a3-a428-0f0ccd734803",
       "slug": "2026-12-18-verre-meno-szappanopera-igy-zuzzak-szet-magukat-a-magyar-pankratorok",
       "url": "/kultura/2026-12-18-verre-meno-szappanopera-igy-zuzzak-szet-magukat-a-magyar-pankratorok/",
@@ -4431,36 +4461,7 @@
         "pos": "center",
         "alt": "Váci út at its intersection with Árbóc utca. The street is closed because of the construction of Agora Budapest. The overpass bridge over Róbert Károly körút is on the left."
       }
-    },
-    {
-      "id": "68503f21-ba6e-5f43-ac67-cd93d307e2ce",
-      "slug": "2026-12-02-elhunyt-warren-buffett-az-omahai-tozsdei-legenda",
-      "url": "/penzvilag/2026-12-02-elhunyt-warren-buffett-az-omahai-tozsdei-legenda/",
-      "title": "Elhunyt Warren Buffett, az omahai tőzsdei legenda",
-      "lead": "Kedden éjjel, 96 éves korában elhunyt Warren Buffett amerikai befektető; halálával egy korszak zárul le a Berkshire Hathaway történetében. A Föld egyik leggazdagabb emberének vagyonát 158 milliárd dollárra becsülték.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-12-02",
-      "date_label": "december 2.",
-      "created_at": "2026-12-02T06:02:38+01:00",
-      "published_at": "2026-12-02T06:02:38+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Warren Buffett",
-        "Berkshire Hathaway",
-        "gazdaság",
-        "befektetés"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1599,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Warren Buffett at the 2015 SelectUSA Investment Summit"
-      }
     }
   ],
-  "updated_at": "2026-12-18T20:43:54+01:00"
+  "updated_at": "2026-12-18T21:12:56+01:00"
 }
