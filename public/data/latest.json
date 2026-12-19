@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "2bcce0d6-a398-500d-89c3-2f5ba7044567",
+      "slug": "2026-12-19-a-tokaji-aszu-titkai-a-tudomany-tukreben",
+      "url": "/kultura/2026-12-19-a-tokaji-aszu-titkai-a-tudomany-tukreben/",
+      "title": "A tokaji aszú titkai a tudomány tükrében",
+      "lead": "A tokaji aszú nem csupán a magyar kulturális örökség kiemelkedő darabja, hanem olyan összetett ökológiai csoda is, amelynek titkait ma már modern műszeres vizsgálatokkal is térképezik a kutatók. A törékeny természeti egyensúlytól a gasztronómiai hagyományokig érdemes felfedezni, mi teszi ezt a desszertbort évszázadok óta hivatkozási alappá.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-19",
+      "date_label": "december 19.",
+      "created_at": "2026-12-19T11:06:58+01:00",
+      "published_at": "2026-12-19T11:06:58+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "Tokaj",
+        "aszú",
+        "borászat",
+        "gasztronómia",
+        "tudomány"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tokaj_Hetszolo_vineyard.jpg/1280px-Tokaj_Hetszolo_vineyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Hétszőlő vineyards, some of the best in Tokaj"
+      }
+    },
+    {
       "id": "548a4291-5cc7-51ba-9b92-7a233e107fc2",
       "slug": "2026-12-19-halalra-egett-egy-idos-ember-az-ejszakai-xiii-keruleti-lakastuzben",
       "url": "/kozelet/2026-12-19-halalra-egett-egy-idos-ember-az-ejszakai-xiii-keruleti-lakastuzben/",
@@ -4433,37 +4464,7 @@
         "pos": "center",
         "alt": "Solidaris employees and trade unionists gather in front of the UNMS-NVSM building, non-profit sector demonstration, Brussels, May 22, 2025"
       }
-    },
-    {
-      "id": "b94d6176-5fd3-57b5-80bc-13c62eb1db28",
-      "slug": "2026-12-02-suzukival-a-27-tonnas-banyagep-ellen-igy-lazadt-fel-a-homokhatsag",
-      "url": "/kozelet/2026-12-02-suzukival-a-27-tonnas-banyagep-ellen-igy-lazadt-fel-a-homokhatsag/",
-      "title": "Suzukival a 27 tonnás bányagép ellen: így lázadt fel a Homokhátság",
-      "lead": "Harmincnapos szeizmikus mérésekbe kezdett volna a kanadai CanCambria Pirtó térségében, ám a helyiek polgári engedetlenséggel és egy Suzukival torlaszolták el a 27 tonnás munkagép útját. A lakosok amiatt aggódnak, hogy a tervezett földgázkitermelés veszélyezteti a már eleve szárazsággal küzdő Homokhátság mezőgazdaságát és ivóvízkészletét.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-02",
-      "date_label": "december 2.",
-      "created_at": "2026-12-02T23:13:50+01:00",
-      "published_at": "2026-12-02T23:13:50+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Homokhátság",
-        "Pirtó",
-        "bányászat",
-        "CanCambria",
-        "tüntetés"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-22012944f5.jpg",
-        "kind": "photo",
-        "alt": "Feldühödött a Homokhátság, meghátráltak a 27 tonnás vibrátorjárművek | Riport Pirtóról",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-19T09:36:46+01:00"
+  "updated_at": "2026-12-19T11:06:59+01:00"
 }
