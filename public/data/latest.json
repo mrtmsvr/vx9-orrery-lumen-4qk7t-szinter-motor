@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "75b093af-8934-5010-bec8-583ea3e40e2d",
+      "slug": "2026-12-19-hamis-vad-miatt-vizsgalodik-a-rendorseg",
+      "url": "/kozelet/2026-12-19-hamis-vad-miatt-vizsgalodik-a-rendorseg/",
+      "title": "Hamis vád miatt vizsgálódik a rendőrség",
+      "lead": "Hamis vád bűntettének gyanúja miatt nyomozást rendelt el a Budapesti Rendőr-főkapitányság a Zsolti bácsi-üggyel kapcsolatban. Az eljárás azután indult, hogy a Szőlő utcai ügy egyik érintettje bocsánatot kért Semjén Zsolttól.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-19",
+      "date_label": "december 19.",
+      "created_at": "2026-12-19T16:24:13+01:00",
+      "published_at": "2026-12-19T16:24:13+01:00",
+      "reading_time_min": 3,
+      "hot_score": 11.7,
+      "tags": [
+        "Zsolti bácsi-ügy",
+        "BRFK",
+        "nyomozás",
+        "Bangó Sándor",
+        "Semjén Zsolt"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/ORFK-BRFK_-_Budapest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1216,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Budapest, XIII. ker., Teve utca 4-6. ORFK-BRFK központ"
+      }
+    },
+    {
       "id": "2bcce0d6-a398-500d-89c3-2f5ba7044567",
       "slug": "2026-12-19-a-tokaji-aszu-titkai-a-tudomany-tukreben",
       "url": "/kultura/2026-12-19-a-tokaji-aszu-titkai-a-tudomany-tukreben/",
@@ -4434,37 +4464,7 @@
         "pos": "top",
         "alt": "A Legfelsőbb Bíróság palotája, Budapest, Markó utca"
       }
-    },
-    {
-      "id": "e4f799a6-7d48-588d-8f8d-bd773d7a4766",
-      "slug": "2026-12-02-szocialis-szfera-beremeles-igeretek-es-a-valosag",
-      "url": "/penzvilag/2026-12-02-szocialis-szfera-beremeles-igeretek-es-a-valosag/",
-      "title": "Szociális szféra béremelés: ígéretek és a valóság",
-      "lead": "A szociális szférában dolgozóknak április 6-án 25 százalékos bérfejlesztést ígértek, a pontos időpont azonban a kampányígéretek szintjén maradt. A szektor évtizedek óta súlyos munkaerőhiánnyal és alulfinanszírozottsággal küzd, miközben a korábbi intézkedések szinte kizárólag a minimálbérhez kötött emelésekben merültek ki.",
-      "category": "penzvilag",
-      "status": "published",
-      "date": "2026-12-02",
-      "date_label": "december 2.",
-      "created_at": "2026-12-02T23:30:54+01:00",
-      "published_at": "2026-12-02T23:30:54+01:00",
-      "reading_time_min": 2,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "szociális szféra béremelés",
-        "szociális dolgozók fizetése",
-        "bérfejlesztés",
-        "szociális szektor"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Solidaris_employees_and_trade_unionists_gather_in_front_of_the_UNMS-NVSM_building%2C_non-profit_sector_demonstration%2C_Brussels%2C_May_22%2C_2025.jpg/1280px-Solidaris_employees_and_trade_unionists_gather_in_front_of_the_UNMS-NVSM_building%2C_non-profit_sector_demonstration%2C_Brussels%2C_May_22%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 707,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Solidaris employees and trade unionists gather in front of the UNMS-NVSM building, non-profit sector demonstration, Brussels, May 22, 2025"
-      }
     }
   ],
-  "updated_at": "2026-12-19T11:06:59+01:00"
+  "updated_at": "2026-12-19T16:24:15+01:00"
 }
