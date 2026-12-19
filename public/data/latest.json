@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "548a4291-5cc7-51ba-9b92-7a233e107fc2",
+      "slug": "2026-12-19-halalra-egett-egy-idos-ember-az-ejszakai-xiii-keruleti-lakastuzben",
+      "url": "/kozelet/2026-12-19-halalra-egett-egy-idos-ember-az-ejszakai-xiii-keruleti-lakastuzben/",
+      "title": "Halálra égett egy idős ember az éjszakai XIII. kerületi lakástűzben",
+      "lead": "Halálra égett egy idős férfi egy ötven négyzetméteres lakásban Budapest XIII. kerületében péntek éjszaka. A Fővárosi Katasztrófavédelmi Igazgatóság tájékoztatása szerint a tűzoltók gyorsan eloltották a lángokat, de a lakó életét már nem lehetett megmenteni.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-19",
+      "date_label": "december 19.",
+      "created_at": "2026-12-19T09:36:44+01:00",
+      "published_at": "2026-12-19T09:36:44+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "lakástűz",
+        "XIII. kerület",
+        "katasztrófavédelem",
+        "Tahi utca",
+        "haláleset"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/US_Navy_080730-N-5277R-003_A_Commander%2C_Naval_Forces_Japan_firefighter_douses_a_fire_on_a_dummy_aircraft_during_the_annual_off-station_mishap_drill_at_Naval_Support_Facility_Kamiseya.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 857,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "ATSUGI, Japan (July 30, 2008) A Commander, Naval Forces Japan firefighter douses a fire on a dummy aircraft during the annual off-station mishap drill at Naval Support Facility Kamiseya. Emergency res"
+      }
+    },
+    {
       "id": "1348b685-5fc0-55a6-a8f8-c5b3c15f644c",
       "slug": "2026-12-19-vege-az-illiberalis-vilagrendnek-orban-krisztian-szerint-beszakadt-a",
       "url": "/kozelet/2026-12-19-vege-az-illiberalis-vilagrendnek-orban-krisztian-szerint-beszakadt-a/",
@@ -4433,37 +4463,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "fc5ff094-5b52-56cf-a2f1-4bb156966635",
-      "slug": "2026-12-02-kilencmilliard-forintos-vagyonzar-sujtja-sesztak-miklos-kisvardai-bir",
-      "url": "/kozelet/2026-12-02-kilencmilliard-forintos-vagyonzar-sujtja-sesztak-miklos-kisvardai-bir/",
-      "title": "Kilencmilliárd forintos vagyonzár sújtja Seszták Miklós kisvárdai birodalmát",
-      "lead": "Több mint kilencmilliárd forint erejéig rendeltek el vagyonzárat a hatóságok a jelenleg is letartóztatásban lévő Seszták Miklós volt nemzeti fejlesztési miniszter ellen. A korrupciós és vesztegetési ügyekben érintett politikus kisvárdai ingatlana mellett az autószalonját is zár alá vették.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-02",
-      "date_label": "december 2.",
-      "created_at": "2026-12-02T20:32:45+01:00",
-      "published_at": "2026-12-02T20:32:45+01:00",
-      "reading_time_min": 3,
-      "hot_score": 5,
-      "tags": [
-        "Seszták Miklós",
-        "vagyonzár",
-        "korrupció",
-        "Kisvárda",
-        "bűnügy"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kisv%C3%A1rda%2C_f%C5%91t%C3%A9r_2.JPG/1280px-Kisv%C3%A1rda%2C_f%C5%91t%C3%A9r_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Kisvárda, main square with adjoining park"
-      }
     }
   ],
-  "updated_at": "2026-12-19T09:25:40+01:00"
+  "updated_at": "2026-12-19T09:36:46+01:00"
 }
