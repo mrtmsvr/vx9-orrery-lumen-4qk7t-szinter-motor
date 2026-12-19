@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "465d166e-5d8c-5658-99e1-74113eeb260b",
+      "slug": "2026-12-19-iskolaorseg-helyett-szocialis-munkasokat-kovetel-a-gyermekjogi-koalic",
+      "url": "/kozelet/2026-12-19-iskolaorseg-helyett-szocialis-munkasokat-kovetel-a-gyermekjogi-koalic/",
+      "title": "Iskolaőrség helyett szociális munkásokat követel a Gyermekjogi Koalíció",
+      "lead": "Súlyos szakemberhiány és alulfinanszírozottság nehezíti a hazai oktatási intézmények működését, miközben az ott tapasztalható fizikai fenyítés és lelki terror miatt egyre hangosabbak a szakmai szervezetek. A Gyermekjogi Civil Koalíció álláspontja szerint rendőri jelenlét helyett megelőzésre, jogtudatosításra és támogató szakemberekre lenne szükség.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-19",
+      "date_label": "december 19.",
+      "created_at": "2026-12-19T17:45:36+01:00",
+      "published_at": "2026-12-19T17:45:36+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "iskola",
+        "bántalmazás",
+        "oktatás",
+        "gyermekvédelem",
+        "szociális szféra"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/School%2C_classroom_Fortepan_20382.jpg/1280px-School%2C_classroom_Fortepan_20382.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 833,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Tags: school, classroom"
+      }
+    },
+    {
       "id": "75b093af-8934-5010-bec8-583ea3e40e2d",
       "slug": "2026-12-19-hamis-vad-miatt-vizsgalodik-a-rendorseg",
       "url": "/kozelet/2026-12-19-hamis-vad-miatt-vizsgalodik-a-rendorseg/",
@@ -4434,37 +4464,7 @@
         "pos": "center",
         "alt": "ELTE jogi kar"
       }
-    },
-    {
-      "id": "95aec7a9-4f57-5459-bacb-90da107d9fa4",
-      "slug": "2026-12-03-uj-bizonyitekok-miatt-veszik-elo-ujra-az-elios-ugyet",
-      "url": "/kozelet/2026-12-03-uj-bizonyitekok-miatt-veszik-elo-ujra-az-elios-ugyet/",
-      "title": "Új bizonyítékok miatt veszik elő újra az Elios-ügyet",
-      "lead": "A Legfőbb Ügyészség elrendelte a korábban lezárt nyomozások folytatását az Elios Zrt. és az Országos Roma Önkormányzat ügyében. A hatóság indoklása szerint új bizonyítékok és körülmények merültek fel, a korábbi tényállás pedig a gyanú szerint nem volt kellően felderített.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-03",
-      "date_label": "december 3.",
-      "created_at": "2026-12-03T08:50:32+01:00",
-      "published_at": "2026-12-03T08:50:32+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12,
-      "tags": [
-        "Elios-ügy",
-        "Legfőbb Ügyészség",
-        "Tiborcz István",
-        "Országos Roma Önkormányzat",
-        "nyomozás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/A_Legfels%C5%91bb_B%C3%ADr%C3%B3s%C3%A1g_palot%C3%A1ja%2C_Budapest%2C_Mark%C3%B3_utca_16.jpg/1280px-A_Legfels%C5%91bb_B%C3%ADr%C3%B3s%C3%A1g_palot%C3%A1ja%2C_Budapest%2C_Mark%C3%B3_utca_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1642,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "A Legfelsőbb Bíróság palotája, Budapest, Markó utca"
-      }
     }
   ],
-  "updated_at": "2026-12-19T16:24:15+01:00"
+  "updated_at": "2026-12-19T17:45:37+01:00"
 }
