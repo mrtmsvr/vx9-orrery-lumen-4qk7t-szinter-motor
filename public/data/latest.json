@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "1348b685-5fc0-55a6-a8f8-c5b3c15f644c",
+      "slug": "2026-12-19-vege-az-illiberalis-vilagrendnek-orban-krisztian-szerint-beszakadt-a",
+      "url": "/kozelet/2026-12-19-vege-az-illiberalis-vilagrendnek-orban-krisztian-szerint-beszakadt-a/",
+      "title": "Vége az illiberális világrendnek? Orbán Krisztián szerint beszakadt a rendszer",
+      "lead": "A 2026-os évet a globális illiberalizmusból való kijózanodás kezdeteként határozta meg Orbán Krisztián közgondolkodó és közgazdász a 444 Big Up! című műsorában. A beszélgetés során terítékre került Kína gazdasági túltermelése, a nyugat-európai politikai válság és a délkelet-európai oroszbarát tengely felbomlása is.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-19",
+      "date_label": "december 19.",
+      "created_at": "2026-12-19T09:25:38+01:00",
+      "published_at": "2026-12-19T09:25:38+01:00",
+      "reading_time_min": 3,
+      "hot_score": 5,
+      "tags": [
+        "Orbán Krisztián",
+        "illiberalizmus",
+        "Kína",
+        "gazdaság",
+        "külpolitika"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Official Presidential Portrait of President Donald J. Trump in his second term"
+      }
+    },
+    {
       "id": "0979c98f-cd32-5412-b38d-c378656c090b",
       "slug": "2026-12-19-nemcsak-szexkereskedelem-politikusokat-es-bankarokat-mozgato-halozato",
       "url": "/vilag/2026-12-19-nemcsak-szexkereskedelem-politikusokat-es-bankarokat-mozgato-halozato/",
@@ -4433,37 +4463,7 @@
         "pos": "center",
         "alt": "Kisvárda, main square with adjoining park"
       }
-    },
-    {
-      "id": "1a92ba75-35e4-5434-ad0d-122909655fae",
-      "slug": "2026-12-02-igy-epult-be-az-orosz-titkosszolgalat-a-magyar-hatalmi-strukturaba",
-      "url": "/kozelet/2026-12-02-igy-epult-be-az-orosz-titkosszolgalat-a-magyar-hatalmi-strukturaba/",
-      "title": "Így épült be az orosz titkosszolgálat a magyar hatalmi struktúrába",
-      "lead": "Új könyv részletezi az orosz titkosszolgálat magyarországi jelenlétét és a hatalom titkait. A kötet szerzője a lehallgatás elleni védekezés kulisszatitkaiba is beavatja az olvasókat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-02",
-      "date_label": "december 2.",
-      "created_at": "2026-12-02T19:50:33+01:00",
-      "published_at": "2026-12-02T19:50:33+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Panyi Szabolcs",
-        "titkosszolgálat",
-        "Oroszország",
-        "könyvbemutató",
-        "külpolitika"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-c71dda854b.jpg",
-        "kind": "photo",
-        "alt": "Vendégünk Panyi Szabolcs: Putyin szolgálói és szolgálatai | Totem Show #62",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-19T08:39:12+01:00"
+  "updated_at": "2026-12-19T09:25:40+01:00"
 }
