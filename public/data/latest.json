@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "89775561-f0e3-50b6-9ca5-8974045144c6",
+      "slug": "2026-12-20-melyponton-a-fidesz-frakcio-mikozben-orban-jelenlete-dominal",
+      "url": "/kozelet/2026-12-20-melyponton-a-fidesz-frakcio-mikozben-orban-jelenlete-dominal/",
+      "title": "Mélyponton a Fidesz-frakció, miközben Orbán jelenléte dominál",
+      "lead": "Az év végi belpolitikai eseményeket és a Fidesz belső helyzetét elemezte a Telex.hu videója, amelyben a kormánypárti frakció helyzetéről és a politikai hangnem változásáról is szó esett. A beszélgetés során a résztvevők a Tisza Párt megjelenését és a belső buborékok működését is megvitatták.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T22:15:57+01:00",
+      "published_at": "2026-12-20T22:15:57+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "belpolitika",
+        "Fidesz",
+        "Telex",
+        "Magyar Péter",
+        "V. Németh Zsolt"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-be01253ce6.jpg",
+        "kind": "photo",
+        "alt": "Ki meri megmondani Orbánnak, hogy vége van?",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "74858b7f-d27c-5985-ab5a-486d16c48dc1",
       "slug": "2026-12-20-karacsony-utan-ketnapos-fogorvosi-sztrajk-benithatja-meg-az-alapellat",
       "url": "/kozelet/2026-12-20-karacsony-utan-ketnapos-fogorvosi-sztrajk-benithatja-meg-az-alapellat/",
@@ -4439,37 +4469,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "a0bc1ebf-e875-58c1-a45b-c6b3679d04a0",
-      "slug": "2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetben",
-      "url": "/vilag/2026-12-04-ot-halott-a-szarovi-titkos-atomkozpontban-tortent-balesetben/",
-      "title": "Öt halott a szarovi titkos atomközpontban történt balesetben",
-      "lead": "Öt ember vesztette életét csütörtök este a Nyizsnyij Novgorod-i területen található szarovi nukleáris központban bekövetkezett súlyos üzemi balesetben. A hatóságok közlése szerint a lakosságot és a környezetet nem fenyegeti veszély.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-04",
-      "date_label": "december 4.",
-      "created_at": "2026-12-04T10:19:54+01:00",
-      "published_at": "2026-12-04T10:19:54+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Oroszország",
-        "atomkutatás",
-        "Szarov",
-        "baleset",
-        "nukleáris energia"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/VNIITF_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1126,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Logo  of RFNC-VNIITF"
-      }
     }
   ],
-  "updated_at": "2026-12-20T22:14:30+01:00"
+  "updated_at": "2026-12-20T22:16:00+01:00"
 }
