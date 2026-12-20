@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "c7665904-e015-51b4-a0cd-05216cb51ca2",
+      "slug": "2026-12-20-tobb-mint-hatszaz-orizetbe-vetel-tuntetesek-benitjak-a-francia-varoso",
+      "url": "/vilag/2026-12-20-tobb-mint-hatszaz-orizetbe-vetel-tuntetesek-benitjak-a-francia-varoso/",
+      "title": "Több mint hatszáz őrizetbe vétel: tüntetések bénítják a francia városokat",
+      "lead": "Több mint hetvenezer ember vonult utcára Franciaország nagyobb városaiban szombaton a megélhetési költségek növekedése és a kormányzati megszorítások miatt. A demonstrációk több helyen összecsapásokba torkolltak, a hatóságok pedig a gyanú szerint hatszáznál is több embert vettek őrizetbe.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T15:56:15+01:00",
+      "published_at": "2026-12-20T15:56:15+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Franciaország",
+        "tüntetés",
+        "Párizs",
+        "megélhetési válság",
+        "rendőrség"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/French_Anti_Riot_Police%2C_Paris_%2825037207098%29.jpg/1280px-French_Anti_Riot_Police%2C_Paris_%2825037207098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "French Anti Riot Police in Paris, taken when visiting Generation Identity in Paris. They where doing a legal demonstration that the government cancelled but antifa still held their illegal anti demons"
+      }
+    },
+    {
       "id": "47c50515-c3f3-579c-9074-42ca04c1ed7e",
       "slug": "2026-12-20-a-hatalom-ellenorzese-mire-kepes-egy-vizsgalobizottsag",
       "url": "/kozelet/2026-12-20-a-hatalom-ellenorzese-mire-kepes-egy-vizsgalobizottsag/",
@@ -4437,35 +4467,7 @@
         "alt": "4 férfi – életét vesztette a trieszti karambolban",
         "card": "num"
       }
-    },
-    {
-      "id": "b67c66c6-3e94-5f6d-bd75-877c40a154fc",
-      "slug": "2026-12-04-talarban-vonul-a-kuria-varga-zs-andras-elnok-rendkivuli-ulest-hivott",
-      "url": "/kozelet/2026-12-04-talarban-vonul-a-kuria-varga-zs-andras-elnok-rendkivuli-ulest-hivott/",
-      "title": "Talárban vonul a Kúria: Varga Zs. András elnök rendkívüli ülést hívott össze",
-      "lead": "Rendkívüli teljes ülést hívott össze december 9-re Varga Zs. András, a Kúria elnöke, miután az Országos Bírói Tanács hat tagja a köztársasági elnöknél kezdeményezte méltatlanságának vizsgálatát. A legfelsőbb bírósági szerv vezetője arra kérte a bírókat, hogy talárban jelenjenek meg az eseményen.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-04",
-      "date_label": "december 4.",
-      "created_at": "2026-12-04T06:51:24+01:00",
-      "published_at": "2026-12-04T06:51:24+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Kúria",
-        "Országos Bírói Tanács",
-        "Varga Zs. András",
-        "bírói kar",
-        "belpolitika"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-937d13c0d1.jpg",
-        "kind": "photo",
-        "alt": "Talárban vonul a Kúria: Varga Zs. András elnök rendkívüli ülést hívott össze",
-        "cover": true
-      }
     }
   ],
-  "updated_at": "2026-12-20T14:16:25+01:00"
+  "updated_at": "2026-12-20T15:56:17+01:00"
 }
