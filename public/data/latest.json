@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "f6f8aa34-ec86-5952-81d8-d9db044107ee",
+      "slug": "2026-12-20-hogyan-lett-a-genesis-enekesebol-a-rock-legokosabb-idegene",
+      "url": "/kultura/2026-12-20-hogyan-lett-a-genesis-enekesebol-a-rock-legokosabb-idegene/",
+      "title": "Hogyan lett a Genesis énekeséből a rock legokosabb idegene",
+      "lead": "Peter Gabriel szólókarrierjét, a Genesis elhagyását, valamint a pop- és a rockzene viszonyát vesézte ki a Szélsőközép műsora. A kultikus zenész első négy albumától egészen az In Your Eyes című dalig terjedő munkásságát méltatták a résztvevők.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T23:09:41+01:00",
+      "published_at": "2026-12-20T23:09:41+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Peter Gabriel",
+        "Genesis",
+        "Lovasi András",
+        "Puzsér Róbert",
+        "zene"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-87db7ba69f.jpg",
+        "kind": "photo",
+        "alt": "Peter Gabriel — a Genesis után | Szférák Zenéje",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "ccfb30ca-e1bc-5e3c-b770-2c4ccce7e94e",
       "slug": "2026-12-20-kulfoldre-menekult-a-fenyegetesek-elol-a-magyar-nemzeti-bankot-vizsga",
       "url": "/kozelet/2026-12-20-kulfoldre-menekult-a-fenyegetesek-elol-a-magyar-nemzeti-bankot-vizsga/",
@@ -4440,37 +4470,7 @@
         "pos": "center",
         "alt": "Karácsonyi fények 2008-ban(?) Budapesten. V. ker., Szabadság tér; balra a Magyar Nemzeti Bank épületének sarka"
       }
-    },
-    {
-      "id": "ad95fd8f-043c-52c0-b6d0-9469dd6daf0f",
-      "slug": "2026-12-04-meguszta-a-lemondast-nagy-ervin-a-felresikerult-szinhazi-tamogatasok",
-      "url": "/kozelet/2026-12-04-meguszta-a-lemondast-nagy-ervin-a-felresikerult-szinhazi-tamogatasok/",
-      "title": "Megúszta a lemondást Nagy Ervin a félresikerült színházi támogatások után",
-      "lead": "Nem fogadta el Nagy Ervin lemondását Magyar Péter miniszterelnök, miután a kultúráért felelős államtitkár a gyanú szerint elismerte, hogy hiba történt a független színházaknak szánt hárommilliárd forintos támogatás előkészítése során. A vitatott programot leállították, az összeg visszakerül a költségvetésbe, a források elosztásáról pedig 2027-ben új pályázaton döntenek.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-04",
-      "date_label": "december 4.",
-      "created_at": "2026-12-04T11:10:38+01:00",
-      "published_at": "2026-12-04T11:10:38+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Magyar Péter",
-        "Nagy Ervin",
-        "kormányzati sajtótájékoztató",
-        "kulturális támogatás",
-        "színház"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Magyar_P%C3%A9ter_%28dobos%29.jpg/1280px-Magyar_P%C3%A9ter_%28dobos%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1800,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Magyar Péter (1964. február 12. – 2018. május 19.) zenész, dobos, a magyar underground zenei élet jellegzetes alakja."
-      }
     }
   ],
-  "updated_at": "2026-12-20T22:42:52+01:00"
+  "updated_at": "2026-12-20T23:09:44+01:00"
 }
