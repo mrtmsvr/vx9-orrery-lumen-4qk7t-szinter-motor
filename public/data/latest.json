@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "e3d6ecae-879e-5b0a-8b94-eaf02f81520c",
+      "slug": "2026-12-20-tizenhat-halott-es-ketezer-kitelepitett-az-amerikai-hirszerzes-allitj",
+      "url": "/vilag/2026-12-20-tizenhat-halott-es-ketezer-kitelepitett-az-amerikai-hirszerzes-allitj/",
+      "title": "Tizenhat halott és kétezer kitelepített: az amerikai hírszerzés állítja, hogy a GRU robbantott Szerbiában",
+      "lead": "A washingtoni hírszerzési jelentések szerint az orosz katonai titkosszolgálat áll a Belgrád melletti Prva Iskra robbanóanyaggyárban történt, tizenhat halálos áldozatot követelő decemberi katasztrófa mögött. Az eset súlyos diplomáciai próbatétel elé állíthatja a Moszkvával hagyományosan baráti viszonyt ápoló szerb vezetést.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T11:26:42+01:00",
+      "published_at": "2026-12-20T11:26:42+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12.6,
+      "tags": [
+        "Szerbia",
+        "Oroszország",
+        "szabotázs",
+        "robbanás",
+        "hírszerzés"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Belgrade._National_Assembly_of_Serbia_building.jpg/1280px-Belgrade._National_Assembly_of_Serbia_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 833,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Белград. Здание Народной скупщины Сербии."
+      }
+    },
+    {
       "id": "a0e11ac4-e83c-5265-b8ea-82a4d2e676c3",
       "slug": "2026-12-20-pokolgeppel-vadasztak-magas-rangu-ukran-katonakra-kijevben",
       "url": "/vilag/2026-12-20-pokolgeppel-vadasztak-magas-rangu-ukran-katonakra-kijevben/",
@@ -4433,37 +4463,7 @@
         "pos": "center",
         "alt": "Old Town Market Square in Warsaw, view on Barss and Dekert sides"
       }
-    },
-    {
-      "id": "a7fb452c-f9a7-5d51-9951-035c6a25994e",
-      "slug": "2026-12-03-baka-andrasnak-adott-igazat-az-alkotmanybirosag-a-vagyonvedelmi-torve",
-      "url": "/kozelet/2026-12-03-baka-andrasnak-adott-igazat-az-alkotmanybirosag-a-vagyonvedelmi-torve/",
-      "title": "Baka Andrásnak adott igazat az Alkotmánybíróság a vagyonvédelmi törvény ügyében",
-      "lead": "Egyhangú döntéssel alaptörvény-ellenesnek nyilvánította az Alkotmánybíróság az állami vagyon védelméről szóló törvényt, amelyet korábban Baka András köztársasági elnök nem írt alá. A jogszabály így visszakerül az Országgyűlés elé, amelynek ki kell javítania a kifogásolt pontokat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-03",
-      "date_label": "december 3.",
-      "created_at": "2026-12-03T12:14:57+01:00",
-      "published_at": "2026-12-03T12:14:57+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Alkotmánybíróság",
-        "Baka András",
-        "állami vagyon",
-        "normakontroll",
-        "Országgyűlés"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Constitutional_Court_of_Hungary.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "The office of the Constitutional Court of Hungary. - Budapest, I. Donáti utca. 35-45."
-      }
     }
   ],
-  "updated_at": "2026-12-20T08:15:28+01:00"
+  "updated_at": "2026-12-20T11:26:44+01:00"
 }
