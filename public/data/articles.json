@@ -1,7 +1,115 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T22:15:57+01:00",
+  "updated_at": "2026-12-20T22:42:50+01:00",
   "articles": [
+    {
+      "id": "ccfb30ca-e1bc-5e3c-b770-2c4ccce7e94e",
+      "slug": "2026-12-20-kulfoldre-menekult-a-fenyegetesek-elol-a-magyar-nemzeti-bankot-vizsga",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "Matolcsy György",
+        "MNB",
+        "oknyomozás",
+        "sajtószabadság",
+        "Ausztria"
+      ],
+      "title": "Külföldre menekült a fenyegetések elől a Magyar Nemzeti Bankot vizsgáló újságíró",
+      "subtitle": null,
+      "lead": "Többéves oknyomozó munka és családi fenyegetések után Ausztriába költözött Baksa Roland volt újságíró. A Magyar Nemzeti Bank korábbi luxusköltéseiről és Matolcsy György ügyeiről szóló részletek a 444.hu videójában hangzottak el.",
+      "key_points": [
+        "Baksa Roland tíz évet töltött aktív újságíróként Magyarországon, ebből éveken át kutatta a Magyar Nemzeti Bank és Matolcsy György ügyeit.",
+        "A riporter elmondása szerint a kérdéseire nem kapott érdemi választ, miközben a munkája és a családja miatt is fenyegetések célpontjává vált.",
+        "A nehézségek hatására feleségével és két gyermekével Ausztriába távozott.",
+        "A 444.hu videója archív felvételeken mutatja be Matolcsy György egykori gazdasági miniszterségét és jegybankelnöki időszakát."
+      ],
+      "content": "Tizennyolc év médiautak után, tíz év újságírói múlttal a háta mögött hagyta el Magyarországot Baksa Roland, aki a 444.hu videójában mesélt a hazai sajtószabadság akkori helyzetéről és az MNB visszásságairól. A volt riporter hosszú éveken keresztül kutatta a Magyar Nemzeti Bank körüli pénzügyi folyamatokat, ám elmondása szerint a cikkeinek nem volt érdemi hatása a rendszerre.\n\nA háttérben zajló oknyomozó munka komoly áldozatokat követelt. Baksa Roland nyilatkozata alapján a jegybanki költésekkel kapcsolatos kérdéseire sosem érkezett valódi válasz, ehelyett a családját és őt magát is fenyegetések érték. Emiatt döntött úgy feleségével és két gyermekével együtt, hogy Ausztriába költöznek.\n\nA portál anyaga archív felvételeken idézi fel Matolcsy György korábbi pályafutását, beleértve a gazdasági miniszterséget és a jegybankelnöki kinevezést is. Az elnökség évei alatt hatalmas összegeket fordítottak ingatlanokra, műtárgyakra és különféle luxuscikkekre, miközben a nyilvánosság és a független sajtó alig tudott érdemi ellenőrzést gyakorolni a döntések felett.",
+      "content_format": "markdown",
+      "body": [
+        "Tizennyolc év médiautak után, tíz év újságírói múlttal a háta mögött hagyta el Magyarországot Baksa Roland, aki a 444.hu videójában mesélt a hazai sajtószabadság akkori helyzetéről és az MNB visszásságairól. A volt riporter hosszú éveken keresztül kutatta a Magyar Nemzeti Bank körüli pénzügyi folyamatokat, ám elmondása szerint a cikkeinek nem volt érdemi hatása a rendszerre.",
+        "A háttérben zajló oknyomozó munka komoly áldozatokat követelt. Baksa Roland nyilatkozata alapján a jegybanki költésekkel kapcsolatos kérdéseire sosem érkezett valódi válasz, ehelyett a családját és őt magát is fenyegetések érték. Emiatt döntött úgy feleségével és két gyermekével együtt, hogy Ausztriába költöznek.",
+        "A portál anyaga archív felvételeken idézi fel Matolcsy György korábbi pályafutását, beleértve a gazdasági miniszterséget és a jegybankelnöki kinevezést is. Az elnökség évei alatt hatalmas összegeket fordítottak ingatlanokra, műtárgyakra és különféle luxuscikkekre, miközben a nyilvánosság és a független sajtó alig tudott érdemi ellenőrzést gyakorolni a döntések felett."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 1,
+      "word_count": 175,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Rakouske_alpy_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Masiv Fuscherkarkopf od Ferleiten. Vysoké Taury.",
+        "credit": "Petr Drápalík at cs.wikipedia / Wikimedia Commons",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rakouske_alpy_1.jpg",
+        "exact": true,
+        "entity": "Austrian Alps",
+        "vision_score": 6.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=Ln1pssd8xxE",
+          "title": "16 éven keresztül nemcsak a pénzt lopták el, sok ember jövőjét is",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-20T22:41:33+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-20T22:42:50+01:00"
+      },
+      "hot_score": 5,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://www.youtube.com/watch?v=Ln1pssd8xxE"
+        ]
+      },
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "url": "/kozelet/2026-12-20-kulfoldre-menekult-a-fenyegetesek-elol-a-magyar-nemzeti-bankot-vizsga/",
+      "seo": {
+        "meta_title": "Külföldre menekült a fenyegetések elől a Magyar Nemzeti Bank",
+        "meta_description": "Többéves oknyomozó munka és családi fenyegetések után Ausztriába költözött Baksa Roland volt újságíró. A Magyar Nemzeti Bank korábbi luxusköltéseiről és Matolcs",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-20-kulfoldre-menekult-a-fenyegetesek-elol-a-magyar-nemzeti-bankot-vizsga/",
+        "og_image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Rakouske_alpy_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "665751c8bd92f001aeff82b9e8db0cb7307e628d0c27764614c2e4625ea1b224",
+      "pipeline_run_id": "50680895660",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-20T22:42:50+01:00",
+      "updated_at": "2026-12-20T22:42:50+01:00",
+      "published_at": "2026-12-20T22:42:50+01:00",
+      "expires_at": null,
+      "video": {
+        "id": "Ln1pssd8xxE",
+        "title": "16 éven keresztül nemcsak a pénzt lopták el, sok ember jövőjét is",
+        "channel": "444.hu",
+        "minutes": 18
+      }
+    },
     {
       "id": "89775561-f0e3-50b6-9ca5-8974045144c6",
       "slug": "2026-12-20-melyponton-a-fidesz-frakcio-mikozben-orban-jelenlete-dominal",
@@ -77320,121 +77428,6 @@
       "updated_at": "2026-11-02T14:04:31+01:00",
       "published_at": "2026-11-02T11:48:18+01:00",
       "expires_at": null
-    },
-    {
-      "id": "3de22931-56a8-5968-81e8-506682be9c8d",
-      "slug": "2026-11-02-kilenc-eve-porosodik-a-fiokban-az-isztambuli-egyezmeny",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "Isztambuli Egyezmény",
-        "Partizán",
-        "nők elleni erőszak",
-        "jogállamiság",
-        "belpolitika"
-      ],
-      "title": "Kilenc éve porosodik a fiókban az isztambuli egyezmény",
-      "subtitle": null,
-      "lead": "Az Európa Tanács nők elleni erőszak felszámolásáról szóló egyezménye kilenc éve vár a parlamenti ratifikációra Magyarországon. A Partizán műsorában szakértők elemezték a hazai jogrendszer hiányosságait és a nemzetközi példákat.",
-      "key_points": [
-        "Magyarország 2014. március 14-én aláírta az Isztambuli Egyezményt, de ratifikációja azóta sem történt meg.",
-        "A Fidesz-KDNP genderideológiai trójai falnak tekinti az egyezményt, míg a kritikusok szerint a nők védelmét szolgálná.",
-        "A magyar büntetőjogból továbbra is hiányzik a beleegyezés-alapú nemi erőszak definíciója és a szexuális zaklatás önálló tényállása.",
-        "A nemzetközi gyakorlatban egy 2009-es strasbourgi ítélet mérföldkőnek bizonyult a családon belüli erőszak megítélésében."
-      ],
-      "content": "Az Isztambuli Egyezmény, hivatalos nevén az Európa Tanács Egyezménye a nők elleni és a családon belüli erőszak megelőzéséről és felszámolásáról, évtizedes viták tárgya a hazai közbeszédben. A Partizán műsorában bemutatott elemzés szerint, miközben a nemzetközi és a strasbourgi ítélkezési gyakorlat alapvetően átformálta a nők elleni erőszak megítélését, Magyarországon a 2014-es aláírás ellenére a ratifikáció mindmáig elmaradt.\n\nA dokumentum elutasítását a kormánypárti politikusok és a Fidesz-KDNP azzal indokolják, hogy az egyezmény a genderideológia eszköze. A Partizán videójában elhangzottak alapján azonban az angol szövegben a „gender” kifejezés a társadalmilag kialakult szerepeket, viselkedéseket és tulajdonságokat jelöli, amelyeket egy adott társadalom a nőknek és a férfiaknak tulajdonít; így a megállapodás nem a nemi identitásokkal, hanem a nők elleni hátrányos megkülönböztetéssel és erőszakkal foglalkozik.\n\nA nemzetközi példák közül a törökországi Nahide Opuz ügye vált ismertté, aki 1995-től kezdődően volt kitéve férje bántalmazásának, miközben a hatóságok a gyanú szerint passzívan viselkedtek. Miután a férfi megölte az édesanyját, a bíróság nem jogerősen ugyan elítélte, de szabadon engedte. Az Emberi Jogok Európai Bírósága 2009-ben mérföldkőnek számító ítéletet hozott az ügyben, megállapítva, hogy Törökország megsértette a családon belüli erőszakkal szembeni védelmi kötelezettségeit. Ezt követően az ország ratifikálta az egyezményt, bár 2021-ben ki is lépett belőle.\n\nA hazai jogi környezetről szóló szakértői értékelések szerint a magyar Btk. az elmúlt években szigorodott – például 2013-ban önálló tényállás lett a kapcsolati erőszak, 2018-ban pedig bevezették az új büntetőeljárási törvényt –, de számos területen továbbra is hiányosságok mutatkoznak. A magyar jogból hiányzik a beleegyezés-alapú nemi erőszak definíciója, az önálló szexuális zaklatás tényállása, ráadásul a mediáció továbbra sem tiltott bántalmazás esetén.\n\nA bántalmazott nők védelmét szolgáló intézményrendszerben szintén komoly hiányosságok tapasztalhatók: hiányoznak a kötelező menedékhelyi férőhelyek, a szexuális erőszak elleni krízisközpontok, valamint a rendőrség, az ügyészség és a bíróságok szisztematikus, folyamatos képzése. A Partizán műsorának összegzése szerint a kilencéves ratifikációs várakozás alatt mindenesetre történtek részleges lépések a nők elleni erőszak visszaszorítására, és a társadalmi szemléletmód is formálódott.",
-      "content_format": "markdown",
-      "body": [
-        "Az Isztambuli Egyezmény, hivatalos nevén az Európa Tanács Egyezménye a nők elleni és a családon belüli erőszak megelőzéséről és felszámolásáról, évtizedes viták tárgya a hazai közbeszédben. A Partizán műsorában bemutatott elemzés szerint, miközben a nemzetközi és a strasbourgi ítélkezési gyakorlat alapvetően átformálta a nők elleni erőszak megítélését, Magyarországon a 2014-es aláírás ellenére a ratifikáció mindmáig elmaradt.",
-        "A dokumentum elutasítását a kormánypárti politikusok és a Fidesz-KDNP azzal indokolják, hogy az egyezmény a genderideológia eszköze. A Partizán videójában elhangzottak alapján azonban az angol szövegben a „gender” kifejezés a társadalmilag kialakult szerepeket, viselkedéseket és tulajdonságokat jelöli, amelyeket egy adott társadalom a nőknek és a férfiaknak tulajdonít; így a megállapodás nem a nemi identitásokkal, hanem a nők elleni hátrányos megkülönböztetéssel és erőszakkal foglalkozik.",
-        "A nemzetközi példák közül a törökországi Nahide Opuz ügye vált ismertté, aki 1995-től kezdődően volt kitéve férje bántalmazásának, miközben a hatóságok a gyanú szerint passzívan viselkedtek. Miután a férfi megölte az édesanyját, a bíróság nem jogerősen ugyan elítélte, de szabadon engedte. Az Emberi Jogok Európai Bírósága 2009-ben mérföldkőnek számító ítéletet hozott az ügyben, megállapítva, hogy Törökország megsértette a családon belüli erőszakkal szembeni védelmi kötelezettségeit. Ezt követően az ország ratifikálta az egyezményt, bár 2021-ben ki is lépett belőle.",
-        "A hazai jogi környezetről szóló szakértői értékelések szerint a magyar Btk. az elmúlt években szigorodott – például 2013-ban önálló tényállás lett a kapcsolati erőszak, 2018-ban pedig bevezették az új büntetőeljárási törvényt –, de számos területen továbbra is hiányosságok mutatkoznak. A magyar jogból hiányzik a beleegyezés-alapú nemi erőszak definíciója, az önálló szexuális zaklatás tényállása, ráadásul a mediáció továbbra sem tiltott bántalmazás esetén.",
-        "A bántalmazott nők védelmét szolgáló intézményrendszerben szintén komoly hiányosságok tapasztalhatók: hiányoznak a kötelező menedékhelyi férőhelyek, a szexuális erőszak elleni krízisközpontok, valamint a rendőrség, az ügyészség és a bíróságok szisztematikus, folyamatos képzése. A Partizán műsorának összegzése szerint a kilencéves ratifikációs várakozás alatt mindenesetre történtek részleges lépések a nők elleni erőszak visszaszorítására, és a társadalmi szemléletmód is formálódott."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 343,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 850,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Courtroom of the European Court of Human Rights in Strasbourg",
-        "credit": "Adrian Grycuk / Wikimedia Commons",
-        "license": "CC BY-SA 3.0 pl",
-        "source_url": "https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG",
-        "exact": true,
-        "entity": "European Court of Human Rights",
-        "vision_score": 9.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=iBGdkw7UUlA",
-          "title": "Mibe kerül a nőknek a ratifikáció késleltetése?",
-          "publisher": "Partizán",
-          "license": null,
-          "accessed_at": "2026-11-02T10:03:47+01:00"
-        }
-      ],
-      "quote": {
-        "text": "Azt azonban nem állíthatjuk, hogy hiábavaló volt minden.",
-        "who": "Balogh Zsófi, a Partizán hostja és szerkesztője",
-        "after": 3
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": "szerkesztő (Telegram)",
-        "reviewed_at": "2026-11-02T10:12:24+01:00"
-      },
-      "hot_score": 5,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://www.youtube.com/watch?v=iBGdkw7UUlA"
-        ]
-      },
-      "date": "2026-11-02",
-      "date_label": "november 2.",
-      "url": "/kozelet/2026-11-02-kilenc-eve-porosodik-a-fiokban-az-isztambuli-egyezmeny/",
-      "seo": {
-        "meta_title": "Kilenc éve porosodik a fiókban az isztambuli egyezmény",
-        "meta_description": "Az Európa Tanács nők elleni erőszak felszámolásáról szóló egyezménye kilenc éve vár a parlamenti ratifikációra Magyarországon. A Partizán műsorában szakértők el",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-11-02-kilenc-eve-porosodik-a-fiokban-az-isztambuli-egyezmeny/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "see_also": [],
-      "thread_id": null,
-      "dedupe_hash": "bb7e15c84d0e6f265edc2aba20ab94b7d0aa04f0657dc6bffb3fcdce4065a947",
-      "pipeline_run_id": "41414148098",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-11-02T10:12:24+01:00",
-      "updated_at": "2026-11-02T10:12:24+01:00",
-      "published_at": "2026-11-02T10:12:24+01:00",
-      "expires_at": null,
-      "hold": true,
-      "video": {
-        "id": "iBGdkw7UUlA",
-        "title": "Mibe kerül a nőknek a ratifikáció késleltetése?",
-        "channel": "Partizán",
-        "minutes": 10
-      }
     }
   ]
 }

@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ccfb30ca-e1bc-5e3c-b770-2c4ccce7e94e",
+      "slug": "2026-12-20-kulfoldre-menekult-a-fenyegetesek-elol-a-magyar-nemzeti-bankot-vizsga",
+      "url": "/kozelet/2026-12-20-kulfoldre-menekult-a-fenyegetesek-elol-a-magyar-nemzeti-bankot-vizsga/",
+      "title": "Külföldre menekült a fenyegetések elől a Magyar Nemzeti Bankot vizsgáló újságíró",
+      "lead": "Többéves oknyomozó munka és családi fenyegetések után Ausztriába költözött Baksa Roland volt újságíró. A Magyar Nemzeti Bank korábbi luxusköltéseiről és Matolcsy György ügyeiről szóló részletek a 444.hu videójában hangzottak el.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T22:42:50+01:00",
+      "published_at": "2026-12-20T22:42:50+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Matolcsy György",
+        "MNB",
+        "oknyomozás",
+        "sajtószabadság",
+        "Ausztria"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Rakouske_alpy_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Masiv Fuscherkarkopf od Ferleiten. Vysoké Taury."
+      }
+    },
+    {
       "id": "89775561-f0e3-50b6-9ca5-8974045144c6",
       "slug": "2026-12-20-melyponton-a-fidesz-frakcio-mikozben-orban-jelenlete-dominal",
       "url": "/kozelet/2026-12-20-melyponton-a-fidesz-frakcio-mikozben-orban-jelenlete-dominal/",
@@ -4440,36 +4470,7 @@
         "pos": "top",
         "alt": "Magyar Péter (1964. február 12. – 2018. május 19.) zenész, dobos, a magyar underground zenei élet jellegzetes alakja."
       }
-    },
-    {
-      "id": "99043c88-d90c-5c72-8942-28a38ba91880",
-      "slug": "2026-12-04-nemcsak-atmeneti-hobort-a-radikalis-jobboldal-eloretorese",
-      "url": "/vilag/2026-12-04-nemcsak-atmeneti-hobort-a-radikalis-jobboldal-eloretorese/",
-      "title": "Nemcsak átmeneti hóbort a radikális jobboldal előretörése",
-      "lead": "Az európai politika alappilléreinek számító tűzfalak látványosan repedeznek, miközben a radikális jobboldal egyre több országban tör be a hatalmi centrumokba. A folyamat nem csupán kampányidőszaki lázálom, hanem egy hosszabb távú strukturális átalakulás része.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-04",
-      "date_label": "december 4.",
-      "created_at": "2026-12-04T10:21:27+01:00",
-      "published_at": "2026-12-04T10:21:27+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Európai Unió",
-        "politika",
-        "jobboldal",
-        "választások"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-c7c7b4af3a.jpg",
-        "kind": "photo",
-        "alt": "Mindeközben a tűzfal mögött nő a tűz, és kérdés, mikor jön az a pillanat, hogy elsöpri a falat",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-20T22:41:26+01:00"
+  "updated_at": "2026-12-20T22:42:52+01:00"
 }
