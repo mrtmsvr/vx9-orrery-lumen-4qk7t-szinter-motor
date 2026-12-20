@@ -1,7 +1,130 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T15:56:15+01:00",
+  "updated_at": "2026-12-20T22:14:27+01:00",
   "articles": [
+    {
+      "id": "74858b7f-d27c-5985-ab5a-486d16c48dc1",
+      "slug": "2026-12-20-karacsony-utan-ketnapos-fogorvosi-sztrajk-benithatja-meg-az-alapellat",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "fogorvosok",
+        "sztrájk",
+        "egészségügy",
+        "alapellátás",
+        "finanszírozás"
+      ],
+      "title": "Karácsony után kétnapos fogorvosi sztrájk béníthatja meg az alapellátást",
+      "subtitle": null,
+      "lead": "Több mint ezer fogorvos hirdetett kétnapos sztrájkot december végére az alapellátásban. A szakemberek a háziorvosi és fogorvosi praxisok közötti finanszírozási különbségek miatt tiltakoznak.",
+      "key_points": [
+        "Több mint 1100 fogorvos támogatásával hirdettek kétnapos sztrájkot december 29-re és 30-ra.",
+        "A résztvevők inflációkövető finanszírozást és a háziorvosi szinthez való felzárkózást követelnek.",
+        "Az országos fogorvosi szakmai vezető jogosnak tartja az igényeket, de a kormány részéről csak fokozatos emelést ígérnek."
+      ],
+      "content": "Több mint 1100 fogorvos támogatásával kétnapos sztrájkot hirdettek a fogorvosi alapellátásban december 29-ére és 30-ára – számolt be az RTL Híradó. A megmozdulás szervezői azzal indokolják a munkabeszüntetést, hogy a támogatások emelése ellenére tovább nő a finanszírozási rés a háziorvosi és a fogorvosi praxisok között, ami álláspontjuk szerint már a betegellátást is veszélyezteti.\n\nPoncz Róbert, a sztrájk szervezője szerint egy háziorvosi és egy fogorvosi praxis finanszírozása között éves szinten akár 2 millió forintos különbség is adódhat. A tiltakozók ezért inflációkövető finanszírozást, valamint a fogorvosi alapellátás juttatásainak a háziorvosi szintre történő felzárkózását követelik.\n\nAz ügyben megszólaló országos fogorvosi szakmai vezető jogosnak nevezte a szakemberek igényeit, ugyanakkor jelezte, hogy a kormány finanszírozási lehetőségei csak fokozatos emelést tesznek lehetővé. A szervezők jelezték: amennyiben a kétnapos sztrájk nem vezet eredményre, jövő tavasszal újabb demonstrációkat tarthatnak.",
+      "content_format": "markdown",
+      "body": [
+        "Több mint 1100 fogorvos támogatásával kétnapos sztrájkot hirdettek a fogorvosi alapellátásban december 29-ére és 30-ára – számolt be az RTL Híradó. A megmozdulás szervezői azzal indokolják a munkabeszüntetést, hogy a támogatások emelése ellenére tovább nő a finanszírozási rés a háziorvosi és a fogorvosi praxisok között, ami álláspontjuk szerint már a betegellátást is veszélyezteti.",
+        "Poncz Róbert, a sztrájk szervezője szerint egy háziorvosi és egy fogorvosi praxis finanszírozása között éves szinten akár 2 millió forintos különbség is adódhat. A tiltakozók ezért inflációkövető finanszírozást, valamint a fogorvosi alapellátás juttatásainak a háziorvosi szintre történő felzárkózását követelik.",
+        "Az ügyben megszólaló országos fogorvosi szakmai vezető jogosnak nevezte a szakemberek igényeit, ugyanakkor jelezte, hogy a kormány finanszírozási lehetőségei csak fokozatos emelést tesznek lehetővé. A szervezők jelezték: amennyiben a kétnapos sztrájk nem vezet eredményre, jövő tavasszal újabb demonstrációkat tarthatnak."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 1,
+      "word_count": 155,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dentist_Office%2C_Broad%2C_New_Orleans_30_June_2026.jpg/1280px-Dentist_Office%2C_Broad%2C_New_Orleans_30_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Dentist Office, Broad, New Orleans 30 June 2026",
+        "credit": "Infrogmation / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dentist_Office,_Broad,_New_Orleans_30_June_2026.jpg",
+        "vision_score": 7.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://24.hu/belfold/2026/12/20/allami-fogorvos-sztrajk-december-finanszirozas/",
+          "title": "Kétnapos sztrájkot hirdettek a fogorvosok",
+          "publisher": "24.hu",
+          "license": null,
+          "accessed_at": "2026-12-20T22:13:59+01:00"
+        },
+        {
+          "url": "https://telex.hu/belfold/2026/12/20/fogorvossztrajk-lesz-az-ev-vegen",
+          "title": "Kétnapos fogorvossztrájk lesz az év végén",
+          "publisher": "telex.hu",
+          "license": null,
+          "accessed_at": "2026-12-20T22:13:59+01:00"
+        },
+        {
+          "url": "https://hvg.hu/itthon/20261220_ketnapos-sztrajkot-hirdettek-a-fogorvosok-december-29-re-es-30-ra",
+          "title": "Kétnapos sztrájkot hirdettek a fogorvosok december 29-re és 30-ra",
+          "publisher": "hvg.hu",
+          "license": null,
+          "accessed_at": "2026-12-20T22:13:59+01:00"
+        },
+        {
+          "url": "https://index.hu/belfold/2026/12/20/fogorvosok-ketnapos-sztrajk-december-alapellatas-finanszirozas/",
+          "title": "Kétnapos sztrájkot hirdettek a fogorvosok december végére, több mint 1100-an támogatják",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-20T22:13:59+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-20T22:14:27+01:00"
+      },
+      "hot_score": 11.7,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://24.hu/belfold/2026/12/20/allami-fogorvos-sztrajk-december-finanszirozas/",
+          "https://telex.hu/belfold/2026/12/20/fogorvossztrajk-lesz-az-ev-vegen",
+          "https://hvg.hu/itthon/20261220_ketnapos-sztrajkot-hirdettek-a-fogorvosok-december-29-re-es-30-ra",
+          "https://index.hu/belfold/2026/12/20/fogorvosok-ketnapos-sztrajk-december-alapellatas-finanszirozas/"
+        ]
+      },
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "url": "/kozelet/2026-12-20-karacsony-utan-ketnapos-fogorvosi-sztrajk-benithatja-meg-az-alapellat/",
+      "seo": {
+        "meta_title": "Karácsony után kétnapos fogorvosi sztrájk béníthatja meg az ",
+        "meta_description": "Több mint ezer fogorvos hirdetett kétnapos sztrájkot december végére az alapellátásban. A szakemberek a háziorvosi és fogorvosi praxisok közötti finanszírozási ",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-20-karacsony-utan-ketnapos-fogorvosi-sztrajk-benithatja-meg-az-alapellat/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dentist_Office%2C_Broad%2C_New_Orleans_30_June_2026.jpg/1280px-Dentist_Office%2C_Broad%2C_New_Orleans_30_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "e8104d0493af50c4014aaf08eb040f5d93f4dfed46f5ecfb7082808d73dc7080",
+      "pipeline_run_id": "50677716574",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-20T22:14:27+01:00",
+      "updated_at": "2026-12-20T22:14:27+01:00",
+      "published_at": "2026-12-20T22:14:27+01:00",
+      "expires_at": null
+    },
     {
       "id": "c7665904-e015-51b4-a0cd-05216cb51ca2",
       "slug": "2026-12-20-tobb-mint-hatszaz-orizetbe-vetel-tuntetesek-benitjak-a-francia-varoso",
@@ -77318,161 +77441,6 @@
       "created_at": "2026-11-02T07:55:11+01:00",
       "updated_at": "2026-11-02T10:12:02+01:00",
       "published_at": "2026-11-02T07:55:11+01:00",
-      "expires_at": null
-    },
-    {
-      "id": "1ea0a374-7c90-5c3e-98fa-cfbb5bab95c2",
-      "slug": "2026-11-02-megbukott-aleksandar-vu-i-taroltak-a-szerb-egyetemistak",
-      "status": "published",
-      "category": "vilag",
-      "subcategory": null,
-      "tags": [
-        "Szerbia",
-        "választás",
-        "Aleksandar Vučić",
-        "Egyetemista Lista",
-        "VMSZ"
-      ],
-      "title": "Megbukott Aleksandar Vučić, taroltak a szerb egyetemisták",
-      "subtitle": null,
-      "lead": "Az Egyetemista Lista a voksok 53,01 százalékát szerezte meg a teljes feldolgozottságú adatok szerint a szerbiai parlamenti választáson. A történelmi győzelemmel lezárult az Aleksandar Vučić nevéhez fémjelzett tizennégyéves kormányzati korszak.",
-      "key_points": [
-        "Az Egyetemista Lista 53,01 százalékos eredménnyel megnyerte a szerbiai parlamenti választást.",
-        "Aleksandar Vučić listája csupán 38,98 százalékot kapott a RIK adatai szerint.",
-        "A 250 fős törvényhozásba a két szerb tömbön kívül kizárólag nemzeti kisebbségi pártok jutottak be.",
-        "A választási részvétel 68,89 százalékos volt a szavazáson."
-      ],
-      "content": "A szerbiai Köztársasági Választási Bizottság teljes feldolgozottságú adatai szerint az október 25-én tartott előrehozott parlamenti választáson az Egyetemista Lista a szavazatok 53,01 százalékát gyűjtötte be, míg az Aleksandar Vučić volt köztársasági elnök nevéhez fémjelzett Egyesült Szerbia lista 38,98 százalékot ért el. A hivatalos adatok azután váltak teljessé, hogy a választási bizottság vasárnap 53 szavazókörben megismételtette a voksolást, mivel ezeken a helyszíneken az októberi szavazás eredményét megsemmisítették, vagy nem lehetett megállapítani a leadott voksok pontos számát. A megismételt eljárás lezárultával mind a 8392 szavazókör adatait feldolgozták, így alakult ki a véglegesnek tekinthető sorrend a politikai erők között.\n\nA 250 tagú belgrádi törvényhozásban az abszolút többség megszerzéséhez legalább 126 képviselői helyre van szükség, a részvételi arány pedig kiemelkedően magas, 68,89 százalékos volt, ami azt jelenti, hogy összesen 4 444 310 polgár járult az urnákhoz. A megméretésen összesen 18 lista indult, amelyek közül kilenc nemzeti kisebbségi státusszal vett részt a választáson. A szerbiai választási rendszer általános parlamenti küszöbe három százalék, a nemzeti kisebbségi listákra azonban kedvezményes mandátumszerzési szabályok vonatkoznak, így a két domináns szerb tömb mellett kizárólag kisebbségi alakulatok jutottak mandátumhoz.\n\nA parlamenti bejutási küszöböt alulról súroló, mégis mandátumot szerző kisebbségi tömörülések között szerepel a Pásztor Bálint vezette Vajdasági Magyar Szövetség (VMSZ) 0,80 százalékkal, valamint az Albán Koalíció, amely 0,62 százalékot kapott. A Rasim Ljajic nevével fémjelzett lista 0,46 százalékot érdemelt ki, míg Usame Zukorlic Igazság és Megbékélés Pártja (SPP) és a Szandzsáki Demokratikus Akciópárt (SDA) egyaránt a voksok 0,28 százalékát gyűjtötte be; az utóbbi három formációt a bosnyák kisebbség indította.\n\nA most lezárult történelmi választási folyamat precedens nélküli belpolitikai válságot zárt le, amelyet a 2024. november 1-jei újvidéki vasútállomási tragédia után kibontakozott, majd az egész országra kiterjedő tiltakozássorozat előzött meg. A vártnál jóval nagyobb arányú ellenzéki győzelem nyomán végül elmaradtak a sokak által tartott erőszakos összecsapások, így a nagyrészt ismeretlen új vezetők békés úton vették át a politikai irányítást. A szerbiai alkotmány előírásai értelmében a választás jogerős eredményét és a mandátumok pontos eloszlását az urnazárást követő 96 órán belül állapítják meg hivatalosan.\n\nAz új hatalomra jutott erőknek a hazai problémák kezelése mellett számos külpolitikai kérdésben is állást kell foglalniuk, ami közvetlen hatással lesz a kétoldalú magyar–szerb kapcsolatok alakulására is. A kormányváltás és az új parlamenti összetétel felgyorsíthatja vagy teljesen új irányba terelheti a két ország diplomáciai és gazdasági együttműködését, miközben az észak-szerbiai Vajdaság autonóm tartományban élő jelentős magyar kisebbség számára is új politikai fejezet nyílik az érdekképviselet terén.",
-      "content_format": "markdown",
-      "body": [
-        "A szerbiai Köztársasági Választási Bizottság teljes feldolgozottságú adatai szerint az október 25-én tartott előrehozott parlamenti választáson az Egyetemista Lista a szavazatok 53,01 százalékát gyűjtötte be, míg az Aleksandar Vučić volt köztársasági elnök nevéhez fémjelzett Egyesült Szerbia lista 38,98 százalékot ért el. A hivatalos adatok azután váltak teljessé, hogy a választási bizottság vasárnap 53 szavazókörben megismételtette a voksolást, mivel ezeken a helyszíneken az októberi szavazás eredményét megsemmisítették, vagy nem lehetett megállapítani a leadott voksok pontos számát. A megismételt eljárás lezárultával mind a 8392 szavazókör adatait feldolgozták, így alakult ki a véglegesnek tekinthető sorrend a politikai erők között.",
-        "A 250 tagú belgrádi törvényhozásban az abszolút többség megszerzéséhez legalább 126 képviselői helyre van szükség, a részvételi arány pedig kiemelkedően magas, 68,89 százalékos volt, ami azt jelenti, hogy összesen 4 444 310 polgár járult az urnákhoz. A megméretésen összesen 18 lista indult, amelyek közül kilenc nemzeti kisebbségi státusszal vett részt a választáson. A szerbiai választási rendszer általános parlamenti küszöbe három százalék, a nemzeti kisebbségi listákra azonban kedvezményes mandátumszerzési szabályok vonatkoznak, így a két domináns szerb tömb mellett kizárólag kisebbségi alakulatok jutottak mandátumhoz.",
-        "A parlamenti bejutási küszöböt alulról súroló, mégis mandátumot szerző kisebbségi tömörülések között szerepel a Pásztor Bálint vezette Vajdasági Magyar Szövetség (VMSZ) 0,80 százalékkal, valamint az Albán Koalíció, amely 0,62 százalékot kapott. A Rasim Ljajic nevével fémjelzett lista 0,46 százalékot érdemelt ki, míg Usame Zukorlic Igazság és Megbékélés Pártja (SPP) és a Szandzsáki Demokratikus Akciópárt (SDA) egyaránt a voksok 0,28 százalékát gyűjtötte be; az utóbbi három formációt a bosnyák kisebbség indította.",
-        "A most lezárult történelmi választási folyamat precedens nélküli belpolitikai válságot zárt le, amelyet a 2024. november 1-jei újvidéki vasútállomási tragédia után kibontakozott, majd az egész országra kiterjedő tiltakozássorozat előzött meg. A vártnál jóval nagyobb arányú ellenzéki győzelem nyomán végül elmaradtak a sokak által tartott erőszakos összecsapások, így a nagyrészt ismeretlen új vezetők békés úton vették át a politikai irányítást. A szerbiai alkotmány előírásai értelmében a választás jogerős eredményét és a mandátumok pontos eloszlását az urnazárást követő 96 órán belül állapítják meg hivatalosan.",
-        "Az új hatalomra jutott erőknek a hazai problémák kezelése mellett számos külpolitikai kérdésben is állást kell foglalniuk, ami közvetlen hatással lesz a kétoldalú magyar–szerb kapcsolatok alakulására is. A kormányváltás és az új parlamenti összetétel felgyorsíthatja vagy teljesen új irányba terelheti a két ország diplomáciai és gazdasági együttműködését, miközben az észak-szerbiai Vajdaság autonóm tartományban élő jelentős magyar kisebbség számára is új politikai fejezet nyílik az érdekképviselet terén."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 3,
-      "word_count": 438,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Belgrad2006parlament.jpg/1280px-Belgrad2006parlament.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 737,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "",
-        "credit": "ismeretlen szerző / Wikimedia Commons",
-        "license": "CC BY-SA 2.5 pl",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Belgrad2006parlament.jpg",
-        "exact": true,
-        "entity": "National Assembly of Serbia",
-        "vision_score": 13.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://24.hu/kulfold/2026/11/02/hivatalos-vucic-bukott-a-szerb-egyetemistak-nyertek/",
-          "title": "Hivatalos: Vucic bukott, a szerb egyetemisták nyertek",
-          "publisher": "24.hu",
-          "license": null,
-          "accessed_at": "2026-11-02T07:51:15+01:00"
-        },
-        {
-          "url": "https://telex.hu/kulfold/2026/11/02/az-egyetemista-lista-a-voksok-53-szazalekat-szerezte-meg-szerbiaban",
-          "title": "Az Egyetemista Lista a voksok 53 százalékát szerezte meg Szerbiában",
-          "publisher": "telex.hu",
-          "license": null,
-          "accessed_at": "2026-11-02T07:51:15+01:00"
-        },
-        {
-          "url": "https://hvg.hu/vilag/20261102_szerbia-valasztasi-bizottsag-eredmeny-egyetemista-lista",
-          "title": "Szerbiai választási bizottság: az Egyetemista Lista a voksok 53 százalékát szerezte meg",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-11-02T07:51:15+01:00"
-        },
-        {
-          "url": "https://infostart.hu/kulfold/2026/11/02/szerbiai-valasztasi-bizottsag-az-egyetemista-lista-a-voksok-53-szazalekat-szerezte-meg",
-          "title": "Szerbiai választási bizottság: az Egyetemista Lista a voksok 53 százalékát szerezte meg",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-11-02T07:51:15+01:00"
-        },
-        {
-          "url": "https://hvg.hu/vilag/20261101_szerbia-bunugyi-rendorseg-marko-kricsak-orizetbe-vetel-alekszandar-vucsics",
-          "title": "Saját beosztottjai vettek őrizetbe egy szerb rendőrségi vezetőt, Vucic egyik bizalmasát",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-11-02T07:51:15+01:00"
-        }
-      ],
-      "quote": null,
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-11-02T07:52:25+01:00"
-      },
-      "hot_score": 12.35,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://24.hu/kulfold/2026/11/02/hivatalos-vucic-bukott-a-szerb-egyetemistak-nyertek/",
-          "https://telex.hu/kulfold/2026/11/02/az-egyetemista-lista-a-voksok-53-szazalekat-szerezte-meg-szerbiaban",
-          "https://hvg.hu/vilag/20261102_szerbia-valasztasi-bizottsag-eredmeny-egyetemista-lista",
-          "https://infostart.hu/kulfold/2026/11/02/szerbiai-valasztasi-bizottsag-az-egyetemista-lista-a-voksok-53-szazalekat-szerezte-meg"
-        ]
-      },
-      "date": "2026-11-02",
-      "date_label": "november 2.",
-      "url": "/vilag/2026-11-02-megbukott-aleksandar-vu-i-taroltak-a-szerb-egyetemistak/",
-      "seo": {
-        "meta_title": "Megbukott Aleksandar Vučić, taroltak a szerb egyetemisták",
-        "meta_description": "Az Egyetemista Lista a voksok 53,01 százalékát szerezte meg a teljes feldolgozottságú adatok szerint a szerbiai parlamenti választáson. A történelmi győzelemmel",
-        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-11-02-megbukott-aleksandar-vu-i-taroltak-a-szerb-egyetemistak/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Belgrad2006parlament.jpg/1280px-Belgrad2006parlament.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "96a3228f-7ede-5027-87de-e7c1e74f5965",
-        "13f91d86-f3d8-5d89-9838-0eb04798ee45",
-        "8f913d23-44ae-5598-be3d-b74f68a2d0c3"
-      ],
-      "see_also": [
-        {
-          "title": "Tíz év után elsöpörték a szerb egyetemisták Aleksandar Vučićot",
-          "url": "/vilag/2026-10-25-tiz-ev-utan-elsoportek-a-szerb-egyetemistak-aleksandar-vu-i-ot/",
-          "date": "2026-10-25"
-        },
-        {
-          "title": "Magyar aktivisták mentek át Szerbiába megállítani a szavazatvásárlást",
-          "url": "/vilag/2026-10-28-magyar-aktivistak-mentek-at-szerbiaba-megallitani-a-szavazatvasarlast/",
-          "date": "2026-10-28"
-        },
-        {
-          "title": "Újabb amerikai engedélyért könyörög a szerb olajcég",
-          "url": "/vilag/2026-10-24-ujabb-amerikai-engedelyert-konyorog-a-szerb-olajceg/",
-          "date": "2026-10-24"
-        }
-      ],
-      "thread_id": "588e068d-77fb-5ed9-897e-29dc08b31a44",
-      "dedupe_hash": "ae844cd0f10306427404812390eefd9b418f23af8ec6f37c423a99a3ec1465de",
-      "pipeline_run_id": "41399774448",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-11-02T07:52:25+01:00",
-      "updated_at": "2026-11-02T07:52:25+01:00",
-      "published_at": "2026-11-02T07:52:25+01:00",
       "expires_at": null
     }
   ]

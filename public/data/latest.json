@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "74858b7f-d27c-5985-ab5a-486d16c48dc1",
+      "slug": "2026-12-20-karacsony-utan-ketnapos-fogorvosi-sztrajk-benithatja-meg-az-alapellat",
+      "url": "/kozelet/2026-12-20-karacsony-utan-ketnapos-fogorvosi-sztrajk-benithatja-meg-az-alapellat/",
+      "title": "Karácsony után kétnapos fogorvosi sztrájk béníthatja meg az alapellátást",
+      "lead": "Több mint ezer fogorvos hirdetett kétnapos sztrájkot december végére az alapellátásban. A szakemberek a háziorvosi és fogorvosi praxisok közötti finanszírozási különbségek miatt tiltakoznak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T22:14:27+01:00",
+      "published_at": "2026-12-20T22:14:27+01:00",
+      "reading_time_min": 1,
+      "hot_score": 11.7,
+      "tags": [
+        "fogorvosok",
+        "sztrájk",
+        "egészségügy",
+        "alapellátás",
+        "finanszírozás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dentist_Office%2C_Broad%2C_New_Orleans_30_June_2026.jpg/1280px-Dentist_Office%2C_Broad%2C_New_Orleans_30_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Dentist Office, Broad, New Orleans 30 June 2026"
+      }
+    },
+    {
       "id": "c7665904-e015-51b4-a0cd-05216cb51ca2",
       "slug": "2026-12-20-tobb-mint-hatszaz-orizetbe-vetel-tuntetesek-benitjak-a-francia-varoso",
       "url": "/vilag/2026-12-20-tobb-mint-hatszaz-orizetbe-vetel-tuntetesek-benitjak-a-francia-varoso/",
@@ -4439,35 +4469,7 @@
         "pos": "center",
         "alt": "Logo  of RFNC-VNIITF"
       }
-    },
-    {
-      "id": "6d2bb77f-2348-5950-854d-c2c34e0ddce7",
-      "slug": "2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-tragediaban",
-      "url": "/kozelet/2026-12-04-negy-magyar-uzletember-halt-meg-a-trieszti-autopalya-tragediaban/",
-      "title": "Négy magyar üzletember halt meg a trieszti autópálya-tragédiában",
-      "lead": "Csütörtök délután négy magyar férfi vesztette életét egy súlyos közúti balesetben az észak-olaszországi Trieszt környékén, az A4-es autópályán. A Külügyminisztérium megerősítette a tragikus hírt, a konzulátus pedig felvette a kapcsolatot a hozzátartozókkal.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-04",
-      "date_label": "december 4.",
-      "created_at": "2026-12-04T07:01:58+01:00",
-      "published_at": "2026-12-04T07:01:58+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "baleset",
-        "Olaszország",
-        "Trieszt",
-        "Külügyminisztérium",
-        "tragédia"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-b478755c5d.jpg",
-        "kind": "photo",
-        "alt": "4 férfi – életét vesztette a trieszti karambolban",
-        "card": "num"
-      }
     }
   ],
-  "updated_at": "2026-12-20T17:58:23+01:00"
+  "updated_at": "2026-12-20T22:14:30+01:00"
 }
