@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "a0e11ac4-e83c-5265-b8ea-82a4d2e676c3",
+      "slug": "2026-12-20-pokolgeppel-vadasztak-magas-rangu-ukran-katonakra-kijevben",
+      "url": "/vilag/2026-12-20-pokolgeppel-vadasztak-magas-rangu-ukran-katonakra-kijevben/",
+      "title": "Pokolgéppel vadásztak magas rangú ukrán katonákra Kijevben",
+      "lead": "Vádat emeltek egy férfi ellen a december 11-én Kijevben elkövetett pokolgépes merénylet ügyében, amelyben egy kitüntetett ukrán parancsnok és három másik katona vesztette életét. A támadók fiktív hadiipari fórum meghívóival csalták a célpontokat a távirányítással felrobbantott gépkocsihoz.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T08:15:26+01:00",
+      "published_at": "2026-12-20T08:15:26+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Kijev",
+        "merénylet",
+        "SZBU",
+        "Ukrajna",
+        "Oroszország"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/5666ee192eb26e03.jpg",
+        "width": 4288,
+        "height": 2848,
+        "kind": "photo",
+        "alt": "car wreck, car, old, rusted, oldtimer, automotive, rusty, daffodil, australia, damage, vehicle, decay, car wallpapers, pkw, abandoned, broken, auto, car repair shop, car after fire, defect, brown car,"
+      }
+    },
+    {
       "id": "465d166e-5d8c-5658-99e1-74113eeb260b",
       "slug": "2026-12-19-iskolaorseg-helyett-szocialis-munkasokat-kovetel-a-gyermekjogi-koalic",
       "url": "/kozelet/2026-12-19-iskolaorseg-helyett-szocialis-munkasokat-kovetel-a-gyermekjogi-koalic/",
@@ -4434,37 +4463,7 @@
         "pos": "top",
         "alt": "The office of the Constitutional Court of Hungary. - Budapest, I. Donáti utca. 35-45."
       }
-    },
-    {
-      "id": "645a4af3-3d11-540d-b71b-2397cf50d3c6",
-      "slug": "2026-12-03-nyolcvanhat-evesen-elhunyt-glatz-ferenc-tortenesz",
-      "url": "/kozelet/2026-12-03-nyolcvanhat-evesen-elhunyt-glatz-ferenc-tortenesz/",
-      "title": "Nyolcvanhat évesen elhunyt Glatz Ferenc történész",
-      "lead": "Életének 86. évében elhunyt Glatz Ferenc Széchenyi-díjas történész, akadémikus, az MTA volt elnöke és volt művelődési miniszter.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-03",
-      "date_label": "december 3.",
-      "created_at": "2026-12-03T09:17:47+01:00",
-      "published_at": "2026-12-03T09:17:47+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Glatz Ferenc",
-        "MTA",
-        "gyász",
-        "történelem",
-        "akadémia"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/ElteFotoThalerTamas2.jpg/1280px-ElteFotoThalerTamas2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 718,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "ELTE jogi kar"
-      }
     }
   ],
-  "updated_at": "2026-12-20T00:05:07+01:00"
+  "updated_at": "2026-12-20T08:15:28+01:00"
 }
