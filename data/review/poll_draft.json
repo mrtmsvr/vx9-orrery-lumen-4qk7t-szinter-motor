@@ -1,35 +1,38 @@
 {
-  "id": "f4709b8753",
-  "date": "2026-12-18",
+  "id": "2ba5403b1f",
+  "date": "2026-12-20",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-17-igy-fizet-brusszel-tizmilliard-euro-erkezik-karacsony-elott/",
-  "article_title": "Így fizet Brüsszel: Tízmilliárd euró érkezik karácsony előtt",
+  "article_url": "/kozelet/2026-12-19-iskolaorseg-helyett-szocialis-munkasokat-kovetel-a-gyermekjogi-koalic/",
+  "article_title": "Iskolaőrség helyett szociális munkásokat követel a Gyermekjogi Koalíció",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint kedvezően hat-e az uniós források érkezése a gazdaságra?",
+      "question": "Ön szerint iskolaőrökre vagy szociális munkásokra lenne nagyobb szükség az iskolákban?",
       "options": [
-        "Igen, mindenképpen",
-        "Nem, nem lesz jelentős hatása",
+        "Inkább az iskolaőrökre",
+        "Inkább a szociális munkásokra",
+        "Mindkettőre egyformán szükség van",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Helyeseli-e az EU-s támogatások lehívását a megjelölt időpontban?",
+      "question": "Hogyan vélekedik az iskolai fegyelem fenntartásának jelenlegi módszereiről?",
       "options": [
-        "Igen, támogatom",
-        "Nem, nem értek vele egyet",
+        "Megfelelőek a mostani eszközök",
+        "Szigorúbb intézkedésekre lenne szükség",
+        "Támogatóbb környezetet kellene teremteni",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Mit tart fontosabbnak a Brüsszelből érkező pénzek felhasználásánál?",
+      "question": "Támogatná-e a pedagógusok jogkörének bővítését a fegyelmezés terén?",
       "options": [
-        "A gazdaság élénkítését",
-        "A közszolgáltatások fejlesztését",
+        "Igen, határozottan támogatnám",
+        "Nem, nem tartom helyesnek",
+        "Részben értek egyet vele",
         "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 11204
+  "msg_id": 11246
 }
