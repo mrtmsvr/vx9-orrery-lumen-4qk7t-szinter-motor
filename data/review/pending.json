@@ -2797,7 +2797,7 @@
     {
       "id": "47c50515-c3f3-579c-9074-42ca04c1ed7e",
       "slug": "2026-12-20-a-hatalom-ellenorzese-mire-kepes-egy-vizsgalobizottsag",
-      "status": "pending",
+      "status": "published",
       "category": "kozelet",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -2956,9 +2956,9 @@
       "dedupe_hash": "f325db78dfed9a712c99ed2309142a73b85a89429ef2cda548a675985948af49",
       "pipeline_run_id": "50610184100",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-20T11:26:52+01:00",
-      "updated_at": "2026-12-20T11:26:52+01:00",
-      "published_at": null,
+      "created_at": "2026-12-20T14:16:23+01:00",
+      "updated_at": "2026-12-20T14:16:23+01:00",
+      "published_at": "2026-12-20T14:16:23+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-20T13:26:29+01:00",
@@ -2976,8 +2976,10 @@
         "lead": "A parlamenti vizsgálóbizottságok a törvényhozás éles fegyverei a hatalmi visszaélések ellen, ám mozgásterüket szigorú jogi és politikai keretek szabják meg. Cikkünkben bemutatjuk, miként próbálnak fény derülni az igazságra a politikai csatározások közepette.",
         "ctl_photo": true,
         "control_id": 11245,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "32649208-0021-5c68-b626-9c9590c7f042",

@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "47c50515-c3f3-579c-9074-42ca04c1ed7e",
+      "slug": "2026-12-20-a-hatalom-ellenorzese-mire-kepes-egy-vizsgalobizottsag",
+      "url": "/kozelet/2026-12-20-a-hatalom-ellenorzese-mire-kepes-egy-vizsgalobizottsag/",
+      "title": "A hatalom ellenőrzése: mire képes egy vizsgálóbizottság?",
+      "lead": "A parlamenti vizsgálóbizottságok a törvényhozás éles fegyverei a hatalmi visszaélések ellen, ám mozgásterüket szigorú jogi és politikai keretek szabják meg. Cikkünkben bemutatjuk, miként próbálnak fény derülni az igazságra a politikai csatározások közepette.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-20",
+      "date_label": "december 20.",
+      "created_at": "2026-12-20T14:16:23+01:00",
+      "published_at": "2026-12-20T14:16:23+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "parlament",
+        "vizsgálóbizottság",
+        "korrupció",
+        "közélet",
+        "politika"
+      ],
+      "hero_image": {
+        "url": "https://live.staticflickr.com/3718/11211744594_039e48c257_b.jpg",
+        "width": 1024,
+        "height": 623,
+        "kind": "photo",
+        "alt": "Hungarian Parliament Building by Night"
+      }
+    },
+    {
       "id": "a8dda7ed-0811-555f-91d8-c4ed4f6ac5c6",
       "slug": "2026-12-20-szazasaval-lottek-a-dronokat-mikozben-ujra-leallt-a-krimi-hid",
       "url": "/vilag/2026-12-20-szazasaval-lottek-a-dronokat-mikozben-ujra-leallt-a-krimi-hid/",
@@ -4435,37 +4465,7 @@
         "alt": "Talárban vonul a Kúria: Varga Zs. András elnök rendkívüli ülést hívott össze",
         "cover": true
       }
-    },
-    {
-      "id": "286ea057-9590-56a7-ac12-b7d823efc2f0",
-      "slug": "2026-12-03-megint-nyomoznak-a-tiborcz-istvanhoz-kotheto-elios-ugyben",
-      "url": "/kozelet/2026-12-03-megint-nyomoznak-a-tiborcz-istvanhoz-kotheto-elios-ugyben/",
-      "title": "Megint nyomoznak a Tiborcz Istvánhoz köthető Elios-ügyben",
-      "lead": "Újraindul a nyomozás a Tiborcz Istvánhoz köthető Elios-ügyben Costopulos Orestes legfőbb ügyészhelyettes bejelentése nyomán. A hatóságok új bizonyítékok és gyanús körülmények felmerülése miatt vizsgálják újra a közvilágítási projekteket.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-03",
-      "date_label": "december 3.",
-      "created_at": "2026-12-03T23:32:47+01:00",
-      "published_at": "2026-12-03T23:32:47+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Elios-ügy",
-        "Tiborcz István",
-        "legfőbb ügyészség",
-        "korrupció",
-        "közbeszerzés"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-9c4019fb34.jpg",
-        "kind": "photo",
-        "alt": "Tiborcz első milliárdjainak története | Az Elios-ügy",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-20T13:38:59+01:00"
+  "updated_at": "2026-12-20T14:16:25+01:00"
 }
