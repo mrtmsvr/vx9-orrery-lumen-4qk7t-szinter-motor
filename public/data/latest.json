@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "1b3d23fa-b229-5c11-b9bd-f97927e067f8",
+      "slug": "2026-12-22-kartyavarkent-dolt-ossze-a-mozdithatatlannak-hitt-fideszes-hatalom",
+      "url": "/kozelet/2026-12-22-kartyavarkent-dolt-ossze-a-mozdithatatlannak-hitt-fideszes-hatalom/",
+      "title": "Kártyavárként dőlt össze a mozdíthatatlannak hitt fideszes hatalom",
+      "lead": "A Fidesz korábban mozdíthatatlannak hitt rendszere kártyavárként omlott össze az elmúlt időszakban, miután számos sokkoló és váratlan fordulat rázta meg a magyar belpolitikát. A 444.hu videójában a kormánypárti politika drasztikus megváltozásáról és az év legfontosabb kríziseiről beszélgettek.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T00:13:35+01:00",
+      "published_at": "2026-12-22T00:13:35+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Fidesz",
+        "belpolitika",
+        "444.hu",
+        "politikai válság"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Viktor_Orb%C3%A1n.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1171,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Viktor Orban"
+      }
+    },
+    {
       "id": "82049aec-79fa-5a12-83eb-c8942373792e",
       "slug": "2026-12-21-adok-kapok-a-parlamentben-csillagponi-es-karacsonyi-uzenetek",
       "url": "/kozelet/2026-12-21-adok-kapok-a-parlamentben-csillagponi-es-karacsonyi-uzenetek/",
@@ -4441,36 +4470,7 @@
         "kind": "photo",
         "alt": "woman, face, bullying, stress, shame, be ashamed, hide, hopelessness, head, identity, seek, find, headache, migraine, burst, personality, psychology, awareness, perception, unconsciously, subconscious"
       }
-    },
-    {
-      "id": "aa4b6e76-ef83-51f9-ae50-bbf0683d731a",
-      "slug": "2026-12-05-fillereskedo-netto-befizetok-es-lavakovetelesek-igy-marakodik-az-eu-a",
-      "url": "/vilag/2026-12-05-fillereskedo-netto-befizetok-es-lavakovetelesek-igy-marakodik-az-eu-a/",
-      "title": "Filléreskedő nettó befizetők és lávakövetelések: így marakodik az EU a pénzen",
-      "lead": "Éjszakai vitákba és az EU-csúcs elhalasztásába torkollt az unió hétéves költségvetésének ügye, amelyen a nettó befizetők és a felzárkóztatásra váró régiók feszülnek egymásnak. A Partizán műsorában elemezett adatok szerint a kohéziós és mezőgazdasági források elosztása évtizedek óta a feszültségek fő forrása.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-05",
-      "date_label": "december 5.",
-      "created_at": "2026-12-05T08:19:20+01:00",
-      "published_at": "2026-12-05T08:19:20+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Európai Unió",
-        "költségvetés",
-        "kohéziós források",
-        "Partizán"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-5d0ce3837f.jpg",
-        "kind": "photo",
-        "alt": "Tökön lőheti magát az EU az új költségvetéssel",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-21T23:45:57+01:00"
+  "updated_at": "2026-12-22T00:13:37+01:00"
 }
