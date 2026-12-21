@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "82049aec-79fa-5a12-83eb-c8942373792e",
+      "slug": "2026-12-21-adok-kapok-a-parlamentben-csillagponi-es-karacsonyi-uzenetek",
+      "url": "/kozelet/2026-12-21-adok-kapok-a-parlamentben-csillagponi-es-karacsonyi-uzenetek/",
+      "title": "Adok-kapok a Parlamentben: csillagpóni és karácsonyi üzenetek",
+      "lead": "Rendkívüli parlamenti ülésen feszült egymásnak Magyar Péter és az ellenzéki frakció: a karácsonyi ünnepek helyett a korrupció, a jogállamiság és az uszító plakátok dominálták a vitát. Az ellenzéki politikus gyermekotthoni látogatásáról is beszámolt, míg a kabinet visszautasította a vádakat.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-21",
+      "date_label": "december 21.",
+      "created_at": "2026-12-21T23:45:56+01:00",
+      "published_at": "2026-12-21T23:45:56+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Magyar Péter",
+        "Rétvári Bence",
+        "Parlament",
+        "karácsony",
+        "közélet"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/46af718849f21986.jpg",
+        "width": 4000,
+        "height": 3000,
+        "kind": "photo",
+        "alt": "parliament, parliament-house, plenary-hall, legislature, government, politics, democracy, debate, assembly, chamber, speaker, podium, seat, interior, helsinki, finland, architecture, official, meeting"
+      }
+    },
+    {
       "id": "382c8c71-7dcd-5184-8e91-780d44276fa9",
       "slug": "2026-12-21-szabo-andrea-oriasi-levegovetel-volt-a-2026-os-ev",
       "url": "/kozelet/2026-12-21-szabo-andrea-oriasi-levegovetel-volt-a-2026-os-ev/",
@@ -4441,37 +4470,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "d8c5449f-422e-5a20-bec8-8eddc886acff",
-      "slug": "2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollerszabalyok",
-      "url": "/kozelet/2026-12-05-bukosisak-robogotempo-zero-tolerancia-megjottek-a-rollerszabalyok/",
-      "title": "Bukósisak, robogótempó, zéró tolerancia: megjöttek a rollerszabályok",
-      "lead": "Megjelent a Magyar Közlönyben a motoros rollerek régóta várt közúti szabályozása, amely január elsejétől lép hatályba. A jogszabály kis- és nagy teljesítményű kategóriákra bontja az eszközöket, és pontosan meghatározza a korhatárt, a védőfelszerelést, valamint a sebességhatárokat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-05",
-      "date_label": "december 5.",
-      "created_at": "2026-12-05T07:25:45+01:00",
-      "published_at": "2026-12-05T07:25:45+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12.51,
-      "tags": [
-        "roller",
-        "KRESZ",
-        "közlekedés",
-        "Magyar Közlöny",
-        "Vitézy Dávid"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Elektrische-tretroller.jpg/1280px-Elektrische-tretroller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Xiaomi 365 und Ninebot ES2 in Ulm"
-      }
     }
   ],
-  "updated_at": "2026-12-21T23:19:20+01:00"
+  "updated_at": "2026-12-21T23:45:57+01:00"
 }
