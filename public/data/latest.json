@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "20ee302a-062a-5fbf-88ae-1cfb0a80f5c3",
+      "slug": "2026-12-21-bilincsben-a-volt-szerb-kormanyfo-tizmillios-ingatlanmutyi-miatt-vett",
+      "url": "/vilag/2026-12-21-bilincsben-a-volt-szerb-kormanyfo-tizmillios-ingatlanmutyi-miatt-vett/",
+      "title": "Bilincsben a volt szerb kormányfő: tízmilliós ingatlanmutyi miatt vették őrizetbe Miloš Vučevićet",
+      "lead": "Hétfőn korrupciós bűncselekmények alapos gyanújával őrizetbe vették Milos Vucevic volt szerb miniszterelnököt, az ellenzéki Szerb Haladó Párt elnökhelyettesét. Az újvidéki felsőfokú ügyészség közleménye szerint egy törvénytelen telekkisajátítási ügy miatt csaptak le a hatóságok.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-21",
+      "date_label": "december 21.",
+      "created_at": "2026-12-21T09:17:04+01:00",
+      "published_at": "2026-12-21T09:17:04+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Szerbia",
+        "Milos Vucevic",
+        "korrupció",
+        "Újvidék",
+        "ügyészség"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Milo%C5%A1_Vu%C4%8Devi%C4%87_%2853965807723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1561,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Foto: Bor Slana/STA"
+      }
+    },
+    {
       "id": "cce6c622-08b4-5cce-b999-748020f9931b",
       "slug": "2026-12-21-nyolcvanhat-eves-koraban-meghalt-lance-henriksen-a-terminator-es-az-a",
       "url": "/bulvar/2026-12-21-nyolcvanhat-eves-koraban-meghalt-lance-henriksen-a-terminator-es-az-a/",
@@ -4439,37 +4469,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "7f125c19-bbc2-5f0b-a197-9bac91f7fabb",
-      "slug": "2026-12-04-nem-zart-egyseg-a-ner-hanyatlasanak-anatomiaja",
-      "url": "/kozelet/2026-12-04-nem-zart-egyseg-a-ner-hanyatlasanak-anatomiaja/",
-      "title": "Nem zárt egység: a NER hanyatlásának anatómiája",
-      "lead": "A Nemzeti Együttműködés Rendszerének másfél évtizedét elemzi Csunderlik Péter és Pető Péter közös kötete. A könyvbemutatón a korszak politikai, kulturális és sajtóbeli összefüggéseit vették górcső alá.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-04",
-      "date_label": "december 4.",
-      "created_at": "2026-12-04T23:21:09+01:00",
-      "published_at": "2026-12-04T23:21:09+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "NER",
-        "politika",
-        "könyvbemutató",
-        "Csunderlik Péter",
-        "Pető Péter"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/95._Feier_Buchwoche%2C_Podiumsdiskussion_%C3%81rp%C3%A1d_W._T%C3%B3th_und_M%C3%A1rton_Gergely%2C_2024_Lip%C3%B3tv%C3%A1ros.jpg/1280px-95._Feier_Buchwoche%2C_Podiumsdiskussion_%C3%81rp%C3%A1d_W._T%C3%B3th_und_M%C3%A1rton_Gergely%2C_2024_Lip%C3%B3tv%C3%A1ros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "95th 'Celebration Book Week' (Est. 1929) Date: 13-16 June, 2024. An outdoor yearly book fair/festival. In addition to the current new books are showed here and there are signings, and talks with prin"
-      }
     }
   ],
-  "updated_at": "2026-12-21T09:14:24+01:00"
+  "updated_at": "2026-12-21T09:17:06+01:00"
 }
