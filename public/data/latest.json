@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "59d9b022-c9d1-5109-9a99-6231488da243",
+      "slug": "2026-12-21-partkatonanak-neztek-az-igazgatot-menesztettek-a-fertodi-iskola-vezet",
+      "url": "/kozelet/2026-12-21-partkatonanak-neztek-az-igazgatot-menesztettek-a-fertodi-iskola-vezet/",
+      "title": "Pártkatonának nézték az igazgatót: menesztették a fertődi iskola vezetőjét",
+      "lead": "A Klebelsberg Központ az ellenzéket vádolja a szülők és pedagógusok megfélemlítésével, miután a fertődi iskolaigazgatót egy párt honlapjáról letöltött nyilatkozat körbeküldése miatt menesztették. Az eset nyomán éles politikai vita alakult ki az intézmények függetlenségéről.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-21",
+      "date_label": "december 21.",
+      "created_at": "2026-12-21T15:43:25+01:00",
+      "published_at": "2026-12-21T15:43:25+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Klebelsberg Központ",
+        "Fertőd",
+        "oktatatáspolitika",
+        "adatvédelem",
+        "Oktatási és Gyermekügyi Minisztérium"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Gr%C3%B3f_Klebelsberg_Kun%C3%B3_M%C5%B1vel%C5%91d%C3%A9si_K%C3%B6zpont.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Kisteleki Gróf Klebelsberg Kunó Művelődési Központ épülete"
+      }
+    },
+    {
       "id": "f12adb45-2af9-5f36-a1cf-7797a5456ae4",
       "slug": "2026-12-21-utolso-idei-felvonas-magyar-peter-beszedevel-indult-a-parlament-ketna",
       "url": "/kozelet/2026-12-21-utolso-idei-felvonas-magyar-peter-beszedevel-indult-a-parlament-ketna/",
@@ -4439,37 +4469,7 @@
         "alt": "Halálos tűzvész zárt el egy alagutat Kínában: huszonhatan vesztették életüket",
         "cover": true
       }
-    },
-    {
-      "id": "e6677cd0-dbb0-5784-b2f4-a5e4fa4979c4",
-      "slug": "2026-12-05-magyar-peter-szerint-orban-viktor-buntetojogi-felelossege-is-felmerul",
-      "url": "/kozelet/2026-12-05-magyar-peter-szerint-orban-viktor-buntetojogi-felelossege-is-felmerul/",
-      "title": "Magyar Péter szerint Orbán Viktor büntetőjogi felelőssége is felmerülhet",
-      "lead": "A közel hét hónapja kormányzó kabinet minisztériumi átvilágításai során olyan cselekményekre bukkantak, amelyek felvetik a volt miniszterelnök büntetőjogi felelősségét. Magyar Péter a 444.hu interjújában arról beszélt, hogy a nyomozóhatóságoknak kell megállapítaniuk, hol áll meg a szervezett bűnözés csúcsa.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-05",
-      "date_label": "december 5.",
-      "created_at": "2026-12-05T00:42:32+01:00",
-      "published_at": "2026-12-05T00:42:32+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Magyar Péter",
-        "Orbán Viktor",
-        "Kormányzati átvilágítás",
-        "Lex Kubatov",
-        "Büntetőjog"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Magyar_P%C3%A9ter.jpg/1280px-Magyar_P%C3%A9ter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 725,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Hungarian politician Péter Magyar is interviewed by Gábor Révész after giving a speech at a campaign event in Csongrád on 20 May 2024 ahead of the European Parliament elections in Hungary."
-      }
     }
   ],
-  "updated_at": "2026-12-21T13:11:10+01:00"
+  "updated_at": "2026-12-21T15:43:27+01:00"
 }
