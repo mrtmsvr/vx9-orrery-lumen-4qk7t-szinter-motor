@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "5030563d-0fa6-5613-89bb-ca163bee55f8",
+      "slug": "2026-12-22-bilincsben-a-belgradi-fopolgarmester-a-szerb-polovalogatott-egykori-l",
+      "url": "/vilag/2026-12-22-bilincsben-a-belgradi-fopolgarmester-a-szerb-polovalogatott-egykori-l/",
+      "title": "Bilincsben a belgrádi főpolgármester, a szerb pólóválogatott egykori legendája",
+      "lead": "Kedden őrizetbe vették Aleksandar Šapić belgrádi főpolgármestert, aki korábban a szerb vízilabda-válogatott meghatározó játékosa volt. A hatóságok illegális építkezések, vagyonbevallási hiányosságok és korrupciós ügyek miatt vizsgálják a politikust.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T13:57:33+01:00",
+      "published_at": "2026-12-22T13:57:33+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12,
+      "tags": [
+        "Szerbia",
+        "Aleksandar Sapics",
+        "Belgrád",
+        "korrupció",
+        "bűnügy"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Aca_Sapic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1803,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Aleksandar Sapić 2016"
+      }
+    },
+    {
       "id": "e79fafe6-590f-510f-bdc6-bdac7cf02a19",
       "slug": "2026-12-22-tenyleg-olyan-ijesztoen-nehez-a-magyar-nyelv",
       "url": "/kultura/2026-12-22-tenyleg-olyan-ijesztoen-nehez-a-magyar-nyelv/",
@@ -4439,37 +4469,7 @@
         "pos": "center",
         "alt": "The IAEA Support and Assistance Mission to Zaporizhzhya (ISAMZ) arrives at the Zaporizhzhya nuclear power plant in Ukraine, comprising IAEA nuclear safety, security, and safeguards staff. \nPhoto credi"
       }
-    },
-    {
-      "id": "8b6146f7-9873-5b4d-8ec6-15ce9937652c",
-      "slug": "2026-12-06-meglettek-a-borzsonyben-eltunt-fiatalok-vasarnap-delelott-epsegben-el",
-      "url": "/kozelet/2026-12-06-meglettek-a-borzsonyben-eltunt-fiatalok-vasarnap-delelott-epsegben-el/",
-      "title": "Meglettek a Börzsönyben eltűnt fiatalok: vasárnap délelőtt épségben előkerültek",
-      "lead": "Megtalálták a Börzsönyben eltűnt két fiatal túrázót, akiket szombat délután óta kerestek a hatóságok és a hegyimentők. A keresés sikeresen zárult, a fiatalok épségben és sértetlenül előkerültek.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-06",
-      "date_label": "december 6.",
-      "created_at": "2026-12-06T11:45:25+01:00",
-      "published_at": "2026-12-06T11:45:25+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.15,
-      "tags": [
-        "Börzsöny",
-        "eltűnés",
-        "hegyimentők",
-        "rendőrség",
-        "túra"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cs%C3%B3v%C3%A1nyos_-_Szab%C3%B3-k%C3%B6vek_-_panoramio.jpg/1280px-Cs%C3%B3v%C3%A1nyos_-_Szab%C3%B3-k%C3%B6vek_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Csóványos + Szabó-kövek"
-      }
     }
   ],
-  "updated_at": "2026-12-22T13:31:50+01:00"
+  "updated_at": "2026-12-22T13:57:35+01:00"
 }
