@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "67224932-1fdc-59af-bce2-6055b6d6d4b0",
+      "slug": "2026-12-22-miskolcon-hagytak-ujszulottet-a-tizenhetedik-mentett-csecsemo",
+      "url": "/kozelet/2026-12-22-miskolcon-hagytak-ujszulottet-a-tizenhetedik-mentett-csecsemo/",
+      "title": "Miskolcon hagytak újszülöttet: a tizenhetedik mentett csecsemő",
+      "lead": "Egészséges kislányt helyeztek el kedd hajnalban a miskolci kórház csecsemőmentő inkubátorában. Ő a tizenhetedik csecsemő, akit az 1998-ban kihelyezett berendezés segítségével mentettek meg a Borsod-Abaúj-Zemplén Vármegyei Központi Kórházban.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T18:49:46+01:00",
+      "published_at": "2026-12-22T18:49:46+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.17,
+      "tags": [
+        "Miskolc",
+        "újszülött",
+        "kórház",
+        "csecsemőmentő inkubátor"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/665b3f743741e0f0.jpg",
+        "width": 3872,
+        "height": 2592,
+        "kind": "photo",
+        "alt": "baby, newborn, infant, foot, feet, baby-foot, newborn-foot, blanket, soft, delicate, tiny, cute, sleep, white, flower, daisy, petal, tenderness, innocence, closeup"
+      }
+    },
+    {
       "id": "910df487-bfa6-531f-aba1-f24e4e018513",
       "slug": "2026-12-22-hazakuldik-a-lengyel-sofort-a-tizenket-halalos-aldozatot-kovetelo-m3",
       "url": "/kozelet/2026-12-22-hazakuldik-a-lengyel-sofort-a-tizenket-halalos-aldozatot-kovetelo-m3/",
@@ -4438,37 +4466,7 @@
         "pos": "top",
         "alt": "Zoltán Balog. Taken on the 5th of December, 2019. Párbeszéd vagy monológ. Az Európai Unió jövője? Petőfi Irodalmi Múzeum, Budapest."
       }
-    },
-    {
-      "id": "bda38e49-cd58-550a-b4f4-dc825d5d2391",
-      "slug": "2026-12-07-a-pentagon-kisopri-a-barati-tuz-kifejezest-a-sajat-gepuk-lelovese-uta",
-      "url": "/vilag/2026-12-07-a-pentagon-kisopri-a-barati-tuz-kifejezest-a-sajat-gepuk-lelovese-uta/",
-      "title": "A Pentagon kisöpri a „baráti tűz” kifejezést a saját gépük lelövése után",
-      "lead": "Az amerikai hadsereg pénteken tévedésből lelőtte saját vadászgépét a Hormuzi-szoros térségében, ami az elmúlt nyolc hónap iráni konfliktusa után tovább fokozza a katonai kockázatokat. A Pentagon az eset kapcsán bejelentette: a jövőben hivatalosan kivezeti a „baráti tűz” kifejezés használatát.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-07",
-      "date_label": "december 7.",
-      "created_at": "2026-12-07T12:51:46+01:00",
-      "published_at": "2026-12-07T12:51:46+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.35,
-      "tags": [
-        "Hormuzi-szoros",
-        "Pentagon",
-        "F-16",
-        "Egyesült Államok",
-        "katonai incidens"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 829,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "A U.S. Air Force F-16 Fighting Falcon Block 40 aircraft after receiving fuel from a KC-135 Stratotanker aircraft during a mission over Iraq on 10 June 2008.  This F-16 is assigned to the 34th EFS Bala"
-      }
     }
   ],
-  "updated_at": "2026-12-22T18:48:19+01:00"
+  "updated_at": "2026-12-22T18:49:48+01:00"
 }
