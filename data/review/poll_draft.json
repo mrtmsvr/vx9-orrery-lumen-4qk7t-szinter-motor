@@ -1,38 +1,35 @@
 {
-  "id": "2ba5403b1f",
-  "date": "2026-12-20",
+  "id": "cc50e637e2",
+  "date": "2026-12-22",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-19-iskolaorseg-helyett-szocialis-munkasokat-kovetel-a-gyermekjogi-koalic/",
-  "article_title": "Iskolaőrség helyett szociális munkásokat követel a Gyermekjogi Koalíció",
+  "article_url": "/kozelet/2026-12-21-partkatonanak-neztek-az-igazgatot-menesztettek-a-fertodi-iskola-vezet/",
+  "article_title": "Pártkatonának nézték az igazgatót: menesztették a fertődi iskola vezetőjét",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint iskolaőrökre vagy szociális munkásokra lenne nagyobb szükség az iskolákban?",
+      "question": "Ön szerint helyes döntés volt az igazgató menesztése?",
       "options": [
-        "Inkább az iskolaőrökre",
-        "Inkább a szociális munkásokra",
-        "Mindkettőre egyformán szükség van",
-        "Nem tudom / nincs véleményem"
+        "Igen, indokolt volt a döntés.",
+        "Nem, igazságtalan volt az eljárás.",
+        "Nem tudom / nincs véleményem."
       ]
     },
     {
-      "question": "Hogyan vélekedik az iskolai fegyelem fenntartásának jelenlegi módszereiről?",
+      "question": "Megfelelőek-e a pedagógusok politikai nyilvánilvánulásának korlátai?",
       "options": [
-        "Megfelelőek a mostani eszközök",
-        "Szigorúbb intézkedésekre lenne szükség",
-        "Támogatóbb környezetet kellene teremteni",
-        "Nem tudom / nincs véleményem"
+        "Igen, szigorúbb szabályok kellenek.",
+        "Nem, tágabb véleménynyilvánítás kéne.",
+        "Nem tudom / nincs véleményem."
       ]
     },
     {
-      "question": "Támogatná-e a pedagógusok jogkörének bővítését a fegyelmezés terén?",
+      "question": "Mit gondol a politikai témájú nyilatkozatok iskolai terjesztéséről?",
       "options": [
-        "Igen, határozottan támogatnám",
-        "Nem, nem tartom helyesnek",
-        "Részben értek egyet vele",
-        "Nem tudom / nincs véleményem"
+        "Teljesen tilosnak kell lennie.",
+        "Ez a tanári szabadság része.",
+        "Nem tudom / nincs véleményem."
       ]
     }
   ],
-  "msg_id": 11246
+  "msg_id": 11290
 }
