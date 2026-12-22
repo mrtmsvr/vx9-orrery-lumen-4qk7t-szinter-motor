@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "e79fafe6-590f-510f-bdc6-bdac7cf02a19",
+      "slug": "2026-12-22-tenyleg-olyan-ijesztoen-nehez-a-magyar-nyelv",
+      "url": "/kultura/2026-12-22-tenyleg-olyan-ijesztoen-nehez-a-magyar-nyelv/",
+      "title": "Tényleg olyan ijesztően nehéz a magyar nyelv?",
+      "lead": "A magyar nyelv körüli tévhitek és lenyűgöző szerkezeti sajátosságok évszázadok óta foglalkoztatják a nyelvészeket és a tanulókat. A legfrissebb tudományos vizsgálatok azonban pontos képet rajzolnak arról, hogy mi teszi valóban kihívássá az elsajátítását.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T13:31:49+01:00",
+      "published_at": "2026-12-22T13:31:49+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "magyar nyelv",
+        "finnugor",
+        "nyelvészet",
+        "kutatás",
+        "kultura"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/A_page_from_a_Hungarian_book_on_infantry_fighting_from_1848.jpg/1280px-A_page_from_a_Hungarian_book_on_infantry_fighting_from_1848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 664,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "A page from a Hungarian book on infantry fighting from 1848. Sourceː Gracza György: Az 1848-49-iki magyar szabadságharcz története. I-V. (1894-1898), vol III. pp. 175"
+      }
+    },
+    {
       "id": "51454e41-d80e-5472-9b09-73fb0dafbca6",
       "slug": "2026-12-22-szabo-andrea-a-tisza-part-atirta-a-politikai-jatekszabalyokat",
       "url": "/kozelet/2026-12-22-szabo-andrea-a-tisza-part-atirta-a-politikai-jatekszabalyokat/",
@@ -4438,37 +4469,7 @@
         "pos": "center",
         "alt": "Csóványos + Szabó-kövek"
       }
-    },
-    {
-      "id": "c20768e7-e57d-5e4a-8c79-35de26c9647d",
-      "slug": "2026-12-06-elhunyt-pocs-tamas-a-magyar-mohakutatas-doyenje",
-      "url": "/kozelet/2026-12-06-elhunyt-pocs-tamas-a-magyar-mohakutatas-doyenje/",
-      "title": "Elhunyt Pócs Tamás, a magyar mohakutatás doyenje",
-      "lead": "Életének 93. évében elhunyt Pócs Tamás Széchenyi-díjas botanikus, a Magyar Tudományos Akadémia rendes tagja. A tudós halálhírét az Eszterházy Károly Katolikus Egyetem Biológiai Intézete tudatta.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-06",
-      "date_label": "december 6.",
-      "created_at": "2026-12-06T11:17:13+01:00",
-      "published_at": "2026-12-06T11:17:13+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "gyász",
-        "Pócs Tamás",
-        "tudomány",
-        "botanika",
-        "MTA"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/10_%C3%A9ves_a_Wikip%C3%A9dia_konferencia_043.jpg/1280px-10_%C3%A9ves_a_Wikip%C3%A9dia_konferencia_043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1805,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Pócs Tamás (\"Ten years of Wikipedia\" conference, 2011, Buda Castle, National Széchényi Library)"
-      }
     }
   ],
-  "updated_at": "2026-12-22T12:24:00+01:00"
+  "updated_at": "2026-12-22T13:31:50+01:00"
 }
