@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "da714c99-3347-572d-9217-d2d83ef4fb68",
+      "slug": "2026-12-22-nincs-nyilt-haboru-de-a-bekekorszaknak-megis-vege-szakadt-europaban",
+      "url": "/vilag/2026-12-22-nincs-nyilt-haboru-de-a-bekekorszaknak-megis-vege-szakadt-europaban/",
+      "title": "Nincs nyílt háború, de a békekorszaknak mégis vége szakadt Európában",
+      "lead": "Európa és Oroszország viszonya új, feszült szakaszba lépett, ahol a nyílt katonai konfliktus hiánya ellenére a békekorszaknak is vége szakadt. A mindennapokat orosz hátterű szabotázsakciók, propaganda és titkosszolgálati műveletek árnyékolják be.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T18:20:06+01:00",
+      "published_at": "2026-12-22T18:20:06+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "külpolitika",
+        "Oroszország",
+        "biztonságpolitika",
+        "Európa",
+        "szabotázs"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/1280px-Flag_of_Europe.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "The Flag of Europe is the flag and emblem of the European Union (EU) and Council of Europe (CoE). It consists of a circle of 12 golden (yellow) stars on a blue background. It was created in 1955 by th"
+      }
+    },
+    {
       "id": "b0976e84-14b8-542f-9ba7-8063630a1d3d",
       "slug": "2026-12-22-trump-miatt-huzodik-az-ukrajnai-haboru-sz-biro-zoltan-szerint",
       "url": "/vilag/2026-12-22-trump-miatt-huzodik-az-ukrajnai-haboru-sz-biro-zoltan-szerint/",
@@ -4439,37 +4469,7 @@
         "pos": "center",
         "alt": "Hungarian Parliament Building is the seat of the National Assembly of Hungary, a notable landmark of Hungary"
       }
-    },
-    {
-      "id": "bb4a117e-3cb0-5cd8-9e3d-bc16ae1c4987",
-      "slug": "2026-12-06-a-gyermekotthonbol-az-alberletbe-a-nagykorusag-legnehezebb-napjai",
-      "url": "/kozelet/2026-12-06-a-gyermekotthonbol-az-alberletbe-a-nagykorusag-legnehezebb-napjai/",
-      "title": "A gyermekotthonból az albérletbe: a nagykorúság legnehezebb napjai",
-      "lead": "A 18. életévük betöltésével hirtelen önálló életre kényszerülő, állami gondozásból kikerülő fiatalok gyakran mindenféle családi és anyagi háttér nélkül szembesülnek a mindennapokkal. A 444.hu videójában szereplő egykori gondozottak és szakemberek szerint a rendszerből fájdalmasan hiányzik a valódi emberi támasz.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-06",
-      "date_label": "december 6.",
-      "created_at": "2026-12-06T23:24:20+01:00",
-      "published_at": "2026-12-06T23:24:20+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "állami gondozás",
-        "gyermekvédelem",
-        "Világszép Alapítvány",
-        "utógondozás",
-        "szociális ügyek"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-769b94f4a8.jpg",
-        "kind": "photo",
-        "alt": "„Amikor egyedül lettem, nem tudtam mást csinálni, csak elsírtam magam”",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-22T17:53:29+01:00"
+  "updated_at": "2026-12-22T18:20:08+01:00"
 }
