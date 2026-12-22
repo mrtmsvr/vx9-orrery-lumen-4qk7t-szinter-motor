@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "b29b62fa-3c67-5a76-8b9c-6fb493d2afc0",
+      "slug": "2026-12-22-elso-eles-bevetesen-bizonyitott-az-uj-ukran-ballisztikus-raketa",
+      "url": "/vilag/2026-12-22-elso-eles-bevetesen-bizonyitott-az-uj-ukran-ballisztikus-raketa/",
+      "title": "Első éles bevetésén bizonyított az új ukrán ballisztikus rakéta",
+      "lead": "Sikeres harci bevetést hajtott végre az új, hazai fejlesztésű FP–7-es ballisztikus rakétával Ukrajna. A fegyver egy Herszon megyei orosz bázist semmisített meg.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T18:52:10+01:00",
+      "published_at": "2026-12-22T18:52:10+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5.67,
+      "tags": [
+        "Ukrajna",
+        "hadiipar",
+        "ballisztikus rakéta",
+        "Volodimir Zelenszkij",
+        "Herszon"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%EF%BC%90%EF%BC%93%E5%BC%8F%E4%B8%AD%E8%B7%9D%E9%9B%A2%E5%9C%B0%E5%AF%BE%E7%A9%BA%E8%AA%98%E5%B0%8E%E5%BC%BE_%E9%AB%98%E5%B0%84%E5%AD%A6%E6%A0%A1%E3%83%BB%E4%B8%ADSAM%E5%B0%84%E6%92%83.jpg/1280px-%EF%BC%90%EF%BC%93%E5%BC%8F%E4%B8%AD%E8%B7%9D%E9%9B%A2%E5%9C%B0%E5%AF%BE%E7%A9%BA%E8%AA%98%E5%B0%8E%E5%BC%BE_%E9%AB%98%E5%B0%84%E5%AD%A6%E6%A0%A1%E3%83%BB%E4%B8%ADSAM%E5%B0%84%E6%92%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 901,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "０３式中距離地対空誘導弾 高射学校・中SAM射撃"
+      }
+    },
+    {
       "id": "67224932-1fdc-59af-bce2-6055b6d6d4b0",
       "slug": "2026-12-22-miskolcon-hagytak-ujszulottet-a-tizenhetedik-mentett-csecsemo",
       "url": "/kozelet/2026-12-22-miskolcon-hagytak-ujszulottet-a-tizenhetedik-mentett-csecsemo/",
@@ -4436,37 +4466,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "f712510f-5a08-552d-808c-b2254fc2b95e",
-      "slug": "2026-12-07-horvatorszagba-szol-a-hivatalos-utja-kimentette-magat-balog-zoltan-a",
-      "url": "/kozelet/2026-12-07-horvatorszagba-szol-a-hivatalos-utja-kimentette-magat-balog-zoltan-a/",
-      "title": "Horvátországba szól a hivatalos útja: kimentette magát Balog Zoltán a bizottság elől",
-      "lead": "Balog Zoltán református püspök és volt emberi erőforrásokért felelős miniszter külföldi püspöki kötelezettségére hivatkozva kimentését kérte a kegyelmi ügyet feltáró vizsgálóbizottság pénteki meghallgatásáról. Az MTI-hez eljuttatott hétfői levelében jelezte, hogy egy új időpontban a testület rendelkezésére áll.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-07",
-      "date_label": "december 7.",
-      "created_at": "2026-12-07T20:45:14+01:00",
-      "published_at": "2026-12-07T20:45:14+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Balog Zoltán",
-        "kegyelmi ügy",
-        "vizsgálóbizottság",
-        "református egyház",
-        "Bicskei gyermekotthon"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Balog_Zolt%C3%A1n_2019.jpg/1280px-Balog_Zolt%C3%A1n_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1294,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Zoltán Balog. Taken on the 5th of December, 2019. Párbeszéd vagy monológ. Az Európai Unió jövője? Petőfi Irodalmi Múzeum, Budapest."
-      }
     }
   ],
-  "updated_at": "2026-12-22T18:49:48+01:00"
+  "updated_at": "2026-12-22T18:52:12+01:00"
 }
