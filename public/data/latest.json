@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "76a7794d-d82e-584f-a494-87478b01d4f7",
+      "slug": "2026-12-22-covid-es-influenzajarvany-egyszerre-magyarorszagon",
+      "url": "/eletmod/2026-12-22-covid-es-influenzajarvany-egyszerre-magyarorszagon/",
+      "title": "Covid- és influenzajárvány egyszerre Magyarországon",
+      "lead": "Magyarországon egyszerre terjed járványosan a koronavírus és az influenza – jelentette be az Országos Népegészségügyi Intézet. A két kórkép együttes jelenléte már a kórházi osztályok működését is megnehezíti.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T11:31:34+01:00",
+      "published_at": "2026-12-22T11:31:34+01:00",
+      "reading_time_min": 2,
+      "hot_score": 13.79,
+      "tags": [
+        "egészség",
+        "járvány",
+        "Covid-19",
+        "influenza",
+        "oltás"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/4dd299dd7d147c14.jpg",
+        "width": 4327,
+        "height": 2884,
+        "kind": "photo",
+        "alt": "mask, surgical mask, virus, protection, coronavirus, woman, face, mouth, respiration, pandemic, outbreak, covid-19, epidemic, corona, infection, quarantine, medical, hygiene, mask, mask, mask, mask, m"
+      }
+    },
+    {
       "id": "37e2b44a-9ced-5363-bc38-b5c839687c05",
       "slug": "2026-12-22-iratok-es-mobil-nelkul-indult-setalni-vegzetesnek-bizonyult-a-pecsi-n",
       "url": "/kozelet/2026-12-22-iratok-es-mobil-nelkul-indult-setalni-vegzetesnek-bizonyult-a-pecsi-n/",
@@ -4438,37 +4467,7 @@
         "pos": "top",
         "alt": "Laura Leiner Hungarian writer"
       }
-    },
-    {
-      "id": "3530f8fb-86fa-5a00-a747-a81b83dfa54f",
-      "slug": "2026-12-05-igy-szuletett-a-ner-2012-es-iratokat-dobott-be-a-kormany",
-      "url": "/kozelet/2026-12-05-igy-szuletett-a-ner-2012-es-iratokat-dobott-be-a-kormany/",
-      "title": "Így született a NER: 2012-es iratokat dobott be a kormány",
-      "lead": "Nyilvánosságra hozta a kormány a 2012-es kabinetülések összefoglalóit, amelyek részletesen bemutatják a rezsicsökkentés, a földtörvény és az oktatási rendszer átalakításának előzményeit. A dokumentumokból kiderül, milyen háttérfolyamatok zajlottak a Nemzeti Együttműködés Rendszerének kiépítési időszakában.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-05",
-      "date_label": "december 5.",
-      "created_at": "2026-12-05T14:08:57+01:00",
-      "published_at": "2026-12-05T14:08:57+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.04,
-      "tags": [
-        "kormányülés",
-        "NER",
-        "rezsicsökkentés",
-        "történelem",
-        "politika"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Viktor_Orb%C3%A1n_2023.jpg/1280px-Viktor_Orb%C3%A1n_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1666,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Santiago Abascal se reúne con Viktor Orbán y Eduardo Bolsonaro en ocasión de la asistencia de la jura como presidente de Argentina de Javier Milei en Buenos Aires."
-      }
     }
   ],
-  "updated_at": "2026-12-22T08:18:06+01:00"
+  "updated_at": "2026-12-22T11:31:36+01:00"
 }
