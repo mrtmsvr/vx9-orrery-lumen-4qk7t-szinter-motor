@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "32cf6c0d-69b5-5658-8dff-cc9d5439a13a",
+      "slug": "2026-12-22-decemberi-maratoni-igy-zarta-az-evet-magyar-peter-a-tisza-part-elen",
+      "url": "/kozelet/2026-12-22-decemberi-maratoni-igy-zarta-az-evet-magyar-peter-a-tisza-part-elen/",
+      "title": "Decemberi maratoni: így zárta az évet Magyar Péter a Tisza Párt élén",
+      "lead": "Az őszi ülésszak utolsó napjaiban feszült vitákkal és heves összecsapásokkal zárta az évet az Országgyűlés. Magyar Péter napirend előtti felszólalásában élesen kritizálta a kormánypártok eddigi lépéseit.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T01:33:52+01:00",
+      "published_at": "2026-12-22T01:33:52+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Magyar Péter",
+        "Országgyűlés",
+        "Tisza Párt",
+        "Parlament"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-32b85d6f0f.jpg",
+        "kind": "photo",
+        "alt": "Magyar Péter: Rajtunk, a többségen is múlik, hogy mennyi szeretet lesz az országban",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "1b3d23fa-b229-5c11-b9bd-f97927e067f8",
       "slug": "2026-12-22-kartyavarkent-dolt-ossze-a-mozdithatatlannak-hitt-fideszes-hatalom",
       "url": "/kozelet/2026-12-22-kartyavarkent-dolt-ossze-a-mozdithatatlannak-hitt-fideszes-hatalom/",
@@ -4440,37 +4469,7 @@
         "pos": "center",
         "alt": "An F-16 Fighting Falcon aircraft from the 18th Fighter Squadron positions itself behind a KC-135 Stratotanker aircraft during exercise Red Flag in Alaska on July 20, 2007. More than 80 aircraft and 1,"
       }
-    },
-    {
-      "id": "59b3b006-3fd4-5f45-8f4b-0418cd254657",
-      "slug": "2026-12-05-a-halogatas-nem-lustasag-hanem-erzelmi-vihar",
-      "url": "/eletmod/2026-12-05-a-halogatas-nem-lustasag-hanem-erzelmi-vihar/",
-      "title": "A halogatás nem lustaság, hanem érzelmi vihar",
-      "lead": "Amikor órákon át halogatunk egy fontos feladatot, hajlamosak vagyunk lustaembernek bélyegezni magunkat. A legújabb kutatások azonban azt mutatják, hogy a késlekedés mögött nem a munkakedv hiánya, hanem egy bonyolult érzelemszabályozási zavar áll.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-12-05",
-      "date_label": "december 5.",
-      "created_at": "2026-12-05T09:51:48+01:00",
-      "published_at": "2026-12-05T09:51:48+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "halogatás",
-        "pszichológia",
-        "érzelemszabályozás",
-        "mentális egészség",
-        "kutatások"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/dac90d3b93e746ec.jpg",
-        "width": 3888,
-        "height": 2592,
-        "kind": "photo",
-        "alt": "woman, face, bullying, stress, shame, be ashamed, hide, hopelessness, head, identity, seek, find, headache, migraine, burst, personality, psychology, awareness, perception, unconsciously, subconscious"
-      }
     }
   ],
-  "updated_at": "2026-12-22T00:13:37+01:00"
+  "updated_at": "2026-12-22T01:33:55+01:00"
 }
