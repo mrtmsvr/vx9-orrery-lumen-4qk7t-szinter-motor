@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "37e2b44a-9ced-5363-bc38-b5c839687c05",
+      "slug": "2026-12-22-iratok-es-mobil-nelkul-indult-setalni-vegzetesnek-bizonyult-a-pecsi-n",
+      "url": "/kozelet/2026-12-22-iratok-es-mobil-nelkul-indult-setalni-vegzetesnek-bizonyult-a-pecsi-n/",
+      "title": "Iratok és mobil nélkül indult sétálni, végzetesnek bizonyult a pécsi nyugdíjas útja",
+      "lead": "Iratok és mobiltelefon nélkül indult el szokásos útvonalán egy pécsi férfi, aki nem tért vissza a sétájából. A keresésben rész vevő Pécsi Mentőkutyás Egyesület egyik tagja szombaton találta meg a férfi ruháit egy erdős városrészben.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T06:14:16+01:00",
+      "published_at": "2026-12-22T06:14:16+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Pécs",
+        "eltűnés",
+        "mentőkutyák",
+        "tragédia"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/P%C3%A9cs_%28145%29.jpg/1280px-P%C3%A9cs_%28145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Pécs, Central Europe."
+      }
+    },
+    {
       "id": "32cf6c0d-69b5-5658-8dff-cc9d5439a13a",
       "slug": "2026-12-22-decemberi-maratoni-igy-zarta-az-evet-magyar-peter-a-tisza-part-elen",
       "url": "/kozelet/2026-12-22-decemberi-maratoni-igy-zarta-az-evet-magyar-peter-a-tisza-part-elen/",
@@ -4439,37 +4468,7 @@
         "pos": "top",
         "alt": "Santiago Abascal se reúne con Viktor Orbán y Eduardo Bolsonaro en ocasión de la asistencia de la jura como presidente de Argentina de Javier Milei en Buenos Aires."
       }
-    },
-    {
-      "id": "bd7f86a9-12c2-5699-967a-4fa4f50a50e1",
-      "slug": "2026-12-05-dronhajoval-mentettek-ki-a-hormuzi-szorosnal-katapultalo-amerikai-pil",
-      "url": "/vilag/2026-12-05-dronhajoval-mentettek-ki-a-hormuzi-szorosnal-katapultalo-amerikai-pil/",
-      "title": "Drónhajóval mentették ki a Hormuzi-szorosnál katapultáló amerikai pilótát",
-      "lead": "Pénteken bevetés közben lezuhant az amerikai fegyveres erők egyik F-16-os vadászgépe a Hormuzi-szoros térségében, a katapultáló pilótát egy drónhajó segítségével sikerült épségben kimenteni. Az incidens tovább szítja a feszültséget a világkereskedelem szempontjából kulcsfontosságú tengeri folyosón, ahol a kőolajárak emelkedése közvetlenül fenyegeti az európai és a magyar gazdaságot.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-05",
-      "date_label": "december 5.",
-      "created_at": "2026-12-05T09:51:48+01:00",
-      "published_at": "2026-12-05T09:51:48+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "Hormuzi-szoros",
-        "F-16",
-        "Donald Trump",
-        "Egyesült Államok",
-        "Irán"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Defense.gov_News_Photo_070720-F-5502S-003.jpg/1280px-Defense.gov_News_Photo_070720-F-5502S-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "An F-16 Fighting Falcon aircraft from the 18th Fighter Squadron positions itself behind a KC-135 Stratotanker aircraft during exercise Red Flag in Alaska on July 20, 2007. More than 80 aircraft and 1,"
-      }
     }
   ],
-  "updated_at": "2026-12-22T03:36:37+01:00"
+  "updated_at": "2026-12-22T06:14:19+01:00"
 }
