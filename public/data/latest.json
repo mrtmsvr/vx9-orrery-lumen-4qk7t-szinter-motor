@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ae7f4c70-9212-5fc5-a3d2-feab19562e26",
+      "slug": "2026-12-22-jovore-atalakul-a-katasztrofavedelem-ujra-hivatasos-tuzoltoparancsnok",
+      "url": "/kozelet/2026-12-22-jovore-atalakul-a-katasztrofavedelem-ujra-hivatasos-tuzoltoparancsnok/",
+      "title": "Jövőre átalakul a katasztrófavédelem, újra hivatásos tűzoltóparancsnokságok jönnek",
+      "lead": "Az Országgyűlés elfogadta a belügyminiszter hatáskörébe tartozó rendészeti tárgyú törvények módosítását, amelynek értelmében jövőre átalakul a katasztrófavédelem szervezeti felépítése. A változtatások célja a megelőzéstől a helyreállításig tartó folyamatok hatékonyságának növelése.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-22",
+      "date_label": "december 22.",
+      "created_at": "2026-12-22T16:30:52+01:00",
+      "published_at": "2026-12-22T16:30:52+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "tűzoltóság",
+        "katasztrófavédelem",
+        "Országgyűlés",
+        "rendészet",
+        "törvénymódosítás"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/KatSchutzUebungKarlsruhe2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Civil protection exercise in Karlsruhe, Germany."
+      }
+    },
+    {
       "id": "5030563d-0fa6-5613-89bb-ca163bee55f8",
       "slug": "2026-12-22-bilincsben-a-belgradi-fopolgarmester-a-szerb-polovalogatott-egykori-l",
       "url": "/vilag/2026-12-22-bilincsben-a-belgradi-fopolgarmester-a-szerb-polovalogatott-egykori-l/",
@@ -4439,37 +4469,7 @@
         "pos": "center",
         "alt": "Bondi Beach, Sydney, NSW"
       }
-    },
-    {
-      "id": "1a9849d4-f714-5e21-852c-77578865d374",
-      "slug": "2026-12-06-ideiglenes-tuzszunet-a-zaporizzsjai-atomeromunel-dizelgeneratorok-men",
-      "url": "/vilag/2026-12-06-ideiglenes-tuzszunet-a-zaporizzsjai-atomeromunel-dizelgeneratorok-men/",
-      "title": "Ideiglenes tűzszünet a zaporizzsjai atomerőműnél: dízelgenerátorok mentik a fűtést",
-      "lead": "Helyi és ideiglenes tűzszünet lépett életbe a zaporizzsjai atomerőműnél, hogy megjavítsák a hűtéshez elengedhetetlen külső áramvezetéket. A nukleáris létesítmény november óta vészhelyzeti dízelgenerátorokból kénytelen fedezni a biztonsági rendszerek energiaigényét.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-06",
-      "date_label": "december 6.",
-      "created_at": "2026-12-06T12:38:11+01:00",
-      "published_at": "2026-12-06T12:38:11+01:00",
-      "reading_time_min": 3,
-      "hot_score": 10.47,
-      "tags": [
-        "Zaporizzsja",
-        "atomerőmű",
-        "tűzszünet",
-        "NAÜ",
-        "háború"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/IAEA_Mission_to_Zaporizhzhya_%282022%29_F.jpg/1280px-IAEA_Mission_to_Zaporizhzhya_%282022%29_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "The IAEA Support and Assistance Mission to Zaporizhzhya (ISAMZ) arrives at the Zaporizhzhya nuclear power plant in Ukraine, comprising IAEA nuclear safety, security, and safeguards staff. \nPhoto credi"
-      }
     }
   ],
-  "updated_at": "2026-12-22T14:39:53+01:00"
+  "updated_at": "2026-12-22T16:30:55+01:00"
 }
