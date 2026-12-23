@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "920f1da9-d462-57c9-a2ea-5142921a9f29",
+      "slug": "2026-12-23-raketaesovel-indult-a-karacsonyi-tuzszunet-eloesteje-ukrajnaban",
+      "url": "/vilag/2026-12-23-raketaesovel-indult-a-karacsonyi-tuzszunet-eloesteje-ukrajnaban/",
+      "title": "Rakétaesővel indult a karácsonyi tűzszünet előestéje Ukrajnában",
+      "lead": "Legalább hét ember életét vesztette azokban a légitámadásokban, amelyek Kijevet és Zaporizzsját érték a karácsonyi tűzszünet bevezetése előtt. A BBC és a Telex beszámolója szerint a felek a tervezett fegyvernyugvás kezdetét megelőzően fokozták a csapásokat.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-23",
+      "date_label": "december 23.",
+      "created_at": "2026-12-23T06:47:38+01:00",
+      "published_at": "2026-12-23T06:47:38+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Ukrajna",
+        "Orosz-ukrán háború",
+        "Kijev",
+        "Zaporizzsja",
+        "légitámadás"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/15d73518852ead42.jpg",
+        "width": 3872,
+        "height": 2592,
+        "kind": "photo",
+        "alt": "house-fire, fire-damage, burned-house, destroyed-home, disaster, blaze, smoke-damage, charred, ruin, wreckage, residential, emergency, insurance, loss, destruction, accident, collapsed-roof, damaged-b"
+      }
+    },
+    {
       "id": "3540c633-d1c4-599f-94ff-54ae42ceb4c3",
       "slug": "2026-12-22-karacsonyi-luxusvacsora-pecsetelte-meg-a-nemzeti-vizmuvek-vezetojenek",
       "url": "/kozelet/2026-12-22-karacsonyi-luxusvacsora-pecsetelte-meg-a-nemzeti-vizmuvek-vezetojenek/",
@@ -4435,37 +4464,7 @@
         "pos": "center",
         "alt": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Deelnemers Eurovisie Song Festival in Den Haag ; Telex (Belgie)\nDatum : 22 april 1980\nLocatie : België, Den Ha"
       }
-    },
-    {
-      "id": "3db76776-753e-5b88-b1db-093a678fe914",
-      "slug": "2026-12-08-az-eromu-halala-utan-drasztikusan-megvagtak-halmajugra-szocialis-tamo",
-      "url": "/kozelet/2026-12-08-az-eromu-halala-utan-drasztikusan-megvagtak-halmajugra-szocialis-tamo/",
-      "title": "Az erőmű halála után drasztikusan megvágták Halmajugra szociális támogatásait",
-      "lead": "Az évtizedek óta milliárdos iparűzési adóból gazdálkodó, Mátra alatti Halmajugra a Mátrai Erőmű leállása miatt a szociális hálója drasztikus leépítésére kényszerült. A település polgármestere a Partizán riportjában beszélt a helyi integrációs kihívásokról és a kiszámíthatatlan uniós forrásokról.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T00:07:40+01:00",
-      "published_at": "2026-12-08T00:07:40+01:00",
-      "reading_time_min": 3,
-      "hot_score": 5,
-      "tags": [
-        "Halmajugra",
-        "Mátrai Erőmű",
-        "szociális támogatás",
-        "integráció",
-        "Partizán"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-bd81549102.jpg",
-        "kind": "photo",
-        "alt": "Munkát adott a Fidesz a romáknak? Mi is ugyanolyan lakosok vagyunk | Riport Halmajugrán",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-23T00:14:11+01:00"
+  "updated_at": "2026-12-23T06:47:40+01:00"
 }
