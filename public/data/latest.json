@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "be2ebe28-6865-55b7-b7d5-45ea52a1c859",
+      "slug": "2026-12-23-zendaya-mozdulatai-miatt-akadtak-ossze-a-szerkesztok-a-legujabb-filme",
+      "url": "/kultura/2026-12-23-zendaya-mozdulatai-miatt-akadtak-ossze-a-szerkesztok-a-legujabb-filme/",
+      "title": "Zendaya mozdulatai miatt akadtak össze a szerkesztők a legújabb filmes podcastban",
+      "lead": "A 444.hu rendhagyó popkulturális műsorában az újságírók áttekintették az év legfontosabb filmjeit és trendjeit. A beszélgetés során terítékre került Denis Villeneuve új Dűne-epizódja, valamint Christopher Nolan Odüsszeiája is.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-23",
+      "date_label": "december 23.",
+      "created_at": "2026-12-23T23:58:57+01:00",
+      "published_at": "2026-12-23T23:58:57+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Dűne 3",
+        "Zendaya",
+        "444.hu",
+        "filmkritika",
+        "Denis Villeneuve"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-1d9d107556.jpg",
+        "kind": "photo",
+        "alt": "Zendaya miért táncol ÚGY a Dűnében??? + az év filmjei",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "f9046024-ab9d-556d-8c02-208b95b830c7",
       "slug": "2026-12-23-itt-a-penz-megerkeztek-az-unios-ezermilliardok-magyarorszagra",
       "url": "/kozelet/2026-12-23-itt-a-penz-megerkeztek-az-unios-ezermilliardok-magyarorszagra/",
@@ -4430,37 +4460,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "939e84ac-dbbc-5887-8090-2f09c31e4d9c",
-      "slug": "2026-12-08-attortek-a-tuzfalat-elso-alkalommal-adott-tartomanyi-miniszterelnokot",
-      "url": "/vilag/2026-12-08-attortek-a-tuzfalat-elso-alkalommal-adott-tartomanyi-miniszterelnokot/",
-      "title": "Áttörték a tűzfalat: első alkalommal adott tartományi miniszterelnököt a német szélsőjobb",
-      "lead": "A második világháború óta először állhat szélsőjobboldali párt politikusa német szövetségi tartomány élén, miután a keddi szavazáson Ulrich Siegmundot Szász-Anhalt miniszterelnökévé választották. A mérföldkőnek számító eredmény végképp áttörte a német középpártok által emelt politikai tűzfalat.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T14:05:30+01:00",
-      "published_at": "2026-12-08T14:05:30+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "Németország",
-        "Szász-Anhalt",
-        "AfD",
-        "Ulrich Siegmund",
-        "tartományi választás"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1693,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "AfD lead candidate Ulrich Siegmund holding election rally and meeting voters in Magdeburg city center on his campaign trail for the 2026 parliamentary election of the state legislature of Saxony Anhal"
-      }
     }
   ],
-  "updated_at": "2026-12-23T23:30:19+01:00"
+  "updated_at": "2026-12-23T23:58:59+01:00"
 }
