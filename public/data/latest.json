@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "f9046024-ab9d-556d-8c02-208b95b830c7",
+      "slug": "2026-12-23-itt-a-penz-megerkeztek-az-unios-ezermilliardok-magyarorszagra",
+      "url": "/kozelet/2026-12-23-itt-a-penz-megerkeztek-az-unios-ezermilliardok-magyarorszagra/",
+      "title": "Itt a pénz: megérkeztek az uniós ezermilliárdok Magyarországra",
+      "lead": "Megérkeztek a helyreállítási alap forrásai Magyarországra, ami nyomán új fejezet nyílhat a kormány és az Európai Unió kapcsolatában. A felek között ugyanakkor továbbra is vannak kényes témák.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-23",
+      "date_label": "december 23.",
+      "created_at": "2026-12-23T23:30:17+01:00",
+      "published_at": "2026-12-23T23:30:17+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Európai Unió",
+        "helyreállítási alap",
+        "Kormány",
+        "brüsszeli viták",
+        "Telex"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/European_Commission.svg/1280px-European_Commission.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 832,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Logo of European Commission in English. The logo is inspired by the shape of the Berlaymont building, the headquarters of the institution in Brussels."
+      }
+    },
+    {
       "id": "ef1fcaba-d01e-565e-9784-56077ec27b52",
       "slug": "2026-12-23-nem-lazadtak-nyiltan-igy-trukkozte-ki-a-cenzurat-a-kadar-kor-filmmuve",
       "url": "/kultura/2026-12-23-nem-lazadtak-nyiltan-igy-trukkozte-ki-a-cenzurat-a-kadar-kor-filmmuve/",
@@ -4430,37 +4460,7 @@
         "pos": "top",
         "alt": "AfD lead candidate Ulrich Siegmund holding election rally and meeting voters in Magdeburg city center on his campaign trail for the 2026 parliamentary election of the state legislature of Saxony Anhal"
       }
-    },
-    {
-      "id": "491c380f-20cf-5a2b-8ef5-cf8d323765db",
-      "slug": "2026-12-08-fegyelmi-pecset-a-fougyeszseg-elen-hivatalvesztessel-menesztettek-fur",
-      "url": "/kozelet/2026-12-08-fegyelmi-pecset-a-fougyeszseg-elen-hivatalvesztessel-menesztettek-fur/",
-      "title": "Fegyelmi pecsét a főügyészség élén: hivatalvesztéssel menesztették Fürcht Pált",
-      "lead": "Fejes Péter legfőbb ügyész hivatalvesztéssel sújtotta Fürcht Pált, a Központi Nyomozó Főügyészség korábbi vezetőjét egy fegyelmi eljárás végén. Az érintett jogi képviselője bejelentette, hogy munkaügyi pert indítanak a határozat ellen.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T13:52:23+01:00",
-      "published_at": "2026-12-08T13:52:23+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Fürcht Pál",
-        "Fejes Péter",
-        "Központi Nyomozó Főügyészség",
-        "legfőbb ügyész",
-        "fegyelmi eljárás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Budapest%2C_Hungary_%28explored%29_%2814995308504%29.jpg/1280px-Budapest%2C_Hungary_%28explored%29_%2814995308504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Budapest, Hungary"
-      }
     }
   ],
-  "updated_at": "2026-12-23T23:03:23+01:00"
+  "updated_at": "2026-12-23T23:30:19+01:00"
 }
