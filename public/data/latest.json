@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "7e800825-3395-5ecf-b52c-6a906c8c6d9a",
+      "slug": "2026-12-23-los-angelesbol-floridaba-teljesen-uj-eletet-kezdett-szandi-lanya",
+      "url": "/bulvar/2026-12-23-los-angelesbol-floridaba-teljesen-uj-eletet-kezdett-szandi-lanya/",
+      "title": "Los Angelesből Floridába: teljesen új életet kezdett Szandi lánya",
+      "lead": "Közvetlenül karácsony előtt költözött át az Egyesült Államok másik felébe Szandi lánya, Bogdán Blanka és családja. Négy hónapos kislányukkal, Hazel Rose-zal már megérkeztek új otthonukba, ahová a bútorok még nem futottak be.",
+      "category": "bulvar",
+      "status": "published",
+      "date": "2026-12-23",
+      "date_label": "december 23.",
+      "created_at": "2026-12-23T06:58:17+01:00",
+      "published_at": "2026-12-23T06:58:17+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Szandi",
+        "Bogdán Blanka",
+        "költözés",
+        "Egyesült Államok",
+        "karácsony"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sunset_on_coast_of_Florida.jpg/1280px-Sunset_on_coast_of_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 801,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Sunset on coast of Florida"
+      }
+    },
+    {
       "id": "920f1da9-d462-57c9-a2ea-5142921a9f29",
       "slug": "2026-12-23-raketaesovel-indult-a-karacsonyi-tuzszunet-eloesteje-ukrajnaban",
       "url": "/vilag/2026-12-23-raketaesovel-indult-a-karacsonyi-tuzszunet-eloesteje-ukrajnaban/",
@@ -4434,37 +4464,7 @@
         "pos": "top",
         "alt": "High-resolution, freely reusable close-up portrait of Hungarian politician Péter Magyar, taken on 15 March 2026 during a national day demonstration at Heroes’ Square in Budapest, Hungary. The photogra"
       }
-    },
-    {
-      "id": "1f65e237-6414-56d0-99f2-191e2636ce3e",
-      "slug": "2026-12-08-adventi-naptar-helyett-millios-kotegekkel-porog-a-hazai-kozelet",
-      "url": "/kozelet/2026-12-08-adventi-naptar-helyett-millios-kotegekkel-porog-a-hazai-kozelet/",
-      "title": "Adventi naptár helyett milliós kötegekkel pörög a hazai közélet",
-      "lead": "A Borkai-jachtozás óta nem látott mértékű botrányról és tízmilliós pénzkötegekről beszélgettek a Telex.hu stúdiójában a szakértők. A választások közeledtével egyre élesebb online csatákra számíthatunk a pártok között.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T00:33:03+01:00",
-      "published_at": "2026-12-08T00:33:03+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Telex",
-        "közélet",
-        "kommunikáció",
-        "választások",
-        "botrány"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Eurovision_Song_Contest_1980_-_Telex.jpg/1280px-Eurovision_Song_Contest_1980_-_Telex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 796,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Deelnemers Eurovisie Song Festival in Den Haag ; Telex (Belgie)\nDatum : 22 april 1980\nLocatie : België, Den Ha"
-      }
     }
   ],
-  "updated_at": "2026-12-23T06:47:40+01:00"
+  "updated_at": "2026-12-23T06:58:19+01:00"
 }
