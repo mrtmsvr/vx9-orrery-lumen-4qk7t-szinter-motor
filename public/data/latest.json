@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "62452cac-11b1-52a9-bbdd-4bbd0a5af8b9",
+      "slug": "2026-12-23-hetvennyolc-eves-koraban-elhunyt-papp-lajos-szivsebesz",
+      "url": "/kozelet/2026-12-23-hetvennyolc-eves-koraban-elhunyt-papp-lajos-szivsebesz/",
+      "title": "Hetvennyolc éves korában elhunyt Papp Lajos szívsebész",
+      "lead": "Hetvennyolc éves korában, családja körében elhunyt Papp Lajos Széchenyi-díjas szívsebész, a Pécsi Tudományegyetem nyugalmazott egyetemi tanára. A professzor halálhírét a család közleményben és a közösségi oldalon is megerősítette szerdán.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-23",
+      "date_label": "december 23.",
+      "created_at": "2026-12-23T11:34:35+01:00",
+      "published_at": "2026-12-23T11:34:35+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Papp Lajos",
+        "szívsebész",
+        "Pécsi Tudományegyetem",
+        "gyász"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Rector%27s_Office%2C_University_of_P%C3%A9cs.JPG/1280px-Rector%27s_Office%2C_University_of_P%C3%A9cs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Rector's Office, University of Pécs."
+      }
+    },
+    {
       "id": "7e800825-3395-5ecf-b52c-6a906c8c6d9a",
       "slug": "2026-12-23-los-angelesbol-floridaba-teljesen-uj-eletet-kezdett-szandi-lanya",
       "url": "/bulvar/2026-12-23-los-angelesbol-floridaba-teljesen-uj-eletet-kezdett-szandi-lanya/",
@@ -4434,37 +4463,7 @@
         "pos": "center",
         "alt": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Laslo Papp\nZentralbild Bez.Red.Erf. 13"
       }
-    },
-    {
-      "id": "90bf4703-4f21-5e21-9b61-200d6c1b0495",
-      "slug": "2026-12-08-magyar-peter-adventi-naptar-helyett-botranyok-szakadtak-a-magyar-koze",
-      "url": "/kozelet/2026-12-08-magyar-peter-adventi-naptar-helyett-botranyok-szakadtak-a-magyar-koze/",
-      "title": "Magyar Péter: Adventi naptár helyett botrányok szakadtak a magyar közéletre",
-      "lead": "Adventi naptárként sorjáznak a súlyos botrányok a magyar közéletben, miközben Magyar Péter a parlamentben bírálta a kormány alkotmányozási terveit. A Telex.hu műsorában a politikusok közösségi médiás aktivitását és a Tisza Párt építkezését is elemezték.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T00:59:34+01:00",
-      "published_at": "2026-12-08T00:59:34+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Magyar Péter",
-        "Országgyűlés",
-        "közösségi média",
-        "Fidesz",
-        "Tisza Párt"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Peter-Magyar-portrait-2026.jpg/1280px-Peter-Magyar-portrait-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1599,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "High-resolution, freely reusable close-up portrait of Hungarian politician Péter Magyar, taken on 15 March 2026 during a national day demonstration at Heroes’ Square in Budapest, Hungary. The photogra"
-      }
     }
   ],
-  "updated_at": "2026-12-23T08:54:30+01:00"
+  "updated_at": "2026-12-23T11:34:37+01:00"
 }
