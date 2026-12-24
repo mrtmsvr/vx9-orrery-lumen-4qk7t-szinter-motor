@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "e6661c82-0e99-5860-aeb5-be40a8cb6fd2",
+      "slug": "2026-12-24-diktaturarol-szolo-utolso-cikke-utan-halt-meg-a-bortonben-natig-javad",
+      "url": "/vilag/2026-12-24-diktaturarol-szolo-utolso-cikke-utan-halt-meg-a-bortonben-natig-javad/",
+      "title": "Diktatúráról szóló utolsó cikke után halt meg a börtönben Natig Javadli",
+      "lead": "A börtönben hunyt el a kőolajban gazdag Azerbajdzsánban Natig Javadli újságíró, aki utolsó cikkében hazája diktatúrává válásáról írt. Halála miatt nemzetközi civil szervezetek követelnek független vizsgálatot.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-24",
+      "date_label": "december 24.",
+      "created_at": "2026-12-24T18:36:03+01:00",
+      "published_at": "2026-12-24T18:36:03+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Azerbajdzsán",
+        "sajtószabadság",
+        "emberi jogok",
+        "Bakı"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Baku_004_1953c.jpg/1280px-Baku_004_1953c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1439,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "View of Baku from Baku Boulevard, Azerbaijan"
+      }
+    },
+    {
       "id": "84077910-1d41-5057-b4b8-8e5d6f4dcfdb",
       "slug": "2026-12-24-boszorkanyok-buzavetes-es-a-tiltott-munkak-napja",
       "url": "/kultura/2026-12-24-boszorkanyok-buzavetes-es-a-tiltott-munkak-napja/",
@@ -4432,37 +4461,7 @@
         "pos": "center",
         "alt": "Róbert Puzsér being interviewed at the Enough with the intimidation! protest"
       }
-    },
-    {
-      "id": "78a68111-2580-5446-a6b4-5765566a7dd9",
-      "slug": "2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a-menesztet",
-      "url": "/kozelet/2026-12-08-ismeros-arc-a-kulugyi-intezet-elen-romsics-gergely-valtja-a-menesztet/",
-      "title": "Ismerős arc a Külügyi Intézet élén: Romsics Gergely váltja a menesztett Feledy Botondot",
-      "lead": "Romsics Gergely veszi át a Magyar Külügyi Intézet irányítását a november elején bizalomvesztés miatt azonnal menesztett Feledy Botond helyett. A kinevezést Orbán Anita külügyminiszter jelentette be kedden.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T19:01:22+01:00",
-      "published_at": "2026-12-08T19:01:22+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Romsics Gergely",
-        "Magyar Külügyi Intézet",
-        "Orbán Anita",
-        "Feledy Botond",
-        "Külügyminisztérium"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Anita_Orb%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Am 21. Mai 2026 empfing Außenministerin Beate Meinl-Reisinger die ungarische Außenministerin Anita Orban in Wien. Foto: © BMEIA/ Michael Gruber"
-      }
     }
   ],
-  "updated_at": "2026-12-24T12:44:19+01:00"
+  "updated_at": "2026-12-24T18:36:05+01:00"
 }
