@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "ea9d5460-a8ae-5aae-9ee8-1af87bc70c00",
+      "slug": "2026-12-24-3-szazalekkal-emeli-a-kormany-a-nyugdijakat-januartol",
+      "url": "/kozelet/2026-12-24-3-szazalekkal-emeli-a-kormany-a-nyugdijakat-januartol/",
+      "title": "3 százalékkal emeli a kormány a nyugdíjakat januártól",
+      "lead": "Megjelent a Magyar Közlönyben az a rendelet, amely a jövő évi nyugellátások és egyes kapcsolódó járandóságok 3 százalékos emelését rögzíti. A januártól hatályba lépő szabályozás automatikusan érinti az öregségi nyugdíjakat és számos egyéb ellátási formát is.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-24",
+      "date_label": "december 24.",
+      "created_at": "2026-12-24T09:06:41+01:00",
+      "published_at": "2026-12-24T09:06:41+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.7,
+      "tags": [
+        "nyugdíj",
+        "Magyar Közlöny",
+        "költségvetés",
+        "nyugdíjemelés"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Rentner_halten_Kl%C3%B6nschnack_am_Sch%C3%BCtzenpark_%28Kiel_54.729%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 798,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Rentner halten Klönschnack am Schützenpark"
+      }
+    },
+    {
       "id": "6244dca5-050a-5c9c-95af-eda7ec0a8abb",
       "slug": "2026-12-24-donald-trump-felemas-eve-venezuelai-villamakciotol-a-felidos-pofonig",
       "url": "/vilag/2026-12-24-donald-trump-felemas-eve-venezuelai-villamakciotol-a-felidos-pofonig/",
@@ -4432,36 +4461,7 @@
         "pos": "center",
         "alt": "Blinkee city electric scooters in the Kuronia city park in Sosnowiec, Kazimierz district"
       }
-    },
-    {
-      "id": "675fbcf6-9b6c-5f4b-b049-266645d08dcf",
-      "slug": "2026-12-08-novak-katalin-felelt-a-gyermekvedelmi-bizottsag-elott",
-      "url": "/kozelet/2026-12-08-novak-katalin-felelt-a-gyermekvedelmi-bizottsag-elott/",
-      "title": "Novák Katalin felelt a gyermekvédelmi bizottság előtt",
-      "lead": "Novák Katalin volt köztársasági elnök a gyermekvédelmi rendszert vizsgáló parlamenti bizottság elé állt, ahol korábbi családpolitikai tevékenységéről és az örökbefogadási statisztikákról kérdezték. A testület ülése fontos állomás a gyermekvédelmi rendszer átvilágításában, miközben a felelősség kérdésében továbbra is zajlanak a politikai viták.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T14:58:27+01:00",
-      "published_at": "2026-12-08T14:58:27+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Novák Katalin",
-        "gyermekvédelem",
-        "parlamenti bizottság",
-        "Telex"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Katalin_Nov%C3%A1k_2022_%28cropped%29.jpg/1280px-Katalin_Nov%C3%A1k_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1506,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "(Brasília (Brasília - DF, 20/06/2022) Cerimônia Oficial de chegada da Excelentíssima Senhora Katalin Novák, Presidente da Hungria.\n\nFoto: Alan Santos/PR"
-      }
     }
   ],
-  "updated_at": "2026-12-24T07:12:51+01:00"
+  "updated_at": "2026-12-24T09:06:43+01:00"
 }
