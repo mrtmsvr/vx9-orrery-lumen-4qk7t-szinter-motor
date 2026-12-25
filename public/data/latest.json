@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "a1971311-92ac-57ed-9b6d-8a7185dc5018",
+      "slug": "2026-12-25-nem-akar-senkinek-rosszat-melyinterjut-adott-halasz-judit",
+      "url": "/kultura/2026-12-25-nem-akar-senkinek-rosszat-melyinterjut-adott-halasz-judit/",
+      "title": "Nem akar senkinek rosszat: mélyinterjút adott Halász Judit",
+      "lead": "Halász Judit színművész és előadóművész mesélt pályájáról, a háborús emlékekről és a közönség sajátosságairól a Partizán interjújában. A beszélgetés rávilágított arra is, hogyan változott meg a gyerekek és a családok helyzete a hazai kulturális életben.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-25",
+      "date_label": "december 25.",
+      "created_at": "2026-12-25T13:54:52+01:00",
+      "published_at": "2026-12-25T13:54:52+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Halász Judit",
+        "Partizán",
+        "színház",
+        "kultúra",
+        "interjú"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-30a730939e.jpg",
+        "kind": "photo",
+        "alt": "Félős ember vagyok, nem akarok senkinek rosszat | Interjú Halász Judittal",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "4c38c514-a839-51fe-9e5e-4d0610a10c02",
       "slug": "2026-12-25-szaz-feletti-tuzszunetsertes-ukran-haromszazotven-orosz-jelentesek-sz",
       "url": "/vilag/2026-12-25-szaz-feletti-tuzszunetsertes-ukran-haromszazotven-orosz-jelentesek-sz/",
@@ -4428,38 +4458,7 @@
         "pos": "center",
         "alt": "So many stars, and a galaxy, viewable on a clear night just after the summer solstice at a Hyatt Lake campground, June 21, 2020. BLM photo: Kyle Sullivan\nSituated at just a smidgen over 5,000 feet ele"
       }
-    },
-    {
-      "id": "ff97e409-f3cb-56fc-8e5d-2f4fe401dcc2",
-      "slug": "2026-12-09-veszelyes-lehet-a-nepszeru-alvastamogato",
-      "url": "/eletmod/2026-12-09-veszelyes-lehet-a-nepszeru-alvastamogato/",
-      "title": "Veszélyes lehet a népszerű alvástámogató?",
-      "lead": "Sokan nyúlnak melatonintartalmú készítményekhez az éjszakai pihenés reményében, ám egy friss kutatás szerint érdemes óvatosan bánni ezzel a szerrel. Az előzetes eredmények ugyanis összefüggést mutattak ki a hosszú távú szedés és a szívelégtelenség esetleges kockázata között.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-12-09",
-      "date_label": "december 9.",
-      "created_at": "2026-12-09T10:57:18+01:00",
-      "published_at": "2026-12-09T10:57:18+01:00",
-      "reading_time_min": 5,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "melatonin",
-        "alvászavar",
-        "szívelégtelenség",
-        "egészség",
-        "cirkadián ritmus"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Pineal_gland.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1200,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Pineal gland. \nImages are from Anatomography maintained by Life Science Databases(LSDB)."
-      }
     }
   ],
-  "updated_at": "2026-12-25T13:53:24+01:00"
+  "updated_at": "2026-12-25T13:54:54+01:00"
 }
