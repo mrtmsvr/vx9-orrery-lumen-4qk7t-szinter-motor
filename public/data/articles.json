@@ -1,7 +1,125 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T13:54:52+01:00",
+  "updated_at": "2026-12-25T18:00:24+01:00",
   "articles": [
+    {
+      "id": "8313882d-0056-528f-8def-1ec26c11a54a",
+      "slug": "2026-12-25-drogleszamolas-parizs-deli-peremen-egy-halott-egy-eletveszelyes-serul",
+      "status": "published",
+      "category": "vilag",
+      "subcategory": null,
+      "tags": [
+        "Párizs",
+        "lövöldözés",
+        "drogbűnözés",
+        "Franciaország",
+        "kriminál"
+      ],
+      "title": "Drogleszámolás Párizs déli peremén: egy halott, egy életveszélyes sérült",
+      "subtitle": null,
+      "lead": "Pénteken halálos kimenetelű fegyveres összecsapás történt Párizs déli elővárosában, Villejuifben, ahol egy ember életét vesztette, egy másik pedig életveszélyesen megsérült. Rendőrségi források szerint az eset szorosan összefügg a környéken működő kábítószer-kereskedelemmel.",
+      "key_points": [
+        "Egy ember meghalt, egy pedig életveszélyesen megsérült egy párizsi elővárosban történt lövöldözésben.",
+        "Az eset egy közismert kábítószer-elosztó hely közelében, a nyílt utcán zajlott.",
+        "A rendőrség három sötét ruhás, a helyi drogpiacról ismert gyanúsított elmenekülését vizsgálja."
+      ],
+      "content": "Fegyveres támadás rázta meg pénteken Párizs déli elővárosát, Villejuifet, miután a nyílt utcán dördültek el a lövések. A francia média rendőrségi tájékoztatásra hivatkozva számolt be arról, hogy az incidens következtében egy ember a helyszínen életét vesztette, egy másikat pedig életveszélyes állapotban szállítottak kórházba.\n\nA kiérkező egyenruhások az első áldozatot eszméletlen állapotban, lőtt sebekkel találták meg a földön, mellette egy maroklőfegyverrel; az ő életét már a helyszínen sem tudták megmenteni. Néhány száz méterrel arrébb, ugyanebben az utcában egy második férfira is rábukkantak, akit mellkasi lövéssel, súlyos sérülésekkel vittek a párizsi Pitié-Salpêtrière kórházba.\n\nA hatóságok adatai szerint a helyszínről három sötét ruhás személy menekült el, akiket a nyomozók a közeli Jean-Mermoz lakótelep kábítószer-elosztó pontjáról már jól ismernek. Egyelőre tisztázatlan, hogy a két meglőtt férfi egymásra nyitott-e tüzet, vagy külső támadók célzott akciójáról van szó.\n\nA francia rendőrség azonnal lezárta a környéket, és jelentős erőkkel vonult ki a riasztások megérkezése után. A Le Figaro és a Franceinfo értesülései alapján a nyomozó hatóságok elsődlegesen kábítószer-kereskedelemmel összefüggő, alvilági leszámolásként kezelik az ügyet, amely a jól ismert helyi drogelosztó pont közelében történt.",
+      "content_format": "markdown",
+      "body": [
+        "Fegyveres támadás rázta meg pénteken Párizs déli elővárosát, Villejuifet, miután a nyílt utcán dördültek el a lövések. A francia média rendőrségi tájékoztatásra hivatkozva számolt be arról, hogy az incidens következtében egy ember a helyszínen életét vesztette, egy másikat pedig életveszélyes állapotban szállítottak kórházba.",
+        "A kiérkező egyenruhások az első áldozatot eszméletlen állapotban, lőtt sebekkel találták meg a földön, mellette egy maroklőfegyverrel; az ő életét már a helyszínen sem tudták megmenteni. Néhány száz méterrel arrébb, ugyanebben az utcában egy második férfira is rábukkantak, akit mellkasi lövéssel, súlyos sérülésekkel vittek a párizsi Pitié-Salpêtrière kórházba.",
+        "A hatóságok adatai szerint a helyszínről három sötét ruhás személy menekült el, akiket a nyomozók a közeli Jean-Mermoz lakótelep kábítószer-elosztó pontjáról már jól ismernek. Egyelőre tisztázatlan, hogy a két meglőtt férfi egymásra nyitott-e tüzet, vagy külső támadók célzott akciójáról van szó.",
+        "A francia rendőrség azonnal lezárta a környéket, és jelentős erőkkel vonult ki a riasztások megérkezése után. A Le Figaro és a Franceinfo értesülései alapján a nyomozó hatóságok elsődlegesen kábítószer-kereskedelemmel összefüggő, alvilági leszámolásként kezelik az ügyet, amely a jól ismert helyi drogelosztó pont közelében történt."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 2,
+      "word_count": 213,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mairie_Villejuif_9.jpg/1280px-Mairie_Villejuif_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 842,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Mairie de Villejuif.",
+        "credit": "Chabe01 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mairie_Villejuif_9.jpg",
+        "exact": true,
+        "entity": "Villejuif",
+        "vision_score": 9.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://24.hu/kulfold/2026/12/25/lovoldozes-parizs-aldozat-drog/",
+          "title": "Lövöldözés volt Párizs egyik elővárosában, egy ember meghalt",
+          "publisher": "24.hu",
+          "license": null,
+          "accessed_at": "2026-12-25T17:59:29+01:00"
+        },
+        {
+          "url": "https://444.hu/2026/12/25/lovoldozes-volt-parizsban-egy-ember-meghalt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "title": "Lövöldözés volt Párizsban, egy ember meghalt",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-25T17:59:29+01:00"
+        },
+        {
+          "url": "https://infostart.hu/kulfold/2026/12/25/lovoldozes-volt-parizsban-egy-ember-meghalt",
+          "title": "Lövöldözés volt Párizsban, egy ember meghalt",
+          "publisher": "infostart.hu",
+          "license": null,
+          "accessed_at": "2026-12-25T17:59:29+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-25T18:00:24+01:00"
+      },
+      "hot_score": 12,
+      "clickbait_from": 3,
+      "category_meta": {
+        "source_links": [
+          "https://24.hu/kulfold/2026/12/25/lovoldozes-parizs-aldozat-drog/",
+          "https://444.hu/2026/12/25/lovoldozes-volt-parizsban-egy-ember-meghalt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "https://infostart.hu/kulfold/2026/12/25/lovoldozes-volt-parizsban-egy-ember-meghalt"
+        ]
+      },
+      "date": "2026-12-25",
+      "date_label": "december 25.",
+      "url": "/vilag/2026-12-25-drogleszamolas-parizs-deli-peremen-egy-halott-egy-eletveszelyes-serul/",
+      "seo": {
+        "meta_title": "Drogleszámolás Párizs déli peremén: egy halott, egy életvesz",
+        "meta_description": "Pénteken halálos kimenetelű fegyveres összecsapás történt Párizs déli elővárosában, Villejuifben, ahol egy ember életét vesztette, egy másik pedig életveszélyes",
+        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-12-25-drogleszamolas-parizs-deli-peremen-egy-halott-egy-eletveszelyes-serul/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mairie_Villejuif_9.jpg/1280px-Mairie_Villejuif_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "ce3642e717974d7f6b1b6f01b6d8c3335472e08c42dd067223947c7b92faefe2",
+      "pipeline_run_id": "51814825943",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-25T18:00:24+01:00",
+      "updated_at": "2026-12-25T18:00:24+01:00",
+      "published_at": "2026-12-25T18:00:24+01:00",
+      "expires_at": null
+    },
     {
       "id": "a1971311-92ac-57ed-9b6d-8a7185dc5018",
       "slug": "2026-12-25-nem-akar-senkinek-rosszat-melyinterjut-adott-halasz-judit",
@@ -76729,164 +76847,6 @@
       "published_at": "2026-11-04T10:23:08+01:00",
       "expires_at": null,
       "hold": true
-    },
-    {
-      "id": "e2867710-cd6a-5783-ad19-f8e95ce2e827",
-      "slug": "2026-11-04-nem-az-en-hibam-donald-trump-szerint-a-gyenge-jeloltek-buktak-el-a-re",
-      "status": "published",
-      "category": "vilag",
-      "subcategory": null,
-      "tags": [
-        "Donald Trump",
-        "egyesült államok",
-        "félidős választás",
-        "republikánusok",
-        "demokraták"
-      ],
-      "title": "Nem az én hibám: Donald Trump szerint a gyenge jelöltek bukták el a republikánus többséget",
-      "subtitle": null,
-      "lead": "Súlyos vereséget szenvedett a Republikánus Párt a félidős választásokon, a demokraták ráadásul a képviselőház mellett a szenátusban is megszerezhették a többséget. Donald Trump amerikai elnök szerint a kudarc oka az volt, hogy nem az ő neve szerepelt a szavazólapokon, ám az eredmények elfogadása mellett az ellenzékkel való együttműködésre is ígéretet tett.",
-      "key_points": [
-        "A demokraták megszerezték a többséget a képviselőházban, és a szenátusban is komoly előnyre tettek szert.",
-        "Donald Trump szerint a republikánusok gyenge jelöltei és az ő nevének hiánya okozta a vereséget.",
-        "Az amerikai elnök kijelentette, hogy teljes mértékben elfogadja a választási eredményeket.",
-        "Trump késznek mutatkozott arra, hogy együttműködjön a demokratákkal a jövőbeni kormányzás érdekében."
-      ],
-      "content": "Súlyos kudarccal zárultak a Republikánus Párt számára a keddi félidős választások az Egyesült Államokban, miután a Demokrata Párt megszerezte a többséget a képviselőházban, és a szenátusban is esélye nyílt a többség elérésére négy korábban republikánus mandátum megszerzésével. Az amerikai média előrejelzései szerint a törvényhozás mindkét házában átrendeződtek az erőviszonyok, ami jelentős ellensúlyt képezhet a jövőben a Fehér Ház politikájával szemben, hiszen a demokraták michigani győzelme – ahol Abdul El-Sayed nyerte a szenátusi választást – tovább növelte a veszteségek számát.\n\nDonald Trump amerikai elnök a Fox Newsnak, a Truth Socialön és a New York Timesnak adott nyilatkozatában reagált a történtekre, és visszautasította, hogy ő lenne a felelős a párt vereségéért, miközben meglepetését fejezte ki a republikánus jelöltek gyenge szereplése miatt. Véleménye szerint a republikánusok elsöprő győzelmet arattak volna, ha az ő neve is szerepel a szavazólapokon, hiszen a kampány utolsó két hetében 28 rendezvényen vett részt, és híveit folyamatosan arra kérte, hogy úgy szavazzanak, mintha személyesen ő indulna. Az elnök rámutatott, hogy saját gyűlésein alig fértek be a helyszínekre a szimpatizánsok, így a kudarc kizárólag a jelöltek gyengeségének tudható be.\n\nAz elnök név szerint is bírált egyes politikusokat, így a texasi kormányzót, Greg Abbottot is, akinek vereségét azzal indokolta, hogy kampánya utolsó hat hónapjában átalakult, és a RINO, vagyis a csak névleg republikánus politikusok táborát erősítve eltávolodott eredeti irányvonalától.\n\nTrump ugyanakkor határozottan kijelentette, hogy teljes mértékben elismeri a választási eredményeket, és készen áll az együttműködésre a demokratákkal, akik közül már az este folyamán öten felhívták őt. Jelezte, hogy bár a kongresszusi többség birtokában a demokraták őrült dolgokat fognak felterjeszteni, azokat ő elnöki vétóval fogja megállítani, de bizonyos témákban valószínűleg sikerül megegyezniük.",
-      "content_format": "markdown",
-      "body": [
-        "Súlyos kudarccal zárultak a Republikánus Párt számára a keddi félidős választások az Egyesült Államokban, miután a Demokrata Párt megszerezte a többséget a képviselőházban, és a szenátusban is esélye nyílt a többség elérésére négy korábban republikánus mandátum megszerzésével. Az amerikai média előrejelzései szerint a törvényhozás mindkét házában átrendeződtek az erőviszonyok, ami jelentős ellensúlyt képezhet a jövőben a Fehér Ház politikájával szemben, hiszen a demokraták michigani győzelme – ahol Abdul El-Sayed nyerte a szenátusi választást – tovább növelte a veszteségek számát.",
-        "Donald Trump amerikai elnök a Fox Newsnak, a Truth Socialön és a New York Timesnak adott nyilatkozatában reagált a történtekre, és visszautasította, hogy ő lenne a felelős a párt vereségéért, miközben meglepetését fejezte ki a republikánus jelöltek gyenge szereplése miatt. Véleménye szerint a republikánusok elsöprő győzelmet arattak volna, ha az ő neve is szerepel a szavazólapokon, hiszen a kampány utolsó két hetében 28 rendezvényen vett részt, és híveit folyamatosan arra kérte, hogy úgy szavazzanak, mintha személyesen ő indulna. Az elnök rámutatott, hogy saját gyűlésein alig fértek be a helyszínekre a szimpatizánsok, így a kudarc kizárólag a jelöltek gyengeségének tudható be.",
-        "Az elnök név szerint is bírált egyes politikusokat, így a texasi kormányzót, Greg Abbottot is, akinek vereségét azzal indokolta, hogy kampánya utolsó hat hónapjában átalakult, és a RINO, vagyis a csak névleg republikánus politikusok táborát erősítve eltávolodott eredeti irányvonalától.",
-        "Trump ugyanakkor határozottan kijelentette, hogy teljes mértékben elismeri a választási eredményeket, és készen áll az együttműködésre a demokratákkal, akik közül már az este folyamán öten felhívták őt. Jelezte, hogy bár a kongresszusi többség birtokában a demokraták őrült dolgokat fognak felterjeszteni, azokat ő elnöki vétóval fogja megállítani, de bizonyos témákban valószínűleg sikerül megegyezniük."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 320,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/United_States_Senate_Floor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 466,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "United States Senate chamber",
-        "credit": "United States Senate / Wikimedia Commons",
-        "license": "Public domain",
-        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Senate_Floor.jpg",
-        "exact": true,
-        "entity": "U.S. Senate"
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://infostart.hu/kulfold/2026/11/04/donald-trump-ha-en-is-indultam-volna",
-          "title": "Donald Trump: ha én is indultam volna...",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-11-04T09:17:37+01:00"
-        },
-        {
-          "url": "https://telex.hu/kulfold/2026/11/04/donald-trump-fox-news-interju-felidos-valasztas",
-          "title": "Trump szerint nem ő a hibás, gyengék voltak a republikánus jelöltek",
-          "publisher": "telex.hu",
-          "license": null,
-          "accessed_at": "2026-11-04T09:17:37+01:00"
-        },
-        {
-          "url": "https://hvg.hu/vilag/20261104_trump-valasztasi-eredmenyek-usa-felidos-valasztas",
-          "title": "Trump elfogadja a választási eredményeket és együtt szeretne dolgozni a demokratákkal",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-11-04T09:17:37+01:00"
-        },
-        {
-          "url": "https://index.hu/kulfold/2026/11/03/egyesult-allamok-felidos-valasztas-donald-trump-szenatus-kepviselohaz-republikanus-demokrata/trump-szerint-elsopro-gyozelmet-arattak-volna-a-republikanusok-ha-o-is-indul/",
-          "title": "Trump szerint elsöprő győzelmet arattak volna a republikánusok, ha ő is indul",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-11-04T09:17:37+01:00"
-        },
-        {
-          "url": "https://index.hu/kulfold/2026/11/03/egyesult-allamok-felidos-valasztas-donald-trump-szenatus-kepviselohaz-republikanus-demokrata/donald-trump-kesz-egyuttmukodni-a-demokratakkal/",
-          "title": "Donald Trump kész együttműködni a demokratákkal",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-11-04T09:17:37+01:00"
-        }
-      ],
-      "quote": {
-        "text": "Együtt fogunk működni a demokratákkal, és örömmel dolgozunk majd velük. Valószínűleg sikerül majd valahogy megegyeznünk",
-        "who": "Donald Trump amerikai elnök",
-        "after": 2
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-11-04T09:18:45+01:00"
-      },
-      "hot_score": 15.32,
-      "clickbait_from": 1,
-      "category_meta": {
-        "source_links": [
-          "https://infostart.hu/kulfold/2026/11/04/donald-trump-ha-en-is-indultam-volna",
-          "https://telex.hu/kulfold/2026/11/04/donald-trump-fox-news-interju-felidos-valasztas",
-          "https://hvg.hu/vilag/20261104_trump-valasztasi-eredmenyek-usa-felidos-valasztas",
-          "https://index.hu/kulfold/2026/11/03/egyesult-allamok-felidos-valasztas-donald-trump-szenatus-kepviselohaz-republikanus-demokrata/trump-szerint-elsopro-gyozelmet-arattak-volna-a-republikanusok-ha-o-is-indul/",
-          "https://index.hu/kulfold/2026/11/03/egyesult-allamok-felidos-valasztas-donald-trump-szenatus-kepviselohaz-republikanus-demokrata/donald-trump-kesz-egyuttmukodni-a-demokratakkal/"
-        ]
-      },
-      "date": "2026-11-04",
-      "date_label": "november 4.",
-      "url": "/vilag/2026-11-04-nem-az-en-hibam-donald-trump-szerint-a-gyenge-jeloltek-buktak-el-a-re/",
-      "seo": {
-        "meta_title": "Nem az én hibám: Donald Trump szerint a gyenge jelöltek bukt",
-        "meta_description": "Súlyos vereséget szenvedett a Republikánus Párt a félidős választásokon, a demokraták ráadásul a képviselőház mellett a szenátusban is megszerezhették a többség",
-        "canonical_url": "https://xn--kollektva-m5a.hu/vilag/2026-11-04-nem-az-en-hibam-donald-trump-szerint-a-gyenge-jeloltek-buktak-el-a-re/",
-        "og_image": null,
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "d9ff85e5-5de9-5405-95d5-eb9991418e2e",
-        "5bb84a3b-1678-511e-9361-ca883b0a158f",
-        "6a7d47f2-65f7-5025-96d9-8fcac935ceb6"
-      ],
-      "see_also": [
-        {
-          "title": "Nem mentette meg a republikánusokat Donald Trump Texasban sem",
-          "url": "/vilag/2026-11-04-kek-hullam-soporte-el-texast-es-kansast-is-a-felidos-amerikai-valaszt/",
-          "date": "2026-11-04"
-        },
-        {
-          "title": "Trump szavazott Floridában, aztán letámadta a demokratákat és Iránt",
-          "url": "/vilag/2026-10-25-trump-szavazott-floridaban-aztan-letamadta-a-demokratakat-es-irant/",
-          "date": "2026-10-25"
-        },
-        {
-          "title": "Vérben forgó szemekkel üzent Teherán: börtöncellás óriásplakáttal köszöntötték Trumpot",
-          "url": "/vilag/2026-11-03-verben-forgo-szemekkel-uzent-teheran-bortoncellas-oriasplakattal-kosz/",
-          "date": "2026-11-03"
-        }
-      ],
-      "thread_id": "7a44a206-e931-5605-8043-f5f490beaf0e",
-      "dedupe_hash": "5062563ec4bf1ccc96b707c8985a3298152afeeb5902788d1e6c86a99fa9983e",
-      "pipeline_run_id": "41795028906",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-11-04T09:18:45+01:00",
-      "updated_at": "2026-11-04T08:38:50+00:00",
-      "published_at": "2026-11-04T09:18:45+01:00",
-      "expires_at": null
     }
   ]
 }
