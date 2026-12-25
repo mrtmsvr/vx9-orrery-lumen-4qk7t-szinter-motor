@@ -1,35 +1,35 @@
 {
-  "id": "cc50e637e2",
-  "date": "2026-12-22",
+  "id": "e70d6b3707",
+  "date": "2026-12-25",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-21-partkatonanak-neztek-az-igazgatot-menesztettek-a-fertodi-iskola-vezet/",
-  "article_title": "Pártkatonának nézték az igazgatót: menesztették a fertődi iskola vezetőjét",
+  "article_url": "/kozelet/2026-12-24-3-szazalekkal-emeli-a-kormany-a-nyugdijakat-januartol/",
+  "article_title": "3 százalékkal emeli a kormány a nyugdíjakat januártól",
   "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint helyes döntés volt az igazgató menesztése?",
+      "question": "Ön szerint megfelelő mértékű a januári nyugdíjemelés?",
       "options": [
-        "Igen, indokolt volt a döntés.",
-        "Nem, igazságtalan volt az eljárás.",
-        "Nem tudom / nincs véleményem."
+        "Igen, elegendő a jelenlegi gazdasági helyzetben",
+        "Nem, nagyobb emelésre lenne szükség",
+        "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Megfelelőek-e a pedagógusok politikai nyilvánilvánulásának korlátai?",
+      "question": "Jó döntés-e az inflációkövető helyett fix százalékos nyugdíjemelést alkalmazni?",
       "options": [
-        "Igen, szigorúbb szabályok kellenek.",
-        "Nem, tágabb véleménynyilvánítás kéne.",
-        "Nem tudom / nincs véleményem."
+        "Igen, kiszámíthatóbbá teszi a költségvetést",
+        "Nem, az inflációhoz kellene igazítani",
+        "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Mit gondol a politikai témájú nyilatkozatok iskolai terjesztéséről?",
+      "question": "Mit tart fontosabbnak a nyugellátások emelése kapcsán?",
       "options": [
-        "Teljesen tilosnak kell lennie.",
-        "Ez a tanári szabadság része.",
-        "Nem tudom / nincs véleményem."
+        "A fix százalékos általános emelést",
+        "A rászorultsági alapú célzott támogatásokat",
+        "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 11290
+  "msg_id": 11356
 }
