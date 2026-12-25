@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "99b47fbe-ec0a-53a4-878b-89c42fa7025e",
+      "slug": "2026-12-25-karacsonyi-szabotazsveszely-miatt-riadoztattak-a-belga-hadiipart",
+      "url": "/vilag/2026-12-25-karacsonyi-szabotazsveszely-miatt-riadoztattak-a-belga-hadiipart/",
+      "title": "Karácsonyi szabotázsveszély miatt riadóztatták a belga hadiipart",
+      "lead": "A belga hatóságok ideiglenesen megemelték a fenyegetettségi szintet a védelmi ipari létesítményeknél a karácsonyra tervezett szabotázsakciók miatt. Az állambiztonsági szolgálatok gyújtogatásos támadásoktól és drónveszélytől tartanak.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-25",
+      "date_label": "december 25.",
+      "created_at": "2026-12-25T18:01:30+01:00",
+      "published_at": "2026-12-25T18:01:30+01:00",
+      "reading_time_min": 3,
+      "hot_score": 11.7,
+      "tags": [
+        "Belgium",
+        "hadiipar",
+        "szabotázs",
+        "biztonságpolitika",
+        "dróntámadás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Herstal_-_Entr%C3%A9e_FN.jpg/1280px-Herstal_-_Entr%C3%A9e_FN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 603,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Entrée principale de la FN."
+      }
+    },
+    {
       "id": "8313882d-0056-528f-8def-1ec26c11a54a",
       "slug": "2026-12-25-drogleszamolas-parizs-deli-peremen-egy-halott-egy-eletveszelyes-serul",
       "url": "/vilag/2026-12-25-drogleszamolas-parizs-deli-peremen-egy-halott-egy-eletveszelyes-serul/",
@@ -4427,37 +4457,7 @@
         "pos": "top",
         "alt": "Новорічне звернення президента України Володимира Зеленського."
       }
-    },
-    {
-      "id": "89debf75-8aeb-5953-b6e7-6349f93f7511",
-      "slug": "2026-12-09-lannert-judit-szerint-485-milliardot-egetett-el-a-fidesz-elitkepzoje",
-      "url": "/kozelet/2026-12-09-lannert-judit-szerint-485-milliardot-egetett-el-a-fidesz-elitkepzoje/",
-      "title": "Lannert Judit szerint 485 milliárdot égetett el a Fidesz elitképzője",
-      "lead": "A kormány folytatja a Mathias Corvinus Collegium tehetséggondozó képzését, de a közpénzcsapokat elzárja a politikai kifizetőhelyek elől. Lannert Judit oktatási és gyermekügyi miniszter bejelentése szerint az alapítvány 485 milliárd forintnyi vagyont herdált el baráti cégcsoportoknál.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-09",
-      "date_label": "december 9.",
-      "created_at": "2026-12-09T12:06:26+01:00",
-      "published_at": "2026-12-09T12:06:26+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "MCC",
-        "Lannert Judit",
-        "oktatás",
-        "közvagyon",
-        "kifizetőhelyek"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Judit_Lannert_%28P-070816-00-05%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1650,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Roxana Mînzatu, third left, Judit Lannert, second left, Minister of Children and Education, participating in a discussion with students."
-      }
     }
   ],
-  "updated_at": "2026-12-25T18:00:26+01:00"
+  "updated_at": "2026-12-25T18:01:32+01:00"
 }
