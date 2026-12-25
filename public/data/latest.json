@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "ea33649d-6eaa-500a-bb51-1ae933a2f9aa",
+      "slug": "2026-12-25-szaznyolcvanhat-beavatkozas-szenteste-dramai-karacsony-az-orszag-tuzo",
+      "url": "/kozelet/2026-12-25-szaznyolcvanhat-beavatkozas-szenteste-dramai-karacsony-az-orszag-tuzo/",
+      "title": "Száznyolcvanhat beavatkozás szenteste: drámai karácsony az ország tűzoltóinak",
+      "lead": "Több mint száznyolcvan alkalommal volt szükség a katasztrófavédelem egységeire december 24-én; egy súlyos dorogi lakástűzhöz mentőhelikoptert is riasztottak. A karácsonyi ünnepek alatt országszerte tűzesetek és műszaki mentések adtak munkát a hivatásos állománynak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-25",
+      "date_label": "december 25.",
+      "created_at": "2026-12-25T09:48:10+01:00",
+      "published_at": "2026-12-25T09:48:10+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "tűzoltóság",
+        "katasztrófavédelem",
+        "Dorog",
+        "baleset",
+        "karácsony"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/898037d6830f2651.jpg",
+        "width": 5184,
+        "height": 3456,
+        "kind": "photo",
+        "alt": "helicopter, propeller, nature, aircraft, aviation, rotor, drone, flight, sky, air, fly, pilot, transport, flywheel, steering wheel, emergency, safety, fire fighters"
+      }
+    },
+    {
       "id": "16a1d8f3-3d37-53ad-b864-3d4409b6a21b",
       "slug": "2026-12-24-hatranyos-helyzetbol-a-parlamentbe-a-sugo-tamburazenekar-utja",
       "url": "/kultura/2026-12-24-hatranyos-helyzetbol-a-parlamentbe-a-sugo-tamburazenekar-utja/",
@@ -4430,37 +4459,7 @@
         "pos": "center",
         "alt": "A man looks at a multi car crash by a street signal/"
       }
-    },
-    {
-      "id": "60cf3c61-03e4-556f-b844-830c8243ec23",
-      "slug": "2026-12-08-balog-zoltan-kotelekeben-igy-ivelt-fel-majd-bukott-meg-novak-katalin",
-      "url": "/kozelet/2026-12-08-balog-zoltan-kotelekeben-igy-ivelt-fel-majd-bukott-meg-novak-katalin/",
-      "title": "Balog Zoltán kötelékében: így ívelt fel, majd bukott meg Novák Katalin",
-      "lead": "Novák Katalin korábbi köztársasági elnök politikai pályafutását és annak állomásait vette sorra a Telex.hu videójában Fábián Tamás és Sarkadi Zsolt. A Telex.hu videójában elhangzottak alapján a volt államfő karrierje szorosan összefonódott Balog Zoltán korábbi miniszterrel.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-08",
-      "date_label": "december 8.",
-      "created_at": "2026-12-08T23:30:23+01:00",
-      "published_at": "2026-12-08T23:30:23+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Novák Katalin",
-        "Balog Zoltán",
-        "Telex",
-        "Fidesz",
-        "parlament"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Jeffrey_Tucker%2C_Steve_Fuller%2C_Nov%C3%A1k_Katalin_%282%29.jpg/1280px-Jeffrey_Tucker%2C_Steve_Fuller%2C_Nov%C3%A1k_Katalin_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Jeffrey Tucker, Steve Fuller, Novák Katalin.  Taken on the 30th of May, 2019. Brain Bar 2019, the first day - Big Hall. Corvinus University, Budapest!."
-      }
     }
   ],
-  "updated_at": "2026-12-25T00:01:37+01:00"
+  "updated_at": "2026-12-25T09:48:12+01:00"
 }
