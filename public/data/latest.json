@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "f06615e2-c443-57af-a2c1-6ae418be12f2",
+      "slug": "2026-12-26-alexander-stubb-szerint-orosz-robotrepulogep-sertette-meg-finnorszag",
+      "url": "/vilag/2026-12-26-alexander-stubb-szerint-orosz-robotrepulogep-sertette-meg-finnorszag/",
+      "title": "Alexander Stubb szerint orosz robotrepülőgép sértette meg Finnország légterét",
+      "lead": "Robbanóanyaggal felszerelt orosz robotrepülőgépet semmisített meg a finn légierő az ország középső részén szerdán. Az államfő szerint az incidens rendkívül súlyos, de nincs utalás szándékos támadásra.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-26",
+      "date_label": "december 26.",
+      "created_at": "2026-12-26T07:39:42+01:00",
+      "published_at": "2026-12-26T07:39:42+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.12,
+      "tags": [
+        "Finnország",
+        "NATO",
+        "Oroszország",
+        "légtérsértés",
+        "Alexander Stubb"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Roundel_of_Finland.svg/1280px-Roundel_of_Finland.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1200,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Roundel of the Finnish Air Force."
+      }
+    },
+    {
       "id": "99b47fbe-ec0a-53a4-878b-89c42fa7025e",
       "slug": "2026-12-25-karacsonyi-szabotazsveszely-miatt-riadoztattak-a-belga-hadiipart",
       "url": "/vilag/2026-12-25-karacsonyi-szabotazsveszely-miatt-riadoztattak-a-belga-hadiipart/",
@@ -4427,37 +4457,7 @@
         "pos": "center",
         "alt": "Budapest és a Duna madártávlatból"
       }
-    },
-    {
-      "id": "029bce3b-f6a7-5bdc-8347-2b5b9f360657",
-      "slug": "2026-12-09-zelenszkij-az-amerikaiak-felnek-az-ukran-gyozelemtol",
-      "url": "/vilag/2026-12-09-zelenszkij-az-amerikaiak-felnek-az-ukran-gyozelemtol/",
-      "title": "Zelenszkij: Az amerikaiak félnek az ukrán győzelemtől",
-      "lead": "Volodimir Zelenszkij ukrán elnök a Politicónak adott interjújában arról beszélt, hogy a Trump-kormányzat nem akarja Ukrajna győzelmét az Oroszország elleni háborúban. Szerinte Washingtonnak meglenne a hatalma a békéhez, de a Fehér Ház az eszkalációtól tartva nem engedi megnyerni a háborút.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-09",
-      "date_label": "december 9.",
-      "created_at": "2026-12-09T13:01:25+01:00",
-      "published_at": "2026-12-09T13:01:25+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12.35,
-      "tags": [
-        "Volodimir Zelenszkij",
-        "Donald Trump",
-        "Ukrajna",
-        "Egyesült Államok",
-        "Orosz-ukrán háború"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_%2831-12-2025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1636,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Новорічне звернення президента України Володимира Зеленського."
-      }
     }
   ],
-  "updated_at": "2026-12-26T07:11:05+01:00"
+  "updated_at": "2026-12-26T07:39:44+01:00"
 }
