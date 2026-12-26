@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "f3610aa8-9d29-5921-9342-a4cb0b97e04e",
+      "slug": "2026-12-26-furdokopenyben-menekultek-a-fegyveresek-egy-nemet-wellnesshotelbol",
+      "url": "/vilag/2026-12-26-furdokopenyben-menekultek-a-fegyveresek-egy-nemet-wellnesshotelbol/",
+      "title": "Fürdőköpenyben menekültek a fegyveresek egy német wellnesshotelből",
+      "lead": "Péntek este fegyveres incidens rázott meg egy németországi termálkomplexumot, ahol egy ember súlyosan megsérült. A rendőrség gyilkossági kísérlet miatt nyomoz, a gyanú szerint az elkövetők pedig fürdőköpenyben menekültek el a helyszínről.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-26",
+      "date_label": "december 26.",
+      "created_at": "2026-12-26T14:51:11+01:00",
+      "published_at": "2026-12-26T14:51:11+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Németország",
+        "lövöldözés",
+        "Brandenburg",
+        "Bad Saarow",
+        "krimi"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/f19f92f8600dfaa8.jpg",
+        "width": 4788,
+        "height": 3234,
+        "kind": "photo",
+        "alt": "police, police-car, patrol, emergency, crime, crime-scene, police-tape, caution-tape, do-not-cross, law-enforcement, security, siren, flashing-light, blue-light, vehicle, car, night, blur, cordon, pub"
+      }
+    },
+    {
       "id": "ba7610e9-5b7c-5bca-bec7-f7eb22150486",
       "slug": "2026-12-26-tragedia-erdligetnel-elutott-egy-embert-a-zonazo-vonat",
       "url": "/kozelet/2026-12-26-tragedia-erdligetnel-elutott-egy-embert-a-zonazo-vonat/",
@@ -4430,36 +4459,7 @@
         "pos": "center",
         "alt": "A picture of the view in Red Square in Moscow, taken by the U.S. Department of State // Actually, only a small portion of the square can be seen (the blue stands in the center). Most of the square is"
       }
-    },
-    {
-      "id": "245eab24-fc27-57aa-af69-b2a58f95e54c",
-      "slug": "2026-12-09-ujabb-gyanusitott-a-sesztak-ugyben-vesztegetessel-keresik-a-volt-kepv",
-      "url": "/kozelet/2026-12-09-ujabb-gyanusitott-a-sesztak-ugyben-vesztegetessel-keresik-a-volt-kepv/",
-      "title": "Újabb gyanúsított a Seszták-ügyben: vesztegetéssel keresik a volt képviselőt",
-      "lead": "A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal gyanúsítottként hallgatott ki egy volt országgyűlési képviselőt a Seszták-ügyhöz kapcsolódóan. Az érintett tagadja a bűncselekmény elkövetését.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-09",
-      "date_label": "december 9.",
-      "created_at": "2026-12-09T13:27:52+01:00",
-      "published_at": "2026-12-09T13:27:52+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "NVVH",
-        "Seszták-ügy",
-        "vesztegetés",
-        "korrupció",
-        "belföld"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/b006c871df47169c.jpg",
-        "width": 3600,
-        "height": 2700,
-        "kind": "photo",
-        "alt": "dollars, envelope, money, corruption, bribe, 100 dollars, 100 dollar bill, envelope, corruption, corruption, corruption, corruption, corruption, bribe, bribe, 100 dollars"
-      }
     }
   ],
-  "updated_at": "2026-12-26T14:33:58+01:00"
+  "updated_at": "2026-12-26T14:51:15+01:00"
 }
