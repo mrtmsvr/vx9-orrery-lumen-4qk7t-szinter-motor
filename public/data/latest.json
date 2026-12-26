@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "bbd0320a-51a3-50f8-96fe-117ba6c62add",
+      "slug": "2026-12-26-169-riasztas-tuzoltok-mentettek-a-karacsonyi-unnepeket",
+      "url": "/kozelet/2026-12-26-169-riasztas-tuzoltok-mentettek-a-karacsonyi-unnepeket/",
+      "title": "169 riasztás: tűzoltók mentették a karácsonyi ünnepeket",
+      "lead": "Az ünnepi készülődés és a meghitt pillanatok mellett a karácsony első napja számos balesetet is hozott, amelyek miatt 169 alkalommal riasztották a tűzoltókat országszerte. A beavatkozások zömét a nem megfelelően elhelyezett dekorációk okozta tüzek, valamint a műszaki mentések tették ki.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-26",
+      "date_label": "december 26.",
+      "created_at": "2026-12-26T11:43:58+01:00",
+      "published_at": "2026-12-26T11:43:58+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12.64,
+      "tags": [
+        "katasztrófavédelem",
+        "karácsony",
+        "baleset",
+        "tűzoltóság",
+        "közbiztonság"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023_Adventskranz_5.jpg/1280px-2023_Adventskranz_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1083,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Advent wreath made from natural materials before the first Sunday in Advent 2023. Material:Green from Thuja occidentalis and Abies alba, with dried fruits, apples and orranges, and spices, cinnamon, s"
+      }
+    },
+    {
       "id": "f06615e2-c443-57af-a2c1-6ae418be12f2",
       "slug": "2026-12-26-alexander-stubb-szerint-orosz-robotrepulogep-sertette-meg-finnorszag",
       "url": "/vilag/2026-12-26-alexander-stubb-szerint-orosz-robotrepulogep-sertette-meg-finnorszag/",
@@ -4428,36 +4458,7 @@
         "kind": "photo",
         "alt": "taxes, tax evasion, police, handcuffs, fraud, tax consultant, finance, money, tax return, invoice, income tax, wealth, income tax return, form, files, bureaucracy, tax office, criminal, country, theft"
       }
-    },
-    {
-      "id": "75c7cf0a-f905-5b6b-a05c-dcf5b25f7acf",
-      "slug": "2026-12-09-kezdodik-a-rostalas-hatan-maradtak-az-mti-elere",
-      "url": "/kozelet/2026-12-09-kezdodik-a-rostalas-hatan-maradtak-az-mti-elere/",
-      "title": "Kezdődik a rostálás: hatan maradtak az MTI élére",
-      "lead": "Szerdán reggel megkezdődött a Magyar Távirati Iroda Nonprofit Zrt. új vezérigazgatójának kiválasztási folyamata, amely során hat érvényes pályázatot benyújtó jelölt mutathatja be elképzeléseit. A Független Közmédia Testület döntése nyomán a folyamat a következő napokban akár egy második fordulóval is folytatódhat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-09",
-      "date_label": "december 9.",
-      "created_at": "2026-12-09T13:02:30+01:00",
-      "published_at": "2026-12-09T13:02:30+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.85,
-      "tags": [
-        "MTI",
-        "média",
-        "közélet",
-        "pályázat"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Budapest_%C3%A9s_a_Duna_mad%C3%A1rt%C3%A1vlatb%C3%B3l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 800,
-        "kind": "graphic",
-        "pos": "center",
-        "alt": "Budapest és a Duna madártávlatból"
-      }
     }
   ],
-  "updated_at": "2026-12-26T09:57:42+01:00"
+  "updated_at": "2026-12-26T11:44:00+01:00"
 }
