@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "ba7610e9-5b7c-5bca-bec7-f7eb22150486",
+      "slug": "2026-12-26-tragedia-erdligetnel-elutott-egy-embert-a-zonazo-vonat",
+      "url": "/kozelet/2026-12-26-tragedia-erdligetnel-elutott-egy-embert-a-zonazo-vonat/",
+      "title": "Tragédia Érdligetnél: elütött egy embert a zónázó vonat",
+      "lead": "Halálos kimenetelű vasúti baleset történt Érdligetnél szombaton, ami miatt az Érd felsőt érintő vonatok menetideje jelentősen meghosszabbodhat. A helyszíni szemle ideje alatt a szerelvények csak egy vágányon közlekedhetnek.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-26",
+      "date_label": "december 26.",
+      "created_at": "2026-12-26T14:33:55+01:00",
+      "published_at": "2026-12-26T14:33:55+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12,
+      "tags": [
+        "Mávinform",
+        "baleset",
+        "vonatkésés",
+        "Érdliget"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vasuttorteneti_park_009.jpg/1280px-Vasuttorteneti_park_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Vasúttörténeti Park"
+      }
+    },
+    {
       "id": "bbd0320a-51a3-50f8-96fe-117ba6c62add",
       "slug": "2026-12-26-169-riasztas-tuzoltok-mentettek-a-karacsonyi-unnepeket",
       "url": "/kozelet/2026-12-26-169-riasztas-tuzoltok-mentettek-a-karacsonyi-unnepeket/",
@@ -4430,35 +4459,7 @@
         "kind": "photo",
         "alt": "dollars, envelope, money, corruption, bribe, 100 dollars, 100 dollar bill, envelope, corruption, corruption, corruption, corruption, corruption, bribe, bribe, 100 dollars"
       }
-    },
-    {
-      "id": "ae8490ea-352c-53d0-bd61-319488374020",
-      "slug": "2026-12-09-hetszazmillio-forint-kozetkeztetesi-tamogatast-tuntetett-el-egy-szaml",
-      "url": "/kozelet/2026-12-09-hetszazmillio-forint-kozetkeztetesi-tamogatast-tuntetett-el-egy-szaml/",
-      "title": "Hétszázmillió forint közétkeztetési támogatást tüntetett el egy számlagyár",
-      "lead": "Több mint 700 millió forintnyi szociális étkeztetési és népkonyhai támogatást csalt el egy gazdasági társaság. A Nemzeti Adó- és Vámhivatal pénzügyi nyomozói bűnszövetségben elkövetett költségvetési csalás gyanúja miatt hallgattak ki három gyanúsítottat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-09",
-      "date_label": "december 9.",
-      "created_at": "2026-12-09T13:03:35+01:00",
-      "published_at": "2026-12-09T13:03:35+01:00",
-      "reading_time_min": 2,
-      "hot_score": 9.75,
-      "tags": [
-        "NAV",
-        "költségvetési csalás",
-        "közétkeztetés",
-        "bűnügy"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/7c0d9af715026f89.jpg",
-        "width": 4512,
-        "height": 3000,
-        "kind": "photo",
-        "alt": "taxes, tax evasion, police, handcuffs, fraud, tax consultant, finance, money, tax return, invoice, income tax, wealth, income tax return, form, files, bureaucracy, tax office, criminal, country, theft"
-      }
     }
   ],
-  "updated_at": "2026-12-26T13:49:24+01:00"
+  "updated_at": "2026-12-26T14:33:58+01:00"
 }
