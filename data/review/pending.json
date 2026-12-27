@@ -1931,7 +1931,7 @@
     {
       "id": "c16a7a17-1891-55e2-98d1-68b3940638c9",
       "slug": "2026-12-27-mit-rejt-a-magyar-tenger-melye",
-      "status": "pending",
+      "status": "published",
       "category": "kultura",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -2137,9 +2137,9 @@
       "dedupe_hash": "5058f950437059eb2cd26f9299d6810b899a76c8108cdeb600a600bc03aa9cb2",
       "pipeline_run_id": "52079492280",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-27T09:47:28+01:00",
-      "updated_at": "2026-12-27T09:47:28+01:00",
-      "published_at": null,
+      "created_at": "2026-12-27T14:13:26+01:00",
+      "updated_at": "2026-12-27T14:13:26+01:00",
+      "published_at": "2026-12-27T14:13:26+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-27T11:46:57+01:00",
@@ -2160,8 +2160,10 @@
         "lead": "Közép-Európa legnagyobb tava nem csupán egy sekély nyári üdülőhely, hanem lenyűgöző természeti és történelmi rendszer. A modern műholdas mérések és a történeti térképek olyan titokzatos folyamatokat tárnak fel a Balatonról, amelyekről eddig keveset hallottunk.",
         "ctl_photo": true,
         "control_id": 11381,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "0a89cfd4-07df-5fd3-a820-d3fc16422052",

@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "c16a7a17-1891-55e2-98d1-68b3940638c9",
+      "slug": "2026-12-27-mit-rejt-a-magyar-tenger-melye",
+      "url": "/kultura/2026-12-27-mit-rejt-a-magyar-tenger-melye/",
+      "title": "Mit rejt a magyar tenger mélye?",
+      "lead": "Közép-Európa legnagyobb tava nem csupán egy sekély nyári üdülőhely, hanem lenyűgöző természeti és történelmi rendszer. A modern műholdas mérések és a történeti térképek olyan titokzatos folyamatokat tárnak fel a Balatonról, amelyekről eddig keveset hallottunk.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T14:13:26+01:00",
+      "published_at": "2026-12-27T14:13:26+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "Balaton",
+        "tudomány",
+        "geográfia",
+        "élővilág",
+        "kutatás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Balatonlelle%2C_Balaton%2C_49.jpg/1280px-Balatonlelle%2C_Balaton%2C_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 797,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Balatonlelle, Balaton"
+      }
+    },
+    {
       "id": "215e6a5a-be1b-5a2b-9b2d-12b16c8df6ef",
       "slug": "2026-12-27-izraeli-legicsapas-vegzett-a-hezbollah-katonai-parancsnokaval",
       "url": "/vilag/2026-12-27-izraeli-legicsapas-vegzett-a-hezbollah-katonai-parancsnokaval/",
@@ -4425,37 +4456,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "17543d43-3abb-59e3-9c71-71348d02faf0",
-      "slug": "2026-12-10-tobb-mint-ezerotszazan-kopogtatnak-ujra-a-rendvedelmi-szerveknel",
-      "url": "/kozelet/2026-12-10-tobb-mint-ezerotszazan-kopogtatnak-ujra-a-rendvedelmi-szerveknel/",
-      "title": "Több mint ezerötszázan kopogtatnak újra a rendvédelmi szerveknél",
-      "lead": "Május és december között több mint 1500-an jelezték visszatérési szándékukat a rendvédelmi szervekhez, a Belügyminisztérium pedig már közel ötszáz ember kinevezését jóváhagyta. A drasztikus létszámhiánnyal küzdő ágazatban vonzó életpályával csábítanák vissza a korábban leszerelteket.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T14:13:55+01:00",
-      "published_at": "2026-12-10T14:13:55+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.9,
-      "tags": [
-        "Pósfai Gábor",
-        "Belügyminisztérium",
-        "rendőrhiány",
-        "rendvédelem",
-        "belföld"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Rend%C5%91rs%C3%A9g_rendfokozatai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1847,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Hungarian Royal Police insignia"
-      }
     }
   ],
-  "updated_at": "2026-12-27T12:43:23+01:00"
+  "updated_at": "2026-12-27T14:13:27+01:00"
 }

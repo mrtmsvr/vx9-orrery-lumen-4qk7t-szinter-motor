@@ -1,7 +1,169 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:43:20+01:00",
+  "updated_at": "2026-12-27T14:13:26+01:00",
   "articles": [
+    {
+      "id": "c16a7a17-1891-55e2-98d1-68b3940638c9",
+      "slug": "2026-12-27-mit-rejt-a-magyar-tenger-melye",
+      "status": "published",
+      "category": "kultura",
+      "subcategory": "olvasnivalo",
+      "tags": [
+        "Balaton",
+        "tudomány",
+        "geográfia",
+        "élővilág",
+        "kutatás"
+      ],
+      "title": "Mit rejt a magyar tenger mélye?",
+      "subtitle": null,
+      "lead": "Közép-Európa legnagyobb tava nem csupán egy sekély nyári üdülőhely, hanem lenyűgöző természeti és történelmi rendszer. A modern műholdas mérések és a történeti térképek olyan titokzatos folyamatokat tárnak fel a Balatonról, amelyekről eddig keveset hallottunk.",
+      "key_points": [
+        "A Balaton tektonikus eredetű, sekély vizű árok, amelynek legmélyebb pontja a Tihanyi-kút.",
+        "Nevének szláv eredete a mocsaras, sár és láp jelentésű szóra vezethető vissza.",
+        "A történeti térképek szerint a Balaton vízszintje a múltban is sokkal közelebb állt a maihoz, mint korábban hitték."
+      ],
+      "content": "## A sekély tenger geológiája és nevének eredete\n\nA Dunántúlon elterülő Balaton Közép-Európa legnagyobb tava, amely geológiailag a Velencei-tóhoz hasonlóan tektonikus eredetű, sekély vizű árokként jött létre. A tó hossza mintegy 77 kilométer, legkisebb szélessége Tihanynál 1,5 kilométer, míg a legnagyobb szélessége 18 kilométer Siófok és Balatonfűzfő között érhető el. Az átlagos szélesség 7,7 kilométer, a teljes vízfelület pedig 600 négyzetkilométer. A legmélyebb pontja a Tihanyi-szoros legmélyebb árkában, az úgynevezett Tihanyi-kútban található, ahol a meder 11 és 12,5 méter közötti mélységet ér el, bár más források 10,67 méteres értéket említenek. A keleti medencét a Tihanyi-félsziget választja el a tó többi részétől, a déli part medre pedig érzékelhetően sekélyebb.\n\nA magyar elnevezés a szláv „blato” vagy „boloto” szóból ered, ami mocsarat, lápot és sarat jelent, s ez a gyökér a görög „βαλτό” szóra nyúlik vissza. A középkori térképeken gyakran „Balotin” vagy „Bolotin” néven szerepelt, Ludovicus Tubero pedig úgy örökítette meg, hogy az illyrek az örökké álló vizet hívják így.\n\n## Múltbeli vízszintek a történeti térképek tükrében\n\nA történeti térképek és a hidrológia találkozásából született kutatások (például egy 2013-as, a Hydrology and Earth System Sciences folyóiratban megjelent tanulmány) új megvilágításba helyezik a tó múltját. A socio-hydrology nevű tudományág az emberi hatásokat és a vízkörforgás társadalmi következményeit vizsgálja évszázados időléptékben. A kutatók egy 18. századi, az egész 5700 négyzetkilométeres vízgyűjtőt lefedő térképcsaládot georeferenciáltak, és integráltak két 19. századi térképrendszerrel, hogy rekonstruálják a vízszint-ingadozásokat.\n\n- A feltárások szerint a tó egykori vízszintje sokkal közelebb esett a mai szintekhez, mint azt korábban várták.\n- A vizes élőhelyek zsugorodása már megelőzte a tó későbbi lecsapolási munkálatait.\n- A történeti adatok integrálása révén 220 éves idősorokat hoztak létre a változások megértéséhez.\n- A korabeli térképek elsődleges kvantitatív forrásként szolgálnak a vízrajzi-geomorfológiai elemzésekhez.\n\n## Aszály és turbulencia: hogyan reagál az élővilág?\n\nA sekély tavak rendkívül érzékenyen reagálnak a környezeti változásokra.\n\n## Modern műholdas megfigyelések és növényzet\n\nA tó vízminőségének és ökológiai állapotának nyomon követése ma már a legmodernebb technológiákra támaszkodik. A szakirodalmi adatok és a beszámolók szerint a MERIS műholdas megfigyelések tízéves adatait használták fel a fitoplankton-biomassza és a fenológia – vagyis a virágzási ciklusok időzítésének – térképezésére a Balatonon. A klorofill-a koncentráció területi és időbeli dinamikája részletesen elemezhetővé vált a TIMESAT szoftver segítségével, amely pontos képet ad a virágzások kezdetéről, csúcsáról, időtartamáról és kiterjedéséről.\n\nEzt a megközelítést tovább fejlesztették a Sentinel-3 műhold Ocean and Land Color Instrument (OLCI) eszközeivel végzett mérések, amelyek 300 méteres felbontásban teszik lehetővé a sekély, optikailag rendkívül összetett tó vízminőségi paramétereinek vizsgálatát. A klorofill-a mellett a szerves oldott anyagokat és a lebegőanyag-mennyiséget lokálisan betanított gépi tanulási modellekkel is tesztelték. Ezzel párhuzamosan a parti növényzet feltérképezésére légi lézerszkennelést (ALS) is alkalmaztak, amely a háromdimenziós növényi struktúra mérésével 82,5 százalékos összesített pontossággal tudta osztályozni a nádasok egészségi állapotát és a különböző domináns növényfajok foltjait.",
+      "content_format": "markdown",
+      "body": [
+        "## A sekély tenger geológiája és nevének eredete",
+        "A Dunántúlon elterülő Balaton Közép-Európa legnagyobb tava, amely geológiailag a Velencei-tóhoz hasonlóan tektonikus eredetű, sekély vizű árokként jött létre. A tó hossza mintegy 77 kilométer, legkisebb szélessége Tihanynál 1,5 kilométer, míg a legnagyobb szélessége 18 kilométer Siófok és Balatonfűzfő között érhető el. Az átlagos szélesség 7,7 kilométer, a teljes vízfelület pedig 600 négyzetkilométer. A legmélyebb pontja a Tihanyi-szoros legmélyebb árkában, az úgynevezett Tihanyi-kútban található, ahol a meder 11 és 12,5 méter közötti mélységet ér el, bár más források 10,67 méteres értéket említenek. A keleti medencét a Tihanyi-félsziget választja el a tó többi részétől, a déli part medre pedig érzékelhetően sekélyebb.",
+        "A magyar elnevezés a szláv „blato” vagy „boloto” szóból ered, ami mocsarat, lápot és sarat jelent, s ez a gyökér a görög „βαλτό” szóra nyúlik vissza. A középkori térképeken gyakran „Balotin” vagy „Bolotin” néven szerepelt, Ludovicus Tubero pedig úgy örökítette meg, hogy az illyrek az örökké álló vizet hívják így.",
+        "## Múltbeli vízszintek a történeti térképek tükrében",
+        "A történeti térképek és a hidrológia találkozásából született kutatások (például egy 2013-as, a Hydrology and Earth System Sciences folyóiratban megjelent tanulmány) új megvilágításba helyezik a tó múltját. A socio-hydrology nevű tudományág az emberi hatásokat és a vízkörforgás társadalmi következményeit vizsgálja évszázados időléptékben. A kutatók egy 18. századi, az egész 5700 négyzetkilométeres vízgyűjtőt lefedő térképcsaládot georeferenciáltak, és integráltak két 19. századi térképrendszerrel, hogy rekonstruálják a vízszint-ingadozásokat.",
+        "- A feltárások szerint a tó egykori vízszintje sokkal közelebb esett a mai szintekhez, mint azt korábban várták.\n- A vizes élőhelyek zsugorodása már megelőzte a tó későbbi lecsapolási munkálatait.\n- A történeti adatok integrálása révén 220 éves idősorokat hoztak létre a változások megértéséhez.\n- A korabeli térképek elsődleges kvantitatív forrásként szolgálnak a vízrajzi-geomorfológiai elemzésekhez.",
+        "## Aszály és turbulencia: hogyan reagál az élővilág?",
+        "A sekély tavak rendkívül érzékenyen reagálnak a környezeti változásokra.",
+        "## Modern műholdas megfigyelések és növényzet",
+        "A tó vízminőségének és ökológiai állapotának nyomon követése ma már a legmodernebb technológiákra támaszkodik. A szakirodalmi adatok és a beszámolók szerint a MERIS műholdas megfigyelések tízéves adatait használták fel a fitoplankton-biomassza és a fenológia – vagyis a virágzási ciklusok időzítésének – térképezésére a Balatonon. A klorofill-a koncentráció területi és időbeli dinamikája részletesen elemezhetővé vált a TIMESAT szoftver segítségével, amely pontos képet ad a virágzások kezdetéről, csúcsáról, időtartamáról és kiterjedéséről.",
+        "Ezt a megközelítést tovább fejlesztették a Sentinel-3 műhold Ocean and Land Color Instrument (OLCI) eszközeivel végzett mérések, amelyek 300 méteres felbontásban teszik lehetővé a sekély, optikailag rendkívül összetett tó vízminőségi paramétereinek vizsgálatát. A klorofill-a mellett a szerves oldott anyagokat és a lebegőanyag-mennyiséget lokálisan betanított gépi tanulási modellekkel is tesztelték. Ezzel párhuzamosan a parti növényzet feltérképezésére légi lézerszkennelést (ALS) is alkalmaztak, amely a háromdimenziós növényi struktúra mérésével 82,5 százalékos összesített pontossággal tudta osztályozni a nádasok egészségi állapotát és a különböző domináns növényfajok foltjait."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 3,
+      "word_count": 496,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Balatonlelle%2C_Balaton%2C_49.jpg/1280px-Balatonlelle%2C_Balaton%2C_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 797,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Balatonlelle, Balaton",
+        "credit": "Christo / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Balatonlelle,_Balaton,_49.jpg",
+        "exact": true,
+        "entity": "Lake Balaton",
+        "vision_score": 9.0
+      },
+      "inline_images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hungary%2C_Lake_Balaton_Fortepan_5193.jpg/1280px-Hungary%2C_Lake_Balaton_Fortepan_5193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 907,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Location: Hungary, Lake Balaton",
+          "credit": "FOTO:Fortepan — ID 5193: Adományozó/Donor: Kurutz Márton. / Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hungary,_Lake_Balaton_Fortepan_5193.jpg",
+          "after": 1,
+          "caption": "Kilátás a Tihanyi apátságtól a Balatonra."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://doi.org/10.1016/j.rse.2014.11.021",
+          "title": "Satellite remote sensing of phytoplankton phenology in Lake Balaton using 10 years of MERIS observations",
+          "publisher": "Remote Sensing of Environment, 2015",
+          "license": null,
+          "accessed_at": "2026-12-27T09:47:28+01:00"
+        },
+        {
+          "url": "https://doi.org/10.3390/w10101428",
+          "title": "Remote Sensing of Water Quality Parameters over Lake Balaton by Using Sentinel-3 OLCI",
+          "publisher": "Water, 2018",
+          "license": null,
+          "accessed_at": "2026-12-27T09:47:28+01:00"
+        },
+        {
+          "url": "https://doi.org/10.5194/hess-17-4589-2013",
+          "title": "Historic maps as a data source for socio-hydrology: a case study of the Lake Balaton wetland system, Hungary",
+          "publisher": "Hydrology and earth system sciences, 2013",
+          "license": null,
+          "accessed_at": "2026-12-27T09:47:28+01:00"
+        },
+        {
+          "url": "https://doi.org/10.3390/rs4061617",
+          "title": "Categorizing Wetland Vegetation by Airborne Laser Scanning on Lake Balaton and Kis-Balaton, Hungary",
+          "publisher": "Remote Sensing, 2012",
+          "license": null,
+          "accessed_at": "2026-12-27T09:47:28+01:00"
+        },
+        {
+          "url": "https://doi.org/10.4319/lo.2011.56.6.2211",
+          "title": "Zooplankton community response to enhanced turbulence generated by water‐level decrease in Lake Balaton, the largest shallow lake in Central Europe",
+          "publisher": "Limnology and Oceanography, 2011",
+          "license": null,
+          "accessed_at": "2026-12-27T09:47:28+01:00"
+        },
+        {
+          "url": "https://hu.wikipedia.org/wiki/Balaton",
+          "title": "Balaton",
+          "publisher": "Wikipédia (hu)",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-12-27T09:47:28+01:00"
+        }
+      ],
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "offtopic-v2-science",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-27T14:13:26+01:00"
+      },
+      "hot_score": 0,
+      "offtopic": true,
+      "science_based": true,
+      "category_meta": {
+        "source_links": [
+          "https://doi.org/10.1016/j.rse.2014.11.021",
+          "https://doi.org/10.3390/w10101428",
+          "https://doi.org/10.5194/hess-17-4589-2013",
+          "https://doi.org/10.3390/rs4061617",
+          "https://doi.org/10.4319/lo.2011.56.6.2211",
+          "https://hu.wikipedia.org/wiki/Balaton"
+        ],
+        "offtopic_id": "balaton"
+      },
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "url": "/kultura/2026-12-27-mit-rejt-a-magyar-tenger-melye/",
+      "seo": {
+        "meta_title": "Mit rejt a magyar tenger mélye?",
+        "meta_description": "Közép-Európa legnagyobb tava nem csupán egy sekély nyári üdülőhely, hanem lenyűgöző természeti és történelmi rendszer. A modern műholdas mérések és a történeti ",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kultura/2026-12-27-mit-rejt-a-magyar-tenger-melye/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Balatonlelle%2C_Balaton%2C_49.jpg/1280px-Balatonlelle%2C_Balaton%2C_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "Article"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "dedupe_hash": "5058f950437059eb2cd26f9299d6810b899a76c8108cdeb600a600bc03aa9cb2",
+      "pipeline_run_id": "52079492280",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-27T14:13:26+01:00",
+      "updated_at": "2026-12-27T14:13:26+01:00",
+      "published_at": "2026-12-27T14:13:26+01:00",
+      "expires_at": null
+    },
     {
       "id": "215e6a5a-be1b-5a2b-9b2d-12b16c8df6ef",
       "slug": "2026-12-27-izraeli-legicsapas-vegzett-a-hezbollah-katonai-parancsnokaval",
@@ -76655,146 +76817,6 @@
       "created_at": "2026-11-05T12:01:18+01:00",
       "updated_at": "2026-11-05T12:01:18+01:00",
       "published_at": "2026-11-05T12:01:18+01:00",
-      "expires_at": null
-    },
-    {
-      "id": "f1dbe126-462a-5d23-82fb-adcb2e628643",
-      "slug": "2026-11-05-masodfokon-is-elutasitottak-matolcsy-gyorgyot-racs-mogott-marad-a-vol",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "Matolcsy György",
-        "bíróság",
-        "letartóztatás",
-        "MNB",
-        "gazdasági bűncselekmény"
-      ],
-      "title": "Másodfokon is elutasították Matolcsy Györgyöt: rács mögött marad a volt MNB-elnök",
-      "subtitle": null,
-      "lead": "A Fővárosi Törvényszék másodfokon is helybenhagyta Matolcsy György, a Magyar Nemzeti Bank korábbi elnöke letartóztatásáról szóló döntést. A bíróság az eljárás jelenlegi szakaszában az iratok megsemmisítésének gyanúját és a bizonyítás befolyásolásának veszélyét ítélte meghatározónak.",
-      "key_points": [
-        "Matolcsy György és két társa november 23-ig marad letartóztatásban.",
-        "A törvényszék elutasította az óvadékra és a bűnügyi felügyeletre irányuló védői kérelmeket.",
-        "A bíróság szerint megalapozott a gyanú a bizonyítékok megsemmisítésére.",
-        "A szökés veszélyét növeli a gyanúsítottak nemzetközi mobilitása és az érintett kör tagjainak külföldi tartózkodása."
-      ],
-      "content": "A Fővárosi Törvényszék másodfokú határozata értelmében Matolcsy György és két társa 2026. november 23-ig letartóztatásban marad, miután a bíróság elutasította a védők fellebbezéseit. A jogi képviselők bűnügyi felügyeletet, valamint óvadék ellenében történő szabadlábra helyezést indítványoztak, ám a másodfokú fórum ezeket nem találta elégségesnek a nyomozás eredményességéhez. A hatóságok álláspontja szerint az eljárás jelen szakaszában a bűncselekmények megalapozott gyanúját számos bizonyíték – többek között feljelentések, okiratok, tanúvallomások, valamint hangfelvételek és informatikai adatok – is alátámasztja.\n\nA bíróság az enyhébb kényszerintézkedések elvetését azzal indokolta, hogy az elektronikus nyomkövetővel felügyelt házi őrizet kizárólag a fizikai mozgást korlátozza, de nem gátolja a közvetett kommunikációt vagy az elektronikus kapcsolattartást. A kapcsolattartási tilalmat szintén alkalmatlannak ítélték, mivel az ügyben érintett, illetve a későbbiekben szóba jöhető személyek pontos köre még nem ismert teljes egészében. Az óvadék intézményét azért utasították el, mert az ugyan elősegítheti a terhelt jelenlétét, de önmagában nem képes megakadályozni a bizonyítás befolyásolását vagy a bűnismétlést.\n\nA szökés és az elrejtőzés veszélyét a törvényszék indokolása szerint jelentősen fokozza a gyanúsítottak kedvező anyagi helyzete, nemzetközi mozgási lehetősége, valamint a feltételezett elkövetői körön belüli szoros családi és gazdasági kapcsolatrendszer. A hatóságok kiemelték, hogy a gyanú szerint az érintett csoport két további tagja – Matolcsy Ádám és Stofa György – ismeretlen külföldi helyen tartózkodik, ami miatt ellenük nemzetközi elfogatóparancsot adtak ki.\n\nA bizonyítás befolyásolásának kockázatát a bíróság kifejezetten súlyosnak minősítette. A nyomozók jelenleg is nagy mennyiségű lefoglalt elektronikus adatot és iratot elemeznek, újabb személyeket azonosítanak, valamint további kihallgatásokat terveznek. A helyzetet nehezíti, hogy az egyik érintett érdekkörében a büntetőeljárással összefüggő iratokat találtak, és olyan körülmények is felmerültek, amelyek a bizonyítékok megsemmisítésére utalnak.\n\nMatolcsy György esetében a bíróság a bűnismétlés reális veszélyét is megállapította, amelyet önmagában nem ír felül a volt tisztség vagy a büntetlen előélet. A testület szerint a cselekmények szervezett jellege, a hosszú idő alatt kialakult kapcsolatrendszer és a gyanúsított feltételezett informális irányító szerepe egyaránt indokolja a legszigorúbb kényszerintézkedés fenntartását az eljárás ezen szakaszában.",
-      "content_format": "markdown",
-      "body": [
-        "A Fővárosi Törvényszék másodfokú határozata értelmében Matolcsy György és két társa 2026. november 23-ig letartóztatásban marad, miután a bíróság elutasította a védők fellebbezéseit. A jogi képviselők bűnügyi felügyeletet, valamint óvadék ellenében történő szabadlábra helyezést indítványoztak, ám a másodfokú fórum ezeket nem találta elégségesnek a nyomozás eredményességéhez. A hatóságok álláspontja szerint az eljárás jelen szakaszában a bűncselekmények megalapozott gyanúját számos bizonyíték – többek között feljelentések, okiratok, tanúvallomások, valamint hangfelvételek és informatikai adatok – is alátámasztja.",
-        "A bíróság az enyhébb kényszerintézkedések elvetését azzal indokolta, hogy az elektronikus nyomkövetővel felügyelt házi őrizet kizárólag a fizikai mozgást korlátozza, de nem gátolja a közvetett kommunikációt vagy az elektronikus kapcsolattartást. A kapcsolattartási tilalmat szintén alkalmatlannak ítélték, mivel az ügyben érintett, illetve a későbbiekben szóba jöhető személyek pontos köre még nem ismert teljes egészében. Az óvadék intézményét azért utasították el, mert az ugyan elősegítheti a terhelt jelenlétét, de önmagában nem képes megakadályozni a bizonyítás befolyásolását vagy a bűnismétlést.",
-        "A szökés és az elrejtőzés veszélyét a törvényszék indokolása szerint jelentősen fokozza a gyanúsítottak kedvező anyagi helyzete, nemzetközi mozgási lehetősége, valamint a feltételezett elkövetői körön belüli szoros családi és gazdasági kapcsolatrendszer. A hatóságok kiemelték, hogy a gyanú szerint az érintett csoport két további tagja – Matolcsy Ádám és Stofa György – ismeretlen külföldi helyen tartózkodik, ami miatt ellenük nemzetközi elfogatóparancsot adtak ki.",
-        "A bizonyítás befolyásolásának kockázatát a bíróság kifejezetten súlyosnak minősítette. A nyomozók jelenleg is nagy mennyiségű lefoglalt elektronikus adatot és iratot elemeznek, újabb személyeket azonosítanak, valamint további kihallgatásokat terveznek. A helyzetet nehezíti, hogy az egyik érintett érdekkörében a büntetőeljárással összefüggő iratokat találtak, és olyan körülmények is felmerültek, amelyek a bizonyítékok megsemmisítésére utalnak.",
-        "Matolcsy György esetében a bíróság a bűnismétlés reális veszélyét is megállapította, amelyet önmagában nem ír felül a volt tisztség vagy a büntetlen előélet. A testület szerint a cselekmények szervezett jellege, a hosszú idő alatt kialakult kapcsolatrendszer és a gyanúsított feltételezett informális irányító szerepe egyaránt indokolja a legszigorúbb kényszerintézkedés fenntartását az eljárás ezen szakaszában."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 348,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/F%C5%91v%C3%A1rosi_B%C3%ADr%C3%B3s%C3%A1g_%C3%A9p%C3%BClete_%2811361._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg/1280px-F%C5%91v%C3%A1rosi_B%C3%ADr%C3%B3s%C3%A1g_%C3%A9p%C3%BClete_%2811361._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Fővárosi Bíróság épülete (Budapest 5, Markó Károly utca 27.)",
-        "credit": "rlevente, rlevente / Wikimedia Commons",
-        "license": "CC BY-SA 2.5 hu",
-        "source_url": "https://commons.wikimedia.org/wiki/File:F%C5%91v%C3%A1rosi_B%C3%ADr%C3%B3s%C3%A1g_%C3%A9p%C3%BClete_(11361._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_3.jpg",
-        "exact": true,
-        "entity": "Fővárosi Törvényszék",
-        "vision_score": 6.0
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://index.hu/belfold/2026/11/05/matolcsy-gyorgy-fovarosi-torvenyszek-letartoztatas-elsofoku-nyomozasi-biroi-dontes-jegybankelnok/",
-          "title": "Letartóztatásban marad Matolcsy György",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-11-05T11:37:41+01:00"
-        },
-        {
-          "url": "https://444.hu/2026/11/05/felmerultek-a-bizonyitekok-megsemmisitesere-utalo-korulmenyek-is-megerositettek-masodfokon-matolcsy-gyorgy-letartoztatasat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "title": "„Felmerültek a bizonyítékok megsemmisítésére utaló körülmények is” – megerősítették másodfokon Matolcsy György letartóztatását",
-          "publisher": "444.hu",
-          "license": null,
-          "accessed_at": "2026-11-05T11:37:41+01:00"
-        },
-        {
-          "url": "https://infostart.hu/belfold/2026/11/05/matolcsy-gyorgy-letartoztatasban-marad",
-          "title": "Matolcsy György letartóztatásban marad",
-          "publisher": "infostart.hu",
-          "license": null,
-          "accessed_at": "2026-11-05T11:37:41+01:00"
-        }
-      ],
-      "quote": null,
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-11-05T11:39:30+01:00"
-      },
-      "hot_score": 12,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://index.hu/belfold/2026/11/05/matolcsy-gyorgy-fovarosi-torvenyszek-letartoztatas-elsofoku-nyomozasi-biroi-dontes-jegybankelnok/",
-          "https://444.hu/2026/11/05/felmerultek-a-bizonyitekok-megsemmisitesere-utalo-korulmenyek-is-megerositettek-masodfokon-matolcsy-gyorgy-letartoztatasat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "https://infostart.hu/belfold/2026/11/05/matolcsy-gyorgy-letartoztatasban-marad"
-        ]
-      },
-      "date": "2026-11-05",
-      "date_label": "november 5.",
-      "url": "/kozelet/2026-11-05-masodfokon-is-elutasitottak-matolcsy-gyorgyot-racs-mogott-marad-a-vol/",
-      "seo": {
-        "meta_title": "Másodfokon is elutasították Matolcsy Györgyöt: rács mögött m",
-        "meta_description": "A Fővárosi Törvényszék másodfokon is helybenhagyta Matolcsy György, a Magyar Nemzeti Bank korábbi elnöke letartóztatásáról szóló döntést. A bíróság az eljárás j",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-11-05-masodfokon-is-elutasitottak-matolcsy-gyorgyot-racs-mogott-marad-a-vol/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/F%C5%91v%C3%A1rosi_B%C3%ADr%C3%B3s%C3%A1g_%C3%A9p%C3%BClete_%2811361._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg/1280px-F%C5%91v%C3%A1rosi_B%C3%ADr%C3%B3s%C3%A1g_%C3%A9p%C3%BClete_%2811361._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "54ffa6c2-499f-588e-a37f-ede865683243",
-        "65a7ee25-cd44-5829-9c30-e52d260ac1ac",
-        "01f39d01-19e2-5618-82d0-d835cd04ee16"
-      ],
-      "see_also": [
-        {
-          "title": "Harminc napra letartóztatták Matolcsy Györgyöt gazdasági csalás gyanúja miatt",
-          "url": "/kozelet/2026-10-23-harminc-napra-letartoztattak-matolcsy-gyorgyot-gazdasagi-csalas-gyanu/",
-          "date": "2026-10-23"
-        },
-        {
-          "title": "Perceken múlt a Matolcsy-kör 200 milliárdos vagyonmentése",
-          "url": "/kozelet/2026-10-21-perceken-mult-a-matolcsy-kor-200-milliardos-vagyonmentese/",
-          "date": "2026-10-21"
-        },
-        {
-          "title": "Célkeresztben Matolcsy Ádámék: rájuk állították a rendőrség fejvadászait",
-          "url": "/kozelet/2026-11-03-celkeresztben-matolcsy-adamek-rajuk-allitottak-a-rendorseg-fejvadasza/",
-          "date": "2026-11-03"
-        }
-      ],
-      "thread_id": "54ffa6c2-499f-588e-a37f-ede865683243",
-      "dedupe_hash": "ea003f3f634b78cbee09d13c6772050d11011488f3e368ebd5a7bbd701271c53",
-      "pipeline_run_id": "42006346928",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-11-05T11:39:30+01:00",
-      "updated_at": "2026-11-05T11:39:30+01:00",
-      "published_at": "2026-11-05T11:39:30+01:00",
       "expires_at": null
     }
   ]
