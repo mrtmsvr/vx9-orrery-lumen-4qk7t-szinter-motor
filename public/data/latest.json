@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "496241cc-3062-5189-9c8b-8d65a2ab22bd",
+      "slug": "2026-12-27-tuz-a-dunan-mesterlovesz-haritotta-el-a-robbanast-ujpestnel",
+      "url": "/kozelet/2026-12-27-tuz-a-dunan-mesterlovesz-haritotta-el-a-robbanast-ujpestnel/",
+      "title": "Tűz a Dunán: mesterlövész hárította el a robbanást Újpestnél",
+      "lead": "Szombat este teljes terjedelmében kigyulladt egy kishajó a Duna újpesti szakaszán; a lángokat a szárazföldről és a vízről is oltották. Az utómunkálatok során két gázpalackot találtak a roncsban, így a robbanásveszély elhárításához mesterlövészt riasztottak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T09:46:49+01:00",
+      "published_at": "2026-12-27T09:46:49+01:00",
+      "reading_time_min": 1,
+      "hot_score": 12.35,
+      "tags": [
+        "Duna",
+        "Újpest",
+        "katasztrófavédelem",
+        "tűzoltóság",
+        "hajótűz"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Szent_Fl%C3%B3ri%C3%A1n_%28ship%2C_2000%29%2C_2018_Lip%C3%B3tv%C3%A1ros.jpg/1280px-Szent_Fl%C3%B3ri%C3%A1n_%28ship%2C_2000%29%2C_2018_Lip%C3%B3tv%C3%A1ros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 888,
+        "kind": "photo",
+        "pos": "center",
+        "alt": ": Szent Flórián (ship, 2000) (Mmsi:243000100. Reg. no. H-20126-11., Palovene class ship, fireboat, Built: 2000, Uudenkaupungin Työvene Oy, Uusikaupunki, FI at Nagy Futam Air show 2018. - view to Bem"
+      }
+    },
+    {
       "id": "916a899f-d8a9-5a1f-ae5e-1427dfcb9125",
       "slug": "2026-12-26-csak-negyvennyolc-ora-jutott-a-bekere-ujra-raketak-hullanak-kijevre",
       "url": "/vilag/2026-12-26-csak-negyvennyolc-ora-jutott-a-bekere-ujra-raketak-hullanak-kijevre/",
@@ -4427,37 +4457,7 @@
         "pos": "center",
         "alt": "Rogán Antal egy 2009-es politikai fórumon Solymáron"
       }
-    },
-    {
-      "id": "ab0d081d-86c1-524c-8597-8108a198273a",
-      "slug": "2026-12-09-a-fidesztol-kellett-felteni-az-ovodakat-durva-vadak-hangzottak-el-a-t",
-      "url": "/kozelet/2026-12-09-a-fidesztol-kellett-felteni-az-ovodakat-durva-vadak-hangzottak-el-a-t/",
-      "title": "A Fidesztől kellett félteni az óvodákat? Durva vádak hangzottak el a Telex műsorában",
-      "lead": "Az Alkotmányvédelmi Hivatal információs gyűjtéseiről és a kulturális pályázatok visszavonásáról vitatkoztak a Telex szerkesztői. A beszélgetés során az is elhangzott, hogy a Fidesz pártpolitikai alapon támogatta az óvodákat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-09",
-      "date_label": "december 9.",
-      "created_at": "2026-12-09T23:23:41+01:00",
-      "published_at": "2026-12-09T23:23:41+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Alkotmányvédelmi Hivatal",
-        "Magyar Péter",
-        "Nagy Ervin",
-        "Hankó Balázs",
-        "Telex"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-58f515ef07.jpg",
-        "kind": "photo",
-        "alt": "Nem az LMBTQ-lobbitól kellett megvédeni az óvodásokat, hanem a Fidesztől",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-27T00:02:42+01:00"
+  "updated_at": "2026-12-27T09:46:52+01:00"
 }
