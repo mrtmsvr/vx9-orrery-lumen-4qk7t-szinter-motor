@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "3a0490c1-7592-545e-9db5-3b53a9c20728",
+      "slug": "2026-12-27-tortenelmi-melyponton-a-szerb-elnokvalasztas-elso-forduloja",
+      "url": "/vilag/2026-12-27-tortenelmi-melyponton-a-szerb-elnokvalasztas-elso-forduloja/",
+      "title": "Történelmi mélyponton a szerb elnökválasztás első fordulója",
+      "lead": "Történelmi mélypontra süllyedt a részvételi arány a vasárnapi szerbiai elnökválasztás első fordulójában, miután a választók szinte teljes egészében hátat fordítottak az urnáknak. A kialakult helyzetért a korábbi kormánypárt bojkottja mellett a pontatlan választói névjegyzék is felelős lehet.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T21:04:01+01:00",
+      "published_at": "2026-12-27T21:04:01+01:00",
+      "reading_time_min": 3,
+      "hot_score": 14.59,
+      "tags": [
+        "Szerbia",
+        "elnökválasztás",
+        "Balkán",
+        "választás",
+        "Ivica Dacsics"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/1280px-Flag_of_Serbia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Flag of Serbia"
+      }
+    },
+    {
       "id": "c16a7a17-1891-55e2-98d1-68b3940638c9",
       "slug": "2026-12-27-mit-rejt-a-magyar-tenger-melye",
       "url": "/kultura/2026-12-27-mit-rejt-a-magyar-tenger-melye/",
@@ -4426,37 +4456,7 @@
         "pos": "center",
         "alt": "Kalender ab 15.Oktober 1582"
       }
-    },
-    {
-      "id": "ba2e7342-ef07-5c90-83a0-1f739218c164",
-      "slug": "2026-12-10-nem-vettem-eszre-a-penzek-kiszervezeset-valaszolta-az-asz-elnoke-a-bi",
-      "url": "/kozelet/2026-12-10-nem-vettem-eszre-a-penzek-kiszervezeset-valaszolta-az-asz-elnoke-a-bi/",
-      "title": "Nem vettem észre a pénzek kiszervezését – válaszolta az ÁSZ elnöke a bizottságban",
-      "lead": "Csütörtökön a parlamenti vizsgálóbizottság elé állt Windisch László, az Állami Számvevőszék elnöke, hogy tisztázza a Matolcsy György elnöksége alatti MNB-ügyeket és az alapítványi pénzek kiszervezését. Az ÁSZ vezetője határozottan visszautasította a büntetőjogi felelősségre és a személyére vonatkozó bírálatokat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T14:43:36+01:00",
-      "published_at": "2026-12-10T14:43:36+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Windisch László",
-        "Állami Számvevőszék",
-        "Magyar Nemzeti Bank",
-        "Parlamenti bizottság",
-        "közélet"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-23fd4f7e4a.jpg",
-        "kind": "photo",
-        "alt": "Windisch László: Hogy érti, hogy nem vettem észre az alapítványi pénzek kiszervezését?",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-27T14:13:27+01:00"
+  "updated_at": "2026-12-27T21:04:04+01:00"
 }
