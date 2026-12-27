@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "215e6a5a-be1b-5a2b-9b2d-12b16c8df6ef",
+      "slug": "2026-12-27-izraeli-legicsapas-vegzett-a-hezbollah-katonai-parancsnokaval",
+      "url": "/vilag/2026-12-27-izraeli-legicsapas-vegzett-a-hezbollah-katonai-parancsnokaval/",
+      "title": "Izraeli légicsapás végzett a Hezbollah katonai parancsnokával",
+      "lead": "Izraeli légicsapás végzett a Hezbollah libanoni síita mozgalom katonai vezetőjével Bejrút déli részén. A támadás tovább élezi a térség feszültségét, miközben a szervezet bosszút ígér.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T12:43:20+01:00",
+      "published_at": "2026-12-27T12:43:20+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Izrael",
+        "Hezbollah",
+        "Libanon",
+        "Bejrút",
+        "közel-keleti konfliktus"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 783,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Vista de la ciudad de Beirut, Líbano."
+      }
+    },
+    {
       "id": "75017ae5-29b2-5eab-875e-ed29f8b1473f",
       "slug": "2026-12-27-karacsonyi-lovoldozes-nyiregyhazan-a-tek-rontott-ra-a-36-eves-lakora",
       "url": "/kozelet/2026-12-27-karacsonyi-lovoldozes-nyiregyhazan-a-tek-rontott-ra-a-36-eves-lakora/",
@@ -4425,36 +4455,7 @@
         "pos": "top",
         "alt": "Hungarian Royal Police insignia"
       }
-    },
-    {
-      "id": "132ed411-8a5c-5356-bc57-a9160d784076",
-      "slug": "2026-12-10-karman-andrasek-csusztak-a-tervvel-de-2030-ra-igerik-a-haromszazaleko",
-      "url": "/kozelet/2026-12-10-karman-andrasek-csusztak-a-tervvel-de-2030-ra-igerik-a-haromszazaleko/",
-      "title": "Kármán Andrásék csúsztak a tervvel, de 2030-ra ígérik a háromszázalékos hiányt",
-      "lead": "A kormány csütörtökön benyújtotta a négyéves költségvetési tervét az Európai Bizottságnak. A határidőn túl érkező dokumentummal Magyarország elkerülheti a túlzottdeficit-eljárásból fakadó szigorú uniós szankciókat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T13:08:33+01:00",
-      "published_at": "2026-12-10T13:08:33+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "költségvetés",
-        "Európai Bizottság",
-        "túlzottdeficit-eljárás",
-        "Kármán András"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/European_Commission_headquarters%2C_The_Berlaymont_Building%2C_Brussels%2C_Belgium_%28_Ank_Kumar%2C_Infosys_Limited_%29.jpg/1280px-European_Commission_headquarters%2C_The_Berlaymont_Building%2C_Brussels%2C_Belgium_%28_Ank_Kumar%2C_Infosys_Limited_%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "European Commission headquarters located in the Berlaymont building in the European quarters in Brussels, Belgium.\nEuropean Commission is the executive branch of the European Union (EU)."
-      }
     }
   ],
-  "updated_at": "2026-12-27T12:22:43+01:00"
+  "updated_at": "2026-12-27T12:43:23+01:00"
 }
