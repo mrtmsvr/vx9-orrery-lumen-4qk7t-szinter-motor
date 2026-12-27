@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "75017ae5-29b2-5eab-875e-ed29f8b1473f",
+      "slug": "2026-12-27-karacsonyi-lovoldozes-nyiregyhazan-a-tek-rontott-ra-a-36-eves-lakora",
+      "url": "/kozelet/2026-12-27-karacsonyi-lovoldozes-nyiregyhazan-a-tek-rontott-ra-a-36-eves-lakora/",
+      "title": "Karácsonyi lövöldözés Nyíregyházán: a TEK rontott rá a 36 éves lakóra",
+      "lead": "December 26-án éjjel egy nyíregyházi családi ház ablakából adott le lövéseket egy 36 éves férfi. Az akció végén a Terrorelhárítási Központ kommandósai fogták el a helyszínen.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T12:22:40+01:00",
+      "published_at": "2026-12-27T12:22:40+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Nyíregyháza",
+        "TEK",
+        "lövöldözés",
+        "bűnügy",
+        "rendőrség"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BTR-80_-_TEK.jpg/1280px-BTR-80_-_TEK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 708,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Hungarian Counter Terrorism Centre (TEK, Terrorelhárítási Központ) BTR-80 armored personnel carrier in Budapest at the 2016 Vörösmarty Square Christmas Fair."
+      }
+    },
+    {
       "id": "03a4a306-6117-5eb4-816f-2b1281ff65f0",
       "slug": "2026-12-27-ukran-jelzavaras-terithette-el-a-lengyelorszagban-lezuhant-orosz-dron",
       "url": "/vilag/2026-12-27-ukran-jelzavaras-terithette-el-a-lengyelorszagban-lezuhant-orosz-dron/",
@@ -4424,37 +4454,7 @@
         "pos": "center",
         "alt": "European Commission headquarters located in the Berlaymont building in the European quarters in Brussels, Belgium.\nEuropean Commission is the executive branch of the European Union (EU)."
       }
-    },
-    {
-      "id": "81320ca0-5eb4-50b0-bb6e-b08411d62056",
-      "slug": "2026-12-10-sipos-imre-lemondott-megvan-az-utodja-az-oktatasi-tarcanal",
-      "url": "/kozelet/2026-12-10-sipos-imre-lemondott-megvan-az-utodja-az-oktatasi-tarcanal/",
-      "title": "Sipos Imre lemondott, megvan az utódja az oktatási tárcánál",
-      "lead": "Csütörtöki hatállyal megszűnik Sipos Imrének, az Oktatási és Gyermekügyi Minisztérium helyettes államtitkárának megbízatása. A távozó vezető helyét Szikora Ágnes veszi át az Oktatási Hivataltól.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T06:55:13+01:00",
-      "published_at": "2026-12-10T06:55:13+01:00",
-      "reading_time_min": 1,
-      "hot_score": 12,
-      "tags": [
-        "helyettes államtitkár",
-        "Magyar Közlöny",
-        "Oktatási és Gyermekügyi Minisztérium",
-        "Sipos Imre",
-        "Szikora Ágnes"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/EMMI_K%C3%B6zponti_%C3%9Cgyf%C3%A9lszolg%C3%A1lati_Iroda_%C3%A9s_Oktat%C3%A1si_Hivatal%2C_2017_Lip%C3%B3tv%C3%A1ros.jpg/1280px-EMMI_K%C3%B6zponti_%C3%9Cgyf%C3%A9lszolg%C3%A1lati_Iroda_%C3%A9s_Oktat%C3%A1si_Hivatal%2C_2017_Lip%C3%B3tv%C3%A1ros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": ": Central Customer Service Office of the Ministry of Human Capacities and Educational Authority. - 10-14 Szalay street, Lipótváros neighbourhood, District V, Budapest."
-      }
     }
   ],
-  "updated_at": "2026-12-27T11:00:10+01:00"
+  "updated_at": "2026-12-27T12:22:43+01:00"
 }
