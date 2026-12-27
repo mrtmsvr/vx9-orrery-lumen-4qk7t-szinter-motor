@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "2cfae0dc-638d-515d-b385-35832d308263",
+      "slug": "2026-12-27-nem-tudna-letezni-a-renszarvasok-nelkul-a-sziberiai-nomadcsalad",
+      "url": "/kultura/2026-12-27-nem-tudna-letezni-a-renszarvasok-nelkul-a-sziberiai-nomadcsalad/",
+      "title": "Nem tudna létezni a rénszarvasok nélkül a szibériai nomádcsalád",
+      "lead": "A 444.hu videójában bemutatott szibériai evenki rénszarvaspásztor család a mínusz negyven fokos hidegben is az ősi nomád hagyományokat őrzi. A Török Zoltán rendezésében készült dokumentumfilm azt a küzdelmet tárja fel, amellyel a család a modern világ hatásai ellenére próbálja fenntartani évezredes kultúráját a vadonban.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T21:05:22+01:00",
+      "published_at": "2026-12-27T21:05:22+01:00",
+      "reading_time_min": 3,
+      "hot_score": 5,
+      "tags": [
+        "dokumentumfilm",
+        "Szibéria",
+        "nomád kultúra",
+        "rénszarvaspásztor",
+        "Török Zoltán"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-bdad6defd8.jpg",
+        "kind": "photo",
+        "alt": "A fehér szarvas – ilyen a Szibériában élő rénszarvaspásztorok élete",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "3a0490c1-7592-545e-9db5-3b53a9c20728",
       "slug": "2026-12-27-tortenelmi-melyponton-a-szerb-elnokvalasztas-elso-forduloja",
       "url": "/vilag/2026-12-27-tortenelmi-melyponton-a-szerb-elnokvalasztas-elso-forduloja/",
@@ -4424,39 +4454,7 @@
         "pos": "top",
         "alt": "Жолт Шемьен (венг. Zsolt Semjén, род.1962) — венгерский политический и государственный деятел"
       }
-    },
-    {
-      "id": "14b40e0b-5c45-5b4d-84a0-73cf71fb9d85",
-      "slug": "2026-12-10-hova-tunt-tiz-nap-az-eletunkbol",
-      "url": "/kultura/2026-12-10-hova-tunt-tiz-nap-az-eletunkbol/",
-      "title": "Hová tűnt tíz nap az életünkből?",
-      "lead": "Amikor október elején lefeküdtünk aludni, másnap mégis tíz nappal később ébredtünk fel: ez nem egy sci-fi forgatókönyve, hanem a valóság, amellyel Európa népessége szembesült a Gergely-naptár bevezetésekor. Évszázadok küzdelme kellett ahhoz, hogy egységesítsük az időt, miközben a naptári rendszereink gyökerei egészen a csillagászati pontatlanságokig nyúlnak vissza.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T16:39:45+01:00",
-      "published_at": "2026-12-10T16:39:45+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "Szilveszter",
-        "szilveszter",
-        "naptár",
-        "történelem",
-        "csillagászat",
-        "időszámítás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ewiger_Kalender_gregorianisch.png/1280px-Ewiger_Kalender_gregorianisch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 799,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Kalender ab 15.Oktober 1582"
-      }
     }
   ],
-  "updated_at": "2026-12-27T21:04:04+01:00"
+  "updated_at": "2026-12-27T21:05:25+01:00"
 }
