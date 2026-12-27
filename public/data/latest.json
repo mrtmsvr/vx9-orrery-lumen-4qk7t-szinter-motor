@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "03a4a306-6117-5eb4-816f-2b1281ff65f0",
+      "slug": "2026-12-27-ukran-jelzavaras-terithette-el-a-lengyelorszagban-lezuhant-orosz-dron",
+      "url": "/vilag/2026-12-27-ukran-jelzavaras-terithette-el-a-lengyelorszagban-lezuhant-orosz-dron/",
+      "title": "Ukrán jelzavarás téríthette el a Lengyelországban lezuhant orosz drónt",
+      "lead": "Szombat este orosz drón hatolt be a lengyel légtérbe – valószínűleg az ukrán elektronikus hadviselés miatt tévedt el –, majd Mietkie-Kolonia közelében lezuhant. Az incidens során a lakosságot mobiltelefonon riasztották, és átmenetileg a rzeszówi repülőforgalmat is felfüggesztették.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T11:00:00+01:00",
+      "published_at": "2026-12-27T11:00:00+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.74,
+      "tags": [
+        "Lengyelország",
+        "Oroszország",
+        "légtérsértés",
+        "drón",
+        "Donald Tusk"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/4af3061be39f62d0.jpg",
+        "width": 3850,
+        "height": 2750,
+        "kind": "photo",
+        "alt": "navy, radar, operator, console, monitor, screen, control-room, warship, vessel, uniform, headset, technology, surveillance, navigation, military, interior, blue, night, female, crew"
+      }
+    },
+    {
       "id": "0a89cfd4-07df-5fd3-a820-d3fc16422052",
       "slug": "2026-12-27-macskafogo-40-soha-nem-hallott-kulisszatitkok-a-pannonia-filmstudiobo",
       "url": "/kultura/2026-12-27-macskafogo-40-soha-nem-hallott-kulisszatitkok-a-pannonia-filmstudiobo/",
@@ -4425,37 +4454,7 @@
         "pos": "center",
         "alt": ": Central Customer Service Office of the Ministry of Human Capacities and Educational Authority. - 10-14 Szalay street, Lipótváros neighbourhood, District V, Budapest."
       }
-    },
-    {
-      "id": "f7d14936-c7cb-585a-aab7-5f4e1a38d18d",
-      "slug": "2026-12-10-nem-tartja-magat-kozszereplonek-rogan-volt-kabinetfonoke-a-vizsgalobi",
-      "url": "/kozelet/2026-12-10-nem-tartja-magat-kozszereplonek-rogan-volt-kabinetfonoke-a-vizsgalobi/",
-      "title": "Nem tartja magát közszereplőnek Rogán volt kabinetfőnöke a vizsgálóbizottság előtt",
-      "lead": "A végrehajtási visszaéléseket feltáró vizsgálóbizottság elé állt Nagy Ádám, Rogán Antal volt kabinetfőnöke, ahol kizárta a kép- és hangrögzítést. A testület tagjai az Antenna Hungária Zrt.-nél, a Vodafone Magyarország Igazgatóságában, valamint a Nemzeti Mobilfizetési Zrt. felügyelőbizottságában betöltött pozícióiról faggatták a volt kabinetfőnököt.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T01:12:07+01:00",
-      "published_at": "2026-12-10T01:12:07+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Nagy Ádám",
-        "vizsgálóbizottság",
-        "Toroczkai László",
-        "Völner-Schadl-ügy",
-        "Parlament"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-819925b08b.jpg",
-        "kind": "photo",
-        "alt": "Hülyének néz minket teljesen? - kérdezték Rogán emberétől a bizottság előtt",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-27T09:49:32+01:00"
+  "updated_at": "2026-12-27T11:00:02+01:00"
 }
