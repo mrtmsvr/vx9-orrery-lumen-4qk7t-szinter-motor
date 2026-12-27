@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "fe80946e-9c99-581f-ad2c-0b8e987d864e",
+      "slug": "2026-12-27-ateista-neveltetestol-a-keresztenysegig-dr-ruff-tibor-utja",
+      "url": "/kultura/2026-12-27-ateista-neveltetestol-a-keresztenysegig-dr-ruff-tibor-utja/",
+      "title": "Ateista neveltetéstől a kereszténységig: Dr. Ruff Tibor útja",
+      "lead": "Ateista neveltetés után lett meggyőződéses keresztény Dr. Ruff Tibor filozófus és valláskutató, aki a Szélsőközép műsorában vitatkozott Jézus természetéről. A beszélgetés során a kereszténység és más vallási irányzatok, például a buddhizmus viszonya is terítékre került.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-27",
+      "date_label": "december 27.",
+      "created_at": "2026-12-27T21:31:24+01:00",
+      "published_at": "2026-12-27T21:31:24+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "vallás",
+        "kereszténység",
+        "filozófia",
+        "interjú"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-44b5d6e5a1.jpg",
+        "kind": "photo",
+        "alt": "Jézus az Ember Fia – vagy mégis az Istené? | Parafrázis",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "2cfae0dc-638d-515d-b385-35832d308263",
       "slug": "2026-12-27-nem-tudna-letezni-a-renszarvasok-nelkul-a-sziberiai-nomadcsalad",
       "url": "/kultura/2026-12-27-nem-tudna-letezni-a-renszarvasok-nelkul-a-sziberiai-nomadcsalad/",
@@ -4425,36 +4454,7 @@
         "pos": "center",
         "alt": "Hungarian National Tax and Customs Administration, Eastern Pest HQ / central customer service centre"
       }
-    },
-    {
-      "id": "0cbfb2e3-b43d-56b5-884f-74c81e3036ce",
-      "slug": "2026-12-10-semjen-megbocsatott-a-bocsanatkero-bangonak",
-      "url": "/kozelet/2026-12-10-semjen-megbocsatott-a-bocsanatkero-bangonak/",
-      "title": "Semjén megbocsátott a bocsánatkérő Bangónak",
-      "lead": "Semjén Zsolt a közösségi oldalán reagált arra a videóra, amelyben Bangó Sándor bocsánatot kért a korábbi alaptalan vádakért. A KDNP elnöke keresztény emberként megbocsátott a nyilatkozónak.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T16:56:53+01:00",
-      "published_at": "2026-12-10T16:56:53+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Semjén Zsolt",
-        "Bangó Sándor",
-        "Zsolti bácsi-ügy",
-        "KDNP"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Zsolt_Semj%C3%A9n_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 1488,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Жолт Шемьен (венг. Zsolt Semjén, род.1962) — венгерский политический и государственный деятел"
-      }
     }
   ],
-  "updated_at": "2026-12-27T21:05:25+01:00"
+  "updated_at": "2026-12-27T21:31:26+01:00"
 }
