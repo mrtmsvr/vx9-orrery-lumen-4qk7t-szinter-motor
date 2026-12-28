@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "f7ed0f90-c413-5578-81e9-efdafdd075ee",
+      "slug": "2026-12-28-a-nacionalizmus-halojaban-merre-tart-magyar-peter-kulpolitikaja",
+      "url": "/kozelet/2026-12-28-a-nacionalizmus-halojaban-merre-tart-magyar-peter-kulpolitikaja/",
+      "title": "A nacionalizmus hálójában: merre tart Magyar Péter külpolitikája?",
+      "lead": "A globális autokratizálódási trendek és a nyugati intézményrendszer válsága határozza meg Magyarország helyét a világban. A Partizán legújabb műsorában a magyar külpolitikai irányvonalakat és a nacionalizmus szerepét elemezték.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-28",
+      "date_label": "december 28.",
+      "created_at": "2026-12-28T23:07:09+01:00",
+      "published_at": "2026-12-28T23:07:09+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Krekó Péter",
+        "Lakner Zoltán",
+        "Partizán",
+        "külpolitika",
+        "nacionalizmus"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-338d69cb2b.jpg",
+        "kind": "photo",
+        "alt": "A nacionalizmus határozza meg Magyar Péter külpolitikáját is | Másnap Laknerrel #8 Krekó Péter",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "98f5e089-863b-5ade-936b-89de7015ec1d",
       "slug": "2026-12-28-amikor-az-ai-moslek-elont-mindent-a-gta-6-lesz-a-normalitas",
       "url": "/tech/2026-12-28-amikor-az-ai-moslek-elont-mindent-a-gta-6-lesz-a-normalitas/",
@@ -4424,37 +4454,7 @@
         "pos": "center",
         "alt": "Fireworks bursting beside the dome of the illuminated Hungarian Parliament Building over the Danube during New Year celebrations in Budapest, just after midnight on 1 January 2026."
       }
-    },
-    {
-      "id": "a8f8bb62-474a-5868-bb32-9b91e5b9375b",
-      "slug": "2026-12-11-az-ultra-feldolgozott-elelmiszerek-es-a-gyerekek-viselkedese",
-      "url": "/eletmod/2026-12-11-az-ultra-feldolgozott-elelmiszerek-es-a-gyerekek-viselkedese/",
-      "title": "Az ultra-feldolgozott élelmiszerek és a gyerekek viselkedése",
-      "lead": "A hároméves kor kulcsfontosságú a későbbi érzelmi és viselkedési fejlődésben. Egy új kutatás rávilágít, hogy az ultra-feldolgozott ételek túlzott fogyasztása már kiskorban felgyorsíthatja a szorongás, az agresszió és a hiperaktivitás megjelenését.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T13:16:55+01:00",
-      "published_at": "2026-12-11T13:16:55+01:00",
-      "reading_time_min": 5,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "ultra-feldolgozott",
-        "gyermek-viselkedés",
-        "táplálkozás",
-        "szülői tanács"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Walmart_Wenatchee.jpg/1280px-Walmart_Wenatchee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 901,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Potato chips and other junk food in Walmart, Wenatchee Washington"
-      }
     }
   ],
-  "updated_at": "2026-12-28T17:17:31+01:00"
+  "updated_at": "2026-12-28T23:07:11+01:00"
 }
