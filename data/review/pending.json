@@ -3336,7 +3336,7 @@
     {
       "id": "3145f155-a0eb-5e33-8ba0-25bd59dc4429",
       "slug": "2026-12-28-a-vernyomascsokkento-apro-socsere-amit-senki-sem-hasznal",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -3501,9 +3501,9 @@
       "dedupe_hash": "07d27ecdeb0bc5f42e4d65206e810839587ad997d520cc09620e80b4f83b1424",
       "pipeline_run_id": "52268989923",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-12-28T11:16:17+01:00",
-      "updated_at": "2026-12-28T11:16:17+01:00",
-      "published_at": null,
+      "created_at": "2026-12-28T13:39:51+01:00",
+      "updated_at": "2026-12-28T13:39:51+01:00",
+      "published_at": "2026-12-28T13:39:51+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2026-12-28T13:15:43+01:00",
@@ -3527,8 +3527,10 @@
         "lead": "Egyetlen apró csere a konyhasó helyett jelentősen lecsökkentheti a magas vérnyomást, mégis alig veszi észre valaki ezt a lehetőséget. Pedig a megoldás ott rejtőzik a polcokon, de a mindennapokban szinte senki sem alkalmazza.",
         "ctl_photo": false,
         "control_id": 11405,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "9226b245-5b15-54b4-9e38-307457d260ec",
