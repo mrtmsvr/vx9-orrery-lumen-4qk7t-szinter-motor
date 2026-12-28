@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "00fb2f71-5189-59aa-8cb5-a12bc104cd6d",
+      "slug": "2026-12-28-donald-trump-bejelentette-sikeres-csapast-mertek-a-kubai-dronprogramr",
+      "url": "/vilag/2026-12-28-donald-trump-bejelentette-sikeres-csapast-mertek-a-kubai-dronprogramr/",
+      "title": "Donald Trump bejelentette: sikeres csapást mértek a kubai drónprogramra",
+      "lead": "Precíziós csapást mért az amerikai hadsereg a kubai főváros kikötőjére a támadó drón- és rakétaprogram felszámolása érdekében. Donald Trump amerikai elnök közlése szerint a művelet teljes mértékben sikeres volt.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-28",
+      "date_label": "december 28.",
+      "created_at": "2026-12-28T08:51:31+01:00",
+      "published_at": "2026-12-28T08:51:31+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Donald Trump",
+        "Kuba",
+        "Egyesült Államok",
+        "Havanna",
+        "külpolitika"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Puerto_de_La_Habana_CF9A0684.jpg/1280px-Puerto_de_La_Habana_CF9A0684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 707,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Harbour of Havana, in the background Old Havana. Cuba"
+      }
+    },
+    {
       "id": "fe80946e-9c99-581f-ad2c-0b8e987d864e",
       "slug": "2026-12-27-ateista-neveltetestol-a-keresztenysegig-dr-ruff-tibor-utja",
       "url": "/kultura/2026-12-27-ateista-neveltetestol-a-keresztenysegig-dr-ruff-tibor-utja/",
@@ -4424,37 +4454,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "3fee4d31-ba29-58e7-b1ae-0fc9e946913c",
-      "slug": "2026-12-10-birosagok-es-adohivatal-inditott-eljarast-a-fidesz-listaja-miatt",
-      "url": "/kozelet/2026-12-10-birosagok-es-adohivatal-inditott-eljarast-a-fidesz-listaja-miatt/",
-      "title": "Bíróságok és adóhivatal indított eljárást a Fidesz listája miatt",
-      "lead": "A Nemzeti Adó- és Vámhivatal hatósági eljárást kezdeményezett a Fidesz által közzétett, hatósági dolgozókat listázó adatbázis miatt. A Fidesz eközben politikai irányításnak nevezte az ügyben indult ügyészségi nyomozást.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-10",
-      "date_label": "december 10.",
-      "created_at": "2026-12-10T21:55:04+01:00",
-      "published_at": "2026-12-10T21:55:04+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12.35,
-      "tags": [
-        "NAV",
-        "Fidesz",
-        "listázás",
-        "adatvédelem",
-        "ügyészség"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/NAV_Gvad%C3%A1nyi_utca_2.jpg/1280px-NAV_Gvad%C3%A1nyi_utca_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Hungarian National Tax and Customs Administration, Eastern Pest HQ / central customer service centre"
-      }
     }
   ],
-  "updated_at": "2026-12-28T00:15:30+01:00"
+  "updated_at": "2026-12-28T08:51:33+01:00"
 }
