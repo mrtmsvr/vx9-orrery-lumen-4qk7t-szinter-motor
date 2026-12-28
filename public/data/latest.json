@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "500eb2de-e428-5e2f-9611-586502ec03cd",
+      "slug": "2026-12-28-halalos-hajnali-robbanas-osszeomlott-egy-negyemeletes-tarsashaz-lever",
+      "url": "/vilag/2026-12-28-halalos-hajnali-robbanas-osszeomlott-egy-negyemeletes-tarsashaz-lever/",
+      "title": "Halálos hajnali robbanás: összeomlott egy négyemeletes társasház Leverkusenben",
+      "lead": "Legalább két ember életét vesztette, amikor hétfő hajnalban egy robbanás következtében összeomlott egy négyemeletes társasház a németországi Leverkusenben. A mentőalakulatok nagy erőkkel keresik a romok alatt rekedt túlélőket.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2026-12-28",
+      "date_label": "december 28.",
+      "created_at": "2026-12-28T16:17:55+01:00",
+      "published_at": "2026-12-28T16:17:55+01:00",
+      "reading_time_min": 2,
+      "hot_score": 14.1,
+      "tags": [
+        "Németország",
+        "Leverkusen",
+        "házomlás",
+        "robbanás",
+        "baleset"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Polizei_nrw_logo.svg/1280px-Polizei_nrw_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 420,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Polizei nrw logo"
+      }
+    },
+    {
       "id": "c0548c9c-6eb7-5692-aaef-7b42b2372382",
       "slug": "2026-12-28-hatvan-ev-utan-ujra-amerikai-bomba-hullott-kubara",
       "url": "/vilag/2026-12-28-hatvan-ev-utan-ujra-amerikai-bomba-hullott-kubara/",
@@ -4424,37 +4454,7 @@
         "pos": "top",
         "alt": "ニホンザル"
       }
-    },
-    {
-      "id": "accf4fe6-048c-55dd-a0b0-871358171b79",
-      "slug": "2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales",
-      "url": "/kozelet/2026-12-11-ujabb-negy-honapot-kapott-a-letartoztatas-helyett-a-halalos-buszbales/",
-      "title": "Újabb négy hónapot kapott a letartóztatás helyett a halálos buszbaleset gyanúsítottja",
-      "lead": "A Miskolci Járásbíróság négy hónappal, 2027. április 18-ig meghosszabbította az M3-as autópályán történt halálos tömegbaleset lengyel sofőrének bűnügyi felügyeletét. A döntést a szökés és elrejtőzés veszélye, valamint a kényszerintézkedés feltételeinek fennmaradása indokolta.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T10:42:55+01:00",
-      "published_at": "2026-12-11T10:42:55+01:00",
-      "reading_time_min": 1,
-      "hot_score": 12,
-      "tags": [
-        "M3-as autópálya",
-        "buszbaleset",
-        "bűnügyi felügyelet",
-        "Miskolci Járásbíróság",
-        "rendőrség"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/M3_highway_in_Hungary_02.jpg/1280px-M3_highway_in_Hungary_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 900,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "M3 highway in Hungary, from the overpass between Baktalórántháza and Kántorjánosi, towards Vásárosnamény"
-      }
     }
   ],
-  "updated_at": "2026-12-28T14:54:06+01:00"
+  "updated_at": "2026-12-28T16:17:57+01:00"
 }
