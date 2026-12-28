@@ -1,35 +1,35 @@
 {
-  "id": "e70d6b3707",
-  "date": "2026-12-25",
+  "id": "2b92164a92",
+  "date": "2026-12-28",
   "status": "pending",
-  "article_url": "/kozelet/2026-12-24-3-szazalekkal-emeli-a-kormany-a-nyugdijakat-januartol/",
-  "article_title": "3 százalékkal emeli a kormány a nyugdíjakat januártól",
-  "category": "kozelet",
+  "article_url": "/vilag/2026-12-28-serto-es-karos-trump-tavol-marad-a-kinai-chipellenes-torveny-alairasa/",
+  "article_title": "Sértő és káros: Trump távol marad a kínai chipellenes törvény aláírásától",
+  "category": "vilag",
   "choices": [
     {
-      "question": "Ön szerint megfelelő mértékű a januári nyugdíjemelés?",
+      "question": "Ön szerint helyes döntés volt a chip-exportkorlátozás?",
       "options": [
-        "Igen, elegendő a jelenlegi gazdasági helyzetben",
-        "Nem, nagyobb emelésre lenne szükség",
+        "Igen, indokolt a szigorítás",
+        "Nem, káros a korlátozás",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Jó döntés-e az inflációkövető helyett fix százalékos nyugdíjemelést alkalmazni?",
+      "question": "Mit tart fontosabbnak a technológiai kereskedelemben?",
       "options": [
-        "Igen, kiszámíthatóbbá teszi a költségvetést",
-        "Nem, az inflációhoz kellene igazítani",
+        "A nemzetbiztonsági érdekek védelmét",
+        "A szabad piaci versenyt",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Mit tart fontosabbnak a nyugellátások emelése kapcsán?",
+      "question": "Jó irány-e az elnöki vétó elkerülése ebben az ügyben?",
       "options": [
-        "A fix százalékos általános emelést",
-        "A rászorultsági alapú célzott támogatásokat",
+        "Igen, ez a helyes kompromisszum",
+        "Nem, határozottabb kiállás kellene",
         "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 11356
+  "msg_id": 11406
 }
