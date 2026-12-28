@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "98f5e089-863b-5ade-936b-89de7015ec1d",
+      "slug": "2026-12-28-amikor-az-ai-moslek-elont-mindent-a-gta-6-lesz-a-normalitas",
+      "url": "/tech/2026-12-28-amikor-az-ai-moslek-elont-mindent-a-gta-6-lesz-a-normalitas/",
+      "title": "Amikor az AI-moslék elönt mindent, a GTA 6 lesz a normalitás",
+      "lead": "A 444.hu műsorában a szerkesztők az év legmeghatározóbb popkulturális eseményeként értékelték a tizenhárom év várakozás után megjelent GTA 6-ot. A beszélgetésben szóba került a mesterséges intelligencia által generált, silány minőségű tartalmak jelensége és az év legemlékezetesebb mémállatai is.",
+      "category": "tech",
+      "status": "published",
+      "date": "2026-12-28",
+      "date_label": "december 28.",
+      "created_at": "2026-12-28T17:17:29+01:00",
+      "published_at": "2026-12-28T17:17:29+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "GTA 6",
+        "popkultúra",
+        "mesterséges intelligencia",
+        "videójáték",
+        "444.hu"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Grand_Theft_Auto_logo_series.svg/1280px-Grand_Theft_Auto_logo_series.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 964,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Logo of the Grand Theft Auto series."
+      }
+    },
+    {
       "id": "500eb2de-e428-5e2f-9611-586502ec03cd",
       "slug": "2026-12-28-halalos-hajnali-robbanas-osszeomlott-egy-negyemeletes-tarsashaz-lever",
       "url": "/vilag/2026-12-28-halalos-hajnali-robbanas-osszeomlott-egy-negyemeletes-tarsashaz-lever/",
@@ -4424,37 +4454,7 @@
         "pos": "center",
         "alt": "Potato chips and other junk food in Walmart, Wenatchee Washington"
       }
-    },
-    {
-      "id": "4684589e-7bb7-5a91-9a2e-3b4942193686",
-      "slug": "2026-12-11-gyaszol-az-internet-elpusztult-punch-az-ikeas-majom",
-      "url": "/vilag/2026-12-11-gyaszol-az-internet-elpusztult-punch-az-ikeas-majom/",
-      "title": "Gyászol az internet: elpusztult Punch, az ikeás majom",
-      "lead": "Elpusztult Punch, a japán Icsikava Városi Állatkert híres makákója, akinek életét milliók követték az interneten. A kis majom nemcsak világhírnévre tett szert, hanem ugrásszerűen meg is növelte az intézmény látogatószámát.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T11:46:53+01:00",
-      "published_at": "2026-12-11T11:46:53+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "állatvilág",
-        "Japán",
-        "makákó",
-        "állatkert",
-        "internet"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Macaca_fuscata_fuscata1.jpg/1280px-Macaca_fuscata_fuscata1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "ニホンザル"
-      }
     }
   ],
-  "updated_at": "2026-12-28T16:55:52+01:00"
+  "updated_at": "2026-12-28T17:17:31+01:00"
 }
