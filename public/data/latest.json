@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "c3a7546f-4866-5c4a-9d31-442be5dc29f4",
+      "slug": "2026-12-29-dopaminroham-vagy-valodi-ehseg-ezt-teszi-a-cukor-a-stresszes-agyunkka",
+      "url": "/eletmod/2026-12-29-dopaminroham-vagy-valodi-ehseg-ezt-teszi-a-cukor-a-stresszes-agyunkka/",
+      "title": "Dopaminroham vagy valódi éhség: ezt teszi a cukor a stresszes agyunkkal",
+      "lead": "A cukor – és az édes ízek – ezredmásodperc alatt váltanak ki dopaminfelszabadulást az agyban, ami a kábítószerekhez és a szerencsejátékhoz hasonló függőséget indít el. A Telex.hu műsorában dr. Schwab Richárd gasztroenterológus és Kövérné Kalmár Mónika cukrászmester adott magyarázatot arra, miért kapaszkodunk az édességekbe kimerült állapotban.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "created_at": "2026-12-29T19:17:21+01:00",
+      "published_at": "2026-12-29T19:17:21+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "cukor",
+        "egészség",
+        "táplálkozás",
+        "gasztroenterológia",
+        "ünnepek"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Baked_goods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1643,
+        "kind": "photo",
+        "pos": "top",
+        "alt": "Image title: Baked goods\nImage from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pictures/bread-public-domain-images-pictures/baked-"
+      }
+    },
+    {
       "id": "0cd9dfac-a30f-511c-80dc-339eace28fb7",
       "slug": "2026-12-29-senki-sem-szavazta-meg-a-mi-hazank-jelenteset-a-vegrehajtasi-visszael",
       "url": "/kozelet/2026-12-29-senki-sem-szavazta-meg-a-mi-hazank-jelenteset-a-vegrehajtasi-visszael/",
@@ -4419,37 +4449,7 @@
         "pos": "center",
         "alt": "DALLAS, Texas (Feb. 25, 2018) — Ravi Chhatre, investigator in charge of the NTSB’s investigation of the Feb. 23, 2018, natural gas leak explosion here, examines and documents the suspected location of"
       }
-    },
-    {
-      "id": "070c282e-6387-5aaa-a5f0-c1982c93aa47",
-      "slug": "2026-12-11-orban-viktor-jelentette-be-gyurk-andras-halalhiret",
-      "url": "/kozelet/2026-12-11-orban-viktor-jelentette-be-gyurk-andras-halalhiret/",
-      "title": "Orbán Viktor jelentette be Gyürk András halálhírét",
-      "lead": "Ötvennégy éves korában tragikus hirtelenséggel elhunyt Gyürk András, a Fidesz európai parlamenti képviselője. A politikus halálhírét Orbán Viktor jelentette be a közösségi oldalán.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T19:16:54+01:00",
-      "published_at": "2026-12-11T19:16:54+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Gyürk András",
-        "Fidesz",
-        "Európai Parlament",
-        "Orbán Viktor",
-        "gyászhír"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 678,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "The Hemicycle of the European Parliament in Strasbourg during a plenary session in 2014."
-      }
     }
   ],
-  "updated_at": "2026-12-29T18:49:38+01:00"
+  "updated_at": "2026-12-29T19:17:23+01:00"
 }
