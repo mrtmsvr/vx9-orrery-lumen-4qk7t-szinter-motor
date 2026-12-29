@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "afd2309e-b193-5cb8-9d48-dd1f181eacaa",
+      "slug": "2026-12-29-kigyulladt-az-erdi-anyaotthon-tizenket-gyerek-maradt-otthon-nelkul",
+      "url": "/kozelet/2026-12-29-kigyulladt-az-erdi-anyaotthon-tizenket-gyerek-maradt-otthon-nelkul/",
+      "title": "Kigyulladt az érdi anyaotthon: tizenkét gyerek maradt otthon nélkül",
+      "lead": "Kigyulladt és lakhatatlanná vált egy anyaotthon Érden kedden, miután a tetőszerkezete lángra kapott. A tizennyolc lakó – köztük tizenkét gyermek – épségben elhagyta az épületet, de az önkormányzatnak az új elhelyezésükről kell gondoskodnia.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "created_at": "2026-12-29T20:37:50+01:00",
+      "published_at": "2026-12-29T20:37:50+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "Érd",
+        "tűzeset",
+        "anyaotthon",
+        "katasztrófavédelem"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/e92d4555df0c832b.jpg",
+        "width": 2256,
+        "height": 1496,
+        "kind": "photo",
+        "alt": "fire-damage, burnt, charred, roof, roof-tile, tile, house, building, destruction, damage, disaster, aftermath, ruin, collapse, blackened, structure, architecture, residential, emergency, hazard"
+      }
+    },
+    {
       "id": "c3a7546f-4866-5c4a-9d31-442be5dc29f4",
       "slug": "2026-12-29-dopaminroham-vagy-valodi-ehseg-ezt-teszi-a-cukor-a-stresszes-agyunkka",
       "url": "/eletmod/2026-12-29-dopaminroham-vagy-valodi-ehseg-ezt-teszi-a-cukor-a-stresszes-agyunkka/",
@@ -4419,37 +4447,7 @@
         "pos": "top",
         "alt": "Belgrade- photomontage (Panorama of  Belgrade, House of the National Assembly, New Palace, Avala Tower, Ušće Tower, Gardoš Tower, The Serbian Academy of Sciences and Arts' building, Church of Saint Sa"
       }
-    },
-    {
-      "id": "6d183071-b8c4-5e70-8f77-9c9790dda68e",
-      "slug": "2026-12-11-migrans-akarta-felrobbantani-a-gazvezeteket-alig-par-szaz-meteren-mul",
-      "url": "/kozelet/2026-12-11-migrans-akarta-felrobbantani-a-gazvezeteket-alig-par-szaz-meteren-mul/",
-      "title": "Biztonsági kockázat a gázvezetéknél: alig pár száz méteren múlt a katasztrófa",
-      "lead": "Súlyos szabotázskísérlet gyanúja merült fel a Török Áramlat gázvezeték közelében, miközben az uniós források és a gazdasági kilátások is komoly nyomás alá kerültek. A térség biztonságát fenyegető események közvetlenül érintik Magyarország energiaellátását és pénzügyi mozgásterét.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T19:26:13+01:00",
-      "published_at": "2026-12-11T19:26:13+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Török Áramlat",
-        "gázellátás",
-        "Mol",
-        "uniós források",
-        "Citadella"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Dallas%2C_TX_-_House_explosion-fire_Feb_23%2C_2018_%2838692656300%29.jpg/1280px-Dallas%2C_TX_-_House_explosion-fire_Feb_23%2C_2018_%2838692656300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "DALLAS, Texas (Feb. 25, 2018) — Ravi Chhatre, investigator in charge of the NTSB’s investigation of the Feb. 23, 2018, natural gas leak explosion here, examines and documents the suspected location of"
-      }
     }
   ],
-  "updated_at": "2026-12-29T20:25:00+01:00"
+  "updated_at": "2026-12-29T20:37:52+01:00"
 }
