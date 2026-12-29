@@ -1,7 +1,101 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:00:47+01:00",
+  "updated_at": "2026-12-30T00:15:13+01:00",
   "articles": [
+    {
+      "id": "17dd976f-a801-51f7-920c-213c01b418cf",
+      "slug": "2026-12-30-legitamadas-a-nyilt-vizeken-amikor-guatemala-es-mexiko-feszultsegbe-s",
+      "status": "published",
+      "category": "retro",
+      "subcategory": null,
+      "tags": [
+        "Guatemala",
+        "Mexikó",
+        "történelem",
+        "konfliktus",
+        "1958"
+      ],
+      "title": "Légitámadás a nyílt vizeken: amikor Guatemala és Mexikó feszültségbe sodródott",
+      "subtitle": null,
+      "lead": "Egy végzetesnek tűnő tengeri incidens nyomán nyolc hónapos konfliktus bontakozott ki Guatemala és Mexikó között. A guatemalai légierő tűzparancsot adott le a territóriumára tévedt mexikói halászhajókra.",
+      "content": "> Egy végzetes tengeri határsértés nyomán hónapokra fagyott meg a diplomáciai légkör Guatemala és Mexikó között.\n\nA történelem során gyakran a legváratlanabb helyeken és pillanatokban pattannak ki fegyveres konfliktusok, amelyek aztán hónapokra meghatározzák a szomszédos országok viszonyát. Nem volt ez másképp 1958-ban sem a latin-amerikai térségben, ahol egy tengeri határsértés súlyos politikai és katonai krízist indított el.\n\nAz eset alanya a guatemalai légierő volt, amely a guatemalai fegyveres erők légi hadviselési ágaként működik. Ez a szervezet szervesen illeszkedik a katonai hierarchiába: a guatemalai katonaság alárendeltségébe tartozik, parancsnoka pedig közvetlenül a védelmi miniszternek tartozik beszámolási kötelezettséggel.\n\nA feszültség forrása az volt, hogy mexikói civil halászhajók tévedtek át Guatemala felségvizeire. Az érintett hajók mit sem sejtve halásztak az idegen területen, amikor a helyzet váratlanul és drasztikusan eszkalálódott.\n\nA guatemalai légierő egységei ugyanis nem haboztak fellépni a határsértőkkel szemben: tüzet nyitottak a mexikói civil halászhajókra. Ez a fegyveres akció közvetlen kiváltója lett a két ország közötti nyolc hónapos konfliktusnak, amely komoly diplomáciai és katonai próbatétel elé állította a feleket.\n\nA fegyveres ellenségeskedések és a diplomáciai viharok Miguel Ydígoras Fuentes elnöksége alatt vették kezdetüket, méghozzá 1958-ban. Az elnök hivatali ideje alatt a térség biztonságai helyzete jelentősen megromlott a váratlan tengeri incidens következtében.\n\nA fegyveres összecsapás és a nyolc hónapos feszültség rávilágított arra, milyen törékeny lehet a béke két szomszédos állam határvidékén, különösen akkor, ha a területvédelmi intézkedések azonnali fegyveres erő alkalmazásába torkollnak a nyílt vizeken.",
+      "content_format": "markdown",
+      "body": [
+        "A történelem során gyakran a legváratlanabb helyeken és pillanatokban pattannak ki fegyveres konfliktusok, amelyek aztán hónapokra meghatározzák a szomszédos országok viszonyát. Nem volt ez másképp 1958-ban sem a latin-amerikai térségben, ahol egy tengeri határsértés súlyos politikai és katonai krízist indított el.",
+        "Az eset alanya a guatemalai légierő volt, amely a guatemalai fegyveres erők légi hadviselési ágaként működik. Ez a szervezet szervesen illeszkedik a katonai hierarchiába: a guatemalai katonaság alárendeltségébe tartozik, parancsnoka pedig közvetlenül a védelmi miniszternek tartozik beszámolási kötelezettséggel.",
+        "A feszültség forrása az volt, hogy mexikói civil halászhajók tévedtek át Guatemala felségvizeire. Az érintett hajók mit sem sejtve halásztak az idegen területen, amikor a helyzet váratlanul és drasztikusan eszkalálódott.",
+        "A guatemalai légierő egységei ugyanis nem haboztak fellépni a határsértőkkel szemben: tüzet nyitottak a mexikói civil halászhajókra. Ez a fegyveres akció közvetlen kiváltója lett a két ország közötti nyolc hónapos konfliktusnak, amely komoly diplomáciai és katonai próbatétel elé állította a feleket.",
+        "A fegyveres ellenségeskedések és a diplomáciai viharok Miguel Ydígoras Fuentes elnöksége alatt vették kezdetüket, méghozzá 1958-ban. Az elnök hivatali ideje alatt a térség biztonságai helyzete jelentősen megromlott a váratlan tengeri incidens következtében.",
+        "A fegyveres összecsapás és a nyolc hónapos feszültség rávilágított arra, milyen törékeny lehet a béke két szomszédos állam határvidékén, különösen akkor, ha a területvédelmi intézkedések azonnali fegyveres erő alkalmazásába torkollnak a nyílt vizeken."
+      ],
+      "pull_quote": "Egy végzetes tengeri határsértés nyomán hónapokra fagyott meg a diplomáciai légkör Guatemala és Mexikó között.",
+      "reading_time_min": 2,
+      "word_count": 244,
+      "locale": "hu-HU",
+      "hero_image": null,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guatemalan_Air_Force",
+          "title": "Guatemalan Air Force",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-12-30T00:15:13+01:00"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mexico%E2%80%93Guatemala_conflict",
+          "title": "Mexico–Guatemala conflict",
+          "publisher": "Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "accessed_at": "2026-12-30T00:15:13+01:00"
+        },
+        {
+          "url": "https://id.loc.gov/authorities/no2012150886",
+          "title": "Library of Congress",
+          "publisher": "Library of Congress",
+          "license": null,
+          "accessed_at": "2026-12-30T00:15:13+01:00"
+        }
+      ],
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "retro-v1",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "category_meta": {
+        "event_year": 1958,
+        "event_date": "12-30",
+        "event_title": "The Guatemalan Air Force fired on Mexican fishing boats that had strayed into Guatemalan territory, triggering an eight-"
+      },
+      "date": "2026-12-30",
+      "date_label": "december 30.",
+      "url": "/retro/2026-12-30-legitamadas-a-nyilt-vizeken-amikor-guatemala-es-mexiko-feszultsegbe-s/",
+      "seo": {
+        "meta_title": "Légitámadás a nyílt vizeken: amikor Guatemala és Mexikó fesz",
+        "meta_description": "Egy végzetesnek tűnő tengeri incidens nyomán nyolc hónapos konfliktus bontakozott ki Guatemala és Mexikó között. A guatemalai légierő tűzparancsot adott le a te",
+        "canonical_url": "https://xn--kollektva-m5a.hu/retro/2026-12-30-legitamadas-a-nyilt-vizeken-amikor-guatemala-es-mexiko-feszultsegbe-s/",
+        "og_image": null,
+        "noindex": false,
+        "schema_type": "Article"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "dedupe_hash": "eabac30ee84b9e8f18270e27e88da3a66e45d990efff760b2887e50aa9e14c32",
+      "pipeline_run_id": "52631012270",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-30T00:15:13+01:00",
+      "updated_at": "2026-12-30T00:15:13+01:00",
+      "published_at": "2026-12-30T00:15:13+01:00",
+      "expires_at": null
+    },
     {
       "id": "862f31cf-3249-57e6-a577-ed6e492721b2",
       "slug": "2026-12-29-amikor-a-maganyos-csillag-az-unio-reszeve-valt-texas-csatlakozasa",
@@ -6950,138 +7044,6 @@
       "created_at": "2026-11-01T00:20:51+01:00",
       "updated_at": "2026-11-01T00:20:51+01:00",
       "published_at": "2026-11-01T00:20:51+01:00",
-      "expires_at": null
-    },
-    {
-      "id": "36a904bb-b64a-5fb2-89f5-ea8f91a962fb",
-      "slug": "2026-10-31-a-sivatag-arnyekaban-a-bersevai-csata-es-a-lovasrohamok-utolso-fejeze",
-      "status": "published",
-      "category": "retro",
-      "subcategory": null,
-      "tags": [
-        "első világháború",
-        "Kollektíva",
-        "Beér-Seva",
-        "történelem",
-        "Közel-Kelet"
-      ],
-      "title": "A sivatag árnyékában: a bérsévai csata és a lovasrohamok utolsó fejezete",
-      "subtitle": null,
-      "lead": "Az első világháború forgatagában, 1917-ben a déli palesztinai fronton dőlt el a török csapatok sorsa. A bérsévai ütközet nem csupán egy stratégiai győzelem volt, hanem a hadtörténet egyik utolsó sikeres lovasrohamának is színhelye.",
-      "content": "> A modern hadviselés küszöbén a bérsévai ütközet még egyszer, utolsó alkalommal mutatta meg a lovasrohamok elsöprő erejét.\n\nAz első világháború – amelyet kortársai egyszerűen csak nagy háborúként emlegettek – a 20. század elejének mindent felőrlő, világméretű katonai konfliktusa volt. Az 1914 és 1918 között zajló küzdelemben Európa csaknem összes állama, valamint az Orosz Birodalom, Japán, az Oszmán Birodalom, és a konfliktus utolsó másfél évében az Egyesült Államok is részt vett. A főbb hadszínterek ugyan Európában terültek el, de a harcok kiterjedtek a Közel-Keletre, Afrikára és Ázsia egyes részeire is.\n\nA történelem egyik legvéresebb fegyveres konfliktusaként emlegetett háborúban a harctereken elesett katonák száma elérte a kilencmilliót, míg további ötmillió civil vesztette életét a megszállások, bombázások, éhínségek és járványok következtében. Az Oszmán Birodalom által végrehajtott népirtások és az 1918-ban felbukkanó spanyolnátha-járvány ráadásul további milliók életét követelték, míg a technológiai fejlődés olyan új fegyvereket hozott magával, mint a géppuskák, a nehéztüzérség, a harci repülők, a vegyi fegyverek és a harckocsik.\n\nA globális küzdelem két nagy koalíció, az antanthatalmak és a központi hatalmak között zajlott. Az antant – amelynek vezető erejét a Francia Köztársaság, az Egyesült Királyság, az Orosz Birodalom, az Egyesült Államok, Olaszország és Japán alkotta – fokozatosan bővült a háború évei alatt, és végül győztesen került ki a megpróbáltatásokból, szemben a német, osztrák-magyar, oszmán és bolgár szövetséggel.\n\nEbbe a hatalmas geopolitikai küzdelembe illeszkedett be az 1917-es év végi dél-palesztinai hadszíntér, ahol a britek vezette szövetséges erők szembenéztek az Oszmán Birodalom csapataival. A konfliktus egyik emlékezetes eseménye volt a Beér-Seva térségében vívott csata, amely során az antant csapatai legyőzték a török egységeket.\n\nA bérsévai ütközet különleges helyet elfoglal a hadtörténelemben: ez a harc volt az egyik utolsó olyan jelentős összecsapás, amely során siker koronázta a lovasrohamot. A modern hadviselés gépesített fegyvereinek árnyékában a lovasság még egyszer, utolsó alkalommal döntő szerepet játszott egy stratégiai pont elfoglalásában.\n\nA mai Izrael területén, a Negev-sivatag legnagyobb városaként ismert Beér-Seva mára jelentős kulturális és közigazgatási központtá vált, ám egy évszázaddal ezelőtt még a Közel-Kelet sorsfordító ütközeteinek poraiból emelkedett ki. Az akkori győzelem fontos lépés volt a térség átrendeződésében, amely végleg átrajzolta a birodalmak határait.",
-      "content_format": "markdown",
-      "body": [
-        "Az első világháború – amelyet kortársai egyszerűen csak nagy háborúként emlegettek – a 20. század elejének mindent felőrlő, világméretű katonai konfliktusa volt. Az 1914 és 1918 között zajló küzdelemben Európa csaknem összes állama, valamint az Orosz Birodalom, Japán, az Oszmán Birodalom, és a konfliktus utolsó másfél évében az Egyesült Államok is részt vett. A főbb hadszínterek ugyan Európában terültek el, de a harcok kiterjedtek a Közel-Keletre, Afrikára és Ázsia egyes részeire is.",
-        "A történelem egyik legvéresebb fegyveres konfliktusaként emlegetett háborúban a harctereken elesett katonák száma elérte a kilencmilliót, míg további ötmillió civil vesztette életét a megszállások, bombázások, éhínségek és járványok következtében. Az Oszmán Birodalom által végrehajtott népirtások és az 1918-ban felbukkanó spanyolnátha-járvány ráadásul további milliók életét követelték, míg a technológiai fejlődés olyan új fegyvereket hozott magával, mint a géppuskák, a nehéztüzérség, a harci repülők, a vegyi fegyverek és a harckocsik.",
-        "A globális küzdelem két nagy koalíció, az antanthatalmak és a központi hatalmak között zajlott. Az antant – amelynek vezető erejét a Francia Köztársaság, az Egyesült Királyság, az Orosz Birodalom, az Egyesült Államok, Olaszország és Japán alkotta – fokozatosan bővült a háború évei alatt, és végül győztesen került ki a megpróbáltatásokból, szemben a német, osztrák-magyar, oszmán és bolgár szövetséggel.",
-        "Ebbe a hatalmas geopolitikai küzdelembe illeszkedett be az 1917-es év végi dél-palesztinai hadszíntér, ahol a britek vezette szövetséges erők szembenéztek az Oszmán Birodalom csapataival. A konfliktus egyik emlékezetes eseménye volt a Beér-Seva térségében vívott csata, amely során az antant csapatai legyőzték a török egységeket.",
-        "A bérsévai ütközet különleges helyet elfoglal a hadtörténelemben: ez a harc volt az egyik utolsó olyan jelentős összecsapás, amely során siker koronázta a lovasrohamot. A modern hadviselés gépesített fegyvereinek árnyékában a lovasság még egyszer, utolsó alkalommal döntő szerepet játszott egy stratégiai pont elfoglalásában.",
-        "A mai Izrael területén, a Negev-sivatag legnagyobb városaként ismert Beér-Seva mára jelentős kulturális és közigazgatási központtá vált, ám egy évszázaddal ezelőtt még a Közel-Kelet sorsfordító ütközeteinek poraiból emelkedett ki. Az akkori győzelem fontos lépés volt a térség átrendeződésében, amely végleg átrajzolta a birodalmak határait."
-      ],
-      "pull_quote": "A modern hadviselés küszöbén a bérsévai ütközet még egyszer, utolsó alkalommal mutatta meg a lovasrohamok elsöprő erejét.",
-      "reading_time_min": 2,
-      "word_count": 369,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Le_grande_pavois_des_Allies_%28cropped%29.jpg/1280px-Le_grande_pavois_des_Allies_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 815,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "A painting showing a display of the flags of Allied countries participating in World War I, billowing against a cloudy sky. The flags of the main combatants are shown at the top - Japan, Belgium, the",
-        "credit": "L'Illustration / Wikimedia Commons",
-        "license": "Public domain",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Le_grande_pavois_des_Allies_(cropped).jpg"
-      },
-      "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/World_War_I",
-          "title": "World War I",
-          "publisher": "Wikipedia",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-31T00:46:43+01:00"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Allies_of_World_War_I",
-          "title": "Allies of World War I",
-          "publisher": "Wikipedia",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-31T00:46:43+01:00"
-        },
-        {
-          "url": "https://hu.wikipedia.org/wiki/Els%C5%91_vil%C3%A1gh%C3%A1bor%C3%BA",
-          "title": "Első világháború",
-          "publisher": "Wikipédia",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-31T00:46:43+01:00"
-        },
-        {
-          "url": "https://guides.loc.gov/wwi",
-          "title": "Library of Congress",
-          "publisher": "Library of Congress",
-          "license": null,
-          "accessed_at": "2026-10-31T00:46:43+01:00"
-        },
-        {
-          "url": "https://hu.wikipedia.org/wiki/Antanthatalmak_az_els%C5%91_vil%C3%A1gh%C3%A1bor%C3%BAban",
-          "title": "Antanthatalmak az első világháborúban",
-          "publisher": "Wikipédia",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-31T00:46:43+01:00"
-        },
-        {
-          "url": "https://hu.wikipedia.org/wiki/Be%C3%A9r-Seva",
-          "title": "Beér-Seva",
-          "publisher": "Wikipédia",
-          "license": "CC BY-SA 4.0",
-          "accessed_at": "2026-10-31T00:46:43+01:00"
-        },
-        {
-          "url": "https://www.nytimes.com/2005/08/29/international/middleeast/29mideast.html",
-          "title": "The New York Times",
-          "publisher": "The New York Times",
-          "license": null,
-          "accessed_at": "2026-10-31T00:46:43+01:00"
-        }
-      ],
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "retro-v1",
-        "reviewed_by": null,
-        "reviewed_at": null
-      },
-      "category_meta": {
-        "event_year": 1917,
-        "event_date": "10-31",
-        "event_title": "World War I: Allied forces defeated Turkish troops in Beersheba in Southern Palestine at the Battle of Beersheba, with t"
-      },
-      "date": "2026-10-31",
-      "date_label": "október 31.",
-      "url": "/retro/2026-10-31-a-sivatag-arnyekaban-a-bersevai-csata-es-a-lovasrohamok-utolso-fejeze/",
-      "seo": {
-        "meta_title": "A sivatag árnyékában: a bérsévai csata és a lovasrohamok uto",
-        "meta_description": "Az első világháború forgatagában, 1917-ben a déli palesztinai fronton dőlt el a török csapatok sorsa. A bérsévai ütközet nem csupán egy stratégiai győzelem volt",
-        "canonical_url": "https://xn--kollektva-m5a.hu/retro/2026-10-31-a-sivatag-arnyekaban-a-bersevai-csata-es-a-lovasrohamok-utolso-fejeze/",
-        "og_image": null,
-        "noindex": false,
-        "schema_type": "Article"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [],
-      "dedupe_hash": "991633018293ade4465a8f2556fe66d2590928e27275d907e94b854183365ee8",
-      "pipeline_run_id": "41146053219",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-10-31T00:46:43+01:00",
-      "updated_at": "2026-10-31T00:46:43+01:00",
-      "published_at": "2026-10-31T00:46:43+01:00",
       "expires_at": null
     }
   ]
