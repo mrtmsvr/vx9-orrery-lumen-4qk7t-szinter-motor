@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "0339fa9a-4898-5126-9d74-143aa4b8bf91",
+      "slug": "2026-12-29-nem-engedik-ki-moszkvaban-a-matolcsy-korhoz-kotheto-uzletembert",
+      "url": "/kozelet/2026-12-29-nem-engedik-ki-moszkvaban-a-matolcsy-korhoz-kotheto-uzletembert/",
+      "title": "Nem engedik ki Moszkvában a Matolcsy-körhöz köthető üzletembert",
+      "lead": "A moszkvai bíróság elutasította a fellebbezést, így 2027. június 9-ig előzetes letartóztatásban marad Stofa György. Matolcsy Ádám korábbi üzlettársát gazdasági csalás gyanúja miatt, nemzetközi elfogatóparancs alapján fogták el az orosz fővárosban.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "created_at": "2026-12-29T08:25:56+01:00",
+      "published_at": "2026-12-29T08:25:56+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12,
+      "tags": [
+        "Stofa György",
+        "Moszkva",
+        "MNB-ügy",
+        "bíróság",
+        "kiadatás"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/num-001c804314.jpg",
+        "kind": "photo",
+        "alt": "500 milliárd forint – az alapítványi birodalom által felügyelt közpénz",
+        "card": "num"
+      }
+    },
+    {
       "id": "f7ed0f90-c413-5578-81e9-efdafdd075ee",
       "slug": "2026-12-28-a-nacionalizmus-halojaban-merre-tart-magyar-peter-kulpolitikaja",
       "url": "/kozelet/2026-12-28-a-nacionalizmus-halojaban-merre-tart-magyar-peter-kulpolitikaja/",
@@ -4423,38 +4451,7 @@
         "pos": "top",
         "alt": "Attila PÉTERFALVI"
       }
-    },
-    {
-      "id": "03add2ce-7847-5b4d-a92b-0073851fd90a",
-      "slug": "2026-12-11-5-titok-a-szilveszteri-babonak-mogott",
-      "url": "/kultura/2026-12-11-5-titok-a-szilveszteri-babonak-mogott/",
-      "title": "5 titok a szilveszteri babonák mögött",
-      "lead": "Mindenki ismeri a tűzijátékot és a pezsgőzést, de a szilveszteri asztalhoz kapcsolódó babonák sokak számára rejtélyek maradnak. Fedezd fel, miért a lencse a jó szerencse szimbóluma, és miért hagyják ki a baromfit a menüből.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T13:24:21+01:00",
-      "published_at": "2026-12-11T13:24:21+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "Szilveszter",
-        "szilveszter",
-        "népszokások",
-        "babona",
-        "lencse"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/New_Year_fireworks_beside_the_Hungarian_Parliament_Building%2C_Budapest_%282026%29.jpg/1280px-New_Year_fireworks_beside_the_Hungarian_Parliament_Building%2C_Budapest_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Fireworks bursting beside the dome of the illuminated Hungarian Parliament Building over the Danube during New Year celebrations in Budapest, just after midnight on 1 January 2026."
-      }
     }
   ],
-  "updated_at": "2026-12-29T00:00:51+01:00"
+  "updated_at": "2026-12-29T08:25:58+01:00"
 }
