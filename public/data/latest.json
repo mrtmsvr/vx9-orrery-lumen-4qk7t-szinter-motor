@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "0cd9dfac-a30f-511c-80dc-339eace28fb7",
+      "slug": "2026-12-29-senki-sem-szavazta-meg-a-mi-hazank-jelenteset-a-vegrehajtasi-visszael",
+      "url": "/kozelet/2026-12-29-senki-sem-szavazta-meg-a-mi-hazank-jelenteset-a-vegrehajtasi-visszael/",
+      "title": "Senki sem szavazta meg a Mi Hazánk jelentését a végrehajtási visszaélésekről",
+      "lead": "Nem fogadta el a saját munkáját lezáró jelentést keddi ülésén az Országgyűlés végrehajtási visszaéléseket feltáró vizsgálóbizottsága. A dokumentumra egyedül a testület elnöke, Toroczkai László szavazott igennel, így az elsőként lezárult vizsgálóbizottságként befejezte a munkáját.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "created_at": "2026-12-29T18:49:35+01:00",
+      "published_at": "2026-12-29T18:49:35+01:00",
+      "reading_time_min": 3,
+      "hot_score": 11.86,
+      "tags": [
+        "Toroczkai László",
+        "vizsgálóbizottság",
+        "végrehajtási rendszer",
+        "Országgyűlés",
+        "Tisza Párt"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/K%C3%A9p_Nacsa_L%C5%91rinc.jpg/1280px-K%C3%A9p_Nacsa_L%C5%91rinc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Nacsa Lőrinc"
+      }
+    },
+    {
       "id": "e66b43fd-db50-5661-a935-8100e4ac4996",
       "slug": "2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra",
       "url": "/kozelet/2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra/",
@@ -4419,37 +4449,7 @@
         "pos": "center",
         "alt": "The Hemicycle of the European Parliament in Strasbourg during a plenary session in 2014."
       }
-    },
-    {
-      "id": "7d06f118-4b74-578e-bb28-697e2eac7501",
-      "slug": "2026-12-11-karteritest-kovetel-a-miniszteriumtol-a-harom-evig-korhazban-felejtet",
-      "url": "/kozelet/2026-12-11-karteritest-kovetel-a-miniszteriumtol-a-harom-evig-korhazban-felejtet/",
-      "title": "Kártérítést követel a minisztériumtól a három évig kórházban felejtett kisfiú családja",
-      "lead": "Három és fél év kórházi rácsos ágyban töltött idő után a minisztériumhoz nyújtott be kártérítési kérelmet a tavaly örökbe fogadott Tábori Viktor családja. A gyermekvédelmi rendszer mulasztásai miatt indított eljárás részleteit a Partizán dokumentumriportja mutatta be.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T18:14:28+01:00",
-      "published_at": "2026-12-11T18:14:28+01:00",
-      "reading_time_min": 3,
-      "hot_score": 5,
-      "tags": [
-        "Viktor",
-        "örökbefogadás",
-        "gyermekvédelem",
-        "Partizán",
-        "Kórház"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Waldm%C3%BCller_The_Adoption.jpg/1280px-Waldm%C3%BCller_The_Adoption.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 968,
-        "kind": "photo",
-        "pos": "center",
-        "alt": ""
-      }
     }
   ],
-  "updated_at": "2026-12-29T18:21:24+01:00"
+  "updated_at": "2026-12-29T18:49:38+01:00"
 }
