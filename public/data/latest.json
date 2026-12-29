@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "e66b43fd-db50-5661-a935-8100e4ac4996",
+      "slug": "2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra",
+      "url": "/kozelet/2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra/",
+      "title": "Szenteste csaptak le a hackerek az IBUSZ-ra",
+      "lead": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók hozzáfértek az ügyfelek személyes adataihoz is. A cég azonnal intézkedett, leállította a weboldalt, és vizsgálatot indított.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "created_at": "2026-12-29T18:20:43+01:00",
+      "published_at": "2026-12-29T18:20:43+01:00",
+      "reading_time_min": 3,
+      "hot_score": 11.88,
+      "tags": [
+        "IBUSZ",
+        "adatvédelmi incidens",
+        "hackertámadás",
+        "utazási iroda"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Data_Security_Breach_%2829723649810%29.jpg/1280px-Data_Security_Breach_%2829723649810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Every image posted in the Blogtrepreneur Flickr Photostream is available for use under the Creative Commons Attribution License.\nPlease provide attribution via a link to blogtrepreneur.com/tech\nYou ge"
+      }
+    },
+    {
       "id": "1da3aa0c-16d9-517d-9831-ea4c44af839f",
       "slug": "2026-12-29-sulyos-sibalesetet-szenvedett-frederic-von-anhalt-felhagy-a-teli-spor",
       "url": "/bulvar/2026-12-29-sulyos-sibalesetet-szenvedett-frederic-von-anhalt-felhagy-a-teli-spor/",
@@ -4420,37 +4449,7 @@
         "pos": "center",
         "alt": ""
       }
-    },
-    {
-      "id": "5aea9b3c-2252-540f-a2f6-e32f0f599a11",
-      "slug": "2026-12-11-kilencmilliard-forint-ment-levesbe-a-csadi-kalandert",
-      "url": "/kozelet/2026-12-11-kilencmilliard-forint-ment-levesbe-a-csadi-kalandert/",
-      "title": "Kilencmilliárd forint ment levesbe a csádi kalandért",
-      "lead": "Hivatali visszaélés bűntette miatt indított nyomozást a Fővárosi Nyomozó Ügyészség a meghiúsult csádi katonai misszió ügyében. Az Orbán Gáspár százados irányításával tervezett afrikai projekt előkészületeire mintegy kilencmilliárd forint közpénzt költöttek el.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-11",
-      "date_label": "december 11.",
-      "created_at": "2026-12-11T18:10:30+01:00",
-      "published_at": "2026-12-11T18:10:30+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.2,
-      "tags": [
-        "Orbán Gáspár",
-        "csádi misszió",
-        "ügyészség",
-        "nyomozás",
-        "Fővárosi Nyomozó Ügyészség"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hungarian_Special_Forces.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Hungarian Soldiers on an exercise in the Bakony region"
-      }
     }
   ],
-  "updated_at": "2026-12-29T16:10:12+01:00"
+  "updated_at": "2026-12-29T18:20:45+01:00"
 }

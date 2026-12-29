@@ -1,7 +1,142 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T16:10:11+01:00",
+  "updated_at": "2026-12-29T18:20:43+01:00",
   "articles": [
+    {
+      "id": "e66b43fd-db50-5661-a935-8100e4ac4996",
+      "slug": "2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "IBUSZ",
+        "adatvédelmi incidens",
+        "hackertámadás",
+        "utazási iroda"
+      ],
+      "title": "Szenteste csaptak le a hackerek az IBUSZ-ra",
+      "subtitle": null,
+      "lead": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók hozzáfértek az ügyfelek személyes adataihoz is. A cég azonnal intézkedett, leállította a weboldalt, és vizsgálatot indított.",
+      "key_points": [
+        "December 24-én külső támadás érte az IBUSZ informatikai rendszerét.",
+        "A támadók hozzáfértek az utazási megrendelésekhez kapcsolódó adatbázishoz.",
+        "Egy szűk ügyfélkör e-mail-címei és adatai kerülhettek illetéktelen kézbe.",
+        "Az IBUSZ az incidens miatt leállította a weboldalát, és értesítette a hatóságokat."
+      ],
+      "content": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók jogosulatlanul hozzáfértek a társaság ügyviteli rendszerének adatbázisához. Az incidens során az ügyfelek utazási megrendeléseihez kapcsolódó személyes adatok is érintetté váltak, ami miatt a cég informatikai szakemberei haladéktalanul megkezdték az esemény teljes körű feltárását – közölte a társaság a Facebook-oldalán, majd az MTI is beszámolt róla az Indexen és más felületeken keresztül.\n\nA biztonsági monitoringrendszernek köszönhetően a cég rövid időn belül észlelte a behatolást, és a további károk megelőzése érdekében az érintett rendszereket elkülönítette, valamint elővigyázatosságból egyes online szolgáltatásait – köztük a weboldalt is – átmenetileg leállította, hogy megóvja azokat és az utasok adatait. A vizsgálat jelenlegi szakaszában megállapították, hogy egy szűk ügyfélkör korábbi online befizetéseihez kapcsolódó e-mail-címek kerültek illetéktelen kézbe. További személyes adatok eltulajdonításáról eddig nem találtak bizonyítékot, de ezt a lehetőséget a vizsgálat lezárásáig nem zárják ki.\n\nAz eddigi adatok szerint az ügyfelek utazási megrendeléseihez kapcsolódóan név, lakcím, születési adatok, telefonszám, e-mail-cím, valamint egyes esetekben útiokmány-azonosítók is szerepelhetnek az adatbázisban. Az azonosított, illetéktelenekhez került fájlok ugyanakkor bankkártyaszámokat nem tartalmaztak. Az IBUSZ elrendelte az érintett jelszavak cseréjét, ellenőrizte a hozzáférési jogosultságokat, megkezdte az informatikai környezet teljes körű biztonsági felülvizsgálatát,\n\nA cég felhívta a figyelmet arra, hogy az esemény miatt fennáll a veszélye annak, hogy illetéktelenek az IBUSZ vagy más szolgáltatók nevében megtévesztő üzenetekkel keresik meg az ügyfeleket. Ezért arra kérnek mindenkit, hogy a következő időszakban kezeljék körültekintően azokat a megkereséseket, amelyek korábbi utazásra vagy foglalásra hivatkoznak, ismételt befizetést, sürgős pénzügyi teljesítést kérnek, visszatérítést, jóváírást vagy kártérítést ígérnek, illetve személyes vagy banki adatok megerősítését követelik.\n\nAz ügyfeleknek azt is jelezték, hogy a gyanús üzenetekben szereplő hivatkozásokra ne kattintsanak, mellékletet ne nyissanak meg, és ne adják meg banki belépési adataikat, jelszavaikat vagy egyszer használatos jóváhagyó kódjaikat. Amennyiben egy megkeresés hitelességéről kétség merül fel, az ügyfelek a cég hivatalos elérhetőségein – a cég hivatalos elérhetőségein vagy utazási irodáik munkatársainál – tájékozódhatnak a lefoglalt utazásokkal és egyéb kérdéseikkel kapcsolatban.\n\nA Kádár-korszak legnagyobb utazási irodája ma magyar magántulajdonban van; az IBUSZ 2025-ben nagyjából százezer utast szolgált ki, 35 milliárd forintos árbevétellel. A vizsgálat eredményeiről és az ügyfeleket érintő további lényeges fejleményekről a cég a hivatalos felületein ad majd tájékoztatást, míg az informatikai szakemberek folyamatosan dolgoznak a szolgáltatások biztonságos helyreállításán.",
+      "content_format": "markdown",
+      "body": [
+        "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók jogosulatlanul hozzáfértek a társaság ügyviteli rendszerének adatbázisához. Az incidens során az ügyfelek utazási megrendeléseihez kapcsolódó személyes adatok is érintetté váltak, ami miatt a cég informatikai szakemberei haladéktalanul megkezdték az esemény teljes körű feltárását – közölte a társaság a Facebook-oldalán, majd az MTI is beszámolt róla az Indexen és más felületeken keresztül.",
+        "A biztonsági monitoringrendszernek köszönhetően a cég rövid időn belül észlelte a behatolást, és a további károk megelőzése érdekében az érintett rendszereket elkülönítette, valamint elővigyázatosságból egyes online szolgáltatásait – köztük a weboldalt is – átmenetileg leállította, hogy megóvja azokat és az utasok adatait. A vizsgálat jelenlegi szakaszában megállapították, hogy egy szűk ügyfélkör korábbi online befizetéseihez kapcsolódó e-mail-címek kerültek illetéktelen kézbe. További személyes adatok eltulajdonításáról eddig nem találtak bizonyítékot, de ezt a lehetőséget a vizsgálat lezárásáig nem zárják ki.",
+        "Az eddigi adatok szerint az ügyfelek utazási megrendeléseihez kapcsolódóan név, lakcím, születési adatok, telefonszám, e-mail-cím, valamint egyes esetekben útiokmány-azonosítók is szerepelhetnek az adatbázisban. Az azonosított, illetéktelenekhez került fájlok ugyanakkor bankkártyaszámokat nem tartalmaztak. Az IBUSZ elrendelte az érintett jelszavak cseréjét, ellenőrizte a hozzáférési jogosultságokat, megkezdte az informatikai környezet teljes körű biztonsági felülvizsgálatát,",
+        "A cég felhívta a figyelmet arra, hogy az esemény miatt fennáll a veszélye annak, hogy illetéktelenek az IBUSZ vagy más szolgáltatók nevében megtévesztő üzenetekkel keresik meg az ügyfeleket. Ezért arra kérnek mindenkit, hogy a következő időszakban kezeljék körültekintően azokat a megkereséseket, amelyek korábbi utazásra vagy foglalásra hivatkoznak, ismételt befizetést, sürgős pénzügyi teljesítést kérnek, visszatérítést, jóváírást vagy kártérítést ígérnek, illetve személyes vagy banki adatok megerősítését követelik.",
+        "Az ügyfeleknek azt is jelezték, hogy a gyanús üzenetekben szereplő hivatkozásokra ne kattintsanak, mellékletet ne nyissanak meg, és ne adják meg banki belépési adataikat, jelszavaikat vagy egyszer használatos jóváhagyó kódjaikat. Amennyiben egy megkeresés hitelességéről kétség merül fel, az ügyfelek a cég hivatalos elérhetőségein – a cég hivatalos elérhetőségein vagy utazási irodáik munkatársainál – tájékozódhatnak a lefoglalt utazásokkal és egyéb kérdéseikkel kapcsolatban.",
+        "A Kádár-korszak legnagyobb utazási irodája ma magyar magántulajdonban van; az IBUSZ 2025-ben nagyjából százezer utast szolgált ki, 35 milliárd forintos árbevétellel. A vizsgálat eredményeiről és az ügyfeleket érintő további lényeges fejleményekről a cég a hivatalos felületein ad majd tájékoztatást, míg az informatikai szakemberek folyamatosan dolgoznak a szolgáltatások biztonságos helyreállításán."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 3,
+      "word_count": 405,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Data_Security_Breach_%2829723649810%29.jpg/1280px-Data_Security_Breach_%2829723649810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Every image posted in the Blogtrepreneur Flickr Photostream is available for use under the Creative Commons Attribution License.\nPlease provide attribution via a link to blogtrepreneur.com/tech\nYou ge",
+        "credit": "Blogtrepreneur / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Data_Security_Breach_(29723649810).jpg",
+        "exact": true,
+        "entity": "Data breach",
+        "vision_score": 10.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://hvg.hu/itthon/20261229_ibusz-informatikai-rendszer-tamadas-szemelyes-adatok",
+          "title": "Támadás érte az IBUSZ informatikai rendszerét, az ügyfelek személyes adataihoz is hozzáfértek",
+          "publisher": "hvg.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://telex.hu/techtud/2026/12/29/betortek-az-ibusz-informatikai-rendszerebe-az-utazok-szemelyes-adataihoz-is-hozzafertek",
+          "title": "Betörtek az IBUSZ informatikai rendszerébe, az utazók személyes adataihoz is hozzáfértek",
+          "publisher": "telex.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://index.hu/belfold/2026/12/29/ibusz-informatikai-rendszer-tamadas-adatbazis-ugyfelek/",
+          "title": "Külső támadás érte az IBUSZ rendszerét, e-mail-címek kerülhettek ki",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://444.hu/2026/12/29/karacsonykor-feltortek-az-ibusz-informatikai-rendszeret?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "title": "Karácsonykor feltörték az IBUSZ informatikai rendszerét",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/",
+          "title": "Hackertámadás érte a Bubbles rendszerét, több ezer ügyfél adatai kerülhettek veszélybe",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": "2026-12-29T18:20:43+01:00"
+      },
+      "hot_score": 11.88,
+      "clickbait_from": 2,
+      "category_meta": {
+        "source_links": [
+          "https://hvg.hu/itthon/20261229_ibusz-informatikai-rendszer-tamadas-szemelyes-adatok",
+          "https://telex.hu/techtud/2026/12/29/betortek-az-ibusz-informatikai-rendszerebe-az-utazok-szemelyes-adataihoz-is-hozzafertek",
+          "https://index.hu/belfold/2026/12/29/ibusz-informatikai-rendszer-tamadas-adatbazis-ugyfelek/",
+          "https://444.hu/2026/12/29/karacsonykor-feltortek-az-ibusz-informatikai-rendszeret?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      },
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "url": "/kozelet/2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra/",
+      "seo": {
+        "meta_title": "Szenteste csaptak le a hackerek az IBUSZ-ra",
+        "meta_description": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók hozzáfértek az ügyfelek személyes adataihoz is. A cég",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Data_Security_Breach_%2829723649810%29.jpg/1280px-Data_Security_Breach_%2829723649810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "206e18aa9d645406ce0391ca44a889d61cf37b39ebe36064423f90e6e8fc2be3",
+      "pipeline_run_id": "52567943346",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-29T18:20:43+01:00",
+      "updated_at": "2026-12-29T18:20:43+01:00",
+      "published_at": "2026-12-29T18:20:43+01:00",
+      "expires_at": null
+    },
     {
       "id": "1da3aa0c-16d9-517d-9831-ea4c44af839f",
       "slug": "2026-12-29-sulyos-sibalesetet-szenvedett-frederic-von-anhalt-felhagy-a-teli-spor",
@@ -76660,157 +76795,6 @@
       "created_at": "2026-11-06T07:40:03+01:00",
       "updated_at": "2026-11-06T08:53:55+00:00",
       "published_at": "2026-11-06T07:40:03+01:00",
-      "expires_at": null
-    },
-    {
-      "id": "34638c51-51ce-5b5b-a036-0a23fd7b3f22",
-      "slug": "2026-11-06-dronelharito-pajzsot-vontak-a-karmelita-kolostor-kore",
-      "status": "published",
-      "category": "kozelet",
-      "subcategory": null,
-      "tags": [
-        "Orbán Viktor",
-        "Karmelita kolostor",
-        "Honvédelmi Minisztérium",
-        "drónvédelem",
-        "nemzetbiztonság"
-      ],
-      "title": "Drónelhárító pajzsot vontak a Karmelita kolostor köré",
-      "subtitle": null,
-      "lead": "Titkosított szerződés keretében látták el drónelhárító rendszerrel Orbán Viktor korábbi hivatali helyszínét, a Karmelita kolostort. A szakértők szerint a védelmi intézkedés a modern objektumbiztonság elengedhetetlen része, különösen egy érzékeny, nagyvárosi kormányzati környezetben.",
-      "key_points": [
-        "A Honvédelmi Minisztérium megerősítette a drónvédelmi rendszer telepítését a Karmelitában.",
-        "A rendszerre vonatkozó szerződés minősített, így annak részleteit nem hozták nyilvánosságra.",
-        "A berendezés drónok észlelésére, bemérésére és esetleges hatástalanítására is alkalmas.",
-        "Szakértők szerint városi környezetben elsődleges cél a kémkedésre használt eszközök kiszűrése."
-      ],
-      "content": "A Honvédelmi Minisztérium hivatalosan is megerősítette, hogy drónvédelmi rendszert alakítottak ki Orbán Viktor volt miniszterelnök egykori munkahelyén, a budai Várban található Karmelita kolostornál. Bár a környéken már korábban is beszéltek rejtélyes antennák megjelenéséről, a tárca a sajtómegkeresésekre adott válaszában közölte: a technikai megoldásokra vonatkozó szerződés minősített, amelyet a Katonai Nemzetbiztonsági Szolgálat főigazgató-helyettese titkosított. Az áprilisi kormányváltást követően Magyar Péter kormányfő az Alkotmány utcába tette át a székhelyét, a Karmelita funkcióváltása utáni technikai protokollokról azonban a minisztérium nem adott felvilágosítást.\n\nTálas Péter biztonságpolitikai szakértő szerint egyáltalán nem szokatlan, hogy egy ilyen jelentőségű objektumot drónelhárító rendszerrel biztosítanak. A korszerű védelem alapvető elvárás, hiszen ezek az eszközök képesek az alacsonyan repülő drónok felderítésére, bemérésére, illetve azok típusának és fenyegetettségi szintjének megállapítására. A szakértő rámutatott, hogy a városi környezet speciális kihívásokat rejt: a rendszernek kezelnie kell a téves riasztásokat, a sűrűn lakott területeken a civil eszközök zavarásának elkerülését, miközben minimalizálni kell a lehulló alkatrészek okozta kockázatokat is.\n\nA rendszer működési elve a hasonló technológiáknál általában radarok, rádiófrekvenciás érzékelők, optikai eszközök, hőkamerák és akusztikus érzékelők kombinációján alapul. Utóbbiak a drónok hangjának detektálásával dolgoznak, ami nagyvárosi környezetben jelentősen nehezebb feladat. Amennyiben egy eszköz fenyegetést jelent, az elhárítás többféle módszertant követhet: a kommunikációs csatornák zavarásától kezdve az irányítás átvételéig, amely bizonyos fejlett technológiákkal lehetővé teheti az eszköz irányított leszállásra kényszerítését. Végső esetben fizikai beavatkozásra is sor kerülhet, például hálóval vagy elfogó drónnal történő hatástalanítással.\n\nA védelem nem kizárólag a fizikai támadások, például robbantások kivédésére irányul; Budapest belvárosában a kémkedési feladatokat ellátó drónok azonosítása és megakadályozása prioritást élvez. Bár az ukrán fronton a drónok harci alkalmazása folyamatos fejlesztést igényel, a Karmelita környéki elhárítás pontos műszaki paraméterei nem ismertek. Mivel a környező kormányzati épületek miatt a terület fokozottan védett, a rendszer működése az új kormányzati székhelyek kialakítása után is szakmailag indokolható maradhat.\n\nMagyarország légterének védelme kiemelt kérdés, amelyet a 2022 márciusában történt eset is tematizált: akkor egy, az országon áthaladó drón repült be. A honvédség döntéseit titkosították, ami jól mutatja az objektumvédelmi és drónelhárítási intézkedések körüli adatkezelés szigorát.",
-      "content_format": "markdown",
-      "body": [
-        "A Honvédelmi Minisztérium hivatalosan is megerősítette, hogy drónvédelmi rendszert alakítottak ki Orbán Viktor volt miniszterelnök egykori munkahelyén, a budai Várban található Karmelita kolostornál. Bár a környéken már korábban is beszéltek rejtélyes antennák megjelenéséről, a tárca a sajtómegkeresésekre adott válaszában közölte: a technikai megoldásokra vonatkozó szerződés minősített, amelyet a Katonai Nemzetbiztonsági Szolgálat főigazgató-helyettese titkosított. Az áprilisi kormányváltást követően Magyar Péter kormányfő az Alkotmány utcába tette át a székhelyét, a Karmelita funkcióváltása utáni technikai protokollokról azonban a minisztérium nem adott felvilágosítást.",
-        "Tálas Péter biztonságpolitikai szakértő szerint egyáltalán nem szokatlan, hogy egy ilyen jelentőségű objektumot drónelhárító rendszerrel biztosítanak. A korszerű védelem alapvető elvárás, hiszen ezek az eszközök képesek az alacsonyan repülő drónok felderítésére, bemérésére, illetve azok típusának és fenyegetettségi szintjének megállapítására. A szakértő rámutatott, hogy a városi környezet speciális kihívásokat rejt: a rendszernek kezelnie kell a téves riasztásokat, a sűrűn lakott területeken a civil eszközök zavarásának elkerülését, miközben minimalizálni kell a lehulló alkatrészek okozta kockázatokat is.",
-        "A rendszer működési elve a hasonló technológiáknál általában radarok, rádiófrekvenciás érzékelők, optikai eszközök, hőkamerák és akusztikus érzékelők kombinációján alapul. Utóbbiak a drónok hangjának detektálásával dolgoznak, ami nagyvárosi környezetben jelentősen nehezebb feladat. Amennyiben egy eszköz fenyegetést jelent, az elhárítás többféle módszertant követhet: a kommunikációs csatornák zavarásától kezdve az irányítás átvételéig, amely bizonyos fejlett technológiákkal lehetővé teheti az eszköz irányított leszállásra kényszerítését. Végső esetben fizikai beavatkozásra is sor kerülhet, például hálóval vagy elfogó drónnal történő hatástalanítással.",
-        "A védelem nem kizárólag a fizikai támadások, például robbantások kivédésére irányul; Budapest belvárosában a kémkedési feladatokat ellátó drónok azonosítása és megakadályozása prioritást élvez. Bár az ukrán fronton a drónok harci alkalmazása folyamatos fejlesztést igényel, a Karmelita környéki elhárítás pontos műszaki paraméterei nem ismertek. Mivel a környező kormányzati épületek miatt a terület fokozottan védett, a rendszer működése az új kormányzati székhelyek kialakítása után is szakmailag indokolható maradhat.",
-        "Magyarország légterének védelme kiemelt kérdés, amelyet a 2022 márciusában történt eset is tematizált: akkor egy, az országon áthaladó drón repült be. A honvédség döntéseit titkosították, ami jól mutatja az objektumvédelmi és drónelhárítási intézkedések körüli adatkezelés szigorát."
-      ],
-      "pull_quote": null,
-      "reading_time_min": 2,
-      "word_count": 362,
-      "locale": "hu-HU",
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/SzinhazUtcaFotoThalerTamas4.jpg/1280px-SzinhazUtcaFotoThalerTamas4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1185,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "1014 Budapest, Színház utca 5.",
-        "credit": "Thaler Tamas / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:SzinhazUtcaFotoThalerTamas4.jpg",
-        "exact": true,
-        "entity": "Karmelita kolostor",
-        "unverified": true
-      },
-      "inline_images": [],
-      "sources": [
-        {
-          "url": "https://index.hu/belfold/2026/11/06/orban-viktor-karmelita-kolostor-dron-elharito-rendszer-objektum-vedelem/",
-          "title": "Drónelhárító rendszerrel védték Orbán Viktort a karmelitában",
-          "publisher": "index.hu",
-          "license": null,
-          "accessed_at": "2026-11-06T07:36:34+01:00"
-        },
-        {
-          "url": "https://hvg.hu/itthon/20261106_honvedelmi-miniszterium-dronelharito-rendszer-orban-viktor-karmelita-kolostor-ebx",
-          "title": "Drónelhárító rendszerrel is védték Orbán Viktort a Karmelitában",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-11-06T07:36:34+01:00"
-        },
-        {
-          "url": "https://444.hu/2026/11/06/dronelharito-rendszer-is-vedte-orban-viktort-a-karmelitaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "title": "Drónelhárító rendszer is védte Orbán Viktort a Karmelitában",
-          "publisher": "444.hu",
-          "license": null,
-          "accessed_at": "2026-11-06T07:36:34+01:00"
-        },
-        {
-          "url": "https://hvg.hu/itthon/20261105_orban-viktor-merkely-bela-tavozas-egyetem-modellvaltas",
-          "title": "Orbán Viktor: Merkely Béla távozása a Tisza-kormány felsőoktatási rombolását jelképezi",
-          "publisher": "hvg.hu",
-          "license": null,
-          "accessed_at": "2026-11-06T07:36:34+01:00"
-        }
-      ],
-      "quote": {
-        "text": "A korszerű objektumvédelemhez hozzátartozik a drónvédelmi rendszer, a telepítés egyáltalán nem tekinthető rendkívüli intézkedésnek",
-        "who": "Tálas Péter biztonságpolitikai szakértő",
-        "after": 1
-      },
-      "authorship": {
-        "mode": "ai_generated",
-        "byline": "Kollektíva szerkesztőség",
-        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-        "prompt_version": "section-v2",
-        "reviewed_by": null,
-        "reviewed_at": "2026-11-06T07:38:55+01:00"
-      },
-      "hot_score": 9.23,
-      "clickbait_from": 3,
-      "category_meta": {
-        "source_links": [
-          "https://index.hu/belfold/2026/11/06/orban-viktor-karmelita-kolostor-dron-elharito-rendszer-objektum-vedelem/",
-          "https://hvg.hu/itthon/20261106_honvedelmi-miniszterium-dronelharito-rendszer-orban-viktor-karmelita-kolostor-ebx",
-          "https://444.hu/2026/11/06/dronelharito-rendszer-is-vedte-orban-viktort-a-karmelitaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        ]
-      },
-      "date": "2026-11-06",
-      "date_label": "november 6.",
-      "url": "/kozelet/2026-11-06-dronelharito-pajzsot-vontak-a-karmelita-kolostor-kore/",
-      "seo": {
-        "meta_title": "Drónelhárító pajzsot vontak a Karmelita kolostor köré",
-        "meta_description": "Titkosított szerződés keretében látták el drónelhárító rendszerrel Orbán Viktor korábbi hivatali helyszínét, a Karmelita kolostort. A szakértők szerint a védelm",
-        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-11-06-dronelharito-pajzsot-vontak-a-karmelita-kolostor-kore/",
-        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/SzinhazUtcaFotoThalerTamas4.jpg/1280px-SzinhazUtcaFotoThalerTamas4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "noindex": false,
-        "schema_type": "NewsArticle"
-      },
-      "monetization": {
-        "ads_enabled": true,
-        "brand_safety": "safe",
-        "sponsored": false,
-        "sponsor_name": null,
-        "affiliate_links": false
-      },
-      "related_ids": [
-        "2726bce8-4953-5493-adcd-c2e99e706ec8",
-        "687447d7-668e-5251-a155-15875c4fe493",
-        "27173e44-bcf6-5553-a6d2-1c19e1b9591b"
-      ],
-      "see_also": [
-        {
-          "title": "Orbán rokonai kimaradhatnak az új NAV-os vagyonvizsgálatból",
-          "url": "/kozelet/2026-10-12-orban-rokonai-kimaradhatnak-az-uj-nav-os-vagyonvizsgalatbol/",
-          "date": "2026-10-12"
-        },
-        {
-          "title": "Orbán Viktor az ENSZ élére vágyik? Magyar Péter durván beszólt a volt miniszterelnöknek",
-          "url": "/kozelet/2026-10-29-maffiafonokoket-emlegetett-magyar-peter-orban-esetleges-ensz-fotitkar/",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "A papírok szerint bele sem szólt, mégis hatalmas összegeket égettek el a volt vezérkari főnök villáján",
-          "url": "/kozelet/2026-10-26-felkesznek-hittek-megis-640-milliobol-fejeztek-be-ruszin-szendi-szolg/",
-          "date": "2026-10-26"
-        }
-      ],
-      "thread_id": "2726bce8-4953-5493-adcd-c2e99e706ec8",
-      "dedupe_hash": "b0380ddddec575bf26927b61a7fda9cce70f27bf840ec0e79d159cede83e8b7c",
-      "pipeline_run_id": "42172739974",
-      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2026-11-06T07:38:55+01:00",
-      "updated_at": "2026-11-06T07:38:55+01:00",
-      "published_at": "2026-11-06T07:38:55+01:00",
       "expires_at": null
     }
   ]

@@ -3356,6 +3356,230 @@
         "note": "⚡ Bulvár: jóváhagyás nélkül kiraktam."
       },
       "live": true
+    },
+    {
+      "id": "e66b43fd-db50-5661-a935-8100e4ac4996",
+      "slug": "2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra",
+      "status": "published",
+      "category": "kozelet",
+      "subcategory": null,
+      "tags": [
+        "IBUSZ",
+        "adatvédelmi incidens",
+        "hackertámadás",
+        "utazási iroda"
+      ],
+      "title": "Szenteste csaptak le a hackerek az IBUSZ-ra",
+      "subtitle": null,
+      "lead": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók hozzáfértek az ügyfelek személyes adataihoz is. A cég azonnal intézkedett, leállította a weboldalt, és vizsgálatot indított.",
+      "key_points": [
+        "December 24-én külső támadás érte az IBUSZ informatikai rendszerét.",
+        "A támadók hozzáfértek az utazási megrendelésekhez kapcsolódó adatbázishoz.",
+        "Egy szűk ügyfélkör e-mail-címei és adatai kerülhettek illetéktelen kézbe.",
+        "Az IBUSZ az incidens miatt leállította a weboldalát, és értesítette a hatóságokat."
+      ],
+      "content": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók jogosulatlanul hozzáfértek a társaság ügyviteli rendszerének adatbázisához. Az incidens során az ügyfelek utazási megrendeléseihez kapcsolódó személyes adatok is érintetté váltak, ami miatt a cég informatikai szakemberei haladéktalanul megkezdték az esemény teljes körű feltárását – közölte a társaság a Facebook-oldalán, majd az MTI is beszámolt róla az Indexen és más felületeken keresztül.\n\nA biztonsági monitoringrendszernek köszönhetően a cég rövid időn belül észlelte a behatolást, és a további károk megelőzése érdekében az érintett rendszereket elkülönítette, valamint elővigyázatosságból egyes online szolgáltatásait – köztük a weboldalt is – átmenetileg leállította, hogy megóvja azokat és az utasok adatait. A vizsgálat jelenlegi szakaszában megállapították, hogy egy szűk ügyfélkör korábbi online befizetéseihez kapcsolódó e-mail-címek kerültek illetéktelen kézbe. További személyes adatok eltulajdonításáról eddig nem találtak bizonyítékot, de ezt a lehetőséget a vizsgálat lezárásáig nem zárják ki.\n\nAz eddigi adatok szerint az ügyfelek utazási megrendeléseihez kapcsolódóan név, lakcím, születési adatok, telefonszám, e-mail-cím, valamint egyes esetekben útiokmány-azonosítók is szerepelhetnek az adatbázisban. Az azonosított, illetéktelenekhez került fájlok ugyanakkor bankkártyaszámokat nem tartalmaztak. Az IBUSZ elrendelte az érintett jelszavak cseréjét, ellenőrizte a hozzáférési jogosultságokat, megkezdte az informatikai környezet teljes körű biztonsági felülvizsgálatát,\n\nA cég felhívta a figyelmet arra, hogy az esemény miatt fennáll a veszélye annak, hogy illetéktelenek az IBUSZ vagy más szolgáltatók nevében megtévesztő üzenetekkel keresik meg az ügyfeleket. Ezért arra kérnek mindenkit, hogy a következő időszakban kezeljék körültekintően azokat a megkereséseket, amelyek korábbi utazásra vagy foglalásra hivatkoznak, ismételt befizetést, sürgős pénzügyi teljesítést kérnek, visszatérítést, jóváírást vagy kártérítést ígérnek, illetve személyes vagy banki adatok megerősítését követelik.\n\nAz ügyfeleknek azt is jelezték, hogy a gyanús üzenetekben szereplő hivatkozásokra ne kattintsanak, mellékletet ne nyissanak meg, és ne adják meg banki belépési adataikat, jelszavaikat vagy egyszer használatos jóváhagyó kódjaikat. Amennyiben egy megkeresés hitelességéről kétség merül fel, az ügyfelek a cég hivatalos elérhetőségein – a cég hivatalos elérhetőségein vagy utazási irodáik munkatársainál – tájékozódhatnak a lefoglalt utazásokkal és egyéb kérdéseikkel kapcsolatban.\n\nA Kádár-korszak legnagyobb utazási irodája ma magyar magántulajdonban van; az IBUSZ 2025-ben nagyjából százezer utast szolgált ki, 35 milliárd forintos árbevétellel. A vizsgálat eredményeiről és az ügyfeleket érintő további lényeges fejleményekről a cég a hivatalos felületein ad majd tájékoztatást, míg az informatikai szakemberek folyamatosan dolgoznak a szolgáltatások biztonságos helyreállításán.",
+      "content_format": "markdown",
+      "body": [
+        "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók jogosulatlanul hozzáfértek a társaság ügyviteli rendszerének adatbázisához. Az incidens során az ügyfelek utazási megrendeléseihez kapcsolódó személyes adatok is érintetté váltak, ami miatt a cég informatikai szakemberei haladéktalanul megkezdték az esemény teljes körű feltárását – közölte a társaság a Facebook-oldalán, majd az MTI is beszámolt róla az Indexen és más felületeken keresztül.",
+        "A biztonsági monitoringrendszernek köszönhetően a cég rövid időn belül észlelte a behatolást, és a további károk megelőzése érdekében az érintett rendszereket elkülönítette, valamint elővigyázatosságból egyes online szolgáltatásait – köztük a weboldalt is – átmenetileg leállította, hogy megóvja azokat és az utasok adatait. A vizsgálat jelenlegi szakaszában megállapították, hogy egy szűk ügyfélkör korábbi online befizetéseihez kapcsolódó e-mail-címek kerültek illetéktelen kézbe. További személyes adatok eltulajdonításáról eddig nem találtak bizonyítékot, de ezt a lehetőséget a vizsgálat lezárásáig nem zárják ki.",
+        "Az eddigi adatok szerint az ügyfelek utazási megrendeléseihez kapcsolódóan név, lakcím, születési adatok, telefonszám, e-mail-cím, valamint egyes esetekben útiokmány-azonosítók is szerepelhetnek az adatbázisban. Az azonosított, illetéktelenekhez került fájlok ugyanakkor bankkártyaszámokat nem tartalmaztak. Az IBUSZ elrendelte az érintett jelszavak cseréjét, ellenőrizte a hozzáférési jogosultságokat, megkezdte az informatikai környezet teljes körű biztonsági felülvizsgálatát,",
+        "A cég felhívta a figyelmet arra, hogy az esemény miatt fennáll a veszélye annak, hogy illetéktelenek az IBUSZ vagy más szolgáltatók nevében megtévesztő üzenetekkel keresik meg az ügyfeleket. Ezért arra kérnek mindenkit, hogy a következő időszakban kezeljék körültekintően azokat a megkereséseket, amelyek korábbi utazásra vagy foglalásra hivatkoznak, ismételt befizetést, sürgős pénzügyi teljesítést kérnek, visszatérítést, jóváírást vagy kártérítést ígérnek, illetve személyes vagy banki adatok megerősítését követelik.",
+        "Az ügyfeleknek azt is jelezték, hogy a gyanús üzenetekben szereplő hivatkozásokra ne kattintsanak, mellékletet ne nyissanak meg, és ne adják meg banki belépési adataikat, jelszavaikat vagy egyszer használatos jóváhagyó kódjaikat. Amennyiben egy megkeresés hitelességéről kétség merül fel, az ügyfelek a cég hivatalos elérhetőségein – a cég hivatalos elérhetőségein vagy utazási irodáik munkatársainál – tájékozódhatnak a lefoglalt utazásokkal és egyéb kérdéseikkel kapcsolatban.",
+        "A Kádár-korszak legnagyobb utazási irodája ma magyar magántulajdonban van; az IBUSZ 2025-ben nagyjából százezer utast szolgált ki, 35 milliárd forintos árbevétellel. A vizsgálat eredményeiről és az ügyfeleket érintő további lényeges fejleményekről a cég a hivatalos felületein ad majd tájékoztatást, míg az informatikai szakemberek folyamatosan dolgoznak a szolgáltatások biztonságos helyreállításán."
+      ],
+      "pull_quote": null,
+      "reading_time_min": 3,
+      "word_count": 405,
+      "locale": "hu-HU",
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Data_Security_Breach_%2829723649810%29.jpg/1280px-Data_Security_Breach_%2829723649810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Every image posted in the Blogtrepreneur Flickr Photostream is available for use under the Creative Commons Attribution License.\nPlease provide attribution via a link to blogtrepreneur.com/tech\nYou ge",
+        "credit": "Blogtrepreneur / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Data_Security_Breach_(29723649810).jpg",
+        "exact": true,
+        "entity": "Data breach",
+        "vision_score": 10.0
+      },
+      "inline_images": [],
+      "sources": [
+        {
+          "url": "https://hvg.hu/itthon/20261229_ibusz-informatikai-rendszer-tamadas-szemelyes-adatok",
+          "title": "Támadás érte az IBUSZ informatikai rendszerét, az ügyfelek személyes adataihoz is hozzáfértek",
+          "publisher": "hvg.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://telex.hu/techtud/2026/12/29/betortek-az-ibusz-informatikai-rendszerebe-az-utazok-szemelyes-adataihoz-is-hozzafertek",
+          "title": "Betörtek az IBUSZ informatikai rendszerébe, az utazók személyes adataihoz is hozzáfértek",
+          "publisher": "telex.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://index.hu/belfold/2026/12/29/ibusz-informatikai-rendszer-tamadas-adatbazis-ugyfelek/",
+          "title": "Külső támadás érte az IBUSZ rendszerét, e-mail-címek kerülhettek ki",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://444.hu/2026/12/29/karacsonykor-feltortek-az-ibusz-informatikai-rendszeret?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "title": "Karácsonykor feltörték az IBUSZ informatikai rendszerét",
+          "publisher": "444.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        },
+        {
+          "url": "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/",
+          "title": "Hackertámadás érte a Bubbles rendszerét, több ezer ügyfél adatai kerülhettek veszélybe",
+          "publisher": "index.hu",
+          "license": null,
+          "accessed_at": "2026-12-29T18:18:41+01:00"
+        }
+      ],
+      "quote": null,
+      "authorship": {
+        "mode": "ai_generated",
+        "byline": "Kollektíva szerkesztőség",
+        "model": "gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+        "prompt_version": "section-v2",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "hot_score": 11.88,
+      "title_options": [
+        "Szenteste csaptak le a hackerek az IBUSZ-ra",
+        "Karácsonykor törték fel az IBUSZ rendszerét"
+      ],
+      "clickbait_from": 2,
+      "image_options": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Data_Security_Breach_%2829723649810%29.jpg/1280px-Data_Security_Breach_%2829723649810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1200,
+          "height": 900,
+          "kind": "photo",
+          "pos": "center",
+          "alt": "Every image posted in the Blogtrepreneur Flickr Photostream is available for use under the Creative Commons Attribution License.\nPlease provide attribution via a link to blogtrepreneur.com/tech\nYou ge",
+          "credit": "Blogtrepreneur / Wikimedia Commons",
+          "license": "CC BY 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Data_Security_Breach_(29723649810).jpg",
+          "exact": true,
+          "entity": "Data breach",
+          "vision_score": 10.0
+        },
+        {
+          "url": "https://xn--kollektva-m5a.hu/public/img/gen/kozelet-1798564818-0.jpg",
+          "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/kozelet-1798564818-0.jpg",
+          "kind": "photo",
+          "alt": "Karácsonykor törték fel az IBUSZ rendszerét",
+          "likeness": false,
+          "credit": "Kollektíva illusztráció",
+          "license": "saját grafika",
+          "source_url": "https://xn--kollektva-m5a.hu/info/#impresszum",
+          "generated": true
+        }
+      ],
+      "story": [
+        {
+          "title": "Támadás érte az IBUSZ informatikai rendszerét, az ügyfelek személyes adataihoz is hozzáfértek",
+          "link": "https://hvg.hu/itthon/20261229_ibusz-informatikai-rendszer-tamadas-szemelyes-adatok",
+          "summary": "A támadás december 24-én történt, a cég informatikai szakemberei dolgoznak az esemény teljes körű feltárásán.",
+          "source": "hvg.hu",
+          "related": null,
+          "hot_score": 11.88
+        },
+        {
+          "title": "Betörtek az IBUSZ informatikai rendszerébe, az utazók személyes adataihoz is hozzáfértek",
+          "link": "https://telex.hu/techtud/2026/12/29/betortek-az-ibusz-informatikai-rendszerebe-az-utazok-szemelyes-adataihoz-is-hozzafertek",
+          "summary": "A támadás december 24-én történt, a cég még a weboldalát is leállította.",
+          "source": "telex.hu",
+          "related": null,
+          "hot_score": null
+        },
+        {
+          "title": "Külső támadás érte az IBUSZ rendszerét, e-mail-címek kerülhettek ki",
+          "link": "https://index.hu/belfold/2026/12/29/ibusz-informatikai-rendszer-tamadas-adatbazis-ugyfelek/",
+          "summary": "Szenteste csaptak le a hackerek.",
+          "source": "index.hu",
+          "related": null,
+          "hot_score": null
+        },
+        {
+          "title": "Karácsonykor feltörték az IBUSZ informatikai rendszerét",
+          "link": "https://444.hu/2026/12/29/karacsonykor-feltortek-az-ibusz-informatikai-rendszeret?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "summary": "December 24-én hackertámadás érte az IBUSZ-t, a támadók az utazási iroda ügyfeleinek személyes adataihoz is hozzáfértek – közölte kedden a cég. Az eddigi vizsgálat szerint az online fizető ügyfelek egy kisebb részének az e-mail-címei kerültek ki. Az azonosított fájlok bankkártyaszámokat nem tartalmaztak. Az IBUSZ honlapját elővigyázatosságból egyelőre teljesen leállították , a cég informatikusai az ünnepek alatt is dolgoztak a helyreállításon. Az utazási iroda arra figyelmezteti ügyfeleit, hogy a nevükben csalók is jelentkezhetnek, akik ismételt befizetést kérhetnek, vagy éppen visszatérítést,",
+          "source": "444.hu",
+          "related": null,
+          "hot_score": null
+        },
+        {
+          "title": "Hackertámadás érte a Bubbles rendszerét, több ezer ügyfél adatai kerülhettek veszélybe",
+          "link": "https://index.hu/belfold/2026/12/29/mosoda-biztonsag-adatok-hacker-adat-bazis-visszaeles/",
+          "summary": "Rengeteg személyes adat szivárgott ki.",
+          "source": "index.hu",
+          "related": true,
+          "hot_score": null
+        }
+      ],
+      "category_meta": {
+        "source_links": [
+          "https://hvg.hu/itthon/20261229_ibusz-informatikai-rendszer-tamadas-szemelyes-adatok",
+          "https://telex.hu/techtud/2026/12/29/betortek-az-ibusz-informatikai-rendszerebe-az-utazok-szemelyes-adataihoz-is-hozzafertek",
+          "https://index.hu/belfold/2026/12/29/ibusz-informatikai-rendszer-tamadas-adatbazis-ugyfelek/",
+          "https://444.hu/2026/12/29/karacsonykor-feltortek-az-ibusz-informatikai-rendszeret?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        ]
+      },
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "url": "/kozelet/2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra/",
+      "seo": {
+        "meta_title": "Szenteste csaptak le a hackerek az IBUSZ-ra",
+        "meta_description": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók hozzáfértek az ügyfelek személyes adataihoz is. A cég",
+        "canonical_url": "https://xn--kollektva-m5a.hu/kozelet/2026-12-29-szenteste-csaptak-le-a-hackerek-az-ibusz-ra/",
+        "og_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Data_Security_Breach_%2829723649810%29.jpg/1280px-Data_Security_Breach_%2829723649810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "noindex": false,
+        "schema_type": "NewsArticle"
+      },
+      "monetization": {
+        "ads_enabled": true,
+        "brand_safety": "safe",
+        "sponsored": false,
+        "sponsor_name": null,
+        "affiliate_links": false
+      },
+      "related_ids": [],
+      "see_also": [],
+      "thread_id": null,
+      "dedupe_hash": "206e18aa9d645406ce0391ca44a889d61cf37b39ebe36064423f90e6e8fc2be3",
+      "pipeline_run_id": "52567943346",
+      "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
+      "created_at": "2026-12-29T18:20:43+01:00",
+      "updated_at": "2026-12-29T18:20:43+01:00",
+      "published_at": "2026-12-29T18:20:43+01:00",
+      "expires_at": null,
+      "legal": {
+        "level": 0,
+        "issues": []
+      },
+      "review": {
+        "title": 0,
+        "image": 0,
+        "sent_at": "2026-12-29T17:20:41+00:00",
+        "head": "🆕 ÚJ · <b>Közélet</b> · forróság 11.88 · 5 forrás\n\n1) Szenteste csaptak le a hackerek az IBUSZ-ra\n2) Karácsonykor törték fel az IBUSZ rendszerét\n\n<b>Források:</b> hvg.hu, telex.hu, index.hu, 444.hu, index.hu\n\n⚖️ Jogi ellenőrzés: 🟢 nincs jelzés",
+        "lead": "Külső támadás érte az IBUSZ Utazási Irodák Kft. informatikai rendszerét december 24-én, amellyel a támadók hozzáfértek az ügyfelek személyes adataihoz is. A cég azonnal intézkedett, leállította a weboldalt, és vizsgálatot indított.",
+        "ctl_photo": true,
+        "control_id": 11429,
+        "msg_ids": [],
+        "note": "⚡ Közélet: jóváhagyás nélkül kiraktam."
+      },
+      "live": true
     }
   ]
 }
