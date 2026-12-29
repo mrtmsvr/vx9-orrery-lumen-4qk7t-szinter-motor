@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "dd117a04-44ce-5b2e-90c2-9d1900536584",
+      "slug": "2026-12-29-europa-a-palackokkal-kuzd-van-ahol-ez-a-szocialis-halo-mashol-csak-a",
+      "url": "/kozelet/2026-12-29-europa-a-palackokkal-kuzd-van-ahol-ez-a-szocialis-halo-mashol-csak-a/",
+      "title": "Európa a palackokkal küzd: van, ahol ez a szociális háló, máshol csak a szemét",
+      "lead": "Az európai palack-visszaváltási rendszerek működését és társadalmi hatásait vizsgálta a Telex.hu videója, amelyből kiderül, hogy a magyarországi célkitűzések szerint 2029-re érhetik el a 90 százalékos arányt. A betétdíjas megoldások azonban az újrahasznosítás mellett mélyebb szociális és logisztikai kérdéseket is felvetnek.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-29",
+      "date_label": "december 29.",
+      "created_at": "2026-12-29T20:39:04+01:00",
+      "published_at": "2026-12-29T20:39:04+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "palack-visszaváltás",
+        "környezetvédelem",
+        "újrahasznosítás",
+        "Telex",
+        "gazdaság"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-dac03925c0.jpg",
+        "kind": "photo",
+        "alt": "„Ne nyúlj a szemetemhez!” – Hogyan küzd meg Európa a palackhelyzettel?",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "afd2309e-b193-5cb8-9d48-dd1f181eacaa",
       "slug": "2026-12-29-kigyulladt-az-erdi-anyaotthon-tizenket-gyerek-maradt-otthon-nelkul",
       "url": "/kozelet/2026-12-29-kigyulladt-az-erdi-anyaotthon-tizenket-gyerek-maradt-otthon-nelkul/",
@@ -4417,37 +4447,7 @@
         "pos": "top",
         "alt": "Medical emergency in the street of Belgrade"
       }
-    },
-    {
-      "id": "b2c37404-7641-5fb1-a696-ea8af346f111",
-      "slug": "2026-12-12-hadiipari-gyar-robbant-fel-a-szerb-fovaros-kozeleben",
-      "url": "/vilag/2026-12-12-hadiipari-gyar-robbant-fel-a-szerb-fovaros-kozeleben/",
-      "title": "Hadiipari gyár robbant fel a szerb főváros közelében",
-      "lead": "Szombat hajnalban hatalmas robbanássorozat rázta meg a Belgrád közelében található bariči Prva Iskra hadiipari gyárat, aminek következtében rendkívüli helyzetet hirdettek, és megkezdték a környék evakuálását. A detonációkban sokan megsérültek, a hatóságok pedig a tűz továbbterjedését próbálják megakadályozni.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-12",
-      "date_label": "december 12.",
-      "created_at": "2026-12-12T07:53:19+01:00",
-      "published_at": "2026-12-12T07:53:19+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Szerbia",
-        "robbanás",
-        "hadiipar",
-        "Belgrád",
-        "evakuálás"
-      ],
-      "hero_image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beograd_collage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 1200,
-        "height": 2400,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Belgrade- photomontage (Panorama of  Belgrade, House of the National Assembly, New Palace, Avala Tower, Ušće Tower, Gardoš Tower, The Serbian Academy of Sciences and Arts' building, Church of Saint Sa"
-      }
     }
   ],
-  "updated_at": "2026-12-29T20:37:52+01:00"
+  "updated_at": "2026-12-29T20:39:06+01:00"
 }
