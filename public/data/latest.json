@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "12108ced-d603-5b60-8472-313b99db32f4",
+      "slug": "2026-12-30-nulla-zoldfelulet-es-szazszazalekos-beepites-kiemelt-statuszt-kapott",
+      "url": "/kozelet/2026-12-30-nulla-zoldfelulet-es-szazszazalekos-beepites-kiemelt-statuszt-kapott/",
+      "title": "Nulla zöldfelület és százszázalékos beépítés: kiemelt státuszt kapott a lajosmizsei vasútvonal",
+      "lead": "Kiemelt beruházássá nyilvánította a kormány a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztését. A Pest Megyei Kormányhivatal koordinálásával zajló projekt érintett területein a beépítési szabályok is lazulnak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-30",
+      "date_label": "december 30.",
+      "created_at": "2026-12-30T09:40:29+01:00",
+      "published_at": "2026-12-30T09:40:29+01:00",
+      "reading_time_min": 2,
+      "hot_score": 13.63,
+      "tags": [
+        "vasút",
+        "Kecskemét",
+        "Kőbánya-Kispest",
+        "Magyar Közlöny",
+        "beruházás"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Budapest%2C_K%C5%91b%C3%A1nya-Kispest_vas%C3%BAt%C3%A1llom%C3%A1s%2C_3.jpg/1280px-Budapest%2C_K%C5%91b%C3%A1nya-Kispest_vas%C3%BAt%C3%A1llom%C3%A1s%2C_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 797,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Budapest, Kőbánya-Kispest vasútállomás"
+      }
+    },
+    {
       "id": "dd117a04-44ce-5b2e-90c2-9d1900536584",
       "slug": "2026-12-29-europa-a-palackokkal-kuzd-van-ahol-ez-a-szocialis-halo-mashol-csak-a",
       "url": "/kozelet/2026-12-29-europa-a-palackokkal-kuzd-van-ahol-ez-a-szocialis-halo-mashol-csak-a/",
@@ -4417,37 +4447,7 @@
         "pos": "center",
         "alt": "The Palace of Westminster (Houses of Parliament) from the dome on Methodist Central Hall, which is only open to the public once a year on Open House London weekend.\nPhotographer's notes: Each of the 1"
       }
-    },
-    {
-      "id": "6a75fad5-71ac-5041-86db-12d9acc169b8",
-      "slug": "2026-12-12-felrobbant-a-szerb-hadiuzem-bari-ban-hetszaz-folott-a-serultek-szama",
-      "url": "/vilag/2026-12-12-felrobbant-a-szerb-hadiuzem-bari-ban-hetszaz-folott-a-serultek-szama/",
-      "title": "Felrobbant a szerb hadiüzem Baričban, hétszáz fölött a sérültek száma",
-      "lead": "Szombatra virradóra szinte teljesen megsemmisült Szerbia egyik legfontosabb hadi- és vegyipari üzeme a Belgrád melletti Baričban. A detonációk miatt több mint hétszáz ember megsérült, halálos áldozatok is vannak, egy teljes település lakosságát pedig evakuálni kellett.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-12",
-      "date_label": "december 12.",
-      "created_at": "2026-12-12T10:14:20+01:00",
-      "published_at": "2026-12-12T10:14:20+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Szerbia",
-        "Belgrád",
-        "robbanás",
-        "hadiipar",
-        "katasztrófa"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Medical_emergency.jpg/1280px-Medical_emergency.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1200,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Medical emergency in the street of Belgrade"
-      }
     }
   ],
-  "updated_at": "2026-12-30T00:15:14+01:00"
+  "updated_at": "2026-12-30T09:40:32+01:00"
 }
