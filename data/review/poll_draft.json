@@ -1,35 +1,35 @@
 {
-  "id": "2b92164a92",
-  "date": "2026-12-28",
+  "id": "624625ebe3",
+  "date": "2026-12-30",
   "status": "pending",
-  "article_url": "/vilag/2026-12-28-serto-es-karos-trump-tavol-marad-a-kinai-chipellenes-torveny-alairasa/",
-  "article_title": "Sértő és káros: Trump távol marad a kínai chipellenes törvény aláírásától",
-  "category": "vilag",
+  "article_url": "/kozelet/2026-12-30-nulla-zoldfelulet-es-szazszazalekos-beepites-kiemelt-statuszt-kapott/",
+  "article_title": "Nulla zöldfelület és százszázalékos beépítés: kiemelt státuszt kapott a lajosmizsei vasútvonal",
+  "category": "kozelet",
   "choices": [
     {
-      "question": "Ön szerint helyes döntés volt a chip-exportkorlátozás?",
+      "question": "Ön támogatja a lajosmizsei vasútvonal fejlesztését?",
       "options": [
-        "Igen, indokolt a szigorítás",
-        "Nem, káros a korlátozás",
+        "Igen, mindenképpen",
+        "Nem, nem szükséges",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Mit tart fontosabbnak a technológiai kereskedelemben?",
+      "question": "Mit tart fontosabbnak ezen vasútvonal fejlesztése során?",
       "options": [
-        "A nemzetbiztonsági érdekek védelmét",
-        "A szabad piaci versenyt",
+        "A gyorsabb eljutást",
+        "A környezet védelmét",
         "Nem tudom / nincs véleményem"
       ]
     },
     {
-      "question": "Jó irány-e az elnöki vétó elkerülése ebben az ügyben?",
+      "question": "Jó döntés-e kiemelt státuszt adni a beruházásnak?",
       "options": [
-        "Igen, ez a helyes kompromisszum",
-        "Nem, határozottabb kiállás kellene",
+        "Igen, mert így gyorsabban épül",
+        "Nem, a helyi szabályokat be kell tartani",
         "Nem tudom / nincs véleményem"
       ]
     }
   ],
-  "msg_id": 11406
+  "msg_id": null
 }

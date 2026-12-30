@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "31924675-6553-5a7c-9572-cec44dec04eb",
+      "slug": "2026-12-30-konnyekben-vegzodhet-az-mi-lufi-de-az-idozites-meg-rejtely",
+      "url": "/penzvilag/2026-12-30-konnyekben-vegzodhet-az-mi-lufi-de-az-idozites-meg-rejtely/",
+      "title": "Könnyekben végződhet az MI-lufi, de az időzítés még rejtély",
+      "lead": "A tőkepiacokat óriási hullámzás jellemzi a mesterséges intelligencia körüli beruházások miatt, miközben az európai ipar súlyos kihívásokkal küzd. A folyamatokat a Telex.hu VIZIÓ című műsorában elemezték a szakértők.",
+      "category": "penzvilag",
+      "status": "published",
+      "date": "2026-12-30",
+      "date_label": "december 30.",
+      "created_at": "2026-12-30T14:27:45+01:00",
+      "published_at": "2026-12-30T14:27:45+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "gazdaság",
+        "mesterséges intelligencia",
+        "energiapiac",
+        "tőkepiac"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-690063e35f.jpg",
+        "kind": "photo",
+        "alt": "Az MI-lufi könnyekben fog véget érni, de nem tudjuk még, mikor",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "aad28199-e8fe-5b10-8ced-9ffa9ee0894a",
       "slug": "2026-12-30-kilencvenharom-eves-koraban-meghalt-philomena-lee-az-ir-anyaotthonok",
       "url": "/kultura/2026-12-30-kilencvenharom-eves-koraban-meghalt-philomena-lee-az-ir-anyaotthonok/",
@@ -4418,37 +4447,7 @@
         "pos": "top",
         "alt": "Erzsi Pasztor Hungarian actress 2013 not a stage image"
       }
-    },
-    {
-      "id": "240b68e2-2b52-5c7c-ba34-3e45adfa6e0c",
-      "slug": "2026-12-12-hetszaz-serult-es-kiuritett-falu-lancreakcio-tarolta-le-a-szerb-losze",
-      "url": "/vilag/2026-12-12-hetszaz-serult-es-kiuritett-falu-lancreakcio-tarolta-le-a-szerb-losze/",
-      "title": "Hétszáz sérült és kiürített falu: láncreakció tarolta le a szerb lőszergyárat",
-      "lead": "Láncreakció semmisítette meg a Belgrádtól délnyugatra fekvő bariči robbanóanyaggyárat; a detonációk romba döntötték a közvetlen szomszédságában lévő település központját. A szombat hajnali szerencsétlenségben mintegy hétszázan sérültek meg, a hatóságok pedig a szerb hadsereg bevonásával hétezer lakost telepítenek ki.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-12",
-      "date_label": "december 12.",
-      "created_at": "2026-12-12T10:53:05+01:00",
-      "published_at": "2026-12-12T10:53:05+01:00",
-      "reading_time_min": 2,
-      "hot_score": 14.59,
-      "tags": [
-        "Szerbia",
-        "Belgrád",
-        "robbanás",
-        "katasztrófavédelem",
-        "hadiipar"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Fiat_Ducato_Ambulance_Belgrade_city.jpg/1280px-Fiat_Ducato_Ambulance_Belgrade_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 646,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Fiat Ducato ambulance of Belgrade city emergency medical services."
-      }
     }
   ],
-  "updated_at": "2026-12-30T13:02:01+01:00"
+  "updated_at": "2026-12-30T14:27:48+01:00"
 }
