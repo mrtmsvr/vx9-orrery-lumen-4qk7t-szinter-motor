@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "aad28199-e8fe-5b10-8ced-9ffa9ee0894a",
+      "slug": "2026-12-30-kilencvenharom-eves-koraban-meghalt-philomena-lee-az-ir-anyaotthonok",
+      "url": "/kultura/2026-12-30-kilencvenharom-eves-koraban-meghalt-philomena-lee-az-ir-anyaotthonok/",
+      "title": "Kilencvenhárom éves korában meghalt Philomena Lee, az ír anyaotthonok túlélője",
+      "lead": "Kilencvenhárom éves korában elhunyt Philomena Lee ír aktivista, akinek évtizedekig tartó küzdelmét és fia elvesztését Judi Dench alakításával ismerhette meg a világ egy Oscar-díjra jelölt filmben. Esete ráirányította a figyelmet az ír egyházi intézmények évtizedes, tragikus visszaéléseire.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2026-12-30",
+      "date_label": "december 30.",
+      "created_at": "2026-12-30T13:01:59+01:00",
+      "published_at": "2026-12-30T13:01:59+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Philomena Lee",
+        "Írország",
+        "Oscar-díj",
+        "Judi Dench",
+        "örökbefogadás"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Judi_Dench_at_the_BAFTAs_2007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 1685,
+        "kind": "graphic",
+        "pos": "center",
+        "alt": "Judi Dench at the BAFTAs at the Royal Opera House in London."
+      }
+    },
+    {
       "id": "12108ced-d603-5b60-8472-313b99db32f4",
       "slug": "2026-12-30-nulla-zoldfelulet-es-szazszazalekos-beepites-kiemelt-statuszt-kapott",
       "url": "/kozelet/2026-12-30-nulla-zoldfelulet-es-szazszazalekos-beepites-kiemelt-statuszt-kapott/",
@@ -4418,36 +4448,7 @@
         "pos": "center",
         "alt": "Fiat Ducato ambulance of Belgrade city emergency medical services."
       }
-    },
-    {
-      "id": "87568d52-940d-58bd-a226-c626c9c8f8d7",
-      "slug": "2026-12-12-meghalt-ethel-caterham-az-1900-as-evek-utolso-tanuja",
-      "url": "/vilag/2026-12-12-meghalt-ethel-caterham-az-1900-as-evek-utolso-tanuja/",
-      "title": "Meghalt Ethel Caterham, az 1900-as évek utolsó tanúja",
-      "lead": "117 éves korában békésen elhunyt Ethel Caterham, a világ legidősebb brit állampolgára. Távozásával egy történelmi korszak utolsó szemtanúja hunyt el, hiszen ő volt az utolsó élő ember, aki még az 1900-as évtizedben született.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-12",
-      "date_label": "december 12.",
-      "created_at": "2026-12-12T10:25:14+01:00",
-      "published_at": "2026-12-12T10:25:14+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12,
-      "tags": [
-        "Ethel Caterham",
-        "rekord",
-        "Egyesült Királyság",
-        "történelem"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/1280px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "The Palace of Westminster (Houses of Parliament) from the dome on Methodist Central Hall, which is only open to the public once a year on Open House London weekend.\nPhotographer's notes: Each of the 1"
-      }
     }
   ],
-  "updated_at": "2026-12-30T09:40:43+01:00"
+  "updated_at": "2026-12-30T13:02:01+01:00"
 }
