@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "f50e62d6-0563-527c-97d1-0916500332d4",
+      "slug": "2026-12-30-engedely-nelkuli-fegyverrel-olt-meg-egy-kilenceves-gyereket-egy-ferfi",
+      "url": "/kozelet/2026-12-30-engedely-nelkuli-fegyverrel-olt-meg-egy-kilenceves-gyereket-egy-ferfi/",
+      "title": "Engedély nélküli fegyverrel ölt meg egy kilencéves gyereket egy férfi Zalaszentbalázson",
+      "lead": "Sörétes fegyverrel fejbe lőtt egy kilencéves kislányt egy ötvenhat éves férfi Zalaszentbalázson szerda este. A gyermek a gyors orvosi beavatkozás ellenére a helyszínen életét vesztette, a rendőrség pedig nagy erőkkel vonult ki a településre.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-30",
+      "date_label": "december 30.",
+      "created_at": "2026-12-30T22:20:43+01:00",
+      "published_at": "2026-12-30T22:20:43+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "Zalaszentbalázs",
+        "gyilkosság",
+        "bűnügy",
+        "rendőrség",
+        "Magyar Péter"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Skoda_Octavia_III..jpg/1280px-Skoda_Octavia_III..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 600,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Skoda Octavia III. járőrautó"
+      }
+    },
+    {
       "id": "5b081862-5706-5663-8b10-a3201da94127",
       "slug": "2026-12-30-zacskoba-zart-telefonok-igy-tiltjak-ki-a-kepernyoket-a-koncertekrol",
       "url": "/kultura/2026-12-30-zacskoba-zart-telefonok-igy-tiltjak-ki-a-kepernyoket-a-koncertekrol/",
@@ -4417,37 +4447,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "fcf598b5-e84a-52a1-8cb0-f44174c17ba3",
-      "slug": "2026-12-12-koltsegvetesi-csetepate-megbukott-bart-de-wever-belga-kormanya",
-      "url": "/vilag/2026-12-12-koltsegvetesi-csetepate-megbukott-bart-de-wever-belga-kormanya/",
-      "title": "Költségvetési csetepaté: Megbukott Bart De Wever belga kormánya",
-      "lead": "Megbukott a belga szövetségi kormány, miután a koalíciós pártok öt hónap egyeztetés után sem tudtak megállapodni a következő évekre szóló költségvetésről. Fülöp király szombaton elfogadta a kormányfő lemondását, a kabinet jelenleg ügyvivőként működik.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-12",
-      "date_label": "december 12.",
-      "created_at": "2026-12-12T19:51:10+01:00",
-      "published_at": "2026-12-12T19:51:10+01:00",
-      "reading_time_min": 2,
-      "hot_score": 11.13,
-      "tags": [
-        "Belgium",
-        "kormányválság",
-        "költségvetés",
-        "Bart De Wever",
-        "Európa"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Belgian_Prime_Minister_Bart_De_Wever_%28head_%2B_shoulders%29.jpg/1280px-Belgian_Prime_Minister_Bart_De_Wever_%28head_%2B_shoulders%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1670,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Belgian prime minister Bart De Wever in 2025."
-      }
     }
   ],
-  "updated_at": "2026-12-30T18:04:59+01:00"
+  "updated_at": "2026-12-30T22:20:46+01:00"
 }
