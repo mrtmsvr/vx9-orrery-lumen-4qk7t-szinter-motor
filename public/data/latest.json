@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "01d3e5f9-d6ee-5b23-b00d-426601f464ad",
+      "slug": "2026-12-31-igy-egett-porra-a-regi-idok-rendje-a-2026-os-evosszegzo",
+      "url": "/kozelet/2026-12-31-igy-egett-porra-a-regi-idok-rendje-a-2026-os-evosszegzo/",
+      "title": "Így égett porrá a régi idők rendje: a 2026-os évösszegző",
+      "lead": "Az év legfőbb politikai drámáit, választási fordulatait és közéleti botrányait vette sorra a Partizán nagyszabású évösszegzője. A videó felidézi, hogyan ért véget tizenhat év után az Orbán-korszak, és miként alakult át teljesen a magyar parlament térképe.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-31",
+      "date_label": "december 31.",
+      "created_at": "2026-12-31T20:56:05+01:00",
+      "published_at": "2026-12-31T20:56:05+01:00",
+      "reading_time_min": 1,
+      "hot_score": 5,
+      "tags": [
+        "Partizán",
+        "évösszegző",
+        "közélet",
+        "választások"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-983683c7b2.jpg",
+        "kind": "photo",
+        "alt": "Együtt néztük végig, ahogy felfordul az ország | 2026 legerősebb pillanatai a Partizánon",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "e5ae0c87-ecd7-532b-9766-5701a626fa92",
       "slug": "2026-12-31-kilenceves-kislanyt-lottek-agyon-zalaszentbalazson",
       "url": "/kozelet/2026-12-31-kilenceves-kislanyt-lottek-agyon-zalaszentbalazson/",
@@ -4417,37 +4446,7 @@
         "pos": "center",
         "alt": "A child is sitting in a chair and looking at a phone screen held by an adult. The adult is relaxing on a couch in a living room. It is daytime and the space is cozy."
       }
-    },
-    {
-      "id": "23297956-eb25-5485-937b-062b5682de1f",
-      "slug": "2026-12-13-szelsojobbos-kormanyfo-130-ezren-vonultak-utcara-nemetorszagban",
-      "url": "/vilag/2026-12-13-szelsojobbos-kormanyfo-130-ezren-vonultak-utcara-nemetorszagban/",
-      "title": "Szélsőjobbos kormányfő: 130 ezren vonultak utcára Németországban",
-      "lead": "Németország-szerte több mint 130 ezren vonultak utcára szombaton, miután az Alternatíva Németországért (AfD) politikusa, Ulrich Siegmund lett Szász-Anhalt tartomány miniszterelnöke. A demonstrálók a szélsőjobboldali párt betiltását és a demokratikus pártok határozott fellépését követelték.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-13",
-      "date_label": "december 13.",
-      "created_at": "2026-12-13T07:07:14+01:00",
-      "published_at": "2026-12-13T07:07:14+01:00",
-      "reading_time_min": 3,
-      "hot_score": 12.35,
-      "tags": [
-        "Németország",
-        "AfD",
-        "Szász-Anhalt",
-        "tüntetés",
-        "szélsőjobboldal"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%282026%29_AfD_Ulrich_Siegmund_160831044.jpg/1280px-%282026%29_AfD_Ulrich_Siegmund_160831044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1600,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "AfD lead candidate Ulrich Siegmund holding election rally and meeting voters in Magdeburg city center on his campaign trail for the 2026 parliamentary election of the state legislature of Saxony Anhal"
-      }
     }
   ],
-  "updated_at": "2026-12-31T20:30:00+01:00"
+  "updated_at": "2026-12-31T20:56:08+01:00"
 }
