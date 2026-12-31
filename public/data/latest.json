@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "e5ae0c87-ecd7-532b-9766-5701a626fa92",
+      "slug": "2026-12-31-kilenceves-kislanyt-lottek-agyon-zalaszentbalazson",
+      "url": "/kozelet/2026-12-31-kilenceves-kislanyt-lottek-agyon-zalaszentbalazson/",
+      "title": "Kilencéves kislányt lőttek agyon Zalaszentbalázson",
+      "lead": "Szerda este fegyveres bűncselekmény történt Zalaszentbalázson, ahol egy férfi agyonlőtt egy kilencéves kislányt. Az eset után nagy rendőri erők vonultak a helyszínre, a tettes elfogására pedig hajtóvadászat indult.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-31",
+      "date_label": "december 31.",
+      "created_at": "2026-12-31T20:29:57+01:00",
+      "published_at": "2026-12-31T20:29:57+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "Zalaszentbalázs",
+        "gyilkosság",
+        "rendőrség",
+        "bűnügy"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-9afd9a7baa.jpg",
+        "kind": "photo",
+        "alt": "Rendkívüli: Mit tudunk eddig a zalaszentbalázsi gyilkosságról?",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "283d8e2a-d049-5f1b-88d0-bb816c2c7b93",
       "slug": "2026-12-31-racs-mogott-a-zalaszentbalazsi-kislany-gyilkossagaval-gyanusitott-fer",
       "url": "/kozelet/2026-12-31-racs-mogott-a-zalaszentbalazsi-kislany-gyilkossagaval-gyanusitott-fer/",
@@ -4418,37 +4447,7 @@
         "pos": "top",
         "alt": "AfD lead candidate Ulrich Siegmund holding election rally and meeting voters in Magdeburg city center on his campaign trail for the 2026 parliamentary election of the state legislature of Saxony Anhal"
       }
-    },
-    {
-      "id": "0410f6d4-50a4-5b7c-aeaf-08d265655594",
-      "slug": "2026-12-12-nem-a-szimpatia-hanem-a-hatalom-atadasa-teszi-elhetove-a-demokraciat",
-      "url": "/kozelet/2026-12-12-nem-a-szimpatia-hanem-a-hatalom-atadasa-teszi-elhetove-a-demokraciat/",
-      "title": "Nem a szimpátia, hanem a hatalom átadása teszi élhetővé a demokráciát",
-      "lead": "Az újraosztás és a döntéshozatali részvétel kettőse jelenti egy működő demokrácia igazi alapját – hangzott el a Partizán legfrissebb műsorában. A helyi közösségek bevonása ráadásul nemcsak a legitimációt növeli, de elengedhetetlen a jobb döntésekhez is.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-12",
-      "date_label": "december 12.",
-      "created_at": "2026-12-12T20:47:01+01:00",
-      "published_at": "2026-12-12T20:47:01+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "részvételi demokrácia",
-        "Partizán",
-        "Udvarhelyi Tessza",
-        "Józsefváros",
-        "helyi önkormányzatok"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Udvarhelyi_Skoll_2024.jpg/1280px-Udvarhelyi_Skoll_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Udvarhelyi Éva Tessza, Skoll World Forum, 2024. április."
-      }
     }
   ],
-  "updated_at": "2026-12-31T20:28:28+01:00"
+  "updated_at": "2026-12-31T20:30:00+01:00"
 }
