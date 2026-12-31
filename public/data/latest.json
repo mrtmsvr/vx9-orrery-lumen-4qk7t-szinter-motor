@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "283d8e2a-d049-5f1b-88d0-bb816c2c7b93",
+      "slug": "2026-12-31-racs-mogott-a-zalaszentbalazsi-kislany-gyilkossagaval-gyanusitott-fer",
+      "url": "/kozelet/2026-12-31-racs-mogott-a-zalaszentbalazsi-kislany-gyilkossagaval-gyanusitott-fer/",
+      "title": "Rács mögött a zalaszentbalázsi kislány gyilkosságával gyanúsított férfi",
+      "lead": "Elrendelte a Zalaegerszegi Járásbíróság csütörtökön a zalaszentbalázsi gyilkossággal gyanúsított 56 éves férfi letartóztatását. A döntés értelmében a gyanúsított egy hónapig marad rács mögött.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2026-12-31",
+      "date_label": "december 31.",
+      "created_at": "2026-12-31T20:28:25+01:00",
+      "published_at": "2026-12-31T20:28:25+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "Zalaszentbalázs",
+        "gyerekgyilkosság",
+        "Zalaegerszegi Járásbíróság",
+        "Nemzeti Nyomozó Iroda",
+        "letartóztatás"
+      ],
+      "hero_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Zalaegerszeg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 1200,
+        "height": 797,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Panoramic view of Zalaegerszeg"
+      }
+    },
+    {
       "id": "f50e62d6-0563-527c-97d1-0916500332d4",
       "slug": "2026-12-30-engedely-nelkuli-fegyverrel-olt-meg-egy-kilenceves-gyereket-egy-ferfi",
       "url": "/kozelet/2026-12-30-engedely-nelkuli-fegyverrel-olt-meg-egy-kilenceves-gyereket-egy-ferfi/",
@@ -4418,36 +4448,7 @@
         "pos": "center",
         "alt": "Udvarhelyi Éva Tessza, Skoll World Forum, 2024. április."
       }
-    },
-    {
-      "id": "7b2e1f03-56f3-5829-a513-4fafed0a65f8",
-      "slug": "2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete",
-      "url": "/kozelet/2026-12-12-a-reggeli-vodka-es-a-mento-egy-addiktologiai-konzultans-tortenete/",
-      "title": "A reggeli vodka és a mentő: egy addiktológiai konzultáns története",
-      "lead": "Szalóki Levente addiktológiai konzultáns a 444.hu műsorában vallott egykori súlyos alkoholizmusáról, a halálközeli állapotokról és a felépülés rögös útjáról. A beszélgetésből kiderül, hogyan veszített el mindent a függőség miatt, és miért tartja ma is magát ugyanolyan alkoholistának, mint a hozzá fordulókat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-12",
-      "date_label": "december 12.",
-      "created_at": "2026-12-12T19:52:08+01:00",
-      "published_at": "2026-12-12T19:52:08+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "alkoholizmus",
-        "függőség",
-        "addiktológia",
-        "interjú"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-b8548926f7.jpg",
-        "kind": "photo",
-        "alt": "38 kilós voltam, reszketve ittam józanra magam minden reggel",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2026-12-31T00:26:05+01:00"
+  "updated_at": "2026-12-31T20:28:28+01:00"
 }
