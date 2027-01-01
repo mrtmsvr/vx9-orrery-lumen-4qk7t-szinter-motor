@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "ccec9712-87b0-5cbf-9de7-992c087846cd",
+      "slug": "2027-01-01-kozel-haromszaz-reszeg-az-uj-ev-elso-perceiben-korhazban-a-kiskoruak",
+      "url": "/kozelet/2027-01-01-kozel-haromszaz-reszeg-az-uj-ev-elso-perceiben-korhazban-a-kiskoruak/",
+      "title": "Közel háromszáz részeg az új év első perceiben: kórházban a kiskorúak is",
+      "lead": "Az Országos Mentőszolgálat adatai szerint szilveszter éjjel közel négyezer esethez riasztották a mentőket, miközben a tűzoltóknak is több mint kétszázötven alkalommal kellett beavatkozniuk. A statisztikákból kiderül, hogy a túlzott alkoholfogyasztás miatt kórházba szállítottak között harmincöt kiskorú is volt.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T16:28:14+01:00",
+      "published_at": "2027-01-01T16:28:14+01:00",
+      "reading_time_min": 2,
+      "hot_score": 11.16,
+      "tags": [
+        "szilveszter",
+        "Országos Mentőszolgálat",
+        "alkoholfogyasztás",
+        "tűzoltók",
+        "balesetek"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/89b27fb4b354a6a9.jpg",
+        "width": 5184,
+        "height": 3456,
+        "kind": "photo",
+        "alt": "ambulance, medical-vehicle, ambulance-service, emergency-vehicle, flashing-light, emergency, road, rural-road, traffic, traffic-light, green-light, police, police-vehicle, paramedic, road-safety, rura"
+      }
+    },
+    {
       "id": "7d627c0a-b9a0-5b62-ae23-b07131ec8421",
       "slug": "2027-01-01-legtersertes-helyett-ujevi-lufik-miatt-emelkedtek-a-magasba-a-gripene",
       "url": "/kozelet/2027-01-01-legtersertes-helyett-ujevi-lufik-miatt-emelkedtek-a-magasba-a-gripene/",
@@ -4411,37 +4440,7 @@
         "pos": "center",
         "alt": "The Ady district in Târgu Mureș"
       }
-    },
-    {
-      "id": "2ced1925-ea81-578b-9ec2-ef4099ec8e3b",
-      "slug": "2026-12-13-halalos-lovoldozes-berlin-sziveben-embervadaszat-charlottenburgban",
-      "url": "/vilag/2026-12-13-halalos-lovoldozes-berlin-sziveben-embervadaszat-charlottenburgban/",
-      "title": "Halálos lövöldözés Berlin szívében: embervadászat Charlottenburgban",
-      "lead": "Vasárnap hajnalban ismeretlen támadó tüzet nyitott a berlini Charlottenburg kerület egyik főútján, a gyanú szerint megölve egy férfit. A hatóságok nagy erőkkel keresik a feltételezett elkövetőt a szórakozóhelyekkel teli környéken.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-13",
-      "date_label": "december 13.",
-      "created_at": "2026-12-13T11:13:05+01:00",
-      "published_at": "2026-12-13T11:13:05+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Berlin",
-        "Németország",
-        "bűnügy",
-        "rendőrség",
-        "Európa"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/City_Light_House%2C_Berlin-Charlottenburg.jpg/1280px-City_Light_House%2C_Berlin-Charlottenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 751,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Berlin, Charlottenburg, Kant-/ Joachimsthaler Straße, Bürogebäude City Light House, Oliver Collignon und Florian Fischötter, 2002-03"
-      }
     }
   ],
-  "updated_at": "2027-01-01T16:27:25+01:00"
+  "updated_at": "2027-01-01T16:28:16+01:00"
 }
