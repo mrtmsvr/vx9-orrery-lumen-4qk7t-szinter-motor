@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "7e2fc684-c94e-583f-972d-150741548436",
+      "slug": "2027-01-01-miskolcon-jott-vilagra-2027-elso-magyarorszagi-babaja",
+      "url": "/kozelet/2027-01-01-miskolcon-jott-vilagra-2027-elso-magyarorszagi-babaja/",
+      "title": "Miskolcon jött világra 2027 első magyarországi babája",
+      "lead": "Éjfél után egy perccel jött világra az újév első hazai babája a Borsod-Abaúj-Zemplén Vármegyei Központi Kórház és Oktatókórház szülészetén. A Zoé nevű kislány koraszülöttként, 1990 grammal és 46 centiméterrel született meg Miskolcon.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T12:21:44+01:00",
+      "published_at": "2027-01-01T12:21:44+01:00",
+      "reading_time_min": 2,
+      "hot_score": 13.93,
+      "tags": [
+        "újszülött",
+        "miskolc",
+        "szilveszter",
+        "baba",
+        "egészségügy"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/5c5a222acdc7af29.jpg",
+        "width": 5184,
+        "height": 3456,
+        "kind": "photo",
+        "alt": "newborn, baby, birth, delivery, mother, parent, family, hospital, maternity, labor, infant, parenthood, healthcare, medical, surgery, operating-room, cap, blanket, blue, girl"
+      }
+    },
+    {
       "id": "9accb119-c156-5059-b10f-2ec630fec064",
       "slug": "2027-01-01-szilveszteri-tuzroham-262-riasztas-es-ot-leegett-otthon",
       "url": "/kozelet/2027-01-01-szilveszteri-tuzroham-262-riasztas-es-ot-leegett-otthon/",
@@ -4415,37 +4444,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "ac73ceea-680c-56d0-add5-2c74ffa33e60",
-      "slug": "2026-12-13-tobb-mint-130-ezer-ember-tiltakozott-az-afd-miniszterelnoke-ellen",
-      "url": "/vilag/2026-12-13-tobb-mint-130-ezer-ember-tiltakozott-az-afd-miniszterelnoke-ellen/",
-      "title": "Több mint 130 ezer ember tiltakozott az AfD miniszterelnöke ellen",
-      "lead": "Több mint 130 ezer tüntető vonult utcára negyven németországi városban szombaton, tiltakozásul az ellen, hogy Szász-Anhaltban kormányra került az Alternatíva Németországnak (AfD). A demonstrációk szervezői és résztvevői a párt betiltását, valamint a szélsőjobboldallal való mindennemű politikai együttműködés azonnali megszakítását követelik.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-13",
-      "date_label": "december 13.",
-      "created_at": "2026-12-13T09:30:00+01:00",
-      "published_at": "2026-12-13T09:30:00+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.97,
-      "tags": [
-        "Németország",
-        "AfD",
-        "tüntetés",
-        "Ulrich Siegmund",
-        "Szász-Anhalt"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93070.jpg/1280px-2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 1943,
-        "kind": "photo",
-        "pos": "top",
-        "alt": "Federal election 2025 – CDU election night at the Konrad-Adenauer-Haus in Berlin: Friedrich Merz (CDU)"
-      }
     }
   ],
-  "updated_at": "2027-01-01T10:48:10+01:00"
+  "updated_at": "2027-01-01T12:21:47+01:00"
 }
