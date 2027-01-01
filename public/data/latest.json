@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ab574cdc-0167-555f-a702-491b4722a6b3",
+      "slug": "2027-01-01-duda-erno-nem-a-kapszulak-hanem-a-mozgas-tart-fiatalon",
+      "url": "/eletmod/2027-01-01-duda-erno-nem-a-kapszulak-hanem-a-mozgas-tart-fiatalon/",
+      "title": "Duda Ernő: Nem a kapszulák, hanem a mozgás tart fiatalon",
+      "lead": "A hosszú élet nem a drága táplálékkiegészítőkről és csodaterápiákról szól, hanem a mindennapi szokásokról és a tudatosságról. A megelőzésben semmi sem ér fel a rendszeres mozgással – hangzott el a biotechnológiai szakember legújabb interjújában.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T21:29:16+01:00",
+      "published_at": "2027-01-01T21:29:16+01:00",
+      "reading_time_min": 2,
+      "hot_score": 5,
+      "tags": [
+        "egészség",
+        "longevity",
+        "kutatás",
+        "mozgás",
+        "táplálkozás"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-c59121291d.jpg",
+        "kind": "photo",
+        "alt": "A longevity nem a csodaterápiákról szól, hanem az apró, pici szokásaidról – Duda Ernő biotechnológus",
+        "card": "video",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
       "id": "be03e0b3-262f-5d9a-9dbb-0a2e85f0f95e",
       "slug": "2027-01-01-miert-kaparja-el-a-malac-a-szerencsenket",
       "url": "/kultura/2027-01-01-miert-kaparja-el-a-malac-a-szerencsenket/",
@@ -4411,36 +4441,7 @@
         "pos": "center",
         "alt": "The spiderlike shape of Moscow, Russia occupies most of this nighttime image photographed by the Expedition 38 crew members aboard the International Space Station. The orbital outpost was at an altitu"
       }
-    },
-    {
-      "id": "edcdcf20-d03a-5640-845d-c0d11988f7ce",
-      "slug": "2026-12-14-foldrengesszeru-hadiipari-robbanas-razta-meg-szerbiat-tizennegyen-meg",
-      "url": "/vilag/2026-12-14-foldrengesszeru-hadiipari-robbanas-razta-meg-szerbiat-tizennegyen-meg/",
-      "title": "Földrengésszerű hadiipari robbanás rázta meg Szerbiát, tizennégyen meghaltak",
-      "lead": "Tizennégyre emelkedett a Belgrádhoz közeli Barič vegyi- és lőszergyárában történt szombati robbanássorozat halálos áldozatainak száma, miközben a sérülteké már meghaladja az ezernyolcszázat. A hatóságok a technológiai hiba mellett a szabotázs lehetőségét is vizsgálják, a detonációk pedig a határokon túl is éreztetik politikai és humanitárius hatásukat.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-14",
-      "date_label": "december 14.",
-      "created_at": "2026-12-14T09:28:03+01:00",
-      "published_at": "2026-12-14T09:28:03+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.73,
-      "tags": [
-        "Szerbia",
-        "katasztrófa",
-        "hadiipar",
-        "robbanás",
-        "Belgrád"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/bc0f203ada298f49.jpg",
-        "width": 11811,
-        "height": 7874,
-        "kind": "photo",
-        "alt": "firefighters, firefighting, fire, dark, night, fire, fire, fire, fire, fire"
-      }
     }
   ],
-  "updated_at": "2027-01-01T20:43:08+01:00"
+  "updated_at": "2027-01-01T21:29:18+01:00"
 }
