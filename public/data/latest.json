@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "9accb119-c156-5059-b10f-2ec630fec064",
+      "slug": "2027-01-01-szilveszteri-tuzroham-262-riasztas-es-ot-leegett-otthon",
+      "url": "/kozelet/2027-01-01-szilveszteri-tuzroham-262-riasztas-es-ot-leegett-otthon/",
+      "title": "Szilveszteri tűzroham: 262 riasztás és öt leégett otthon",
+      "lead": "Szilveszterkor országszerte 262 helyszínre riasztották a tűzoltókat; a lángok mellett kidőlt fák, valamint közúti és vasúti balesetek is adtak munkát a hatóságoknak. Az év utolsó napján történt események során öt családi ház vált lakhatatlanná vagy fűthetetlenné.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T08:37:01+01:00",
+      "published_at": "2027-01-01T08:37:01+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "szilveszter",
+        "tűzoltóság",
+        "baleset",
+        "pirotechnika",
+        "katasztrófavédelem"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Fire_Engine_Training_-_49352947881.jpg/1280px-Fire_Engine_Training_-_49352947881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 744,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "American firefighters on the ground in Melbourne, Australia attend a training session on Australian fire engines.\nThe fire season in Australia has been unprecedented. The United States has sent Depart"
+      }
+    },
+    {
       "id": "01d3e5f9-d6ee-5b23-b00d-426601f464ad",
       "slug": "2026-12-31-igy-egett-porra-a-regi-idok-rendje-a-2026-os-evosszegzo",
       "url": "/kozelet/2026-12-31-igy-egett-porra-a-regi-idok-rendje-a-2026-os-evosszegzo/",
@@ -4415,38 +4445,7 @@
         "pos": "top",
         "alt": "Federal election 2025 – CDU election night at the Konrad-Adenauer-Haus in Berlin: Friedrich Merz (CDU)"
       }
-    },
-    {
-      "id": "1d849e7c-99fa-5813-9b3e-cca35bb0cc77",
-      "slug": "2026-12-13-mennyit-art-a-gyereknek-a-kepernyoido",
-      "url": "/eletmod/2026-12-13-mennyit-art-a-gyereknek-a-kepernyoido/",
-      "title": "Mennyit árt a gyereknek a képernyőidő?",
-      "lead": "A digitális eszközök mindennapjaink részévé váltak, de vajon milyen árat fizetnek érte a legkisebbek? A legfrissebb tudományos kutatások részletesen feltárják a túlzott képernyőidő hatásait a fejlődésre.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-12-13",
-      "date_label": "december 13.",
-      "created_at": "2026-12-13T09:07:13+01:00",
-      "published_at": "2026-12-13T09:07:13+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "képernyőidő",
-        "gyerekek",
-        "fejlődéslélektan",
-        "egészség",
-        "kutatás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Child_looks_at_phone_screen_while_adult_sits_on_couch_in_a_living_room.jpg/1280px-Child_looks_at_phone_screen_while_adult_sits_on_couch_in_a_living_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 801,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "A child is sitting in a chair and looking at a phone screen held by an adult. The adult is relaxing on a couch in a living room. It is daytime and the space is cozy."
-      }
     }
   ],
-  "updated_at": "2027-01-01T00:04:42+01:00"
+  "updated_at": "2027-01-01T08:37:03+01:00"
 }
