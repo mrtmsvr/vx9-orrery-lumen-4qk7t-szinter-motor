@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "aaba3b7b-30ca-5326-abc4-ff4d3635e675",
+      "slug": "2027-01-01-villamosutkozes-az-orszaghaz-elott-jarokelok-mentettek-ki-a-serultet",
+      "url": "/kozelet/2027-01-01-villamosutkozes-az-orszaghaz-elott-jarokelok-mentettek-ki-a-serultet/",
+      "title": "Villamosütközés az Országház előtt: járókelők mentették ki a sérültet",
+      "lead": "Elgázolt egy embert a villamos Budapesten, az Országház előtti Kossuth téren péntek este. A sérültet a helyszínen tartózkodó járókelők emelték ki a szerelvény mellől.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T19:06:22+01:00",
+      "published_at": "2027-01-01T19:06:22+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "baleset",
+        "Kossuth tér",
+        "villamos",
+        "Budapest",
+        "katasztrófavédelem"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Biarritz_2014.jpg/1280px-Biarritz_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Kossuth Lajos tér, 18 (Biarritz house) in Budapest as of May 2014."
+      }
+    },
+    {
       "id": "c512bbb0-05fc-5f7b-a3f3-4c50693a3d57",
       "slug": "2027-01-01-tragedia-a-sineken-szilveszteri-halalos-gazolas-a-xi-keruletben",
       "url": "/kozelet/2027-01-01-tragedia-a-sineken-szilveszteri-halalos-gazolas-a-xi-keruletben/",
@@ -4409,37 +4439,7 @@
         "pos": "center",
         "alt": "In this century, major earthquakes in the United States have damaged or destroyed numerous buildings, bridges, and other structures. By monitoring how structures respond to earthquakes and applying th"
       }
-    },
-    {
-      "id": "4fab0806-1527-5a5b-a0f0-8c7a6cab9c24",
-      "slug": "2026-12-13-itt-a-belugy-penze-szazmillio-jut-a-polgaroroknek-es-szazmillio-a-tuz",
-      "url": "/kozelet/2026-12-13-itt-a-belugy-penze-szazmillio-jut-a-polgaroroknek-es-szazmillio-a-tuz/",
-      "title": "Itt a belügy pénze: százmillió jut a polgárőröknek és százmillió a tűzoltóknak",
-      "lead": "A Belügyminisztérium összesen 200 millió forintos támogatásban részesíti az önkéntes tűzoltókat és a polgárőröket. A forrás célja a helyi közösségek biztonságának növelése és a beavatkozási képességek erősítése.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-13",
-      "date_label": "december 13.",
-      "created_at": "2026-12-13T14:47:36+01:00",
-      "published_at": "2026-12-13T14:47:36+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12.35,
-      "tags": [
-        "Belügyminisztérium",
-        "önkéntes tűzoltók",
-        "polgárőrség",
-        "támogatás",
-        "közbiztonság"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Firefighter_Fortepan_93135.jpg/1280px-Firefighter_Fortepan_93135.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 870,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "Tags: firefighter"
-      }
     }
   ],
-  "updated_at": "2027-01-01T17:51:28+01:00"
+  "updated_at": "2027-01-01T19:06:24+01:00"
 }
