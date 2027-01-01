@@ -2367,7 +2367,7 @@
     {
       "id": "f46c5d3d-8670-57a3-8afc-ae1fe13138f5",
       "slug": "2027-01-01-veszelyes-az-eritritol-ez-all-a-kutatasok-mogott",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -2408,15 +2408,15 @@
       "word_count": 669,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/sajat-1798802530-0.jpg",
-        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/sajat-1798802530-0.jpg",
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-3c6c1e1106.jpg",
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/cover-3c6c1e1106.jpg",
         "kind": "photo",
         "alt": "Veszélyes az eritritol? Ez áll a kutatások mögött",
-        "likeness": false,
-        "credit": "Kollektíva illusztráció",
+        "credit": "Kollektíva",
         "license": "saját grafika",
         "source_url": "https://xn--kollektva-m5a.hu/info/#impresszum",
-        "generated": true
+        "generated": true,
+        "cover": true
       },
       "inline_images": [],
       "sources": [
@@ -2510,6 +2510,17 @@
           "license": "saját grafika",
           "source_url": "https://xn--kollektva-m5a.hu/info/#impresszum",
           "generated": true
+        },
+        {
+          "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-3c6c1e1106.jpg",
+          "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/gen/cover-3c6c1e1106.jpg",
+          "kind": "photo",
+          "alt": "Veszélyes az eritritol? Ez áll a kutatások mögött",
+          "credit": "Kollektíva",
+          "license": "saját grafika",
+          "source_url": "https://xn--kollektva-m5a.hu/info/#impresszum",
+          "generated": true,
+          "cover": true
         }
       ],
       "category_meta": {
@@ -2527,7 +2538,7 @@
         "meta_title": "Veszélyes az eritritol? Ez áll a kutatások mögött",
         "meta_description": "Az utóbbi időben felkavarták a kedélyeket azok a laboratóriumi vizsgálatok, amelyek szerint a széles körben használt természetes cukorhelyettesítő, az eritritol",
         "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2027-01-01-veszelyes-az-eritritol-ez-all-a-kutatasok-mogott/",
-        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/sajat-1798802530-0.jpg",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/gen/cover-3c6c1e1106.jpg",
         "noindex": false,
         "schema_type": "Article"
       },
@@ -2542,9 +2553,9 @@
       "dedupe_hash": "2501054225ac303ed9b9f1a68d130cb88319064af1bb674af0fb577ffd535c89",
       "pipeline_run_id": "53128497506",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2027-01-01T12:22:12+01:00",
-      "updated_at": "2027-01-01T12:22:12+01:00",
-      "published_at": null,
+      "created_at": "2027-01-01T14:21:46+01:00",
+      "updated_at": "2027-01-01T14:21:46+01:00",
+      "published_at": "2027-01-01T14:21:46+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2027-01-01T14:21:39+01:00",
@@ -2556,14 +2567,16 @@
       },
       "review": {
         "title": 0,
-        "image": 0,
+        "image": 2,
         "sent_at": "2027-01-01T11:22:14+00:00",
         "head": "🗓 SAJÁT (időzített) · <b>Életmód &amp; Egészség</b> · forróság 0 · 3 forrás\n\n1) Veszélyes az eritritol? Ez áll a kutatások mögött\n2) Cukorhelyettesítők a mérlegen: mit tudunk az eritritolról?\n3) Agysejtkárosodás és stroke: mennyi valós alapja van az eritritol-pániknak?\n\n<b>Források:</b> ScienceDaily, Wikipédia (hu), Wikipédia (hu)\n\n⚖️ Jogi ellenőrzés: 🟢 nincs jelzés",
         "lead": "Az utóbbi időben felkavarták a kedélyeket azok a laboratóriumi vizsgálatok, amelyek szerint a széles körben használt természetes cukorhelyettesítő, az eritritol növelheti a stroke kockázatát. Nézzük meg a tényeket a tudományos adatok tükrében.",
         "ctl_photo": true,
         "control_id": 11471,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot. Az AI-képet (1. kép) nem raktam ki magától, helyette a 3. kép ment – ha jó az AI-kép, nyomj a Kép 1 gombra."
+      },
+      "live": true
     }
   ]
 }

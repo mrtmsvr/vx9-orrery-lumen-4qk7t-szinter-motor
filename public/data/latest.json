@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "f46c5d3d-8670-57a3-8afc-ae1fe13138f5",
+      "slug": "2027-01-01-veszelyes-az-eritritol-ez-all-a-kutatasok-mogott",
+      "url": "/eletmod/2027-01-01-veszelyes-az-eritritol-ez-all-a-kutatasok-mogott/",
+      "title": "Veszélyes az eritritol? Ez áll a kutatások mögött",
+      "lead": "Az utóbbi időben felkavarták a kedélyeket azok a laboratóriumi vizsgálatok, amelyek szerint a széles körben használt természetes cukorhelyettesítő, az eritritol növelheti a stroke kockázatát. Nézzük meg a tényeket a tudományos adatok tükrében.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T14:21:46+01:00",
+      "published_at": "2027-01-01T14:21:46+01:00",
+      "reading_time_min": 4,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "eritritol",
+        "egészség",
+        "táplálkozás",
+        "cukorhelyettesítő",
+        "kutatás"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-3c6c1e1106.jpg",
+        "kind": "photo",
+        "alt": "Veszélyes az eritritol? Ez áll a kutatások mögött",
+        "cover": true
+      }
+    },
+    {
       "id": "7e2fc684-c94e-583f-972d-150741548436",
       "slug": "2027-01-01-miskolcon-jott-vilagra-2027-elso-magyarorszagi-babaja",
       "url": "/kozelet/2027-01-01-miskolcon-jott-vilagra-2027-elso-magyarorszagi-babaja/",
@@ -4414,37 +4443,7 @@
         "kind": "photo",
         "alt": "nature, tree, fog, waters, snow, lake, water, reflection, panorama, haze, cold, frosty, landscape, winter, wintry, snow, winter, winter, winter, winter, winter"
       }
-    },
-    {
-      "id": "7c32289a-4310-5731-87e6-ca31dfbac882",
-      "slug": "2026-12-13-vasarnapi-ebed-porcsalman-szakadek-tatong-az-orvosok-es-az-apolok-ber",
-      "url": "/kozelet/2026-12-13-vasarnapi-ebed-porcsalman-szakadek-tatong-az-orvosok-es-az-apolok-ber/",
-      "title": "Vasárnapi ebéd Porcsalmán: szakadék tátong az orvosok és az ápolók bére között",
-      "lead": "A vidéki kórházi ellátás nehézségeiről, az elvándorlás gondolatáról és a szakdolgozói bérollóról beszélgetett egy szabolcsi orvoscsaláddal Gulyás Márton. A Partizán új műsorában a porcsalmai vasárnapi ebéd mellett rajzolódott ki az egészségügyi rendszer és a generációk közötti társadalmi mobilitás képe.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-13",
-      "date_label": "december 13.",
-      "created_at": "2026-12-13T09:35:52+01:00",
-      "published_at": "2026-12-13T09:35:52+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "egészségügy",
-        "Partizán",
-        "kórházak",
-        "ápolók",
-        "Szabolcs-Szatmár-Bereg"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-c598b58c39.jpg",
-        "kind": "photo",
-        "alt": "“Eltelt az életünk így is” I Vasárnapi ebéd 1. rész",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2027-01-01T12:22:19+01:00"
+  "updated_at": "2027-01-01T14:21:47+01:00"
 }
