@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "be03e0b3-262f-5d9a-9dbb-0a2e85f0f95e",
+      "slug": "2027-01-01-miert-kaparja-el-a-malac-a-szerencsenket",
+      "url": "/kultura/2027-01-01-miert-kaparja-el-a-malac-a-szerencsenket/",
+      "title": "Miért kaparja el a malac a szerencsénket?",
+      "lead": "Amikor január első napján lencsét eszünk és malacot sütünk, valójában évszázados, sőt évezredes túlélési stratégiákat ismétlünk meg tudtunkon kívül. Nézzük meg, honnan erednek legkedvesebb és legszigorúbb újévi hagyományaink.",
+      "category": "kultura",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T20:36:46+01:00",
+      "published_at": "2027-01-01T20:36:46+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "Újév",
+        "újév",
+        "népszokások",
+        "hagyomány",
+        "történelem",
+        "kultúra"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-f5d1cc0414.jpg",
+        "kind": "photo",
+        "alt": "Miért kaparja el a malac a szerencsénket?",
+        "cover": true
+      }
+    },
+    {
       "id": "aaba3b7b-30ca-5326-abc4-ff4d3635e675",
       "slug": "2027-01-01-villamosutkozes-az-orszaghaz-elott-jarokelok-mentettek-ki-a-serultet",
       "url": "/kozelet/2027-01-01-villamosutkozes-az-orszaghaz-elott-jarokelok-mentettek-ki-a-serultet/",
@@ -4410,36 +4440,7 @@
         "kind": "photo",
         "alt": "firefighters, firefighting, fire, dark, night, fire, fire, fire, fire, fire"
       }
-    },
-    {
-      "id": "5a100ec9-16ac-5a2c-bbc3-904f9d96960d",
-      "slug": "2026-12-14-fagyos-romok-kozott-legalabb-hatvanegy-halott-a-kinai-foldrenges-utan",
-      "url": "/vilag/2026-12-14-fagyos-romok-kozott-legalabb-hatvanegy-halott-a-kinai-foldrenges-utan/",
-      "title": "Fagyos romok között: legalább hatvanegy halott a kínai földrengés után",
-      "lead": "Legalább 61 ember életét vesztette, amikor egy 5,8-as erősségű földrengés rázta meg hétfő hajnalban az északnyugat-kínai Kanszu tartományt. A helyszínen a romok alá rekedt túlélők mentése havazásban és fagypont alatti hőmérsékletben zajlik.",
-      "category": "vilag",
-      "status": "published",
-      "date": "2026-12-14",
-      "date_label": "december 14.",
-      "created_at": "2026-12-14T06:41:56+01:00",
-      "published_at": "2026-12-14T06:41:56+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "Kína",
-        "földrengés",
-        "Kanszu",
-        "természeti katasztrófa"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Building_Safer_Structures_-_Damage_to_a_village_house_in_Sichuan%2C_China_after_the_Mw6.6_Lushan_China_Earthquake_on_April_20_2013.jpg/1280px-Building_Safer_Structures_-_Damage_to_a_village_house_in_Sichuan%2C_China_after_the_Mw6.6_Lushan_China_Earthquake_on_April_20_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 800,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "In this century, major earthquakes in the United States have damaged or destroyed numerous buildings, bridges, and other structures. By monitoring how structures respond to earthquakes and applying th"
-      }
     }
   ],
-  "updated_at": "2027-01-01T19:06:24+01:00"
+  "updated_at": "2027-01-01T20:36:46+01:00"
 }
