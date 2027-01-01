@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "7d627c0a-b9a0-5b62-ae23-b07131ec8421",
+      "slug": "2027-01-01-legtersertes-helyett-ujevi-lufik-miatt-emelkedtek-a-magasba-a-gripene",
+      "url": "/kozelet/2027-01-01-legtersertes-helyett-ujevi-lufik-miatt-emelkedtek-a-magasba-a-gripene/",
+      "title": "Légtérsértés helyett újévi lufik miatt emelkedtek a magasba a Gripenek",
+      "lead": "Péntek reggel fél tízkor riasztották a Magyar Honvédség Gripen vadászgépeit az ország délnyugati légterében észlelt azonosítatlan légi objektumok miatt. A pilóták a helyszínen szlovéniai és horvátországi újévi ünneplésből származó ballonokat azonosítottak.",
+      "category": "kozelet",
+      "status": "published",
+      "date": "2027-01-01",
+      "date_label": "január 1.",
+      "created_at": "2027-01-01T14:37:44+01:00",
+      "published_at": "2027-01-01T14:37:44+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12.35,
+      "tags": [
+        "Gripen",
+        "légtérvédelem",
+        "honvédelem",
+        "Magyar Honvédség"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Balloon_free_image.jpg/1280px-Balloon_free_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "Image title: Balloon free image\nImage from Public domain images website, https://www.public-domain-image.com/full-image/sport-public-domain-images-pictures/hot-air-ballooning-public-domain-images-pic"
+      }
+    },
+    {
       "id": "f46c5d3d-8670-57a3-8afc-ae1fe13138f5",
       "slug": "2027-01-01-veszelyes-az-eritritol-ez-all-a-kutatasok-mogott",
       "url": "/eletmod/2027-01-01-veszelyes-az-eritritol-ez-all-a-kutatasok-mogott/",
@@ -4412,38 +4441,7 @@
         "pos": "center",
         "alt": "Berlin, Charlottenburg, Kant-/ Joachimsthaler Straße, Bürogebäude City Light House, Oliver Collignon und Florian Fischötter, 2002-03"
       }
-    },
-    {
-      "id": "1304fc18-aba6-56ab-a16d-fa244fb1bf79",
-      "slug": "2026-12-13-csendre-vagyunk-de-felunk-tole",
-      "url": "/eletmod/2026-12-13-csendre-vagyunk-de-felunk-tole/",
-      "title": "Csendre vágyunk, de félünk tőle",
-      "lead": "Az ünnepi készülődés időszaka gyakran nem a békességről, hanem a folyamatos feszültségről és a kapkodásról szól, miközben a szervezetünk minden rezdülésével a nyugalomra vágyik. A tartós stressz nemcsak a kedvünket rontja, de a biológiai egyensúlyunkat is felborítja, ha nem tanulunk meg időben megállni.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-12-13",
-      "date_label": "december 13.",
-      "created_at": "2026-12-13T11:06:08+01:00",
-      "published_at": "2026-12-13T11:06:08+01:00",
-      "reading_time_min": 3,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "Advent",
-        "stresszcsökkentés",
-        "lelki egészség",
-        "ünnepek",
-        "idegrendszer",
-        "életmód"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/2a85cbecdc636e6a.jpg",
-        "width": 6000,
-        "height": 3375,
-        "kind": "photo",
-        "alt": "nature, tree, fog, waters, snow, lake, water, reflection, panorama, haze, cold, frosty, landscape, winter, wintry, snow, winter, winter, winter, winter, winter"
-      }
     }
   ],
-  "updated_at": "2027-01-01T14:21:47+01:00"
+  "updated_at": "2027-01-01T14:37:46+01:00"
 }
