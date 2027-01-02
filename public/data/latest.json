@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "5d6a547c-9961-5f98-8fcc-204091f7e783",
+      "slug": "2027-01-02-azonnal-felfuggesztette-orizetbe-vett-vezeret-a-byd-electronic",
+      "url": "/penzvilag/2027-01-02-azonnal-felfuggesztette-orizetbe-vett-vezeret-a-byd-electronic/",
+      "title": "Azonnal felfüggesztette őrizetbe vett vezérét a BYD Electronic",
+      "lead": "A gyanú szerint a kínai rendőrség bűnügyi őrizetbe vette Csiang Hsziang-zsungot, a hongkongi tőzsdén jegyzett BYD Electronic ügyvezető igazgatóját. A vállalat az év utolsó napján azonnali hatállyal felfüggesztette pozíciójából a veterán menedzsert, miközben igyekszik megnyugtatni a befektetőket a cégcsoport stabilitásáról.",
+      "category": "penzvilag",
+      "status": "published",
+      "date": "2027-01-02",
+      "date_label": "január 2.",
+      "created_at": "2027-01-02T13:02:37+01:00",
+      "published_at": "2027-01-02T13:02:37+01:00",
+      "reading_time_min": 2,
+      "hot_score": 12,
+      "tags": [
+        "BYD",
+        "BYD Electronic",
+        "bűnügyi őrizet",
+        "Kína",
+        "tőzsde"
+      ],
+      "hero_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/BYD_Zhengzhou_All-Terrain_Circuit_entrance.png/1280px-BYD_Zhengzhou_All-Terrain_Circuit_entrance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 675,
+        "kind": "photo",
+        "pos": "center",
+        "alt": "BYD Zhengzhou All-Terrain Circuit entrance"
+      }
+    },
+    {
       "id": "0b9d85d6-ccd3-5ab8-9ddc-04522bd0d85d",
       "slug": "2027-01-02-mit-tesz-a-cukor-a-stresszes-agyunkkal",
       "url": "/eletmod/2027-01-02-mit-tesz-a-cukor-a-stresszes-agyunkkal/",
@@ -4411,36 +4441,7 @@
         "width": 1280,
         "height": 720
       }
-    },
-    {
-      "id": "0a4642bc-4512-5fcd-abe5-a04ab58fedc2",
-      "slug": "2026-12-14-csajozos-reverendak-es-buntetoeljarasok-ezt-hozta-a-borizu-hang",
-      "url": "/kultura/2026-12-14-csajozos-reverendak-es-buntetoeljarasok-ezt-hozta-a-borizu-hang/",
-      "title": "Csajozós reverendák és büntetőeljárások: ezt hozta a Borízű hang",
-      "lead": "A 444.hu műsorában Uj Péter, Stofa György és Winkler Róbert vette sorra a heti legabszurdabb közéleti eseményeket, a gazdasági helyzettől egészen a legfrissebb politikai nyilatkozatokig. A beszélgetés során szóba került Fodor Gábor kiállása, a hazai média világa, valamint az is, hogy miért éppen Orbán Gáspár lehet a legnagyobb show.",
-      "category": "kultura",
-      "status": "published",
-      "date": "2026-12-14",
-      "date_label": "december 14.",
-      "created_at": "2026-12-14T20:06:12+01:00",
-      "published_at": "2026-12-14T20:06:12+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Borízű hang",
-        "444.hu",
-        "Orbán Gáspár",
-        "média",
-        "közélet"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/px/2fa7bfa2e917f8dc.jpg",
-        "width": 4928,
-        "height": 3264,
-        "kind": "photo",
-        "alt": "audio, microphone, condenser microphone, music, sound recording, audio equipment, mic, close up, microphone, microphone, microphone, microphone, microphone, mic"
-      }
     }
   ],
-  "updated_at": "2027-01-02T12:52:13+01:00"
+  "updated_at": "2027-01-02T13:02:38+01:00"
 }
