@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "44127ea5-a8dc-5784-affa-29db14b86ef6",
+      "slug": "2027-01-02-az-ejszakai-izraeli-es-amerikai-legicsapasok-utan-kilottek-az-olajara",
+      "url": "/vilag/2027-01-02-az-ejszakai-izraeli-es-amerikai-legicsapasok-utan-kilottek-az-olajara/",
+      "title": "Az éjszakai izraeli és amerikai légicsapások után kilőttek az olajárak",
+      "lead": "Péntek éjszaka az Egyesült Államok és Izrael több iráni várost is elérő, nagyszabású légicsapássorozatot indított, amire válaszul a nemzetközi olajpiacon azonnal meredeken emelkedni kezdtek az árak. A hivatalos indoklás szerint a hadművelet célja az iráni nukleáris program visszaszorítása.",
+      "category": "vilag",
+      "status": "published",
+      "date": "2027-01-02",
+      "date_label": "január 2.",
+      "created_at": "2027-01-02T06:18:58+01:00",
+      "published_at": "2027-01-02T06:18:58+01:00",
+      "reading_time_min": 3,
+      "hot_score": 12,
+      "tags": [
+        "Irán",
+        "Egyesült Államok",
+        "Izrael",
+        "olajár",
+        "légicsapás"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/3cae1ea181b8029c.jpg",
+        "width": 2100,
+        "height": 1365,
+        "kind": "photo",
+        "alt": "fighter-jet, jet, aircraft, military, aviation, silhouette, moon, cloud, night, sky, flight, aerospace, cockpit, pilot, dramatic, orange, sunset, patrol, air-force, warfare"
+      }
+    },
+    {
       "id": "ab574cdc-0167-555f-a702-491b4722a6b3",
       "slug": "2027-01-01-duda-erno-nem-a-kapszulak-hanem-a-mozgas-tart-fiatalon",
       "url": "/eletmod/2027-01-01-duda-erno-nem-a-kapszulak-hanem-a-mozgas-tart-fiatalon/",
@@ -4411,37 +4440,7 @@
         "pos": "center",
         "alt": "An elderly woman is cutting vegetables on a board in a kitchen with sunlight coming through the window. She has a bowl of colorful veggies beside her and enjoys cooking."
       }
-    },
-    {
-      "id": "147546ed-db7e-50dc-ac7e-f2597c5fd2ee",
-      "slug": "2026-12-14-moszkvai-bortonben-kotott-ki-az-mnb-ugy-szokevenye",
-      "url": "/kozelet/2026-12-14-moszkvai-bortonben-kotott-ki-az-mnb-ugy-szokevenye/",
-      "title": "Moszkvai börtönben kötött ki az MNB-ügy szökevénye",
-      "lead": "Negyven napra elrendelte Stofa György letartóztatását a moszkvai Izmajlovói Kerületi Bíróság. Az MNB-ügyben körözött üzletember sorsa az orosz hatóságok kezébe került, miután december 9-én őrizetbe vették.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-14",
-      "date_label": "december 14.",
-      "created_at": "2026-12-14T11:14:09+01:00",
-      "published_at": "2026-12-14T11:14:09+01:00",
-      "reading_time_min": 2,
-      "hot_score": 12,
-      "tags": [
-        "MNB-ügy",
-        "Stofa György",
-        "Oroszország",
-        "bűnügy",
-        "kiadatás"
-      ],
-      "hero_image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/ISS-38_Nighttime_image_of_Moscow%2C_Russia.jpg/1280px-ISS-38_Nighttime_image_of_Moscow%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 1200,
-        "height": 798,
-        "kind": "photo",
-        "pos": "center",
-        "alt": "The spiderlike shape of Moscow, Russia occupies most of this nighttime image photographed by the Expedition 38 crew members aboard the International Space Station. The orbital outpost was at an altitu"
-      }
     }
   ],
-  "updated_at": "2027-01-02T00:11:41+01:00"
+  "updated_at": "2027-01-02T06:19:00+01:00"
 }
