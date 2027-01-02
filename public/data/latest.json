@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "d8ab8a16-9549-55dd-9824-bca6ba6be135",
+      "slug": "2027-01-02-szakaszos-bojt-divat-vagy-valodi-tudomany",
+      "url": "/eletmod/2027-01-02-szakaszos-bojt-divat-vagy-valodi-tudomany/",
+      "title": "Szakaszos böjt: divat vagy valódi tudomány?",
+      "lead": "Az étkezési ablakok szűkítése és a böjtölés napjaink egyik legnépszerűbb életmódbeli trendjévé vált, ám a laikus cikkek mögött komoly laboratóriumi és klinikai vizsgálatok húzódnak meg. Megnéztük, mit mutatnak a kutatások a hatásokról, a típusokról és a lehetséges kockázatokról.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2027-01-02",
+      "date_label": "január 2.",
+      "created_at": "2027-01-02T09:03:36+01:00",
+      "published_at": "2027-01-02T09:03:36+01:00",
+      "reading_time_min": 4,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "szakaszos böjt",
+        "intermittent fasting",
+        "anyagcsere",
+        "táplálkozástudomány",
+        "cirkadián ritmus"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/d760310764d9c88d.jpg",
+        "width": 4928,
+        "height": 3264,
+        "kind": "photo",
+        "alt": "woman, runner, jogging, exercise, fitness, workout, outdoor, forest, sunlight, earphone, smartphone, activewear, wellness, cardio, training, healthy, motion, summer, lifestyle, morning"
+      }
+    },
+    {
       "id": "bdec4a3d-11af-5be9-8d48-f53e3d3a4d6f",
       "slug": "2027-01-02-szilveszteri-szemethegyek-tizenket-tonna-hulladek-budapesten",
       "url": "/kozelet/2027-01-02-szilveszteri-szemethegyek-tizenket-tonna-hulladek-budapesten/",
@@ -4410,35 +4440,7 @@
         "pos": "center",
         "alt": "Ferenc Demjén, hungarian singer - concert in Békés, September 9., 2007"
       }
-    },
-    {
-      "id": "116a199e-79c4-51ec-be88-af6c2c47cd27",
-      "slug": "2026-12-14-mi-tortent-punch-csal-az-ikeas-plussmajommal",
-      "url": "/eletmod/2026-12-14-mi-tortent-punch-csal-az-ikeas-plussmajommal/",
-      "title": "Mi történt Punch-csal, az ikeás plüssmajommal?",
-      "lead": "Elpusztult Punch, a japán Icsikava Városi Állatkert híres makákója, miután egy parazitafertőzés súlyos gyulladást okozott a belében. A kis majom életét milliók követték az interneten, miután édesanyja elhagyta, és egy IKEA-s plüssmajommal nevelték fel.",
-      "category": "eletmod",
-      "status": "published",
-      "date": "2026-12-14",
-      "date_label": "december 14.",
-      "created_at": "2026-12-14T12:44:45+01:00",
-      "published_at": "2026-12-14T12:44:45+01:00",
-      "reading_time_min": 2,
-      "hot_score": 0,
-      "offtopic": true,
-      "tags": [
-        "Punch majom",
-        "ikeás majom",
-        "Icsikava Városi Állatkert",
-        "makákó"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/cover-97cf4ec927.jpg",
-        "kind": "photo",
-        "alt": "Mi történt Punch-csal, az ikeás plüssmajommal?",
-        "cover": true
-      }
     }
   ],
-  "updated_at": "2027-01-02T07:03:42+01:00"
+  "updated_at": "2027-01-02T09:03:37+01:00"
 }

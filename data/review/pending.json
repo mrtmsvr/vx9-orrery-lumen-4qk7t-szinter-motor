@@ -3222,7 +3222,7 @@
     {
       "id": "d8ab8a16-9549-55dd-9824-bca6ba6be135",
       "slug": "2027-01-02-szakaszos-bojt-divat-vagy-valodi-tudomany",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -3267,7 +3267,7 @@
       "word_count": 690,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://pixabay.com/get/gc95d3f67264802911546d155d9574e5301fd6e0d34931723273e74bd0c44d3f122fb278b9206b5ecf271cf3141990695ac0bc6a71918119557e026ed346b0c17_1280.jpg",
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/d760310764d9c88d.jpg",
         "width": 4928,
         "height": 3264,
         "kind": "photo",
@@ -3275,7 +3275,9 @@
         "credit": "StockSnap / Pixabay",
         "license": "Pixabay License",
         "source_url": "https://pixabay.com/photos/woman-jogging-running-exercise-2592247/",
-        "vision_score": 6.0
+        "vision_score": 6.0,
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/d760310764d9c88d.jpg",
+        "orig_url": "https://pixabay.com/get/gc95d3f67264802911546d155d9574e5301fd6e0d34931723273e74bd0c44d3f122fb278b9206b5ecf271cf3141990695ac0bc6a71918119557e026ed346b0c17_1280.jpg"
       },
       "inline_images": [],
       "sources": [
@@ -3399,7 +3401,7 @@
         "meta_title": "Szakaszos böjt: divat vagy valódi tudomány?",
         "meta_description": "Az étkezési ablakok szűkítése és a böjtölés napjaink egyik legnépszerűbb életmódbeli trendjévé vált, ám a laikus cikkek mögött komoly laboratóriumi és klinikai ",
         "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2027-01-02-szakaszos-bojt-divat-vagy-valodi-tudomany/",
-        "og_image": "https://pixabay.com/get/gc95d3f67264802911546d155d9574e5301fd6e0d34931723273e74bd0c44d3f122fb278b9206b5ecf271cf3141990695ac0bc6a71918119557e026ed346b0c17_1280.jpg",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/px/d760310764d9c88d.jpg",
         "noindex": false,
         "schema_type": "Article"
       },
@@ -3414,9 +3416,9 @@
       "dedupe_hash": "4552b07b0088b3b46b751a7209f42a1617401576a7334c1cdf56c1c1ba3d22f8",
       "pipeline_run_id": "53254915050",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2027-01-02T07:03:35+01:00",
-      "updated_at": "2027-01-02T07:03:35+01:00",
-      "published_at": null,
+      "created_at": "2027-01-02T09:03:36+01:00",
+      "updated_at": "2027-01-02T09:03:36+01:00",
+      "published_at": "2027-01-02T09:03:36+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2027-01-02T09:03:15+01:00",
@@ -3436,8 +3438,10 @@
         "lead": "Az étkezési ablakok szűkítése és a böjtölés napjaink egyik legnépszerűbb életmódbeli trendjévé vált, ám a laikus cikkek mögött komoly laboratóriumi és klinikai vizsgálatok húzódnak meg. Megnéztük, mit mutatnak a kutatások a hatásokról, a típusokról és a lehetséges kockázatokról.",
         "ctl_photo": false,
         "control_id": 11490,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     }
   ]
 }
