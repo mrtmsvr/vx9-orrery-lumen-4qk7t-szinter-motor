@@ -3733,7 +3733,7 @@
     {
       "id": "0b9d85d6-ccd3-5ab8-9ddc-04522bd0d85d",
       "slug": "2027-01-02-mit-tesz-a-cukor-a-stresszes-agyunkkal",
-      "status": "pending",
+      "status": "published",
       "category": "eletmod",
       "subcategory": "olvasnivalo",
       "tags": [
@@ -3772,7 +3772,7 @@
       "word_count": 428,
       "locale": "hu-HU",
       "hero_image": {
-        "url": "https://pixabay.com/get/g96d2f5355d977331be02557e56d3ef838e57292e896340a77f0e707f16bc7cf1678523e419409ca937265d2cffe06a74f540f6fdca757fbf4dc0f4449f7be9ee_1280.jpg",
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/0824f98426f7de6f.jpg",
         "width": 2698,
         "height": 1794,
         "kind": "photo",
@@ -3780,7 +3780,9 @@
         "credit": "ennaziz / Pixabay",
         "license": "Pixabay License",
         "source_url": "https://pixabay.com/photos/brain-neurology-spirit-anatomy-2749313/",
-        "vision_score": 8.0
+        "vision_score": 8.0,
+        "local": "/home/runner/work/vx9-orrery-lumen-4qk7t-szinter-motor/vx9-orrery-lumen-4qk7t-szinter-motor/public/img/px/0824f98426f7de6f.jpg",
+        "orig_url": "https://pixabay.com/get/g96d2f5355d977331be02557e56d3ef838e57292e896340a77f0e707f16bc7cf1678523e419409ca937265d2cffe06a74f540f6fdca757fbf4dc0f4449f7be9ee_1280.jpg"
       },
       "inline_images": [],
       "sources": [
@@ -3868,7 +3870,7 @@
         "meta_title": "Mit tesz a cukor a stresszes agyunkkal?",
         "meta_description": "A cukor ezredmásodperc alatt vált ki dopaminfelszabadulást az agyban, hasonló függőséget okozva, mint a kábítószerek vagy a szerencsejáték. Ez a biokémiai folya",
         "canonical_url": "https://xn--kollektva-m5a.hu/eletmod/2027-01-02-mit-tesz-a-cukor-a-stresszes-agyunkkal/",
-        "og_image": "https://pixabay.com/get/g96d2f5355d977331be02557e56d3ef838e57292e896340a77f0e707f16bc7cf1678523e419409ca937265d2cffe06a74f540f6fdca757fbf4dc0f4449f7be9ee_1280.jpg",
+        "og_image": "https://xn--kollektva-m5a.hu/public/img/px/0824f98426f7de6f.jpg",
         "noindex": false,
         "schema_type": "Article"
       },
@@ -3883,9 +3885,9 @@
       "dedupe_hash": "5d834e4989145b58c35a6c810c7a3122a85151250027c6367ea426824222bee7",
       "pipeline_run_id": "53277092449",
       "generator": "ai:gemini:gemini-flash-latest,gemini-flash-lite-latest,gemini-3.1-flash-lite",
-      "created_at": "2027-01-02T10:47:35+01:00",
-      "updated_at": "2027-01-02T10:47:35+01:00",
-      "published_at": null,
+      "created_at": "2027-01-02T12:52:11+01:00",
+      "updated_at": "2027-01-02T12:52:11+01:00",
+      "published_at": "2027-01-02T12:52:11+01:00",
       "expires_at": null,
       "schedule": {
         "earliest": "2027-01-02T12:47:08+01:00",
@@ -3903,8 +3905,10 @@
         "lead": "A cukor ezredmásodperc alatt vált ki dopaminfelszabadulást az agyban, hasonló függőséget okozva, mint a kábítószerek vagy a szerencsejáték. Ez a biokémiai folyamat felelős azért, hogy kimerült vagy stresszes állapotban csillapíthatatlan édességvágy tör ránk.",
         "ctl_photo": true,
         "control_id": 11494,
-        "msg_ids": []
-      }
+        "msg_ids": [],
+        "note": "🗓 Csendesebb időszak van, ezért kiraktam a saját anyagot."
+      },
+      "live": true
     },
     {
       "id": "ae4c78bb-6f6d-54bc-962f-6f9d4b5e57cc",

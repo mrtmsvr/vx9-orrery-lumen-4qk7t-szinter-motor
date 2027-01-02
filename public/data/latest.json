@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "0b9d85d6-ccd3-5ab8-9ddc-04522bd0d85d",
+      "slug": "2027-01-02-mit-tesz-a-cukor-a-stresszes-agyunkkal",
+      "url": "/eletmod/2027-01-02-mit-tesz-a-cukor-a-stresszes-agyunkkal/",
+      "title": "Mit tesz a cukor a stresszes agyunkkal?",
+      "lead": "A cukor ezredmásodperc alatt vált ki dopaminfelszabadulást az agyban, hasonló függőséget okozva, mint a kábítószerek vagy a szerencsejáték. Ez a biokémiai folyamat felelős azért, hogy kimerült vagy stresszes állapotban csillapíthatatlan édességvágy tör ránk.",
+      "category": "eletmod",
+      "status": "published",
+      "date": "2027-01-02",
+      "date_label": "január 2.",
+      "created_at": "2027-01-02T12:52:11+01:00",
+      "published_at": "2027-01-02T12:52:11+01:00",
+      "reading_time_min": 3,
+      "hot_score": 0,
+      "offtopic": true,
+      "tags": [
+        "cukor",
+        "dopamin",
+        "stressz",
+        "egészséges táplálkozás",
+        "tudomány"
+      ],
+      "hero_image": {
+        "url": "https://xn--kollektva-m5a.hu/public/img/px/0824f98426f7de6f.jpg",
+        "width": 2698,
+        "height": 1794,
+        "kind": "photo",
+        "alt": "brain, anatomy, neuroscience, neurology, medical, organ, cortex, cerebral, nerve, vascular, blood-vessel, biological, tissue, closeup, macro, science, medicine, psychology, mind, health"
+      }
+    },
+    {
       "id": "ae4c78bb-6f6d-54bc-962f-6f9d4b5e57cc",
       "slug": "2027-01-02-magyarok-a-tuzvonalban-iran-es-izrael-is-veszelyzona-lett",
       "url": "/vilag/2027-01-02-magyarok-a-tuzvonalban-iran-es-izrael-is-veszelyzona-lett/",
@@ -4410,37 +4440,7 @@
         "kind": "photo",
         "alt": "audio, microphone, condenser microphone, music, sound recording, audio equipment, mic, close up, microphone, microphone, microphone, microphone, microphone, mic"
       }
-    },
-    {
-      "id": "d1927781-41bb-58ec-a2bb-ec421e982965",
-      "slug": "2026-12-14-korhazi-csotoresek-es-mikromenedzsment-igy-reagal-a-tisza-part",
-      "url": "/kozelet/2026-12-14-korhazi-csotoresek-es-mikromenedzsment-igy-reagal-a-tisza-part/",
-      "title": "Kórhzi csőtörések és mikromenedzsment: így reagál a Tisza Párt",
-      "lead": "Magyar Péter hétvégi budapesti kórház- és mentőszolgálati látogatásai mögött válságkezelő lépéssorozatot lát a Political Capital választási szakértője a Telex.hu beszámolója alapján. A műsorban elemzett helyzet azt mutatja, hogy a Tisza Párt elnöke tudatosan mikromenedseli az egészségügyi botrányokat.",
-      "category": "kozelet",
-      "status": "published",
-      "date": "2026-12-14",
-      "date_label": "december 14.",
-      "created_at": "2026-12-14T19:40:41+01:00",
-      "published_at": "2026-12-14T19:40:41+01:00",
-      "reading_time_min": 2,
-      "hot_score": 5,
-      "tags": [
-        "Magyar Péter",
-        "egészségügy",
-        "Political Capital",
-        "János kórház",
-        "Telex"
-      ],
-      "hero_image": {
-        "url": "https://xn--kollektva-m5a.hu/public/img/gen/vid-a12050f09c.jpg",
-        "kind": "photo",
-        "alt": "László Róbert: Az elszámoltatás a Tisza szavazótáborának kötőanyaga",
-        "card": "video",
-        "width": 1280,
-        "height": 720
-      }
     }
   ],
-  "updated_at": "2027-01-02T11:22:07+01:00"
+  "updated_at": "2027-01-02T12:52:13+01:00"
 }
